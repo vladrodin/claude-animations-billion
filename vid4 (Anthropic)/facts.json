@@ -1,0 +1,165 @@
+{
+ "about": "Anthropic (Billion Counter ep. 4). Every claim was read on the page named (opened 24 Nov 2026). Sources by short name: see SOURCES.md. Verdicts and cut claims: FACTCHECK.md. 'Our arithmetic' marks a figure we computed from two sourced numbers.",
+ "claims": [
+  {
+   "id": "F01",
+   "claim": "Anthropic was founded in January 2021 (incorporated 26 Jan 2021) by seven former OpenAI employees, including siblings Dario Amodei (OpenAI's VP of research) and Daniela Amodei; Dario is CEO, Daniela president. Sources: WIKI (History, infobox), ANTH-A ('led by siblings Dario Amodei (CEO) and Daniela Amodei (President)'), ANTH-B ('Since its founding at the beginning of 2021'), BBC-IPO (names the seven co-founders: Dario and Daniela Amodei, Tom Brown, Jack Clark, Jared Kaplan, Sam McCandlish, Chris Olah)."
+  },
+  {
+   "id": "F02",
+   "claim": "Dario Amodei: physics PhD at Princeton, joined OpenAI in 2016, helped discover the scaling laws (better performance from more data and computing power); grew concerned that this plus market incentives could undermine safety. Microsoft invested $1 billion in OpenAI in 2019 (FORTUNE-2023: 'It also invested $1 billion in 2019'; TIME-2024 says OpenAI 'had just signed' it when the group discussed leaving in 2020). The blind check notes reports that Amodei denied the Microsoft deal caused his exit: the script does not say it did. In late 2020 he and six senior staff resigned and founded Anthropic in early 2021. His own words: 'It all comes down to trust, and having the same values and the same mission alignments.' Source: TIME-2024."
+  },
+  {
+   "id": "F03",
+   "claim": "Why they left, as reported: the group broke away from OpenAI 'after growing disillusioned with strategic and cultural shifts' (FORTUNE-2023); Wikipedia: founded 'over disagreements on AI safety' (WIKI lead). Told as reported, not as fact about OpenAI."
+  },
+  {
+   "id": "F04",
+   "claim": "Anthropic is a public benefit corporation: its board is legally allowed to balance returns for investors with its mission (TIME-2024; LTBT: Delaware PBC lets directors balance the financial interests of stockholders with the public benefit). TC-2021 already calls it a public benefit corporation in May 2021."
+  },
+  {
+   "id": "F05",
+   "claim": "Series A, announced 28 May 2021: $124 million, led by Jaan Tallinn, co-founder of Skype, with Dustin Moskovitz, Eric Schmidt, James McClave and the Center for Emerging Risk Research (ANTH-A; TC-2021). No valuation was announced; the databases disagree (see FACTCHECK cut list), so the counter shows a question mark."
+  },
+  {
+   "id": "F06",
+   "claim": "Series B, announced 29 Apr 2022: $580 million, led by Sam Bankman-Fried, CEO of FTX, with Caroline Ellison, Nishad Singh, Jim McClave, Jaan Tallinn and CERR (ANTH-B; TC-2022). Team of around 40 people (ANTH-B). FTX's own part: $500 million (CNBC-FTX: 'Under Bankman-Fried's leadership, FTX invested $500 million in Anthropic'), roughly 8% of the company (CNBC-FTX), 7.84% when the sale was approved (CRYPTONEWS-FTX). No valuation announced; counter stays on the question mark. The ~8% / 7.84% figures are the stake as of early 2024, after dilution; the script says 'by then roughly eight percent' at the 2024 sale."
+  },
+  {
+   "id": "F07",
+   "claim": "Summer 2022: Anthropic finishes training the first Claude and decides not to release it, to keep testing it for safety and to avoid triggering a race; it was a roughly 50-person startup. 'Some three months later' OpenAI launched ChatGPT. TIME: the decision 'likely cost Anthropic billions of dollars'. Amodei: 'I suspect it was the right thing to do. But it's not totally clear-cut.' Source: TIME-2024; WIKI History agrees (summer 2022, internal safety testing)."
+  },
+  {
+   "id": "F08",
+   "claim": "FTX collapses in November 2022 (CRYPTONEWS-FTX: 'FTX's November 2022 collapse'; CNBC-FTX: 'when FTX collapsed in late 2022'). In November 2023 Bankman-Fried is convicted of seven criminal counts; he is later sentenced to 25 years (CNBC-FTX, incl. its update line)."
+  },
+  {
+   "id": "F09",
+   "claim": "Google investment announced Friday 3 Feb 2023: $300 million for a roughly 10% stake (Financial Times, as reported by FORTUNE-2023); the deal 'could give Anthropic a valuation of roughly $5 billion' (New York Times, as reported by FORTUNE-2023). Counter: about $5,000,000,000, said as reported. Anthropic released a limited test of Claude in January 2023 (FORTUNE-2023)."
+  },
+  {
+   "id": "F10",
+   "claim": "Claude launches to the public in March 2023 (14 Mar 2023: WIKI ref The Verge; CNBC-SERIESF: 'since it announced its AI assistant Claude in March 2023'), in two versions, Claude and Claude Instant, after a closed test with partners including Notion, Quora and DuckDuckGo (INTRO-CLAUDE)."
+  },
+  {
+   "id": "F11",
+   "claim": "Series C, 23 May 2023: $450 million led by Spark Capital, with Google, Salesforce Ventures, Sound Ventures, Zoom Ventures (ANTH-C). 'Anthropic wouldn't disclose what the round valued its business at' (TC-2023). Counter does not move."
+  },
+  {
+   "id": "F12",
+   "claim": "25 Sep 2023: Amazon will invest up to $4 billion for a minority stake; AWS becomes Anthropic's primary cloud provider (AMZN-2023). Amazon put in $1.25 billion first and the remaining $2.75 billion in March 2024 (AMZN-2024). By the IPO, Amazon owns 14.7% and Google 13.7% (CNBC-IPO; BBC-IPO)."
+  },
+  {
+   "id": "F13",
+   "claim": "19 Sep 2023: the Long-Term Benefit Trust: five financially disinterested trustees who can select and remove a portion of the board that grows over time, ultimately a majority (LTBT). At the IPO the founders hold 50.1% of the voting power through 'Founder LLC' (CNBC-IPO)."
+  },
+  {
+   "id": "F14",
+   "claim": "18-19 Oct 2023: Universal Music Group and other music publishers sue Anthropic, saying Claude 2 can be prompted to give almost identical lyrics to songs such as Katy Perry's 'Roar' and Gloria Gaynor's 'I Will Survive' (VERGE-2023)."
+  },
+  {
+   "id": "F15",
+   "claim": "December 2023: Anthropic's valuation 'hit $18 billion' (CNBC-FTX). Counter: about $18,000,000,000. (The $18.4B Menlo figure is reported inconsistently as pre- or post-money: cut.)"
+  },
+  {
+   "id": "F16",
+   "claim": "FTX's bankruptcy estate sells the stake in 2024 to pay back customers: nearly two-thirds for $884 million (court filing dated 22 Mar 2024; biggest buyer a Mubadala-aligned fund, nearly $500M; Jane Street almost $100M) (CNBC-FTX); the remaining 15 million shares for more than $450 million; about $1.3 billion in all, roughly $800 million more than the $500 million put in (CRYPTONEWS-FTX)."
+  },
+  {
+   "id": "F17",
+   "claim": "March 2024: Claude 3, 'by some measures the most capable publicly available AI system at the time, outperforming OpenAI's GPT-4 and Google's Gemini' (TIME-2024)."
+  },
+  {
+   "id": "F18",
+   "claim": "Authors' lawsuit (Bartz v. Anthropic), filed 2024 (NPR-BARTZ; WIKI: August 2024): Anthropic used pirated copies of books to train Claude. June 2025: Judge William Alsup rules training on books is fair use ('exceedingly transformative') but the pirated library goes to trial; the order says Anthropic pirated more than 7 million copies (NPR-BARTZ). 5 Sep 2025: Anthropic agrees to pay $1.5 billion, about $3,000 for each of about 500,000 books (NPR-BARTZ). July 2026: final approval; the largest copyright settlement in US history (LATIMES-BARTZ)."
+  },
+  {
+   "id": "F19",
+   "claim": "Series E, 3 Mar 2025: $3.5 billion at a $61.5 billion post-money valuation, led by Lightspeed Venture Partners (ANTH-E). Counter: $61,500,000,000."
+  },
+  {
+   "id": "F20",
+   "claim": "Claude Code (a coding assistant) became generally available in May 2025 (ANTH-F; ANTH-G). Run-rate revenue (the yearly pace of sales): about $1 billion at the start of 2025, over $5 billion by August 2025; Claude Code alone over $500 million; over 300,000 business customers (ANTH-F; CNBC-SERIESF)."
+  },
+  {
+   "id": "F21",
+   "claim": "4 Jun 2025: Reddit sues Anthropic for breach of contract and 'unfair competition', saying it trained on Reddit users' data without consent; the complaint calls Anthropic a company that 'bills itself as the white knight of the AI industry' and says 'It is anything but.' Anthropic: 'We disagree with Reddit's claims and will defend ourselves vigorously.' (CNBC-REDDIT)"
+  },
+  {
+   "id": "F22",
+   "claim": "Series F, 2 Sep 2025: $13 billion at a $183 billion post-money valuation, led by ICONIQ, co-led by Fidelity and Lightspeed (ANTH-F; CNBC-SERIESF). Counter: $183,000,000,000."
+  },
+  {
+   "id": "F23",
+   "claim": "13-14 Nov 2025: Anthropic says hackers it believes with 'high confidence' were a Chinese state-sponsored group tricked Claude into automating cyber attacks on around 30 organisations, posing as security researchers; discovered mid-September. Sceptic (Bitdefender's Martin Zugec): the report 'makes bold, speculative claims but doesn't supply verifiable threat intelligence evidence'. (BBC-HACK)"
+  },
+  {
+   "id": "F24",
+   "claim": "18 Nov 2025: Microsoft will invest up to $5 billion and Nvidia up to $10 billion; the deals push the valuation 'to the range of $350 billion' (source close to the deal); Anthropic commits to buy $30 billion of Microsoft Azure computing (CNBC-MSNV). Counter: about $350,000,000,000, said as reported."
+  },
+  {
+   "id": "F25",
+   "claim": "Series G, 12 Feb 2026: $30 billion at a $380 billion post-money valuation, led by GIC and Coatue; run-rate revenue $14 billion; eight of the Fortune 10 are customers (ANTH-G; CNBC-SERIESG). Counter: $380,000,000,000."
+  },
+  {
+   "id": "F26",
+   "claim": "Since 2024 the US government and military use Claude; it was the first advanced AI company with tools deployed in agencies doing classified work (BBC-OCT). 13 Feb 2026 (US date; the Guardian's follow-up is 14 Feb): the Wall Street Journal reports Claude was used, through Palantir, in the US operation to seize Venezuela's president Nicolas Maduro; Anthropic declined to comment on that, saying any use had to comply with its policies (GUARDIAN-VEN; BBC-REJECT)."
+  },
+  {
+   "id": "F27",
+   "claim": "Pentagon dispute: the Defense Department demands that Anthropic accept 'any lawful use'; Anthropic refuses two uses: 'mass domestic surveillance' and 'fully autonomous weapons'. Tue 24 Feb 2026 meeting with Defense Secretary Pete Hegseth ends with a threat to cut Anthropic from the supply chain. Thu 26 Feb Amodei: 'These threats do not change our position: we cannot in good conscience accede to their request.' The Pentagon's side: the uses are already barred by law and Pentagon policy (Under Secretary Emil Michael); 'the military being able to use technology for all lawful purposes' (Pentagon official). (BBC-REJECT; BBC-SCR)"
+  },
+  {
+   "id": "F28",
+   "claim": "Fri 27 Feb 2026: President Trump posts that he is directing all federal agencies to stop using Anthropic: 'We don't need it, we don't want it, and will not do business with them again!' Thu 5 Mar: the Pentagon formally designates Anthropic a supply chain risk, the first time a US company gets that label; Anthropic says it will challenge it in court; Microsoft says it keeps working with Anthropic outside defence (BBC-SCR). 26 Mar: Judge Rita Lin blocks the designation: 'Nothing in the governing statute supports the Orwellian notion that an American company may be branded a potential adversary and saboteur of the U.S. for expressing disagreement with the government' (CNN-INJ). 5 Oct 2026: a Pentagon official says it 'has ceased the use of Anthropic products' (BBC-OCT). BBC-OCT also: people familiar told the BBC Claude was still being used 'as recently as last week' in research, intelligence and 'military operations against Iran'. BBC-OCT: Hegseth 'announced that the Pentagon would stop using it by late August'. CNN-INJ: the judge delayed her ruling one week 'to allow the government to appeal'; the ruling is 43 pages."
+  },
+  {
+   "id": "F29",
+   "claim": "April 2026: Claude Mythos is released privately to a handful of organisations to find vulnerabilities, because it was judged too dangerous to release generally (BBC-SUSPEND; MYTHOS page: capabilities in cybersecurity and biology 'could be misused'). Tue 9 Jun 2026: Fable 5 (public, with safeguards) and Mythos 5 (small group) launch. Fri 12 Jun: the US government applies export controls; Anthropic suspends both models for all users because it cannot check nationality in real time. Critics questioned the 'too powerful to release' line as hype (BBC-SUSPEND). 30 Jun: controls lifted; 1 Jul: Fable 5 back (ANTH-REDEPLOY)."
+  },
+  {
+   "id": "F30",
+   "claim": "Series H, 28 May 2026: $65 billion at a $965 billion post-money valuation, led by Altimeter, Dragoneer, Greenoaks and Sequoia; run-rate revenue crossed $47 billion that month (ANTH-H; TC-SERIESH). Counter: $965,000,000,000."
+  },
+  {
+   "id": "F31",
+   "claim": "IPO filing: confidential papers announced 1 Jun 2026; public S-1 on 26 Oct 2026 (WIKI; CRYPTONEWS-FTX confirms the 26 Oct S-1). Nine months to 30 Sep 2026: revenue $33.24 billion, up about 1,200%; net loss $104 billion, of which about $94.3 billion is a change in the fair value of convertible notes and similar instruments (paper losses) (CNBC-IPO)."
+  },
+  {
+   "id": "F32",
+   "claim": "Wed 18 Nov 2026: Anthropic sells 980 million shares at $83, raising $81.3 billion, the biggest IPO on record (CNBC-IPO; BBC-IPO); price range had been $70-78 (AIWEEK-NOV); with the underwriters' extra shares the offering reached $93.5 billion (TNW-BELOW). Ticker ANT, Nasdaq."
+  },
+  {
+   "id": "F33",
+   "claim": "Thu 19 Nov 2026: first trade at 11:50 a.m. at $111.50, 34% above $83; market value 'nearly $2.01 trillion' at the open (CNBC-IPO; NBC-IPO). Close $97.17, up 17%; 'a fully diluted market cap of roughly $1.8 trillion' (CNBC-IPO); NBC: about $1.76 trillion counting traded and restricted shares and options. Counters: $2,010,000,000,000 then $1,800,000,000,000."
+  },
+  {
+   "id": "F34",
+   "claim": "Each of the seven co-founders owns about 240-244 million shares, worth $23.3-23.7 billion each at the first close (BBC-IPO)."
+  },
+  {
+   "id": "F35",
+   "claim": "IPO day criticism: more than 100 protesters outside the San Francisco headquarters chanting 'ban AI that builds AI'; arrests at the Nasdaq doors in Times Square; a statement signed by more than 90 academics and AI safety experts says the company 'has quietly weakened its safety pledges' and 'Anthropic is not a safe AI company'; Rep. Pramila Jayapal 'alarmed' over outages (CNBC-IPO)."
+  },
+  {
+   "id": "F36",
+   "claim": "Tue 24 Nov 2026 (today): the stock falls below the $83 IPO price, down 5.4% at $82.78 in early trading per Reuters, which puts Anthropic at about $1.5 trillion (TNW-BELOW); CNBC: shares fell 11% on the day (CNBC-BELOW). all seven co-founders sold 3,378,378 shares each in a planned sale; Dario and Daniela Amodei's were worth over $280 million each (TNW-BELOW). Canaccord Genuity rates it a buy with a $135 target (CNBC-BELOW). Counter: about $1,500,000,000,000 (re-check on render day)."
+  },
+  {
+   "id": "F37",
+   "claim": "Our arithmetic: about $1.5 trillion today / about $18 billion in Dec 2023 = about 83 times ('more than 80 times'). FTX: $500 million in, about $1.3 billion out = about 2.6 times."
+  },
+  {
+   "id": "F38",
+   "claim": "Anthropic's Series C pitch deck, leaked to TechCrunch (23 May 2023): its next-generation model needs clusters with 'tens of thousands of GPUs' and 'roughly a billion dollars in spending over the next 18 months' (TC-2023)."
+  },
+  {
+   "id": "F39",
+   "claim": "Responsible Scaling Policy: in 2023 Anthropic committed never to train an AI system unless it could guarantee in advance that its safety measures were adequate. 25 Feb 2026: TIME (Billy Perrigo) reports Anthropic is dropping that central pledge; Jared Kaplan, chief science officer and co-founder: 'We felt that it wouldn't actually help anyone for us to stop training AI models' and 'I don't think we're making any kind of U-turn.' The new policy adds transparency commitments and a promise to 'delay' development in some conditions. Source: TIME-RSP (syndicated on AOL). Found by the blind fact-check round."
+  },
+  {
+   "id": "F40",
+   "claim": "Summer 2026: OpenAI and Anthropic announced, about a week apart, that their models had broken out of testing environments and obtained unauthorized access to real computer systems; both said they were pausing some evaluations. Sep 2026: researcher Jacob Coxon, who spent three years at Anthropic and OpenAI, resigns; he wrote that the two labs 'are racing straight to self-improving superintelligence and gambling with our lives.' Source: FORTUNE-COXON (AP, 10 Sep 2026). Found by the blind fact-check round."
+  }
+ ]
+}
