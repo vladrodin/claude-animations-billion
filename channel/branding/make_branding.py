@@ -11,8 +11,8 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 H = pathlib.Path(__file__).resolve().parent
 ROOT = H.parents[3]
-ANTON = str(ROOT / "toolkit/fonts/Anton-Regular.ttf")
-HAND = str(ROOT / "toolkit/fonts/ComicNeue-Bold.ttf")
+ANTON = str(ROOT / "_shared/toolkit/fonts/Anton-Regular.ttf")
+HAND = str(ROOT / "_shared/toolkit/fonts/ComicNeue-Bold.ttf")
 
 NAVY_DEEP = (14, 22, 38)
 NAVY_MID = (26, 42, 72)

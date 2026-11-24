@@ -1,5 +1,5 @@
 # The ENTIRE History of NVIDIA: one long video, script v1.2 (19 Nov 2026). Words = v1.1 as approved by the owner; v1.2 adds the camera plan: @angle = the opening view of a shot, @cut "phrase": [angle] = the cut lands on that phrase (Heists method, a new view every ~2.5-4 s). Beat sheet: BEATS.md v1 + SCRIPT_FORMULA.md.
-# Written to toolkit/SCRIPT_TEMPLATE.md (present tense, scenes not summaries, a button on every beat), adapted to this channel:
+# Written to _shared/toolkit/SCRIPT_TEMPLATE.md (present tense, scenes not summaries, a button on every beat), adapted to this channel:
 # narrator only (owner, 19 Nov): real people act in silence, nobody speaks. Sourced quotes appear only as on-screen text.
 # [card "COUNTER: …"] = the company-value counter moves here (FORMAT.md). Every counter figure is in facts.json.
 # Times are estimates until voiced (check_script counts ~180 words/min; this narrator at ~150 runs about 20% longer: TARGET 650-850 s estimated = about 13-17 min voiced). Shot directions are short on purpose: full blocking comes after the narration is approved.

@@ -1,7 +1,7 @@
 """Render the NVIDIA sketch. render.py --stills t1,t2,... (-> build/sheet.jpg) | render.py (-> build/sketch.mp4, 15 fps, with build/mix.wav)"""
 import sys, json, base64, pathlib, asyncio, subprocess
 from playwright.async_api import async_playwright
-H = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(H.parents[3] / "toolkit")); from tk import CHROME
+H = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(H.parents[3] / "_shared" / "toolkit")); from tk import CHROME
 FPS = int(sys.argv[sys.argv.index("--fps") + 1]) if "--fps" in sys.argv else 15
 DUR = json.loads((H / "timeline.js").read_text().split("=", 1)[1].rstrip(";\n"))["dur"]
 arg = lambda k, d=None: sys.argv[sys.argv.index(k) + 1] if k in sys.argv else d

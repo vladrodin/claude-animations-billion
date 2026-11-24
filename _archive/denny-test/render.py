@@ -1,7 +1,7 @@
 """Render the test scene. usage: render.py --stills 1.0,6.2,...  (-> build/stills + build/sheet.jpg)  |  render.py (-> build/scene.mp4, 30 fps, 1280x720, with build/mix.wav)"""
 import sys, json, base64, pathlib, asyncio, subprocess
 from playwright.async_api import async_playwright
-H = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(H.parents[3] / "toolkit")); from tk import CHROME
+H = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(H.parents[3] / "_shared" / "toolkit")); from tk import CHROME
 FPS = 30; DUR = json.loads(open(H / "timeline.js").read().split("=", 1)[1].rstrip(";\n"))["dur"]
 arg = lambda k, d=None: sys.argv[sys.argv.index(k) + 1] if k in sys.argv else d
 async def page(b):

@@ -1,7 +1,7 @@
 """Render the thumbnail mocks A/B/C to PNGs plus a board that also shows them at YouTube's small size."""
 import sys, base64, pathlib, asyncio
 from playwright.async_api import async_playwright
-H = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(H.parents[3] / "toolkit")); from tk import CHROME
+H = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(H.parents[3] / "_shared" / "toolkit")); from tk import CHROME
 from PIL import Image, ImageDraw, ImageFont
 async def main():
     async with async_playwright() as p:

@@ -1,7 +1,7 @@
 """Render the style options: stills for characters/backgrounds, a 2x2 motion clip. usage: shoot.py [stills|motion]"""
 import sys, base64, pathlib, asyncio, subprocess
 from playwright.async_api import async_playwright
-H = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(H.parents[4] / "toolkit")); from tk import CHROME
+H = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(H.parents[4] / "_shared" / "toolkit")); from tk import CHROME
 async def page(b, q):
     pg = await b.new_page(viewport={"width": 1280, "height": 720}); errs = []; pg.on("pageerror", lambda e: errs.append(str(e)))
     await pg.goto((H / "options.html").as_uri() + "?" + q); await pg.evaluate("window.platesReady"); await pg.evaluate("document.fonts.load('bold 30px Hand')"); pg.errs = errs; return pg

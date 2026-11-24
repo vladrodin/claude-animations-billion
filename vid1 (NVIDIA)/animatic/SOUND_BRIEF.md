@@ -26,7 +26,7 @@ Section header for the review page: `{"section": "Act I · Kentucky"}` (one per 
 - `peak: true` puts the loudest point of the sound ON the anchor (use for impacts whose file has a lead-in).
 - Music beds, the value-counter sounds and the act-card whooshes are already done centrally: don't add them.
 
-## Sound library (sound-pack/sfx, use these names exactly)
+## Sound library (_shared/sound-pack/sfx, use these names exactly)
 birds-morning birds-singing body-fall-heavy body-fall-sand boing bonus-win boom-epic-afar boom-explosion-hit breathing-strong bullet-whizz-arrow
 camera-servo camera-shutter campfire-crackles car-engine-start cartoon-falling-whistle cartoon-laugh cat-meow choir-angelic choir-shine
 church-bell-hit church-bell city-night coin-bag-touch coin-ding coin-slide coins-clink coins-handling correct-ding cow-moo creak-door-wind

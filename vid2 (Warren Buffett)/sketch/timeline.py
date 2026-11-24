@@ -1,6 +1,6 @@
 """Script + voice lines -> timeline.js (shots, lines, cards, counter keys) + build/narration.wav."""
 import sys, json, pathlib, re, numpy as np, soundfile as sf
-H = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(H.parents[3] / "toolkit")); import scriptfmt
+H = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(H.parents[3] / "_shared" / "toolkit")); import scriptfmt
 S = scriptfmt.parse((H.parent / "script.txt").read_text())
 LINE_GAP, SHOT_GAP, HEAD = 0.2, 0.35, 0.6
 t, n, shots, counter, clips, sr = HEAD, 0, [], [], [], 24000

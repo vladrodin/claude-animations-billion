@@ -1,5 +1,5 @@
 """NVIDIA copy of the Brink's-Mat mixer (19 Nov 2026: owner asked for the Heists sound method). Changes: voice = narration_long.wav,
-names with a "/" load from sound-pack/ (music/...), anchor "abs:SECONDS" for overlay events (counter, cards), events come from sfx.json built by sfx_plan.py.
+names with a "/" load from _shared/sound-pack/ (music/...), anchor "abs:SECONDS" for overlay events (counter, cards), events come from sfx.json built by sfx_plan.py.
 Original notes: Sound effects for the animatic (16 Nov 2026, user: "add sound effects"; v2 same day: "some are not heard at all").
 Reads sfx.json, places every effect on the animatic's own clock (cuts.json), mixes it under narration.wav -> mix.wav.
 render.py uses mix.wav when it exists. Times are ANCHORS, so a re-voice or re-cut never breaks them:
@@ -16,7 +16,7 @@ Entries:
 Under the narration effects dip 6 dB and beds 8 dB. The finished mix is raised to -16 LUFS with a -1 dBTP limiter (master step). Prints any sound that ends up buried: an effect > 17 dB or a bed > 22 dB under normal speech (dip included).
 usage: mix_animatic.py"""
 import json, re, pathlib, subprocess, numpy as np, wave
-H = pathlib.Path(__file__).resolve().parent; ROOT = H.parents[3]; SFX = ROOT / "sound-pack" / "sfx"; PACK = ROOT / "sound-pack"
+H = pathlib.Path(__file__).resolve().parent; ROOT = H.parents[3]; SFX = ROOT / "_shared" / "sound-pack" / "sfx"; PACK = ROOT / "_shared" / "sound-pack"
 D = json.load(open(H / "cuts.json")); CUTS, SHOTS, WORDS = D["cuts"], {s["id"]: s for s in D["shots"]}, D["words"]
 SR = 48000; N = int((D["duration"] + 1) * SR); W4 = int(0.4 * SR)
 norm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())

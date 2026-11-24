@@ -14,7 +14,7 @@ UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/
 H = pathlib.Path(__file__).resolve().parent
 ROOT = H.parents[3]
 REF = ROOT / "2D/Billion Counter/_archive/denny-test/art/img/st_flat.jpg"
-ANTON = str(ROOT / "toolkit/fonts/Anton-Regular.ttf")
+ANTON = str(ROOT / "_shared/toolkit/fonts/Anton-Regular.ttf")
 
 
 def req(method, url, body=None, auth=True):

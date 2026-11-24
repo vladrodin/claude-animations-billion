@@ -18,7 +18,7 @@ from PIL import Image
 
 H = pathlib.Path(__file__).resolve().parent
 ROOT = H.parents[3]
-sys.path.insert(0, str(ROOT / "toolkit"))
+sys.path.insert(0, str(ROOT / "_shared" / "toolkit"))
 from tk import CHROME
 from playwright.async_api import async_playwright
 
@@ -26,7 +26,7 @@ KEY = os.environ["MAGE_API_KEY"]
 BASE = "https://api.mage.space/v1"
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/124 Safari/537.36"
 REF = ROOT / "2D/Billion Counter/_archive/denny-test/art/img/st_flat.jpg"
-ANTON = (ROOT / "toolkit/fonts/Anton-Regular.ttf").as_uri()
+ANTON = (ROOT / "_shared/toolkit/fonts/Anton-Regular.ttf").as_uri()
 
 
 def req(method, url, body=None, auth=True):

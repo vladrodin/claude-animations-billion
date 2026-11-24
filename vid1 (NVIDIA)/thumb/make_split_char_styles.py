@@ -5,7 +5,7 @@ import sys
 
 H = pathlib.Path(__file__).resolve().parent
 ROOT = H.parents[3]
-sys.path.insert(0, str(ROOT / "toolkit"))
+sys.path.insert(0, str(ROOT / "_shared" / "toolkit"))
 from tk import CHROME
 from playwright.async_api import async_playwright
 
@@ -128,7 +128,7 @@ def c4(young=True):
 
 
 HTML = f"""<!doctype html><html><head><meta charset="utf-8"><style>
-@font-face{{font-family:Anton;src:url(../../../../toolkit/fonts/Anton-Regular.ttf)}}
+@font-face{{font-family:Anton;src:url(../../../../_shared/toolkit/fonts/Anton-Regular.ttf)}}
 *{{box-sizing:border-box;margin:0;padding:0}}
 body{{background:#090a0e;font-family:"Avenir Next","Helvetica Neue",sans-serif;padding:24px;width:1360px}}
 .grid{{display:grid;grid-template-columns:1fr 1fr;gap:24px}}

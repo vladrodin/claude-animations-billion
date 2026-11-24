@@ -1,6 +1,6 @@
 """Sound for the test: narration + ambience + SFX on visible actions + light music -> build/mix.wav"""
 import json, subprocess, numpy as np, soundfile as sf, pathlib
-SR = 48000; SP = pathlib.Path("../../../../sound-pack"); TL = json.loads(open("timeline.js").read().split("=", 1)[1].rstrip(";\n")); L = TL["lines"]
+SR = 48000; SP = pathlib.Path("../../../../_shared/sound-pack"); TL = json.loads(open("timeline.js").read().split("=", 1)[1].rstrip(";\n")); L = TL["lines"]
 def load(p):
     raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(p), "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True).stdout
     return np.frombuffer(raw, np.float32).copy()

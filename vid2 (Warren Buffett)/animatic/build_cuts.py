@@ -5,7 +5,7 @@ in the clock is spelled as in the script and every @cut phrase can be found.
 Writes cuts.js: window.CUTS = {duration, shots, cuts:[{t,shot,angle,desc}], words:[[w,t]], lines, counter, cards}"""
 import sys, json, re, pathlib, difflib
 H = pathlib.Path(__file__).resolve().parent; EP = H.parent
-sys.path.insert(0, str(EP.parents[2] / "toolkit")); import scriptfmt
+sys.path.insert(0, str(EP.parents[2] / "_shared" / "toolkit")); import scriptfmt
 S = scriptfmt.parse((EP / "script.txt").read_text())
 src = (EP / "sketch/timeline.js").read_text(); TL = json.loads(src[src.index("{"):src.rindex("}") + 1])
 WT = json.load(open(H / "word_times.json"))

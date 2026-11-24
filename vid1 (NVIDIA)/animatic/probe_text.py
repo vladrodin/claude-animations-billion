@@ -2,7 +2,7 @@
 Samples every 0.2 s through each cut at the CURRENT timing (cuts.js). Writes text_probe.json: [{i, shot, angle, t, dur, texts:{text: first_seen_s}}]"""
 import json, asyncio, pathlib, sys
 from playwright.async_api import async_playwright
-H = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(H.parents[3] / "toolkit")); from tk import CHROME
+H = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(H.parents[3] / "_shared" / "toolkit")); from tk import CHROME
 C = json.load(open(H / "cuts.json"))
 async def main():
     async with async_playwright() as p:

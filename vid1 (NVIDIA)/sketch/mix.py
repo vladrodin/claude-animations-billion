@@ -1,6 +1,6 @@
 """Sketch sound: narration + a music bed per act + light ambience per place + counter and card sounds -> build/mix.wav"""
 import json, subprocess, numpy as np, soundfile as sf, pathlib, re
-H = pathlib.Path(__file__).resolve().parent; SR = 48000; SP = H.parents[3] / "sound-pack"
+H = pathlib.Path(__file__).resolve().parent; SR = 48000; SP = H.parents[3] / "_shared" / "sound-pack"
 import sys; ARG = dict(a.split("=", 1) for a in sys.argv[1:])   # optional: tl=... narr=... out=... (the animatic's longer timing)
 TL = json.loads(pathlib.Path(ARG.get("tl", H / "timeline.js")).read_text().split("=", 1)[1].rstrip(";\n")); BGS = dict(re.findall(r"^  (\w+): \{ bg: '(\w+)'", (H / "sketch.html").read_text(), re.M))
 cache = {}

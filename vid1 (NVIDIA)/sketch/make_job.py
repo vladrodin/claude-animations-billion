@@ -1,6 +1,6 @@
 """Script -> Kokoro job (free draft voice). Spoken forms for names the TTS misreads."""
 import sys, json, pathlib, re
-H = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(H.parents[3] / "toolkit")); import scriptfmt
+H = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(H.parents[3] / "_shared" / "toolkit")); import scriptfmt
 SAY = [("3dfx", "three D F X"), ("3D", "three D"), ("GeForce 256", "GeForce two fifty six"), ("DGX-1", "D G X one"), ("H100", "H one hundred"),
        ("RIVA 128", "Riva one twenty eight"), ("TSMC", "T S M C"), ("CUDA", "Cuda"), ("NVIDIA", "en vidia"), ("NV1", "N V one"), ("NV,", "N V,"),
        ("GPU", "G P U"), ("CEO", "C E O"), ("PCs", "P Cs"), ("AI", "A I"), ("ChatGPT", "Chat G P T"), ("DirectX", "Direct X"), ("Irimajiri", "Iri-ma-jiri")]
