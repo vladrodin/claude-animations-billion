@@ -17,7 +17,7 @@ Detail and history stay in `FORMAT.md` (format, counter, thumbnail), `SCRIPT_FOR
 - Founders are recognisable by era: written in `FORMAT.md` (Jensen, Buffett) and extended for each new founder.
 
 ## Voice and text
-- Algrow Stealth 2.0 **Carter**, speaking rate 1.05, one continuous read split on silences (`split_read.py`). (21 Nov)
+- Final voice: Algrow Stealth 2.0 **Carter**, speaking rate 1.05, one continuous read split on silences (`split_read.py`). (21 Nov) Made only as the last step; production uses Kokoro. (owner, 24 Nov)
 - **Subtitles are burned in:** Style D (bold outline, no box, Avenir Next Heavy 36 px, max 42 characters, hard sentence breaks, numerals for every number). This channel opts in; the base has none. (owner, 24 Nov)
 - Overlay safe zones: counter x > 960, y < 125; subtitles y > 630 (on the 1280x720 layout). (NVIDIA brief)
 
