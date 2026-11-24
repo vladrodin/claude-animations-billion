@@ -1,0 +1,322 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>@font-face{font-family:Anton;src:url(../../../../toolkit/fonts/Anton-Regular.ttf)}@font-face{font-family:Hand;src:url(../../../../toolkit/fonts/ComicNeue-Bold.ttf)}html,body{margin:0;background:#000}</style></head>
+<body><canvas id="c" width="1280" height="720"></canvas>
+<script src="../../../Heists/kit/flat.js"></script>
+<script src="../../kit/fig.js"></script>
+<script src="timeline.js"></script>
+<script>
+// NVIDIA FREE SKETCH (19 Nov 2026): the whole approved script v1.1 drawn in code. No paid art: places are flat code shapes,
+// the booth reuses the approved test plate. Real people never speak (mouths never talk). draw(t) renders one frame.
+const GREEN = '#76b900', GOLD = '#ffd84a';
+const IMG = {}; let loaded = 0; for (const k of ['st_flat']) { const im = new Image(); im.onload = () => loaded++; im.src = '../../_archive/denny-test/art/img/' + k + '.jpg'; IMG[k] = im; }
+window.platesReady = new Promise(r => { const iv = setInterval(() => { if (loaded === 1) { clearInterval(iv); r(1); } }, 30); });
+let REC = null; const recT = (x, y, s, size, align) => { if (!REC || size < 24) return; const w = X.measureText(s).width, x0 = align === 'center' ? x - w / 2 : align === 'right' ? x - w : x; REC.t.push([x0 - 24, y - size * 0.7 - 20, x0 + w + 24, y + size * 0.7 + 20]); };
+const txt = (x, y, s, size, col = INK, align = 'center', font = 'Anton') => { X.font = `${size}px ${font}`; recT(x, y, s, size, align); X.fillStyle = col; X.textAlign = align; X.textBaseline = 'middle'; X.fillText(s, x, y); };
+const otxt = (x, y, s, size, col, align = 'center', sw = 10) => { X.font = `${size}px Anton`; recT(x, y, s, size, align); X.textAlign = align; X.textBaseline = 'middle'; X.lineJoin = 'round'; X.lineWidth = sw; X.strokeStyle = INK; X.strokeText(s, x, y); X.fillStyle = col; X.fillText(s, x, y); };
+const tw = (u, a, b) => clamp((u - a) / (b - a));
+
+// ---------- cast ----------
+const LOOK = {
+  jkid: { hair: 'side', hairCol: '#1d1d22', col: '#c0504d', col2: '#f1e6c8', s: 0.72 },
+  bro: { hair: 'default', hairCol: '#1d1d22', col: '#4f7cac', col2: '#f1e6c8', s: 0.82 },
+  jteen: { hair: 'side', hairCol: '#1d1d22', col: '#f3f3f3', col2: '#c0392b', s: 0.92 },
+  j93: { hair: 'side', hairCol: '#1d1d22', col: '#34495e', col2: '#dfe6ee' },
+  jnow: { hair: 'side', hairCol: '#a9adb3', col: '#1b1c20', col2: '#3a3d44', legCol: '#24262c' },
+  chris: { hair: 'side', hairCol: '#5a3a22', col: '#8a5a33', col2: '#f0e2c8' },
+  curtis: { hair: 'curly', hairCol: '#9a7b46', glasses: 1, col: '#3f6e4a', col2: '#e8efe6' },
+  iri: { hair: 'default', hairCol: '#2a2a2a', glasses: 1, col: '#2b2d42', col2: '#ffffff' },
+  alex: { hair: 'curly', hairCol: '#2a2118', col: '#6c5b7b', col2: '#8d7a9c' },
+  hinton: { hair: 'side', hairCol: '#d8d8d8', glasses: 1, col: '#7a8b99', col2: '#e9eef2' },
+  suit: { hair: 'default', hairCol: '#3a3a3a', col: '#555b66', col2: '#ffffff' },
+  suit2: { hair: 'bob', hairCol: '#6b4423', col: '#3d4a5c', col2: '#ffffff' },
+  staff: { hair: 'default', hairCol: '#4a3826', col: '#5c8a8a', col2: '#e8f0f0' },
+  staff2: { hair: 'bob', hairCol: '#2a2a2a', col: '#b5838d', col2: '#f5e6e8' },
+  waitress: { hair: 'bob', hairCol: '#8a4b2a', col: '#e8b33a', col2: '#ffffff' },
+  miner: { hair: 'default', hairCol: '#e8b33a', col: '#e67e22', col2: '#3a3a3a' },
+  gamer: { hair: 'curly', hairCol: '#3a2a1a', col: '#2e86ab', col2: '#a7d3e8' },
+  white: { hair: 'default', hairCol: '#e9eef2', col: '#e9eef2', col2: '#cfd8dc', legCol: '#cfd8dc' },
+};
+// one person. pose: stand | wave | cheer | point | arms | bow | nod | write | scrub | push | hold | slump | clap | look
+function P(k, o) {
+  if (REC && !o.only) { const s0 = (o.s || 1) * (LOOK[k].s || 1), y0 = o.y ?? 600; REC.f.push({ x: o.x, y: y0, s: s0, head: y0 - 240 * s0 * (o.rise === 0 ? 0.8 : 1) }); }
+  const L0 = LOOK[k], s = (o.s || 1) * (L0.s || 1), x = o.x, y = o.y ?? 600, f = o.f ?? 0, side = f || 1, t = o.t ?? 0, q = twos(t), sh = y - 172 * s;
+  let L = null, R = null, lean = 0, sq = 1, eyes = o.eyes || 'dot', mouth = o.mouth ?? 'smile', drop = 0;
+  const p = o.pose || 'stand';
+  if (p === 'wave') R = [x + side * 70 * s, sh - 70 * s + Math.sin(q * 9) * 14 * s];
+  if (p === 'cheer') { L = [x - 55 * s, sh - 90 * s + Math.sin(q * 8) * 8 * s]; R = [x + 55 * s, sh - 90 * s + Math.cos(q * 8) * 8 * s]; mouth = 'o'; eyes = o.eyes || 'wide'; }
+  if (p === 'point') R = [x + side * 85 * s, sh - 20 * s];
+  if (p === 'gesture') R = [x + side * 60 * s, sh + 20 * s + Math.sin(q * 3) * 10 * s];
+  if (p === 'bow') lean = 0.55 * (o.k ?? 1);
+  if (p === 'nod') drop = Math.abs(Math.sin(q * 4)) * 6;
+  if (p === 'scrub') R = [x + side * 60 * s + Math.sin(q * 12) * 14 * s, y - 60 * s];
+  if (p === 'push') { L = [x + side * 70 * s, sh + 30 * s]; R = [x + side * 74 * s, sh + 40 * s]; lean = 0.2; }
+  if (p === 'hold') R = [x + side * 46 * s, sh + 30 * s];
+  if (p === 'holdup') R = [x + side * 40 * s, sh - 40 * s];
+  if (p === 'slump') { sq = 0.93; eyes = 'down'; mouth = 'flat'; }
+  if (p === 'clap') { const c = Math.abs(Math.sin(q * 10)) * 14 * s; L = [x - c, sh + 30 * s]; R = [x + c, sh + 30 * s]; mouth = 'smile'; }
+  if (p === 'write') R = o.R;
+  if (o.L) L = o.L; if (o.R) R = o.R;
+  fig({ x, y, s, f, rise: o.rise ?? 1, walk: o.walk, lean, sq, L, R, look: o.look ?? f, eyes, mouth, t: q, holdR: o.holdR, elbow: o.elbow, only: o.only, drop, seed: o.seed || x, ...L0 });
+  if (p === 'arms') { X.save(); X.translate(x, y); X.scale(s, s); for (const k2 of [1, -1]) { X.save(); X.translate(0, -138 + k2 * 6); X.rotate(k2 * 0.18); rr(-44, -11, 88, 22, 11); fs(shade(L0.col), 3.5); circ(k2 * 40, 0, 9); fs(FIG.HEAD, 2.5); X.restore(); } X.restore(); }
+}
+function shade(c) { const n = parseInt(c.slice(1), 16), f = v => Math.max(0, Math.min(255, Math.round(v * 0.82 + 12))); return '#' + [n >> 16, (n >> 8) & 255, n & 255].map(v => f(v).toString(16).padStart(2, '0')).join(''); }
+// seated behind a table: body first, the table, then the arms over it
+function seated(list, tableFn) { for (const [k, o] of list) P(k, { ...o, rise: 0 }); tableFn(); for (const [k, o] of list) P(k, { ...o, rise: 0, only: 'arms' }); }
+
+// ---------- props ----------
+function mug(x, y, s = 1.2, t = 0) { X.save(); X.translate(x, y); X.scale(s, s); rr(-16, -30, 32, 30, 5); fs('#f4f1ea', 2.5); rr(-16, -30, 32, 7, 3); fs('#5a3a22', 2);
+  X.beginPath(); X.arc(17, -15, 8, -Math.PI / 2, Math.PI / 2); X.lineWidth = 3; X.strokeStyle = INK; X.stroke();
+  for (const d of [-6, 5]) { X.beginPath(); for (let k = 0; k <= 10; k++) { const yy = -36 - k * 4, xx = d + Math.sin(t * 3 + k * 0.7 + d) * 4; k ? X.lineTo(xx, yy) : X.moveTo(xx, yy); } X.lineWidth = 2.5; X.strokeStyle = 'rgba(255,255,255,.45)'; X.stroke(); } X.restore(); }
+function boothTable() { const x0 = 300, x1 = 930, ty = 382; line(615, ty + 26, 615, 548, 14, '#7c8088'); ell(615, 552, 70, 12); fs('#5d6168', 3);
+  poly([[x0 + 20, ty - 18], [x1 - 20, ty - 18], [x1, ty + 4], [x0, ty + 4]]); fs('#cfd8d4', 3); rr(x0, ty + 4, x1 - x0, 16, 4); fs('#b9bec6', 3); }
+function deskTable(x0, x1, ty, col = '#c79a6b') { rr(x0, ty, x1 - x0, 18, 4); fs(col, 3); rr(x0 + 10, ty + 18, x1 - x0 - 20, 600 - ty - 18 + 40, 4); fs(shade(col), 3); }
+function box(x, y, w, h, col, label, lc = '#fff', ls = 20) { rr(x, y, w, h, 4); fs(col, 3); if (label) txt(x + w / 2, y + h / 2, label, ls, lc); }
+function chip(x, y, s = 1, col = GREEN) { X.save(); X.translate(x, y); X.scale(s, s); for (let i = -3; i <= 3; i++) for (const k of [-1, 1]) { line(i * 12, k * 44, i * 12, k * 56, 5); line(k * 44, i * 12, k * 56, i * 12, 5); }
+  rr(-46, -46, 92, 92, 12); fs('#2c2f36', 4); rr(-28, -28, 56, 56, 8); fs(col, 3); X.restore(); }
+function card(x, y, s = 1, rot = 0) { X.save(); X.translate(x, y); X.rotate(rot); X.scale(s, s); rr(-60, -22, 120, 44, 5); fs('#2c3e50', 3); circ(-24, 0, 14); fs('#555', 2); circ(18, 0, 14); fs('#555', 2); rr(-60, 22, 120, 6, 2); fs(GOLD, 2); X.restore(); }
+function paperSheet(x, y, w, h, rot = 0, lines = 4, head) { X.save(); X.translate(x, y); X.rotate(rot); rr(-w / 2, -h / 2, w, h, 3); fs('#fbf7ee', 3); if (head) txt(0, -h / 2 + 22, head, 22, INK);
+  for (let i = 0; i < lines; i++) line(-w / 2 + 14, -h / 2 + 46 + i * 16, w / 2 - 14 - (i % 2) * 30, -h / 2 + 46 + i * 16, 3, '#9aa3ad'); X.restore(); }
+function monitor(x, y, w, h, scr = '#123', draw) { rr(x, y, w, h, 6); fs('#2b2f3a', 3); rr(x + 8, y + 8, w - 16, h - 16, 3); fs(scr, 0); if (draw) { X.save(); X.beginPath(); X.rect(x + 8, y + 8, w - 16, h - 16); X.clip(); draw(x + 8, y + 8, w - 16, h - 16); X.restore(); } line(x + w / 2, y + h, x + w / 2, y + h + 26, 8); rr(x + w / 2 - 40, y + h + 24, 80, 8, 3); fs('#2b2f3a', 2); }
+function whiteboard(x, y, w, h, draw) { rr(x, y, w, h, 4); fs('#fdfdfb', 4); if (draw) draw(x, y, w, h); rr(x, y + h, w, 8, 2); fs('#aab', 2); }
+function cash(x, y, n = 3) { for (let i = 0; i < n; i++) { rr(x - 30 + i * 2, y - i * 7, 60, 12, 2); fs('#7fb069', 2.5); } }
+function stamp(x, y, word, u, col = '#c0392b') { if (u <= 0) return; const k = 1 + 1.4 * (1 - easeOutBack(clamp(u * 3))); X.save(); X.translate(x, y); X.rotate(-0.12); X.scale(k, k); X.globalAlpha = clamp(u * 4);
+  X.font = '64px Anton'; const w = X.measureText(word).width + 40; rr(-w / 2, -44, w, 88, 10); X.lineWidth = 8; X.strokeStyle = col; X.stroke(); txt(0, 4, word, 64, col); X.restore(); }
+function clockWall(x, y, r, t) { circ(x, y, r); fs('#fff', 4); line(x, y, x + Math.sin(t * 6) * r * 0.75, y - Math.cos(t * 6) * r * 0.75, 3); line(x, y, x + Math.sin(t * 0.5) * r * 0.5, y - Math.cos(t * 0.5) * r * 0.5, 5); }
+function silhouette(x, y, s = 1, col = '#2b2f3a', hair = 0) { X.save(); X.translate(x, y); X.scale(s, s); rr(-34, -170, 68, 120, 26); X.fillStyle = col; X.fill(); circ(0, -205, 46); X.fill(); if (hair) { rr(-52, -250, 104, 100, 34); X.fill(); } X.restore(); }
+function crowd(y, n, t, col = '#20242e', seed = 1) { for (let i = 0; i < n; i++) { const x = (i + 0.5) * 1280 / n + (rnd(i + seed) - 0.5) * 30, b = Math.abs(Math.sin(twos(t) * 3 + i)) * 4; circ(x, y - 50 - b, 22); X.fillStyle = col; X.fill(); rr(x - 28, y - 30 - b, 56, 60, 18); X.fill(); } }
+
+// ---------- places ----------
+function sky(top, bot) { const g = X.createLinearGradient(0, 0, 0, 720); g.addColorStop(0, top); g.addColorStop(1, bot); X.fillStyle = g; X.fillRect(0, 0, 1280, 720); }
+function wallRoom(wall, floor, fy = 600) { X.fillStyle = wall; X.fillRect(0, 0, 1280, fy); X.fillStyle = floor; X.fillRect(0, fy, 1280, 720 - fy); line(0, fy, 1280, fy, 3); }
+function windowCity(x, y, w, h, t, night = 0) { rr(x, y, w, h, 4); fs(night ? '#1d2b4a' : '#a9d6f5', 4); X.save(); X.beginPath(); X.rect(x, y, w, h); X.clip();
+  for (let i = 0; i < 9; i++) { const bx = x + i * w / 8 - 10, bh = 40 + rnd(i * 3) * h * 0.6; rr(bx, y + h - bh, w / 9, bh + 4, 2); fs(night ? '#2c3e66' : '#8fa8c0', 2); }
+  X.restore(); line(x + w / 2, y, x + w / 2, y + h, 4); }
+const BG = {
+  booth(t) { X.drawImage(IMG.st_flat, 0, -5, 1280, 731); },
+  school(t) { sky('#9fd3f2', '#e6f4fb'); for (let i = 0; i < 3; i++) { const cx = ((i * 520 + t * 12) % 1500) - 150; ell(cx, 110 + i * 30, 70, 24); fs('#fff', 0); }
+    X.beginPath(); X.moveTo(0, 470); X.bezierCurveTo(300, 400, 800, 460, 1280, 420); X.lineTo(1280, 720); X.lineTo(0, 720); fs('#8fc06a', 4);
+    rr(700, 300, 420, 230, 6); fs('#b5563c', 4); for (let r = 0; r < 3; r++) for (let c = 0; c < 6; c++) { rr(724 + c * 66, 324 + r * 62, 36, 40, 3); fs('#f3e6c4', 2.5); }
+    poly([[690, 304], [910, 220], [1130, 304]]); fs('#6d3b2c', 4); rr(880, 460, 60, 70, 3); fs('#5a3a22', 3);
+    X.fillStyle = '#7cb342'; X.fillRect(0, 600, 1280, 120); line(0, 600, 1280, 600, 3); },
+  bathroom(t) { wallRoom('#dfe9ee', '#b9c6cc'); for (let y = 0; y < 600; y += 40) line(0, y, 1280, y, 1.5, '#c7d3d9'); for (let x = 0; x < 1280; x += 40) line(x, 0, x, 600, 1.5, '#c7d3d9');
+    for (const x of [380, 700, 1020]) { rr(x - 20, 470, 40, 70, 8); fs('#fff', 3); ell(x + 20, 545, 60, 22); fs('#fff', 3); rr(x - 50, 535, 140, 40, 14); fs('#fff', 3); } },
+  lab(t) { wallRoom('#e8e1d4', '#9c8a73'); windowCity(60, 110, 240, 200, t); rr(1000, 90, 120, 34, 6); fs('#2b2f3a', 3); txt(1060, 108, 'NVIDIA', 22, GREEN); },
+  sega(t) { wallRoom('#cfd6de', '#7e8ea0'); windowCity(140, 70, 1000, 330, t); },
+  exchange(t) { wallRoom('#1f2a44', '#141b2e'); rr(40, 140, 880, 180, 8); fs('#0b0f1a', 4);
+    X.save(); X.beginPath(); X.rect(50, 150, 860, 160); X.clip(); X.translate(-100, 80); for (let r = 0; r < 4; r++) { const off = (t * 60 * (r % 2 ? 1 : -1)) % 400; for (let i = -1; i < 4; i++) txt(150 + i * 400 + off + 200, 100 + r * 42, ['NVDA ▲', 'AMD ▼', 'INTC ▼', 'MSFT ▲'][(i + r + 8) % 4] + ' ' + (10 + ((i * 7 + r * 3) % 90)).toFixed(2), 26, r % 2 ? '#ff6b6b' : '#7bed9f'); } X.restore(); },
+  boardroom(t) { wallRoom('#d9cbb5', '#6d5a46'); rr(380, 90, 520, 230, 6); fs('#fff', 4); },
+  track(t) { sky('#9fd3f2', '#e6f4fb'); X.fillStyle = '#8fc06a'; X.fillRect(0, 380, 1280, 340); X.fillStyle = '#c96b4b'; X.fillRect(0, 470, 1280, 160); for (const y of [470, 550, 630]) line(0, y, 1280, y, 4, '#fff'); },
+  bedroom(t) { wallRoom('#2c2f4a', '#3a3350'); rr(80, 120, 180, 120, 4); fs('#1a1c2e', 3); for (let i = 0; i < 6; i++) circ(100 + rnd(i) * 140, 140 + rnd(i + 9) * 80, 2), X.fillStyle = '#fff', X.fill();
+    rr(980, 430, 280, 120, 10); fs('#5b6c8f', 3); rr(980, 410, 90, 40, 12); fs('#e6e6f0', 3); glow(640, 380, 420, 'rgba(120,190,255,A)', 0.18); },
+  white_office(t) { wallRoom('#f4f6f8', '#c9d1d8'); for (const x of [120, 1160]) { rr(x - 24, 470, 48, 60, 6); fs('#c46a3a', 3); for (let i = 0; i < 5; i++) { ell(x + (i - 2) * 14, 450 - (i % 2) * 30, 18, 34, (i - 2) * 0.3); fs('#5e9e5a', 2.5); } } },
+  shop(t) { wallRoom('#f0e6d6', '#a68b6d'); for (let r = 0; r < 3; r++) { rr(100, 160 + r * 120, 1080, 14, 3); fs('#8a6a4a', 3); } },
+  warehouse(t) { wallRoom('#8d8f94', '#5f6166'); for (let i = 0; i < 6; i++) line(i * 256, 0, i * 256, 600, 6, '#6f7176'); },
+  fab(t) { wallRoom('#eef2f5', '#d5dde3'); for (const x of [180, 520, 860]) { rr(x, 300, 240, 200, 10); fs('#c9d6df', 4); rr(x + 30, 330, 180, 70, 6); fs('#7fb3d5', 3); circ(x + 200, 450, 14); fs(GREEN, 2.5); }
+    rr(980, 60, 260, 150, 8); fs('#ffffff', 3); X.save(); X.translate(1110, 135); ell(0, 0, 24, 56, 0.3); fs('#7cb342', 3); X.restore(); txt(1040, 85, 'TAIWAN', 22, INK); },
+  map(t) { sky('#cfe8f5', '#eaf5fb'); ell(330, 380, 230, 150); fs('#b8d8a8', 4); txt(330, 380, 'USA', 48, '#3c6e47'); ell(980, 380, 230, 160); fs('#f2c6a0', 4); txt(980, 380, 'CHINA', 48, '#8a4b2a'); },
+  stage(t) { X.fillStyle = '#0d0f14'; X.fillRect(0, 0, 1280, 720); rr(240, 60, 800, 360, 10); fs('#05070a', 4); X.fillStyle = '#1a1d26'; X.fillRect(0, 560, 1280, 160); line(0, 560, 1280, 560, 3, '#333');
+    for (const x of [200, 640, 1080]) { X.save(); X.globalAlpha = 0.07 + 0.03 * Math.sin(t * 1.3 + x); X.fillStyle = '#fff'; poly([[x - 20, 0], [x + 20, 0], [x + 160, 600], [x - 160, 600]]); X.fill(); X.restore(); } },
+  newsroom(t) { wallRoom('#3b4252', '#2b303b'); for (let i = 0; i < 4; i++) { monitor(120 + i * 280, 90, 220, 140, '#1c2635', (x, y, w, h) => { for (let k = 0; k < 4; k++) line(x + 14, y + 22 + k * 26, x + w - 20 - ((k + i) % 3) * 30, y + 22 + k * 26, 6, '#5d6b82'); }); } },
+  chat(t) { wallRoom('#f4f6f8', '#c9d1d8'); },
+  racks(t) { X.fillStyle = '#0f1418'; X.fillRect(0, 0, 1280, 720); for (let r = 0; r < 3; r++) for (let i = 0; i < 9; i++) { const x = 40 + i * 140 + r * 20, y = 120 + r * 160, s = 1 - r * 0.15;
+    rr(x, y, 110 * s, 150 * s, 4); fs('#1f2a30', 3); for (let k = 0; k < 6; k++) { X.fillStyle = (Math.sin(t * 6 + i + k * 2 + r) > 0.3) ? GREEN : '#2f4a2f'; X.fillRect(x + 12 * s, y + 14 * s + k * 22 * s, 86 * s, 8 * s); } } },
+};
+
+// ---------- shots: what is on screen in each one ----------
+// Each entry: { bg, f:[x,y] camera focus, draw(tc, T, t) }. tc = time in shot, T = shot length.
+const J = (u) => u;   // marker
+const SH = {
+  cold_1: { bg: 'stage', draw(tc) { otxt(640, 240, 'NVIDIA', 130, '#fff'); glow(640, 240, 380, 'rgba(118,185,0,A)', 0.35); chip(640, 430, 0.6); } },
+  cold_2: { bg: 'booth', f: [615, 330], draw(tc) { if (tc < 0.8) { X.save(); X.globalAlpha = 1 - tc / 0.8; for (let i = 0; i < 26; i++) line(0, i * 28 + (tc * 900 % 28), 1280, i * 28 + (tc * 900 % 28), 6, 'rgba(255,255,255,.35)'); X.restore(); }
+    boothTable(); for (const x of [470, 615, 760]) mug(x, 372, 1.1, tc); } },
+  title: { bg: 'booth', f: [615, 340], draw(tc) { boothTable(); for (const x of [470, 615, 760]) mug(x, 372, 1.1, tc); } },
+  a1_card: { bg: 'school' },
+  a1_kid: { bg: 'school', f: [420, 450], draw(tc, T) { rr(-40, 470, 260, 120, 18); fs('#f2c14e', 4); for (const x of [-10, 60, 130]) { rr(x, 490, 50, 40, 4); fs('#cfe8f5', 3); } circ(40, 590, 22); fs('#333', 3); circ(170, 590, 22); fs('#333', 3);
+    const x = lerp(240, 520, ease(tw(tc, 0.4, 4.5))), walking = tc > 0.4 && tc < 4.5;
+    P('bro', { x: x + 110, f: 1, walk: walking, t: tc, look: 0.6, pose: 'hold', holdR: (hx, hy) => { rr(hx - 18, hy, 36, 28, 4); fs('#8e6e53', 2.5); } });
+    P('jkid', { x, f: 1, walk: walking, t: tc, look: tc > 5 ? 0.3 : 1, eyes: tc > 6 ? 'wide' : 'dot', mouth: 'flat', pose: 'hold', holdR: (hx, hy) => { rr(hx - 20, hy, 40, 30, 4); fs('#6d8ea0', 2.5); } }); } },
+  a1_toilets: { bg: 'bathroom', f: [680, 470], draw(tc) { P('jkid', { x: 640, f: 1, t: tc, pose: 'scrub', mouth: 'flat', eyes: tc % 3 < 1.5 ? 'dot' : 'down', holdR: (hx, hy) => { line(hx, hy, hx + 26, hy + 30, 5, '#8e6e53'); ell(hx + 30, hy + 36, 12, 7); fs('#4fa3d1', 2); } });
+    if (tc > 3.5) { rr(1060, 60, 160, 60, 8); fs('#fff', 3); txt(1140, 90, 'DAY ' + (2 + Math.floor((tc - 3.5) * 3)), 30, INK); } } },
+  a1_teen: { bg: 'booth', f: [640, 330], draw(tc, T) { boothTable(); const x = lerp(160, 1080, tw(tc, 0, T)); P('jteen', { x, y: 560, s: 1.25, f: 1, walk: 1, t: tc, mouth: 'smile', pose: 'holdup', holdR: (hx, hy) => { for (let i = 0; i < 5; i++) { ell(hx, hy - i * 8, 34, 8); fs('#fff', 2.5); } } }); } },
+  a1_meet: { bg: 'booth', f: [615, 300], draw(tc, T) {
+    const people = [['j93', { x: 400, y: 500, s: 1.45, look: 0.5, R: [470 + Math.sin(twos(tc) * 3) * 20, 330], L: [370, 372], elbow: 0.4 }], ['chris', { x: 615, y: 500, s: 1.45, look: -0.4, L: [585, 372], R: [645, 372], elbow: 0.4 }], ['curtis', { x: 830, y: 500, s: 1.45, look: -0.6, L: [800, 372], R: [860, 372], elbow: 0.4 }]];
+    seated(people, () => { boothTable(); for (const x of [470, 640, 862]) mug(x, 372, 1.1, tc); });
+    const pour = tc < 3.5; P('waitress', { x: 1010, y: 640, s: 1.45, f: -1, t: tc, R: pour ? [915, 318] : null, holdR: pour ? (hx, hy) => { X.save(); X.translate(hx, hy); X.rotate(-0.8); rr(-18, -10, 36, 40, 8); fs('#3a3d44', 2.5); X.restore(); } : null });
+    clockWall(1180, 90, 46, tc * (tc > 5 ? 12 : 1)); } },
+  a1_found: { bg: 'booth', f: [615, 330], draw(tc, T) {
+    const wr = [520 + Math.sin(twos(tc) * 9) * 14, 368 + Math.cos(twos(tc) * 7) * 4];
+    const people = [['j93', { x: 400, y: 500, s: 1.45, look: 0.6, eyes: 'down', L: [360, 372], R: tc < 3 ? wr : [455, 372], elbow: 0.4 }], ['chris', { x: 615, y: 500, s: 1.45, look: -0.3, L: [585, 372], R: [645, 372], elbow: 0.4 }], ['curtis', { x: 830, y: 500, s: 1.45, look: -0.6, L: [800, 372], R: [860, 372], elbow: 0.4 }]];
+    seated(people, () => { boothTable(); paperSheet(530, 362, 90, 60, -0.1, 0); X.strokeStyle = '#2b6cb0'; X.lineWidth = 3; X.strokeRect(515, 350, 26, 22);
+      if (tc > 3) { const u = ease(tw(tc, 3, 4.2)); cash(lerp(400, 560, u), 360, 3); cash(lerp(615, 615, u), 360, 3); cash(lerp(830, 670, u), 360, 3); } }); } },
+  a1_name: { bg: 'lab', f: [640, 380], draw(tc) { whiteboard(420, 110, 480, 220, (x, y) => { const u = tw(tc, 3.5, 4.5); X.save(); X.globalAlpha = 1 - u; txt(x + 120, y + 110, 'I', 90, '#2b6cb0'); X.restore(); txt(x + 260 - u * 30, y + 110, 'NVIDIA', 90, '#2b6cb0'); });
+    for (let i = 0; i < 3; i++) box(980 + i * 70, 300, 56, 80, ['#e74c3c', '#3498db', '#f1c40f'][i], 'NV', '#fff', 22);
+    P('curtis', { x: 330, f: 1, t: tc, pose: tc > 2 ? 'point' : 'stand', look: 1 }); P('j93', { x: 1010, f: -1, t: tc, look: -1 }); P('chris', { x: 1150, f: -1, t: tc, pose: 'arms' }); } },
+  a1_nv1: { bg: 'lab', f: [640, 380], draw(tc) {
+    monitor(330, 170, 260, 180, '#0f1a2a', (x, y, w, h) => { ell(x + w / 2, y + h / 2, 70, 46); fs('#e67e22', 3); ell(x + w / 2, y + h / 2 - 30, 40, 16); fs('#f39c12', 3); });
+    for (let i = 0; i < 2; i++) monitor(760 + i * 230, 170, 200, 150, '#0f1a2a', (x, y, w, h) => { for (let k = 0; k < 6; k++) { poly([[x + 20 + k * 26, y + h - 20], [x + 40 + k * 26, y + 40 + (k % 3) * 20], [x + 60 + k * 26, y + h - 20]]); fs(['#3498db', '#9b59b6', '#1abc9c'][k % 3], 2); } });
+    seated([['curtis', { x: 460, y: 640, s: 1, f: 0, look: 0.2, L: [420, 520], R: [500, 520] }]], () => deskTable(260, 660, 520));
+    P('j93', { x: 640, y: 640, f: -1, t: tc, look: tc > 4 ? 1 : -0.5, eyes: tc > 4 ? 'wide' : 'dot', mouth: tc > 4 ? 'flat' : 'smile' }); } },
+  a1_flop: { bg: 'lab', f: [640, 380], draw(tc) { for (let c = 0; c < 4; c++) for (let r = 0; r < 6; r++) box(360 + c * 110, 520 - r * 80, 104, 76, '#d35400', 'NV1');
+    P('j93', { x: 900, f: -1, t: tc, pose: 'slump' }); if (tc > 1.5) P('staff', { x: lerp(1350, 1150, tw(tc, 1.5, 3)), f: -1, walk: tc < 3, t: tc, look: -1 }); } },
+  a1_sega1: { bg: 'lab', f: [640, 330], draw(tc) { paperSheet(250, 200, 150, 190, -0.05, 6, 'SEGA'); line(250, 110, 250, 106, 10, '#c0392b');
+    whiteboard(540, 110, 440, 210, (x, y) => { ell(x + 140, y + 105, 70, 40); fs(null, 4); line(x + 230, y + 105, x + 300, y + 105, 4); txt(x + 360, y + 105, '?', 70, '#c0392b'); });
+    P('chris', { x: 560, f: 1, t: tc, look: Math.sin(twos(tc) * 4) > 0 ? 0.6 : -0.6, mouth: 'flat' }); P('curtis', { x: 760, f: -1, t: tc, mouth: 'flat', look: 0 }); P('j93', { x: 1000, f: -1, t: tc, mouth: 'flat', look: -1 }); } },
+  a1_sega2: { bg: 'sega', f: [640, 400], draw(tc) { seated([['iri', { x: 820, y: 620, f: 0, look: -0.4, L: [790, 505], R: [850, 505] }]], () => deskTable(600, 1080, 505, '#7b5e47'));
+    const k = tc < 2 ? 0 : tc < 4 ? ease(tw(tc, 2, 2.6)) : 1 - ease(tw(tc, 4, 4.6)); P('j93', { x: 380, f: 1, t: tc, pose: 'bow', k, mouth: 'flat', eyes: k > 0.5 ? 'shut' : 'dot' }); } },
+  a1_sega3: { bg: 'sega', f: [640, 430], draw(tc) { seated([['iri', { x: 820, y: 620, f: 0, look: -0.4, pose: tc > 1.5 && tc < 3 ? 'nod' : '', L: [790, 505], R: [850, 505] }]], () => { deskTable(560, 1080, 505, '#7b5e47'); if (tc > 2.5) { const u = ease(tw(tc, 2.5, 3.5)); paperSheet(lerp(780, 620, u), 495, 120, 50, 0, 1, '$5,000,000'); } });
+    P('j93', { x: 420, f: 1, t: tc, eyes: tc > 3.5 ? 'wide' : 'dot', mouth: tc > 3.5 ? 'smile' : 'flat' }); } },
+  a1_thirty: { bg: 'lab', f: [640, 380], draw(tc) { for (const x of [150, 330]) { deskTable(x, x + 140, 500, '#b8a88f'); }
+    rr(1040, 120, 180, 190, 6); fs('#fff', 3); for (let i = 0; i < 30; i++) txt(1062 + (i % 6) * 28, 160 + Math.floor(i / 6) * 28, String(i + 1), 14, INK, 'center', 'Hand'); circ(1190, 272, 16); X.lineWidth = 4; X.strokeStyle = '#c0392b'; X.stroke();
+    whiteboard(560, 120, 360, 220, (x, y) => { const u = tw(tc, 2.5, 4.5); X.save(); X.beginPath(); X.rect(x, y, 80 + u * 280, 220); X.clip(); txt(x + 180, y + 110, '30', 150, '#c0392b'); X.restore(); });
+    P('j93', { x: 520, f: 1, t: tc, mouth: 'flat', R: tc > 2.5 && tc < 4.5 ? [640 + (tc - 2.5) * 60, 240 + Math.sin(twos(tc) * 9) * 20] : null }); P('staff2', { x: 820, f: -1, t: tc, pose: 'slump' }); P('staff', { x: 960, f: -1, t: tc, pose: 'slump' }); } },
+  a1_riva: { bg: 'shop', f: [640, 380], draw(tc, T) { const left = Math.max(0, 18 - Math.floor(tc * 3.2)); for (let i = 0; i < left; i++) box(120 + (i % 9) * 118, 100 + Math.floor(i / 9) * 120, 100, 58, '#27ae60', 'RIVA 128', '#fff', 18);
+    P('j93', { x: 420, f: 1, t: tc, pose: tc > 4 ? 'cheer' : 'stand' }); P('chris', { x: 640, t: tc, pose: tc > 4.4 ? 'cheer' : 'clap' }); P('curtis', { x: 860, f: -1, t: tc, pose: tc > 4.8 ? 'cheer' : 'clap' }); } },
+  a2_card: { bg: 'exchange' },
+  a2_ipo: { bg: 'exchange', f: [640, 400], draw(tc) { crowd(720, 14, tc, '#2a3550'); rr(300, 300, 680, 90, 10); fs('#0b0f1a', 4); txt(640, 345, 'NVDA  $12.00  ▲', 52, '#7bed9f');
+    P('j93', { x: 640, y: 640, t: tc, pose: tc > 1 ? 'wave' : 'stand', f: 0, holdR: (hx, hy) => { ell(hx, hy - 16, 18, 22); fs(GOLD, 3); } }); } },
+  a2_gpu: { bg: 'shop', f: [640, 360], draw(tc) { const r = Math.sin(twos(tc) * 1.5) * 0.15; X.save(); X.translate(640, 330); X.rotate(r); box(-170, -120, 340, 240, '#76b900'); txt(0, -60, 'GeForce 256', 40, '#fff'); const u = tw(tc, 1.5, 2.2); X.globalAlpha = u; otxt(0, 30, 'GPU', 96, GOLD); X.restore();
+    if (tc > 4) for (let i = 0; i < 6; i++) { const u2 = tw(tc, 4 + i * 0.2, 4.4 + i * 0.2); X.save(); X.globalAlpha = u2; box(80 + i * 190 - (i > 2 ? -40 : 0), 560, 140, 90, ['#3498db', '#e74c3c', '#9b59b6', '#e67e22', '#16a085', '#7f8c8d'][i], 'GPU', '#fff', 30); X.restore(); } } },
+  a2_3dfx: { bg: 'track', f: [640, 450], draw(tc, T) { const u = tw(tc, 0, T), nx = lerp(150, 1000, u), dx = lerp(250, 780, Math.min(u * 1.3, 0.75));
+    P('suit', { x: dx, y: 560, f: 1, walk: 1, t: tc, mouth: 'o', eyes: u > 0.5 ? 'wide' : 'dot', holdR: (hx, hy) => { card(hx, hy, 0.4); } }); txt(dx, 300, '3dfx', 30, '#c0392b');
+    P('j93', { x: nx, y: 610, f: 1, walk: 1, lean: 0.1, t: tc, holdR: (hx, hy) => chip(hx, hy, 0.25) });
+    if (tc > T * 0.6) { const v = ease(tw(tc, T * 0.6, T * 0.6 + 0.6)); X.save(); X.translate(1160, lerp(-80, 360, v)); rr(-50, -30, 100, 60, 10); fs('#2c2c2c', 3); circ(0, 0, 18); fs(GREEN, 2); txt(0, 50, 'XBOX', 24, INK); X.restore(); } } },
+  a2_peak01: { bg: 'exchange', f: [640, 420], draw(tc) { crowd(720, 12, tc, '#2a3550', 3); P('j93', { x: 640, y: 640, t: tc, pose: 'wave' }); } },
+  a2_crash02: { bg: 'exchange', f: [640, 420], draw(tc) { for (let i = 0; i < 7; i++) { const st = 0.3 + i * 0.35, y = tc > st ? 260 + (tc - st) ** 2 * 300 : 260; if (y < 760) { X.save(); X.translate(160 + i * 160, y); X.rotate((tc - st) * (i % 2 ? 1 : -1) * 0.8 * (tc > st)); box(-60, -24, 120, 48, ['#e74c3c', '#9b59b6', '#3498db', '#f39c12', '#1abc9c', '#e67e22', '#34495e'][i], ['pets', 'web', 'e-shop', 'portal', 'mail', 'search', 'dial-up'][i] + '.com', '#fff', 18); X.restore(); } }
+    P('j93', { x: 640, y: 660, t: tc, look: 0, eyes: 'wide', mouth: 'o' }); } },
+  a2_cuda1: { bg: 'lab', f: [640, 330], draw(tc) { rr(300, 110, 520, 380, 16); fs('#2c2f36', 5); for (let r = 0; r < 12; r++) for (let c = 0; c < 18; c++) { X.fillStyle = Math.sin(twos(tc) * 8 + r * 1.3 + c * 0.7) > 0 ? GREEN : '#3c5a2a'; X.fillRect(330 + c * 26, 140 + r * 27, 16, 16); }
+    rr(880, 230, 140, 140, 14); fs('#2c2f36', 4); circ(950, 300, 40); fs(Math.sin(twos(tc) * 2) > 0 ? GOLD : '#7a6a2a', 3); txt(950, 400, '1 at a time', 22, INK, 'center', 'Hand'); txt(560, 520, 'thousands at once', 26, INK, 'center', 'Hand');
+    P('j93', { x: 180, y: 640, f: 1, t: tc, pose: 'point' }); } },
+  a2_cuda2: { bg: 'lab', f: [640, 380], draw(tc) { rr(420, 90, 440, 110, 10); fs(GREEN, 4); txt(640, 145, 'CUDA', 80, '#fff'); rr(120, 470, 1040, 30, 12); fs('#555b66', 3);
+    for (let i = 0; i < 7; i++) { const x = ((i * 170 + tc * 90) % 1190) + 80; chip(x, 440, 0.32); if (x > 600) { circ(x + 14, 426, 7); fs(GOLD, 2); } }
+    P('j93', { x: 240, y: 640, f: 1, t: tc, pose: 'gesture' }); P('staff', { x: 1080, y: 640, f: -1, t: tc }); } },
+  a2_cuda3: { bg: 'boardroom', f: [640, 380], draw(tc, T) { X.save(); X.translate(640, 205); line(-200, 80, 220, 80, 4); line(-200, 80, -200, -80, 4); txt(0, -95, 'CUDA REVENUE', 26, INK); X.restore();
+    seated([['suit', { x: 360, y: 700, s: 1.1, look: 0.3, mouth: 'flat', pose: 'arms' }], ['suit2', { x: 640, y: 700, s: 1.1, mouth: 'flat' }], ['suit', { x: 920, y: 700, s: 1.1, look: -0.3, mouth: 'flat', seed: 9 }]], () => deskTable(180, 1100, 560, '#5a4636'));
+    P('j93', { x: 1180, y: 640, f: -1, t: tc, pose: 'gesture' }); } },
+  a2_2008: { bg: 'exchange', f: [640, 380], draw(tc, T) { const grey = tw(tc, T * 0.45, T * 0.6); X.save(); X.globalAlpha = grey * 0.55; X.fillStyle = '#777'; X.fillRect(0, 0, 1280, 720); X.restore();
+    deskTable(820, 1160, 520, '#666'); rr(900, 450, 140, 70, 6); fs('#bdc3c7', 3); for (let i = 0; i < 3; i++) { const y = 440 - ((tc * 60 + i * 30) % 90); circ(970 + Math.sin(tc * 2 + i) * 10, y, 14 + i * 3); X.fillStyle = 'rgba(90,90,90,.5)'; X.fill(); }
+    paperSheet(330, 360, 220, 150, -0.06, 4, 'CHIPS FAILING'); P('j93', { x: 640, y: 640, f: 1, t: tc, look: grey > 0.5 ? 0 : 1, eyes: grey > 0.5 ? 'down' : 'dot', mouth: 'flat' }); } },
+  a3_card: { bg: 'bedroom' },
+  a3_imagenet: { bg: 'bedroom', f: [640, 330], draw(tc) { for (let r = 0; r < 3; r++) for (let c = 0; c < 6; c++) { const x = 220 + c * 150, y = 110 + r * 140, i = r * 6 + c; rr(x, y, 120, 110, 6); fs('#f4f1ea', 3);
+      if (i % 3 === 0) { circ(x + 60, y + 60, 26); fs('#f0a050', 2); poly([[x + 40, y + 40], [x + 46, y + 20], [x + 56, y + 38]]); fs('#f0a050', 2); } else if (i % 3 === 1) { rr(x + 24, y + 50, 72, 26, 8); fs('#3498db', 2); circ(x + 40, y + 80, 9); fs(INK, 0); circ(x + 80, y + 80, 9); fs(INK, 0); } else { ell(x + 60, y + 50, 34, 18); fs('#c0392b', 2); rr(x + 52, y + 56, 16, 30, 4); fs('#fff', 2); }
+      if (i % 4 === 1 && tc > 2 + i * 0.1) { line(x + 20, y + 20, x + 100, y + 90, 8, '#e74c3c'); line(x + 100, y + 20, x + 20, y + 90, 8, '#e74c3c'); } } } },
+  a3_alex: { bg: 'bedroom', f: [600, 400], draw(tc) { monitor(470, 220, 260, 170, '#0e1a12', (x, y, w, h) => { for (let k = 0; k < 7; k++) line(x + 14, y + 18 + k * 20, x + 30 + ((k * 37 + Math.floor(tc * 4) * 13) % (w - 50)), y + 18 + k * 20, 5, '#76b900'); });
+    rr(760, 300, 110, 180, 6); fs('#2b2f3a', 3); for (let i = 0; i < 2; i++) { rr(774, 330 + i * 60, 82, 34, 4); fs(GREEN, 2.5); circ(796, 347 + i * 60, 9); fs('#2b2f3a', 2); }
+    seated([['alex', { x: 580, y: 700, s: 1.05, look: 0.2, L: [540, 520], R: [620, 520] }]], () => deskTable(380, 900, 520, '#6b5a4a'));
+    P('hinton', { x: 1000, y: 640, f: -1, t: tc, look: -0.8, pose: tc > 3 ? 'point' : 'stand' }); } },
+  a3_win: { bg: 'bedroom', f: [640, 360], draw(tc) { rr(330, 80, 620, 240, 10); fs('#0b0f1a', 4); const u = tw(tc, 0.5, 1.5); txt(640, 130, 'IMAGENET 2012: SHARE WRONG', 30, '#fff');
+    X.save(); X.globalAlpha = u; txt(480, 230, 'AlexNet', 36, '#7bed9f'); txt(480, 280, '15%', 56, '#7bed9f'); txt(800, 230, 'Runner-up', 36, '#ff6b6b'); txt(800, 280, '26%', 56, '#ff6b6b'); X.restore();
+    P('alex', { x: 480, y: 660, t: tc, pose: tc > 1.5 ? 'cheer' : 'stand' }); P('hinton', { x: 800, y: 660, t: tc, pose: tc > 2 ? 'clap' : 'stand', eyes: 'wide' }); } },
+  a3_dgx: { bg: 'white_office', f: [640, 420], draw(tc, T) { const x = lerp(-120, 520, ease(tw(tc, 0, 3))); X.save(); X.translate(x + 150, 600); rr(-90, -150, 180, 150, 8); fs('#c9a227', 4); for (let k = 0; k < 4; k++) { X.fillStyle = '#2c2f36'; X.fillRect(-70, -130 + k * 30, 140, 12); } txt(0, -170, 'DGX-1', 26, INK); X.restore();
+    P('jnow', { x, f: 1, walk: tc < 3, t: tc, pose: tc < 3 ? 'push' : tc > 4.5 ? 'write' : 'stand', R: tc > 4.5 ? [x + 120 + Math.sin(twos(tc) * 9) * 20, 450] : null });
+    if (tc > 5) { X.save(); X.translate(x + 150, 470); X.strokeStyle = INK; X.lineWidth = 3; X.beginPath(); for (let k = 0; k < 20 * tw(tc, 5, 6.5); k++) X.lineTo(-50 + k * 5, Math.sin(k * 1.3) * 8); X.stroke(); X.restore(); }
+    for (const [i, k] of [[0, 'staff'], [1, 'staff2'], [2, 'gamer']]) P(k, { x: 900 + i * 120, f: -1, t: tc + i, pose: tc > 3 ? 'clap' : 'stand', seed: i }); } },
+  a3_crypto: { bg: 'shop', f: [640, 380], draw(tc, T) { const half = tc > T * 0.55;
+    if (!half) { const left = Math.max(0, 18 - Math.floor(tc * 5)); for (let i = 0; i < left; i++) card(170 + (i % 9) * 118, 140 + Math.floor(i / 9) * 120, 0.7);
+      for (let i = 0; i < 3; i++) P('miner', { x: lerp(300 + i * 220, 1400, tw(tc, 1 + i * 0.4, 4 + i * 0.4)), f: 1, walk: 1, t: tc, pose: 'hold', holdR: (hx, hy) => card(hx, hy, 0.45), seed: i });
+      P('gamer', { x: 160, f: 1, t: tc, eyes: 'wide', mouth: 'o' }); }
+    else { X.fillStyle = '#8d8f94'; X.fillRect(0, 0, 1280, 600); for (let c = 0; c < 9; c++) for (let r = 0; r < 5; r++) box(120 + c * 115, 520 - r * 80, 108, 76, '#a67c52', 'GPU', '#fff', 18); P('jnow', { x: 1180, f: -1, t: tc, pose: 'slump' }); } } },
+  a3_mellanox: { bg: 'lab', f: [640, 360], draw(tc, T) { const n = Math.min(48, Math.floor(1 + tc * 9)); for (let i = 0; i < n; i++) { const c = i % 12, r = Math.floor(i / 12), x = 230 + c * 74, y = 140 + r * 80; if (c) line(x - 74, y, x, y, 3, GREEN); if (r) line(x, y - 80, x, y, 3, GREEN); chip(x, y, 0.28); }
+    P('jnow', { x: 120, y: 640, f: 1, t: tc, pose: 'point' }); txt(1110, 520, 'MELLANOX', 30, INK); } },
+  a3_arm: { bg: 'exchange', f: [640, 400], draw(tc) { rr(460, 120, 360, 420, 40); fs('#0091bd', 5); txt(640, 330, 'ARM', 110, '#fff');
+    P('jnow', { x: 230, y: 640, f: 1, t: tc, pose: 'point', R: [330, 380] }); for (let i = 0; i < 3; i++) P(['suit', 'suit2', 'suit'][i], { x: 560 + i * 140, y: 660, t: tc, f: 0, L: i ? [500 + i * 140, 520] : null, R: i < 2 ? [640 + i * 140, 520] : null, mouth: 'flat', seed: i + 3 });
+    stamp(1050, 250, 'DENIED', tw(tc, 6, 8)); } },
+  a3_2022: { bg: 'exchange', f: [640, 420], draw(tc) { P('jnow', { x: 640, y: 660, t: tc, pose: 'arms', mouth: 'flat' }); } },
+  a4_card: { bg: 'chat', draw(tc) { rr(340, 260, 600, 90, 20); fs('#fff', 4); txt(380 + Math.min(1, tc / 2) * 0, 305, '|', 40, INK, 'left', 'Hand'); } },
+  a4_chatgpt: { bg: 'chat', f: [640, 330], draw(tc, T) { if (tc < T * 0.5) { rr(240, 140, 800, 340, 20); fs('#fff', 4); const ans = 'Here is the answer to your question...'; txt(280, 200, 'You: how do chips work?', 28, INK, 'left', 'Hand'); txt(280, 280, ans.slice(0, Math.floor(tc * 14)), 28, '#2b6cb0', 'left', 'Hand'); }
+    else { BG.racks(tc); X.save(); X.translate(1120, 600); rr(-60, -90, 120, 90, 6); fs('#c9a227', 3); X.restore(); } } },
+  a4_h100: { bg: 'shop', f: [640, 380], draw(tc) { rr(80, 120, 340, 90, 10); fs('#0b0f1a', 4); txt(250, 165, 'H100', 64, GREEN); deskTable(80, 420, 470, '#8a6a4a'); P('jnow', { x: 250, y: 470, f: 1, t: tc, s: 0.9, pose: 'gesture' });
+    for (let i = 0; i < 9; i++) silhouette(520 + i * 95 + Math.sin(twos(tc) * 2 + i) * 4, 640, 0.95, i % 2 ? '#2b2f3a' : '#3d4452'); } },
+  a4_tsmc: { bg: 'fab', f: [640, 420], draw(tc) { for (let i = 0; i < 3; i++) P('white', { x: 300 + i * 340, y: 640, f: i === 1 ? -1 : 1, t: tc + i, pose: 'gesture', seed: i });
+    rr(100, 540, 1080, 26, 10); fs('#9aa5ad', 3); for (let i = 0; i < 6; i++) chip(((i * 200 + tc * 70) % 1100) + 120, 530, 0.22); } },
+  a4_china: { bg: 'map', f: [640, 380], draw(tc, T) { const wh = 120 + 260 * ease(tw(tc, 1.5, 4)) + 100 * ease(tw(tc, 7, 8.5)); rr(640 - 22, 640 - wh, 44, wh, 4); fs('#7f8c8d', 4);
+    for (let i = 0; i < 4; i++) { const x = ((tc * 120 + i * 120) % 420) + 400; if (x < 618 || tc > 6 && tc < 7 && i === 0) chip(x, 260 + i * 70, 0.22, x > 620 ? '#a0a0a0' : GREEN); }
+    P('jnow', { x: 330, y: 700, f: 1, t: tc, s: 0.9, pose: tc > 5 ? 'slump' : 'stand' }); } },
+  a4_trillions: { bg: 'stage', f: [640, 400], draw(tc, T) { crowd(720, 16, tc, '#1a1d26'); otxt(640, 240, 'NVIDIA', 110, '#fff'); glow(640, 240, 360, 'rgba(118,185,0,A)', 0.4);
+    P('jnow', { x: 640, y: 600, t: tc, pose: 'cheer', mouth: 'smile', eyes: 'dot' });
+    const ks = TL.counter.filter(k => k[0] >= cur.start && k[0] < cur.end); ks.forEach((k, i) => stamp(260 + i * 380, 470, ['$1T', '$2T', '$3T'][i] || '', tw(tc, k[0] - cur.start, k[0] - cur.start + 1.2), GOLD)); } },
+  a4_deepseek: { bg: 'stage', f: [640, 380], draw(tc, T) { rr(400, 90, 480, 270, 10); fs('#0b1a3a', 4); X.save(); X.translate(640, 220); ell(0, 0, 90, 46); fs('#4d6bfe', 3); poly([[80, 0], [130, -36], [130, 36]]); fs('#4d6bfe', 3); circ(-40, -8, 8); fs('#fff', 0); X.restore(); txt(640, 330, 'DEEPSEEK', 34, '#fff');
+    const back = tc > T * 0.75; P('jnow', { x: 640, y: 640, t: tc, f: 0, eyes: back ? 'dot' : 'wide', mouth: back ? 'smile' : 'o' }); } },
+  a4_top: { bg: 'stage', f: [640, 380], draw(tc) { crowd(720, 18, tc, '#20242e', 5); otxt(640, 230, 'NVIDIA', 130, '#fff'); glow(640, 230, 420, 'rgba(118,185,0,A)', 0.6); P('jnow', { x: 640, y: 600, t: tc, pose: 'cheer', mouth: 'smile' }); } },
+  a5_card: { bg: 'newsroom', draw(tc) { X.save(); X.globalAlpha = 0.25 + 0.35 * tw(tc, 0, 3); X.fillStyle = '#000'; X.fillRect(0, 0, 1280, 720); X.restore(); } },
+  a5_report: { bg: 'newsroom', f: [640, 400], draw(tc) { deskTable(120, 1160, 520, '#4a4f5c'); const u = ease(tw(tc, 0.2, 1)); paperSheet(lerp(-200, 420, u), 470, 260, 160, -0.08, 5, 'THE NEW YORK TIMES');
+    silhouette(820, 520, 1.05, '#1b1e26', 1); txt(820, 230, 'REPORTED, NOT PROVEN', 24, '#ffd84a'); if (tc > 9) { rr(900, 300, 250, 70, 8); fs('#fff', 3); txt(1025, 335, 'NVIDIA REJECTS IT', 24, INK); } } },
+  a5_email: { bg: 'newsroom', f: [640, 420], draw(tc) { seated([['staff', { x: 260, y: 700, eyes: 'down', mouth: 'flat', L: [230, 540], R: [290, 540] }], ['staff2', { x: 520, y: 700, eyes: 'down', mouth: 'flat', L: [490, 540], R: [550, 540] }], ['suit', { x: 780, y: 700, eyes: 'down', mouth: 'o', L: [750, 540], R: [810, 540] }], ['gamer', { x: 1040, y: 700, eyes: 'down', mouth: 'flat', L: [1010, 540], R: [1070, 540] }]],
+    () => { deskTable(100, 1180, 540, '#4a4f5c'); for (const x of [260, 520, 780, 1040]) { rr(x - 50, 490, 100, 50, 4); fs('#bdc3c7', 3); if (tc > 0.6) { rr(x - 40, 498, 80, 34, 3); fs('#fff', 0); txt(x, 515, '✉', 22, INK, 'center', 'Hand'); } } }); } },
+  a5_resign: { bg: 'boardroom', f: [640, 380], draw(tc, T) { if (tc < T * 0.6) { X.save(); X.fillStyle = 'rgba(10,15,30,.45)'; X.fillRect(0, 0, 1280, 720); X.restore();
+      seated([['suit', { x: 300, y: 700, mouth: 'flat', look: 0.4 }], ['suit2', { x: 520, y: 700, mouth: 'flat', look: 0.3 }], ['suit', { x: 980, y: 700, mouth: 'flat', look: -0.4, seed: 4 }]], () => { rr(700, 380, 140, 180, 20); fs('#3a2a1e', 4); deskTable(160, 1120, 560, '#5a4636'); }); }
+    else { rr(330, 130, 620, 380, 8); fs('#fff', 4); txt(640, 190, 'NVIDIA ANNOUNCES', 34, INK); txt(640, 240, 'CEO TRANSITION', 34, INK); for (let k = 0; k < 6; k++) line(380, 300 + k * 30, 900 - (k % 3) * 60, 300 + k * 30, 5, '#9aa3ad'); } } },
+  a5_number: { bg: 'exchange', f: [640, 380], draw(tc) { rr(110, 110, 1060, 470, 12); fs('#0b0f1a', 4); for (let k = 1; k < 4; k++) line(150, 140 + k * 100, 1130, 140 + k * 100, 2, '#1f2a44'); X.save(); X.translate(200, 530); X.beginPath(); const pts = [[0, 0], [150, -40], [300, -120], [450, -260], [560, -330], [640, -340]]; pts.forEach(([x, y], i) => i ? X.lineTo(x, y) : X.moveTo(x, y)); X.lineWidth = 12; X.strokeStyle = GREEN; X.stroke();
+    const u = tw(tc, 0.5, 3); X.beginPath(); X.moveTo(660, -330); X.lineTo(660 + 260 * u, -330 + 220 * u); X.strokeStyle = '#e74c3c'; X.stroke(); X.restore(); } },
+  a5_thirty: { bg: 'lab', f: [640, 300], draw(tc) { whiteboard(460, 120, 360, 220, (x, y) => { X.save(); X.globalAlpha = 0.55; txt(x + 180, y + 110, '30', 150, '#c0392b'); X.restore(); for (let i = 0; i < 40; i++) { X.fillStyle = 'rgba(150,140,120,.25)'; X.fillRect(x + rnd(i) * 340, y + rnd(i + 3) * 200, 6, 3); } });
+    rr(1000, 140, 180, 190, 6); fs('#fff', 3); txt(1090, 235, 'NOV', 40, '#c0392b'); } },
+  end_recap: { bg: 'stage', f: [640, 380], draw(tc, T) { const items = [() => { for (let i = 0; i < 3; i++) box(-60 + i * 40 - 40, -40 - i * 30, 90, 60, '#d35400', 'NV1'); }, () => paperSheet(0, 0, 220, 90, 0, 1, '$5,000,000'), () => { line(-100, 60, 120, 60, 4); line(-100, 60, -100, -60, 4); txt(10, -80, 'CUDA', 30, '#fff'); }, () => { card(-60, 0, 0.9); card(60, 0, 0.9); }, () => { rr(-80, -60, 160, 120, 8); fs('#c9a227', 4); }];
+    const k = Math.min(items.length - 1, Math.floor(tc / (T / items.length))); X.save(); X.translate(640, 300); X.scale(1.4, 1.4); items[k](); X.restore(); } },
+  end_booth: { bg: 'booth', f: [615, 280], draw(tc) { boothTable(); for (const x of [470, 615, 760]) mug(x, 372, 1.1, tc); rr(520, 150, 190, 70, 6); fs(tc > 6 && tc < 9 ? '#cfc8b8' : '#c9a227', 4); if (!(tc > 6 && tc < 9)) txt(615, 185, 'THE BOOTH THAT LAUNCHED', 14, INK); } },
+  end_question: { bg: 'booth', f: [615, 340], draw(tc) { boothTable(); for (const x of [470, 615, 760]) mug(x, 372, 1.1, tc); rr(520, 150, 190, 70, 6); fs('#c9a227', 4); txt(615, 185, 'THE BOOTH THAT LAUNCHED', 14, INK); } },
+};
+
+// ---------- overlays ----------
+function money(v) { return '$' + Math.round(v).toLocaleString('en-US'); }
+function counterAt(t) { const K = TL.counter; if (!K.length || t < K[0][0]) return null; let i = 0; while (i + 1 < K.length && K[i + 1][0] <= t) i++;
+  const [t0, v0] = K[i], prev = i ? K[i - 1][1] : v0, u = ease(clamp((t - t0) / 1.4)); return { v: Math.exp(lerp(Math.log(prev), Math.log(v0), u)), up: v0 >= prev, moving: u < 1 }; }
+function drawCounter(t) { const c = counterAt(t); if (!c) return; const s = money(c.v); X.font = '40px Anton'; const w = Math.max(260, X.measureText(s).width + 40);
+  rr(1280 - w - 24, 22, w, 92, 12); X.fillStyle = 'rgba(12,16,22,.86)'; X.fill(); X.lineWidth = 3; X.strokeStyle = c.moving ? (c.up ? GREEN : '#e74c3c') : '#3a3f4a'; X.stroke();
+  txt(1280 - w / 2 - 24, 46, "NVIDIA'S VALUE", 18, '#9aa3ad'); txt(1280 - w / 2 - 24, 84, s, 40, c.moving ? (c.up ? '#a6e35a' : '#ff7b7b') : '#fff'); }
+function drawCards(t) { for (const sh of TL.shots) for (const c0 of sh.cards) { const c = { t: c0.t, text: c0.text.replace(/\\"/g, '"') }; const u = t - c.t; const L = c.text.startsWith('"') ? 7 : 3.2; if (u < 0 || u > L) continue; const a = clamp(Math.min(u / 0.3, (L - u) / 0.4));
+    X.save(); X.globalAlpha = a; if (c.text.startsWith('"')) { rr(140, 470, 1000, 110, 12); X.fillStyle = 'rgba(12,16,22,.88)'; X.fill(); const ql = wrap(c.text, 60); ql.forEach((l, k) => { X.font = 'bold 28px Hand'; X.fillStyle = '#fff'; X.textAlign = 'center'; X.textBaseline = 'middle'; X.fillText(l, 640, 525 + k * 34 - (ql.length - 1) * 17); }); }
+    else { X.fillStyle = 'rgba(0,0,0,.35)'; X.fillRect(0, 0, 1280, 720); otxt(640, 330, c.text, c.text.length > 24 ? 64 : 80, GOLD, 'center', 12); } X.restore(); } }
+// quotes live longer
+function wrap(s, max) { const w = s.split(' '), out = []; let l = ''; for (const x of w) { if ((l + ' ' + x).trim().length > max) { out.push(l.trim()); l = x; } else l += ' ' + x; } if (l.trim()) out.push(l.trim()); return out; }
+function drawSub(t) { const sh = cur; const ln = sh.lines.find(l => t >= l.start - 0.05 && t <= l.end + 0.2); if (!ln) return; const ls = wrap(ln.text, 74).slice(0, 4);
+  X.font = 'bold 26px Hand'; const w = Math.max(...ls.map(l => X.measureText(l).width)) + 40, h = ls.length * 34 + 18; rr(640 - w / 2, 700 - h, w, h, 10); X.fillStyle = 'rgba(0,0,0,.62)'; X.fill();
+  ls.forEach((l, i) => { X.font = 'bold 26px Hand'; X.fillStyle = '#fff'; X.textAlign = 'center'; X.textBaseline = 'middle'; X.fillText(l, 640, 700 - h + 26 + i * 34); }); }
+
+// ---------- camera: a new view on each narration line, none longer than ~4 s ----------
+const VIEWS = []; (() => { const S = TL.shots; S.forEach((sh, i) => { const end = S[i + 1] ? S[i + 1].start : TL.dur; let b = [sh.start];
+  for (const l of sh.lines) if (l.start - 0.1 - b[b.length - 1] > 1.6 && end - l.start > 1.6) b.push(l.start - 0.1);
+  const out = []; b.forEach((t0, k) => { const t1 = b[k + 1] ?? end, n = Math.max(1, Math.round((t1 - t0) / 3.8)); for (let j = 0; j < n; j++) out.push(t0 + (t1 - t0) * j / n); });
+  out.forEach((t0, k) => VIEWS.push({ shot: i, k, t0, t1: out[k + 1] ?? end })); }); })();
+const VCAM = {};
+function probe(sh, tc, T, t) { REC = { f: [], t: [] }; X.save(); try { sh.draw && sh.draw(tc, T, t); } catch (e) {} X.restore(); const r = REC; REC = null; return r; }
+function frameFor(vi, sh, shotStart, T) {
+  if (VCAM[vi]) return VCAM[vi]; const v = VIEWS[vi], a = probe(sh, v.t0 - shotStart + 0.05, T, v.t0), b = probe(sh, Math.min(T, v.t1 - shotStart) - 0.05, T, v.t1);
+  const figs = b.f.length >= a.f.length ? b.f : a.f, texts = [...a.t, ...b.t];
+  const c = [{ key: 'wide', z: 1, cx: 640, cy: 360 }];
+  figs.forEach((f, n) => { c.push({ key: 'med' + n, z: 1.5, cx: f.x, cy: f.head + 150 * f.s }); c.push({ key: 'close' + n, z: 2.05, cx: f.x, cy: f.head + 60 * f.s }); });
+  for (let n = 0; n + 1 < figs.length; n++) { const f = figs[n], g = figs[n + 1], w = Math.abs(f.x - g.x) + 360; if (w < 1000) c.push({ key: 'two' + n, z: Math.min(1.6, 1280 / w), cx: (f.x + g.x) / 2, cy: Math.min(f.head, g.head) + 170 }); }
+  texts.forEach((r, n) => { const w = r[2] - r[0], h = r[3] - r[1]; if (w < 900) c.push({ key: 'txt' + n, z: Math.max(1.3, Math.min(1.9, 900 / w, 500 / h)), cx: (r[0] + r[2]) / 2, cy: (r[1] + r[3]) / 2 + 60 }); });
+  if (c.length < 3) { const [fx, fy] = sh.f || [640, 360]; c.push({ key: 'L', z: 1.4, cx: fx - 200, cy: fy }, { key: 'R', z: 1.4, cx: fx + 200, cy: fy }, { key: 'C', z: 1.7, cx: fx, cy: fy }); }
+  // settle a framing: big labels and heads are whole or out; nothing important under the value counter
+  const settle = o => { let { z, cx, cy } = o, V;
+    const fit = () => { const hw = 640 / z, hh = 360 / z; cx = clamp(cx, hw, 1280 - hw); cy = clamp(cy, hh, 720 - hh); return (V = [cx - hw, cy - hh, cx + hw, cy + hh]); };
+    const hit = r => r[0] < V[2] && r[2] > V[0] && r[1] < V[3] && r[3] > V[1], inV = r => r[0] >= V[0] && r[2] <= V[2] && r[1] >= V[1] && r[3] <= V[3] - 70 / z;
+    const heads = figs.map(f => [f.x - 70 * f.s, f.head - 75 * f.s, f.x + 70 * f.s, f.head + 70 * f.s]);
+    for (let it = 0; it < 20; it++) { fit(); const cut = texts.find(r => hit(r) && !inV(r)) || figs.find((f, n) => hit([f.x - 75 * f.s, f.head - 75 * f.s, f.x + 75 * f.s, f.y]) && !inV(heads[n])); if (!cut || z <= 1) break; z = Math.max(1, z - 0.12); }
+    fit(); const scr = r => [(r[0] - V[0]) * z, (r[1] - V[1]) * z, (r[2] - V[0]) * z, (r[3] - V[1]) * z], counter = r => r[2] > 980 && r[1] < 110;
+    const under = [...texts, ...heads].some(r => hit(r) && counter(scr(r)));
+    return { key: o.key, z, cx, cy, under }; };
+  let pick;
+  if (v.k === 0) { const Z = { WIDE: 1, MED: 1.14, CLOSE: 1.3 }[TL.shots[v.shot].type] || 1, [fx, fy] = sh.f || [640, 360], kz = Math.min(1, (Z - 1) / 0.35); pick = settle({ key: 'open', z: Z, cx: lerp(640, fx, kz), cy: lerp(360, fy, kz) }); }
+  else { const prev = VCAM[vi - 1] || frameFor(vi - 1, sh, shotStart, T), start = (v.shot * 7 + v.k * 3) % c.length;
+    for (let pass = 0; pass < 2 && !pick; pass++) for (let j = 0; j < c.length && !pick; j++) { const o = settle(c[(start + j) % c.length]); const r = o.z / prev.z;
+      if (o.key === prev.key || (pass === 0 && o.under)) continue; if (Math.abs(o.cx - prev.cx) < 160 / o.z && Math.abs(o.cy - prev.cy) < 120 / o.z && r > 0.8 && r < 1.25) continue; pick = o; }
+    pick = pick || settle(c[0]); }
+  return (VCAM[vi] = pick);
+}
+
+// ---------- frame ----------
+let cur = null;
+function draw(t) {
+  const S = TL.shots; let i = S.findIndex((s, k) => t < (S[k + 1] ? S[k + 1].start : 1e9)); if (i < 0) i = S.length - 1; cur = S[i];
+  const sh = SH[cur.id] || { bg: 'lab' }, tc = t - cur.start, T = (S[i + 1] ? S[i + 1].start : TL.dur) - cur.start;
+  let vi = VIEWS.findIndex(v => t >= v.t0 && t < v.t1); if (vi < 0) vi = VIEWS.length - 1; const v = VIEWS[vi], cam = frameFor(vi, sh, cur.start, T);
+  const z = cam.z * (1 + 0.03 * ease(clamp((t - v.t0) / (v.t1 - v.t0))));
+  X.setTransform(1, 0, 0, 1, 0, 0); X.fillStyle = '#000'; X.fillRect(0, 0, 1280, 720);
+  X.save(); X.translate(640, 360); X.scale(z, z); X.translate(-clamp(cam.cx, 640 / z, 1280 - 640 / z), -clamp(cam.cy, 360 / z, 720 - 360 / z));
+  BG[sh.bg](t); if (sh.draw) sh.draw(tc, T, t); X.restore();
+  drawCounter(t); drawCards(t); drawSub(t);
+  const prevBg = i ? (SH[S[i - 1].id] || {}).bg : null, nextBg = S[i + 1] ? (SH[S[i + 1].id] || {}).bg : null; let blk = 0;
+  if (prevBg !== sh.bg) blk = Math.max(blk, 1 - clamp(tc / 0.35)); if (nextBg && nextBg !== sh.bg) blk = Math.max(blk, clamp((tc - (T - 0.3)) / 0.3)); if (t > TL.dur - 1.2) blk = Math.max(blk, clamp((t - TL.dur + 1.2) / 1));
+  if (blk > 0) { X.fillStyle = `rgba(0,0,0,${blk})`; X.fillRect(0, 0, 1280, 720); }
+}
+</script></body></html>

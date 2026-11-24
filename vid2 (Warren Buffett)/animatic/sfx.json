@@ -1,0 +1,244 @@
+{
+  "events": [
+    {
+      "bed": "music/documentary-discover",
+      "from": "shot:cold_1",
+      "to": "shot:a2_card",
+      "gain": -15
+    },
+    {
+      "bed": "music/driving-ambition",
+      "from": "shot:a2_card",
+      "to": "shot:a3_card",
+      "gain": -16
+    },
+    {
+      "bed": "music/documentary-classical-vibes-2",
+      "from": "shot:a3_card",
+      "to": "shot:a4_card",
+      "gain": -15
+    },
+    {
+      "bed": "music/documentary-echoes",
+      "from": "shot:a4_card",
+      "to": "shot:a5_card",
+      "gain": -15
+    },
+    {
+      "bed": "music/driving-ambition",
+      "from": "shot:a5_card",
+      "to": "shot:a5_charlie_farewell",
+      "gain": -16
+    },
+    {
+      "bed": "music/sad-piano-reflections",
+      "from": "shot:a5_charlie_farewell",
+      "to": "shot:a5_trillion",
+      "gain": -14
+    },
+    {
+      "bed": "music/documentary-classical-vibes-2",
+      "from": "shot:a5_trillion",
+      "to": "end:end_1",
+      "gain": -14
+    },
+    {
+      "at": "abs:0.60",
+      "sfx": "coin-ding",
+      "gain": -10,
+      "len": 0.9
+    },
+    {
+      "at": "abs:24.66",
+      "sfx": "drum-impact-subtle",
+      "gain": -8,
+      "len": 1.0
+    },
+    {
+      "at": "abs:81.35",
+      "sfx": "coin-ding",
+      "gain": -10,
+      "len": 0.9
+    },
+    {
+      "at": "abs:126.43",
+      "sfx": "coin-ding",
+      "gain": -10,
+      "len": 0.9
+    },
+    {
+      "at": "abs:195.79",
+      "sfx": "coin-ding",
+      "gain": -10,
+      "len": 0.9
+    },
+    {
+      "at": "abs:247.73",
+      "sfx": "coin-ding",
+      "gain": -10,
+      "len": 0.9
+    },
+    {
+      "at": "abs:297.03",
+      "sfx": "coin-ding",
+      "gain": -10,
+      "len": 0.9
+    },
+    {
+      "at": "abs:364.68",
+      "sfx": "coin-ding",
+      "gain": -10,
+      "len": 0.9
+    },
+    {
+      "at": "abs:647.23",
+      "sfx": "coin-ding",
+      "gain": -10,
+      "len": 0.9
+    },
+    {
+      "at": "abs:679.47",
+      "sfx": "coin-ding",
+      "gain": -10,
+      "len": 0.9
+    },
+    {
+      "at": "abs:726.34",
+      "sfx": "coin-ding",
+      "gain": -10,
+      "len": 0.9
+    },
+    {
+      "at": "abs:773.81",
+      "sfx": "coin-ding",
+      "gain": -10,
+      "len": 0.9
+    },
+    {
+      "at": "abs:799.24",
+      "sfx": "coin-ding",
+      "gain": -10,
+      "len": 0.9
+    },
+    {
+      "at": "abs:830.62",
+      "sfx": "coin-ding",
+      "gain": -10,
+      "len": 0.9
+    },
+    {
+      "at": "abs:844.21",
+      "sfx": "coin-ding",
+      "gain": -10,
+      "len": 0.9
+    },
+    {
+      "at": "abs:956.61",
+      "sfx": "coin-ding",
+      "gain": -10,
+      "len": 0.9
+    },
+    {
+      "at": "abs:1027.37",
+      "sfx": "coin-ding",
+      "gain": -10,
+      "len": 0.9
+    },
+    {
+      "at": "abs:1054.89",
+      "sfx": "coin-ding",
+      "gain": -10,
+      "len": 0.9
+    },
+    {
+      "at": "abs:1089.16",
+      "sfx": "drum-impact-subtle",
+      "gain": -8,
+      "len": 1.0
+    },
+    {
+      "at": "abs:42.97",
+      "sfx": "drum-impact-subtle",
+      "gain": -9,
+      "len": 1.1
+    },
+    {
+      "at": "abs:51.34",
+      "sfx": "drum-impact-subtle",
+      "gain": -9,
+      "len": 1.1
+    },
+    {
+      "at": "abs:291.18",
+      "sfx": "drum-impact-subtle",
+      "gain": -9,
+      "len": 1.1
+    },
+    {
+      "at": "abs:517.19",
+      "sfx": "drum-impact-subtle",
+      "gain": -9,
+      "len": 1.1
+    },
+    {
+      "at": "abs:718.18",
+      "sfx": "drum-impact-subtle",
+      "gain": -9,
+      "len": 1.1
+    },
+    {
+      "at": "abs:949.88",
+      "sfx": "drum-impact-subtle",
+      "gain": -9,
+      "len": 1.1
+    },
+    {
+      "at": "cut:a1_first_stock:chalk_drop",
+      "sfx": "drum-impact-subtle",
+      "gain": -9,
+      "len": 1.2
+    },
+    {
+      "at": "cut:a1_graham:harvard_no",
+      "sfx": "door-hard-shut",
+      "gain": -10,
+      "len": 1.2
+    },
+    {
+      "at": "cut:a2_spite_buy:letter_open",
+      "sfx": "drum-impact-subtle",
+      "gain": -8,
+      "len": 1.2
+    },
+    {
+      "at": "cut:a3_washpost:crash_73",
+      "sfx": "drum-impact-subtle",
+      "gain": -8,
+      "len": 1.2
+    },
+    {
+      "at": "cut:a3_coke_bet:black_monday",
+      "sfx": "drum-impact-subtle",
+      "gain": -7,
+      "len": 1.2
+    },
+    {
+      "at": "cut:a4_dotcom:bubble_pop",
+      "sfx": "boom-epic-afar",
+      "gain": -9,
+      "len": 1.2
+    },
+    {
+      "at": "cut:a4_2008:lehman_fall",
+      "sfx": "boom-epic-afar",
+      "gain": -8,
+      "len": 1.2
+    },
+    {
+      "at": "cut:a5_trillion:counter_1t",
+      "sfx": "bonus-win",
+      "gain": -8,
+      "len": 1.2
+    }
+  ]
+}

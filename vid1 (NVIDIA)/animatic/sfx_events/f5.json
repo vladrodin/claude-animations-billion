@@ -1,0 +1,432 @@
+[
+ {
+  "section": "Act V \u00b7 The fall"
+ },
+ {
+  "at": "cut:a5_card:lights_off+0.38",
+  "sfx": "light-switch",
+  "gain": -15,
+  "see": "Stage spotlight 1 switches off",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a5_card:lights_off+0.75",
+  "sfx": "light-switch",
+  "gain": -15,
+  "see": "Stage spotlight 2 switches off",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a5_card:lights_off+1.13",
+  "sfx": "light-switch",
+  "gain": -15,
+  "see": "Stage spotlight 3 switches off",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a5_card:lights_off+1.5",
+  "sfx": "light-switch",
+  "gain": -15,
+  "see": "Stage spotlight 4 switches off",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a5_card:lights_off+1.88",
+  "sfx": "light-switch",
+  "gain": -15,
+  "see": "Stage spotlight 5 switches off",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a5_card:lights_off+2.26",
+  "sfx": "light-switch",
+  "gain": -15,
+  "see": "Stage spotlight 6 switches off",
+  "len": 0.4
+ },
+ {
+  "bed": "office-ambience",
+  "from": "cut:a5_card:newsroom",
+  "to": "end:a5_card",
+  "gain": -22,
+  "see": "Quiet newsroom at night, screens on"
+ },
+ {
+  "at": "cut:a5_card:newsroom+0.1",
+  "sfx": "keyboard-typing",
+  "gain": -17,
+  "see": "A reporter types at her laptop",
+  "len": 2.0
+ },
+ {
+  "at": "word:a5_card:which+0.0",
+  "sfx": "stamp-thud",
+  "gain": -6,
+  "see": "The REPORTED stamp comes down on the paper",
+  "peak": true,
+  "len": 0.6
+ },
+ {
+  "at": "word:a5_card:which#2+0.0",
+  "sfx": "stamp-thud",
+  "gain": -6,
+  "see": "The PROVEN stamp comes down beside it",
+  "peak": true,
+  "len": 0.6
+ },
+ {
+  "at": "cut:a5_report:paper_land+0.55",
+  "sfx": "paper-page-big",
+  "gain": -8,
+  "see": "The newspaper drops onto the desk",
+  "len": 0.8
+ },
+ {
+  "at": "word:a5_report:buys+0.0",
+  "sfx": "sweep-small",
+  "gain": -12,
+  "see": "A box of NVIDIA chips slides in to the company's door",
+  "len": 0.9,
+  "pan": [
+   0.8,
+   0.3
+  ]
+ },
+ {
+  "bed": "suspense-ambience",
+  "from": "cut:a5_report:intel",
+  "to": "cut:a5_report:statement",
+  "gain": -19,
+  "see": "The closed US INTELLIGENCE door, light flickering under it"
+ },
+ {
+  "at": "word:a5_report:rejects+0.0",
+  "sfx": "typewriter-soft",
+  "gain": -7,
+  "see": "NVIDIA REJECTS IT types onto the screen",
+  "len": 0.6
+ },
+ {
+  "at": "word:a5_report:nothing+0.0",
+  "sfx": "stamp-thud",
+  "gain": -4,
+  "see": "The NOT PROVEN stamp slams onto the report",
+  "peak": true,
+  "len": 0.7
+ },
+ {
+  "at": "word:a5_email:sends+0.0",
+  "sfx": "key-single",
+  "gain": -10,
+  "see": "The cursor clicks SEND",
+  "len": 0.3
+ },
+ {
+  "at": "cut:a5_email:laptops_email+0.5",
+  "sfx": "paper-flick",
+  "gain": -6,
+  "see": "An envelope lands on every laptop at once",
+  "len": 0.5
+ },
+ {
+  "at": "cut:a5_email:reporters+0.0",
+  "sfx": "keyboard-typing",
+  "gain": -7,
+  "see": "Reporters type at their desks",
+  "len": 2.8
+ },
+ {
+  "at": "word:a5_email:orders+0.0",
+  "sfx": "paper-slide",
+  "gain": -8,
+  "see": "The INVESTIGATION folder slides along the boardroom table",
+  "len": 0.8,
+  "pan": [
+   0.9,
+   0.0
+  ]
+ },
+ {
+  "at": "cut:a5_resign:paper2+0.55",
+  "sfx": "paper-page-big",
+  "gain": -8,
+  "see": "A second newspaper lands on the first",
+  "len": 0.8
+ },
+ {
+  "at": "word:a5_resign:announces+0.0",
+  "sfx": "typewriter-soft",
+  "gain": -7,
+  "see": "CEO TRANSITION types onto the screen",
+  "len": 0.6
+ },
+ {
+  "at": "cut:a5_resign:kress+0.0",
+  "sfx": "footsteps-tunnel",
+  "gain": -5,
+  "see": "Colette Kress walks into the boardroom with a folder",
+  "len": 2.0,
+  "pan": [
+   0.8,
+   0.2
+  ]
+ },
+ {
+  "at": "cut:a5_number:results+0.5",
+  "sfx": "marker-line",
+  "gain": -7,
+  "see": "A green tick is drawn on results row 1",
+  "len": 0.3
+ },
+ {
+  "at": "cut:a5_number:results+0.9",
+  "sfx": "marker-line",
+  "gain": -7,
+  "see": "A green tick is drawn on results row 2",
+  "len": 0.3
+ },
+ {
+  "at": "cut:a5_number:results+1.3",
+  "sfx": "marker-line",
+  "gain": -7,
+  "see": "A green tick is drawn on results row 3",
+  "len": 0.3
+ },
+ {
+  "at": "word:a5_number:beat+0.0",
+  "sfx": "sweep-small",
+  "gain": -10,
+  "see": "The RESULTS bar shoots past the FORECAST bar",
+  "len": 0.6
+ },
+ {
+  "bed": "crowd-talking",
+  "from": "cut:a5_number:ticker_red",
+  "to": "end:a5_number",
+  "gain": -22,
+  "see": "The exchange floor murmur"
+ },
+ {
+  "at": "word:a5_number:falls+0.0",
+  "sfx": "suspense-bass",
+  "gain": -8,
+  "see": "The exchange screens turn red",
+  "len": 1.5
+ },
+ {
+  "at": "word:a5_number:counter+0.0",
+  "sfx": "drum-impact-subtle",
+  "gain": -8,
+  "see": "The chart's line cracks at the top and breaks downward",
+  "len": 1.0
+ },
+ {
+  "at": "word:a5_number:two+0.0",
+  "sfx": "marker-line",
+  "gain": -7,
+  "see": "The gold bracket is drawn down the drop",
+  "len": 0.5
+ },
+ {
+  "bed": "wall-clock-tick",
+  "from": "cut:a5_thirty:board_dusty",
+  "to": "word:a5_thirty:ran",
+  "gain": -13,
+  "see": "The lab's wall clock ticking in the empty room"
+ },
+ {
+  "at": "cut:a5_thirty:board_dusty+0.2",
+  "sfx": "road-traffic",
+  "gain": -12,
+  "see": "A passing car's light sweeps across the dusty whiteboard",
+  "len": 2.6,
+  "pan": [
+   -0.6,
+   0.6
+  ]
+ },
+ {
+  "section": "End"
+ },
+ {
+  "at": "cut:end_recap:r_line+0.55",
+  "sfx": "sparkle-magic",
+  "gain": -9,
+  "see": "The SEGA rescue lights up on the line",
+  "len": 0.6
+ },
+ {
+  "at": "cut:end_recap:r_line+1.5",
+  "sfx": "sparkle-magic",
+  "gain": -9,
+  "see": "The CUDA rescue lights up on the line",
+  "len": 0.6
+ },
+ {
+  "at": "cut:end_recap:r_line+2.18",
+  "sfx": "sparkle-magic",
+  "gain": -9,
+  "see": "The CRYPTO rescue lights up on the line",
+  "len": 0.6
+ },
+ {
+  "at": "cut:end_recap:r_line+2.45",
+  "sfx": "sparkle-magic",
+  "gain": -9,
+  "see": "The AI rescue lights up on the line",
+  "len": 0.6
+ },
+ {
+  "at": "word:end_recap:kills+0.1",
+  "sfx": "wood-plank-pile",
+  "gain": -10,
+  "see": "The NV1 boxes drop into the bin",
+  "len": 0.6
+ },
+ {
+  "at": "word:end_recap:kills+0.4",
+  "sfx": "metal-plate-drop",
+  "gain": -6,
+  "see": "The bin lid slams shut",
+  "peak": true,
+  "len": 0.8
+ },
+ {
+  "at": "word:end_recap:cuda+0.0",
+  "sfx": "marker-line",
+  "gain": -7,
+  "see": "The CUDA line starts to climb",
+  "len": 1.5
+ },
+ {
+  "at": "word:end_recap:ai+0.0",
+  "sfx": "metal-sliding-door",
+  "gain": -9,
+  "see": "The signed DGX-1 slides in beside the two cards",
+  "len": 0.8,
+  "pan": [
+   0.9,
+   0.4
+  ]
+ },
+ {
+  "at": "cut:end_recap:r_ages+0.00",
+  "sfx": "light-switch",
+  "gain": -3,
+  "see": "A spotlight finds Jensen at age 9",
+  "len": 0.4
+ },
+ {
+  "at": "cut:end_recap:r_ages+0.35",
+  "sfx": "light-switch",
+  "gain": -3,
+  "see": "A spotlight finds Jensen at age 15",
+  "len": 0.4
+ },
+ {
+  "at": "cut:end_recap:r_ages+0.70",
+  "sfx": "light-switch",
+  "gain": -3,
+  "see": "A spotlight finds Jensen at age 30",
+  "len": 0.4
+ },
+ {
+  "at": "cut:end_recap:r_ages+1.05",
+  "sfx": "light-switch",
+  "gain": -3,
+  "see": "A spotlight finds Jensen at age today",
+  "len": 0.4
+ },
+ {
+  "at": "cut:end_recap:r_now+0.1",
+  "sfx": "choir-shine",
+  "gain": -10,
+  "see": "The light comes up on today's Jensen, still standing",
+  "len": 1.8
+ },
+ {
+  "bed": "tavern-crowd",
+  "from": "cut:end_booth:booth_today",
+  "to": "cut:end_booth:pullback",
+  "gain": -20,
+  "see": "Quiet diner murmur at the booth"
+ },
+ {
+  "at": "cut:end_booth:booth_today+0.0",
+  "sfx": "footsteps-tunnel",
+  "gain": -3,
+  "see": "The waitress walks past with the coffee pot",
+  "len": 1.6,
+  "pan": [
+   0.9,
+   -0.9
+  ]
+ },
+ {
+  "at": "cut:end_booth:plaque+0.4",
+  "sfx": "sparkle-magic",
+  "gain": -9,
+  "see": "A glint runs across the plaque",
+  "len": 0.8
+ },
+ {
+  "at": "cut:end_booth:plaque_off+0.1",
+  "sfx": "dial-knob-spin",
+  "gain": -9,
+  "see": "The staff member turns the screwdriver in the plaque's screw",
+  "len": 1.0
+ },
+ {
+  "at": "word:end_booth:took+0.0",
+  "sfx": "metal-tap-pin",
+  "gain": -10,
+  "see": "The plaque comes off the wall in their hands",
+  "len": 0.5
+ },
+ {
+  "at": "word:end_booth:promised-0.4",
+  "sfx": "paper-flick",
+  "gain": -4,
+  "see": "The BACK SOON note is slapped onto the bare patch",
+  "len": 0.4
+ },
+ {
+  "at": "cut:end_booth:booth_ghost+0.1",
+  "sfx": "choir-angelic",
+  "gain": -10,
+  "see": "The three founders from 1993 fade in at the booth",
+  "len": 2.5
+ },
+ {
+  "at": "word:end_booth:envy+0.0",
+  "sfx": "sparkle-magic",
+  "gain": -7,
+  "see": "The diners' eyes turn green",
+  "len": 0.8
+ },
+ {
+  "bed": "city-night",
+  "from": "cut:end_booth:pullback",
+  "to": "end:end_booth",
+  "gain": -16,
+  "see": "The street outside the diner at night"
+ },
+ {
+  "at": "cut:end_booth:pullback+0.0",
+  "sfx": "road-traffic",
+  "gain": -8,
+  "see": "A car passes on the street",
+  "len": 2.2,
+  "pan": [
+   -0.7,
+   0.7
+  ]
+ },
+ {
+  "bed": "tavern-crowd",
+  "from": "shot:end_question",
+  "to": "end:end_question",
+  "gain": -21,
+  "see": "Quiet diner murmur, the empty booth"
+ }
+]

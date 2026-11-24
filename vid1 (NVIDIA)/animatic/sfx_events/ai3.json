@@ -1,0 +1,766 @@
+[
+ {
+  "section": "Act III \u00b7 Toronto and ImageNet"
+ },
+ {
+  "bed": "city-night",
+  "from": "cut:a3_card:street_dark",
+  "to": "cut:a3_card:bedroom_wide",
+  "gain": -18,
+  "see": "Dark Wall Street at night under the act card"
+ },
+ {
+  "at": "cut:a3_card:bedroom_wide+0.1",
+  "sfx": "keyboard-typing",
+  "gain": -12,
+  "see": "Alex types at his desk in the dark bedroom",
+  "len": 2.5
+ },
+ {
+  "at": "cut:a3_imagenet:photowall+0.1",
+  "sfx": "metal-tap-pin",
+  "gain": -12,
+  "see": "A photo is pinned on the wall (1)",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a3_imagenet:photowall+0.5",
+  "sfx": "metal-tap-pin",
+  "gain": -12,
+  "see": "A photo is pinned on the wall (2)",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a3_imagenet:photowall+0.9",
+  "sfx": "metal-tap-pin",
+  "gain": -12,
+  "see": "A photo is pinned on the wall (3)",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a3_imagenet:photowall+1.3",
+  "sfx": "metal-tap-pin",
+  "gain": -12,
+  "see": "A photo is pinned on the wall (4)",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a3_imagenet:guess_screen+0.45",
+  "sfx": "typewriter-click",
+  "gain": -11,
+  "see": "The screen's guess flips to another label",
+  "len": 0.3
+ },
+ {
+  "at": "cut:a3_imagenet:guess_screen+0.9",
+  "sfx": "typewriter-click",
+  "gain": -11,
+  "see": "The screen's guess flips to another label",
+  "len": 0.3
+ },
+ {
+  "at": "cut:a3_imagenet:guess_screen+1.35",
+  "sfx": "correct-ding",
+  "gain": -10,
+  "see": "The guess settles on CAT and turns green",
+  "len": 0.8
+ },
+ {
+  "at": "cut:a3_imagenet:photos_more+0.0",
+  "sfx": "whoosh-air",
+  "gain": -10,
+  "see": "The wall pulls back into endless photos",
+  "len": 2.0
+ },
+ {
+  "at": "word:a3_imagenet:one-0.64",
+  "sfx": "stamp-thud",
+  "gain": -9,
+  "see": "A red cross lands on a photo",
+  "len": 0.5
+ },
+ {
+  "at": "word:a3_imagenet:one-0.48",
+  "sfx": "stamp-thud",
+  "gain": -9,
+  "see": "A red cross lands on a photo",
+  "len": 0.5
+ },
+ {
+  "at": "word:a3_imagenet:one-0.08",
+  "sfx": "stamp-thud",
+  "gain": -9,
+  "see": "A red cross lands on a photo",
+  "len": 0.5
+ },
+ {
+  "section": "Act III \u00b7 Alex, Hinton and the gaming cards"
+ },
+ {
+  "at": "cut:a3_alex:uoft+0.0",
+  "sfx": "footsteps-forest-ground",
+  "gain": -14,
+  "see": "A student crunches through the snow past the university",
+  "len": 1.9,
+  "pan": [
+   0.6,
+   0.2
+  ]
+ },
+ {
+  "at": "cut:a3_alex:uoft+0.0",
+  "sfx": "wind-blowing",
+  "gain": -20,
+  "see": "Snow blows across the campus",
+  "len": 1.9
+ },
+ {
+  "at": "cut:a3_alex:alex_desk+0.0",
+  "sfx": "keyboard-typing",
+  "gain": -12,
+  "see": "Alex types fast in his hoodie",
+  "len": 3.0
+ },
+ {
+  "at": "cut:a3_alex:learn+0.0",
+  "sfx": "quick-swoosh-accent",
+  "gain": -14,
+  "see": "A cat photo slides into the network (1)",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a3_alex:learn+0.8",
+  "sfx": "quick-swoosh-accent",
+  "gain": -14,
+  "see": "A cat photo slides into the network (2)",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a3_alex:learn+1.6",
+  "sfx": "quick-swoosh-accent",
+  "gain": -14,
+  "see": "A cat photo slides into the network (3)",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a3_alex:learn+2.4",
+  "sfx": "quick-swoosh-accent",
+  "gain": -14,
+  "see": "A cat photo slides into the network (4)",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a3_alex:learn+0.56",
+  "sfx": "pop-explainer",
+  "gain": -12,
+  "see": "The network answers wrong: red",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a3_alex:learn+1.36",
+  "sfx": "pop-explainer",
+  "gain": -12,
+  "see": "The network answers wrong: red",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a3_alex:learn+2.16",
+  "sfx": "correct-ding",
+  "gain": -11,
+  "see": "The network answers CAT: green tick",
+  "len": 0.6
+ },
+ {
+  "at": "cut:a3_alex:learn+2.96",
+  "sfx": "correct-ding",
+  "gain": -11,
+  "see": "The network answers CAT: green tick",
+  "len": 0.6
+ },
+ {
+  "at": "cut:a3_alex:hinton+0.0",
+  "sfx": "keyboard-typing",
+  "gain": -14,
+  "see": "Alex keeps typing until Hinton leans in",
+  "len": 1.2
+ },
+ {
+  "at": "word:a3_alex:two+0.2",
+  "sfx": "gear-metal-lock",
+  "gain": -6,
+  "see": "A GeForce card clicks down into its slot",
+  "len": 0.6,
+  "peak": true
+ },
+ {
+  "at": "word:a3_alex:nvidia+0.2",
+  "sfx": "gear-metal-lock",
+  "gain": -6,
+  "see": "A GeForce card clicks down into its slot",
+  "len": 0.6,
+  "peak": true
+ },
+ {
+  "at": "cut:a3_alex:fans+0.0",
+  "sfx": "washing-machine",
+  "gain": -14,
+  "see": "The card's fans spin up",
+  "len": 1.8
+ },
+ {
+  "at": "word:a3_alex:cuda+0.0",
+  "sfx": "sparkle-whoosh",
+  "gain": -8,
+  "see": "The CUDA logo lights up on the card",
+  "len": 1.0
+ },
+ {
+  "section": "Act III \u00b7 AlexNet wins"
+ },
+ {
+  "at": "cut:a3_win:score+0.2",
+  "sfx": "slot-machine-wheel",
+  "gain": -10,
+  "see": "Scoreboard rows flap over",
+  "len": 0.6
+ },
+ {
+  "at": "word:a3_win:alexnet-0.1",
+  "sfx": "slot-machine-wheel",
+  "gain": -8,
+  "see": "The top row flips to ALEXNET",
+  "len": 0.5
+ },
+ {
+  "at": "word:a3_win:alexnet+0.25",
+  "sfx": "choir-shine",
+  "gain": -10,
+  "see": "ALEXNET glows at the top",
+  "len": 1.2
+ },
+ {
+  "at": "word:a3_win:fifteen+0.0",
+  "sfx": "sweep-small",
+  "gain": -10,
+  "see": "The green 15% bar grows",
+  "len": 0.6
+ },
+ {
+  "at": "word:a3_win:twenty+0.0",
+  "sfx": "sweep-small",
+  "gain": -9,
+  "see": "The red 26% bar grows taller",
+  "len": 0.6
+ },
+ {
+  "at": "word:a3_win:whole+0.3",
+  "sfx": "whoosh-fast",
+  "gain": -10,
+  "see": "Rows of researchers spin round in their chairs",
+  "len": 0.8
+ },
+ {
+  "at": "word:a3_win:whole+0.6",
+  "sfx": "gasp-breath",
+  "gain": -11,
+  "see": "The researchers gasp, mouths open",
+  "len": 0.8
+ },
+ {
+  "at": "word:a3_win:graphics+0.0",
+  "sfx": "lock-tap",
+  "gain": -6,
+  "see": "The two puzzle pieces click together",
+  "len": 0.4,
+  "peak": true
+ },
+ {
+  "at": "word:a3_win:graphics+0.05",
+  "sfx": "sparkle-magic",
+  "gain": -10,
+  "see": "Sparks fly from the join",
+  "len": 0.8
+ },
+ {
+  "at": "cut:a3_win:gamer_night+0.0",
+  "sfx": "keyboard-typing",
+  "gain": -10,
+  "see": "The gamer hammers the keys at night",
+  "len": 2.0
+ },
+ {
+  "at": "word:a3_win:ai+0.0",
+  "sfx": "sparkle-magic",
+  "gain": -8,
+  "see": "A tiny brain lights up inside the card",
+  "len": 1.0
+ },
+ {
+  "at": "word:a3_win:welcome+0.0",
+  "sfx": "quick-swoosh-accent",
+  "gain": -11,
+  "see": "The gamer takes a little bow",
+  "len": 0.5
+ },
+ {
+  "section": "Act III \u00b7 DGX-1 and OpenAI"
+ },
+ {
+  "at": "word:a3_dgx:jacket-0.8",
+  "sfx": "whoosh-fast",
+  "gain": -9,
+  "see": "Jensen swings the leather jacket round",
+  "len": 0.6
+ },
+ {
+  "at": "word:a3_dgx:jacket+0.0",
+  "sfx": "impact-blow",
+  "gain": -12,
+  "see": "The jacket lands on his shoulders",
+  "len": 0.3,
+  "peak": true
+ },
+ {
+  "at": "word:a3_dgx:jacket+0.1",
+  "sfx": "sparkle-whoosh",
+  "gain": -13,
+  "see": "A glint on the new jacket",
+  "len": 0.7
+ },
+ {
+  "at": "word:a3_dgx:turns+0.0",
+  "sfx": "light-switch",
+  "gain": -8,
+  "see": "The AI sign lights up on the wall",
+  "len": 0.4
+ },
+ {
+  "at": "word:a3_dgx:turns+0.25",
+  "sfx": "quick-swoosh-accent",
+  "gain": -14,
+  "see": "A desk chair swivels toward the sign",
+  "len": 0.3
+ },
+ {
+  "at": "word:a3_dgx:turns+0.46",
+  "sfx": "quick-swoosh-accent",
+  "gain": -14,
+  "see": "A desk chair swivels toward the sign",
+  "len": 0.3
+ },
+ {
+  "at": "word:a3_dgx:turns+0.68",
+  "sfx": "quick-swoosh-accent",
+  "gain": -14,
+  "see": "A desk chair swivels toward the sign",
+  "len": 0.3
+ },
+ {
+  "at": "word:a3_dgx:turns+0.89",
+  "sfx": "quick-swoosh-accent",
+  "gain": -14,
+  "see": "A desk chair swivels toward the sign",
+  "len": 0.3
+ },
+ {
+  "at": "cut:a3_dgx:dgx+0.0",
+  "sfx": "camera-servo",
+  "gain": -10,
+  "see": "The DGX-1 rises on its turntable",
+  "len": 1.2
+ },
+ {
+  "at": "cut:a3_dgx:dgx+1.2",
+  "sfx": "choir-shine",
+  "gain": -8,
+  "see": "The gold-and-black DGX-1 stands in the spotlight",
+  "len": 1.4
+ },
+ {
+  "at": "cut:a3_dgx:openai_door+0.0",
+  "sfx": "metal-sliding-door",
+  "gain": -14,
+  "see": "Jensen wheels the box in on a trolley",
+  "len": 3.0,
+  "pan": [
+   -0.8,
+   0.0
+  ]
+ },
+ {
+  "at": "word:a3_dgx:small+0.0",
+  "sfx": "fair-crowd",
+  "gain": -16,
+  "see": "The researchers clap",
+  "len": 2.5
+ },
+ {
+  "at": "word:a3_dgx:signs+0.0",
+  "sfx": "pen-signing",
+  "gain": -6,
+  "see": "His pen signs the lid",
+  "len": 1.6
+ },
+ {
+  "at": "word:a3_dgx:birthday+0.0",
+  "sfx": "pop-long",
+  "gain": -8,
+  "see": "A red bow pops on top",
+  "len": 0.6
+ },
+ {
+  "section": "Act III \u00b7 Crypto boom and bust"
+ },
+ {
+  "at": "cut:a3_crypto:miners_in+0.0",
+  "sfx": "shop-door-bell",
+  "gain": -10,
+  "see": "The shop door bell as the miners come in",
+  "len": 1.0
+ },
+ {
+  "at": "cut:a3_crypto:miners_in+0.1",
+  "sfx": "footsteps-tunnel",
+  "gain": -10,
+  "see": "Miners march in with pickaxes",
+  "len": 2.2,
+  "pan": [
+   -0.8,
+   0.4
+  ]
+ },
+ {
+  "at": "cut:a3_crypto:rigs+0.0",
+  "sfx": "washing-machine",
+  "gain": -18,
+  "see": "The mining rigs hum nonstop",
+  "len": 4.5
+ },
+ {
+  "at": "word:a3_crypto:coins-0.5",
+  "sfx": "coins-clink",
+  "gain": -8,
+  "see": "Coins pop out of the rigs",
+  "len": 2.5
+ },
+ {
+  "at": "cut:a3_crypto:armfuls+0.0",
+  "sfx": "footsteps-tunnel",
+  "gain": -12,
+  "see": "Miners stagger out with armfuls of boxes",
+  "len": 2.4,
+  "pan": [
+   0.8,
+   -0.6
+  ]
+ },
+ {
+  "at": "cut:a3_crypto:armfuls+0.2",
+  "sfx": "papers-moving",
+  "gain": -14,
+  "see": "Card boxes wobble in their arms",
+  "len": 1.8
+ },
+ {
+  "at": "cut:a3_crypto:gamer_shelf+0.0",
+  "sfx": "wind-blowing",
+  "gain": -10,
+  "see": "A tumbleweed rolls along the empty shelf",
+  "len": 2.1,
+  "pan": [
+   -1,
+   0.6
+  ]
+ },
+ {
+  "at": "cut:a3_crypto:miner_cheer+0.0",
+  "sfx": "fair-crowd",
+  "gain": -14,
+  "see": "The miners cheer under the rising chart",
+  "len": 2.5
+ },
+ {
+  "at": "word:a3_crypto:crashes+0.0",
+  "sfx": "glass-break-hammer",
+  "gain": -5,
+  "see": "The big coin cracks",
+  "len": 0.8,
+  "peak": true
+ },
+ {
+  "at": "word:a3_crypto:crashes+0.5",
+  "sfx": "debris-fall",
+  "gain": -11,
+  "see": "The coin halves fall away",
+  "len": 1.0
+ },
+ {
+  "at": "word:a3_crypto:stop+0.35",
+  "sfx": "metal-tool-drop",
+  "gain": -8,
+  "see": "Miner 1 drops his pickaxe",
+  "len": 0.6
+ },
+ {
+  "at": "word:a3_crypto:stop+0.5",
+  "sfx": "metal-tool-drop",
+  "gain": -8,
+  "see": "Miner 2 drops his pickaxe",
+  "len": 0.6
+ },
+ {
+  "at": "word:a3_crypto:stop+0.65",
+  "sfx": "metal-tool-drop",
+  "gain": -8,
+  "see": "Miner 3 drops his pickaxe",
+  "len": 0.6
+ },
+ {
+  "at": "word:a3_crypto:stop+0.8",
+  "sfx": "footsteps-tunnel",
+  "gain": -14,
+  "see": "The miners trudge out",
+  "len": 2.4,
+  "pan": [
+   0.4,
+   -0.8
+  ]
+ },
+ {
+  "at": "cut:a3_crypto:warehouse+1.5",
+  "sfx": "drum-impact-subtle",
+  "gain": -6,
+  "see": "A box slides off a stack and thumps down by Jensen",
+  "len": 0.6,
+  "peak": true
+ },
+ {
+  "section": "Act III \u00b7 Mellanox"
+ },
+ {
+  "at": "cut:a3_mellanox:j_idea+0.0",
+  "sfx": "marker-line",
+  "gain": -8,
+  "see": "Jensen draws one chip on the whiteboard",
+  "len": 0.6
+ },
+ {
+  "at": "cut:a3_mellanox:j_idea+0.9",
+  "sfx": "marker-line",
+  "gain": -8,
+  "see": "He draws many chips joined as one",
+  "len": 1.4
+ },
+ {
+  "at": "cut:a3_mellanox:one_chip+0.1",
+  "sfx": "whoosh-fast",
+  "gain": -12,
+  "see": "The single chip glows and races",
+  "len": 0.8
+ },
+ {
+  "at": "cut:a3_mellanox:many_chips+0.0",
+  "sfx": "pop-explainer",
+  "gain": -12,
+  "see": "Two chips joined by a cable",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a3_mellanox:many_chips+0.94",
+  "sfx": "whoosh-air",
+  "gain": -10,
+  "see": "Pull back to a hundred chips",
+  "len": 0.8
+ },
+ {
+  "at": "cut:a3_mellanox:many_chips+1.87",
+  "sfx": "whoosh-air",
+  "gain": -9,
+  "see": "Pull back to a hall of thousands",
+  "len": 1.2
+ },
+ {
+  "at": "cut:a3_mellanox:mellanox+0.0",
+  "sfx": "creak-ship-hull",
+  "gain": -12,
+  "see": "The Mellanox cable spool rolls in",
+  "len": 1.4,
+  "pan": [
+   -1,
+   0
+  ]
+ },
+ {
+  "at": "cut:a3_mellanox:mellanox+1.4",
+  "sfx": "wood-hard-hit",
+  "gain": -10,
+  "see": "The spool stops",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a3_mellanox:wires+0.6",
+  "sfx": "lock-tap",
+  "gain": -12,
+  "see": "A cable plugs into a computer and it lights up",
+  "len": 0.3
+ },
+ {
+  "at": "cut:a3_mellanox:wires+0.9",
+  "sfx": "lock-tap",
+  "gain": -12,
+  "see": "A cable plugs into a computer and it lights up",
+  "len": 0.3
+ },
+ {
+  "at": "cut:a3_mellanox:wires+1.2",
+  "sfx": "lock-tap",
+  "gain": -12,
+  "see": "A cable plugs into a computer and it lights up",
+  "len": 0.3
+ },
+ {
+  "at": "cut:a3_mellanox:wires+1.5",
+  "sfx": "lock-tap",
+  "gain": -12,
+  "see": "A cable plugs into a computer and it lights up",
+  "len": 0.3
+ },
+ {
+  "at": "cut:a3_mellanox:wires+1.8",
+  "sfx": "lock-tap",
+  "gain": -12,
+  "see": "A cable plugs into a computer and it lights up",
+  "len": 0.3
+ },
+ {
+  "at": "word:a3_mellanox:six-0.05",
+  "sfx": "paper-flick",
+  "gain": -8,
+  "see": "The $6.9B price tag flips round",
+  "len": 0.4
+ },
+ {
+  "section": "Act III \u00b7 The Arm deal"
+ },
+ {
+  "at": "cut:a3_arm:j_look_up+0.0",
+  "sfx": "suspense-bass",
+  "gain": -12,
+  "see": "Jensen looks up and up as the tower's shadow falls on him",
+  "len": 2.0
+ },
+ {
+  "at": "cut:a3_arm:arm_bldg+0.0",
+  "sfx": "wind-blowing",
+  "gain": -16,
+  "see": "The Union flag flaps on top of the ARM tower",
+  "len": 2.5
+ },
+ {
+  "at": "word:a3_arm:inside-0.2",
+  "sfx": "magic-glitter",
+  "gain": -10,
+  "see": "Tiny ARM chips light up in every phone",
+  "len": 1.2
+ },
+ {
+  "at": "word:a3_arm:offers-0.1",
+  "sfx": "paper-page-big",
+  "gain": -8,
+  "see": "Jensen hoists the giant $40B cheque",
+  "len": 0.7
+ },
+ {
+  "at": "word:a3_arm:rivals+0.0",
+  "sfx": "footsteps-forest-ground",
+  "gain": -13,
+  "see": "Rival logos waddle in",
+  "len": 1.0
+ },
+ {
+  "at": "word:a3_arm:rivals+1.1",
+  "sfx": "gear-metal-lock",
+  "gain": -10,
+  "see": "The logos link arms",
+  "len": 0.5
+ },
+ {
+  "at": "cut:a3_arm:flags+0.0",
+  "sfx": "wind-blowing",
+  "gain": -15,
+  "see": "Three flags rise and flap",
+  "len": 3.5
+ },
+ {
+  "at": "cut:a3_arm:flags+0.1",
+  "sfx": "papers-moving",
+  "gain": -10,
+  "see": "The calendar flips through eighteen months",
+  "len": 3.5
+ },
+ {
+  "at": "word:a3_arm:gives+0.0",
+  "sfx": "stamp-thud",
+  "gain": -3,
+  "see": "The stamp slams DENIED on the cheque",
+  "len": 0.6,
+  "peak": true
+ },
+ {
+  "at": "cut:a3_arm:j_walk+0.0",
+  "sfx": "footsteps-tunnel",
+  "gain": -14,
+  "see": "Jensen walks away with the crumpled cheque",
+  "len": 2.0,
+  "pan": [
+   0.3,
+   -0.4
+  ]
+ },
+ {
+  "section": "Act III \u00b7 2022"
+ },
+ {
+  "bed": "road-traffic",
+  "from": "shot:a3_2022",
+  "to": "end:a3_2022",
+  "gain": -20,
+  "see": "Grey Wall Street traffic"
+ },
+ {
+  "at": "cut:a3_2022:street_grey+0.0",
+  "sfx": "papers-moving",
+  "gain": -14,
+  "see": "Sheets of paper drift down the grey street",
+  "len": 2.0
+ },
+ {
+  "at": "word:a3_2022:half+0.0",
+  "sfx": "knife-fast-hit",
+  "gain": -6,
+  "see": "The NVIDIA logo splits down the middle",
+  "len": 0.4,
+  "peak": true
+ },
+ {
+  "at": "word:a3_2022:half+0.4",
+  "sfx": "debris-fall",
+  "gain": -11,
+  "see": "Half the logo tumbles away",
+  "len": 1.0
+ },
+ {
+  "at": "word:a3_2022:big+0.1",
+  "sfx": "quick-swoosh-accent",
+  "gain": -12,
+  "see": "Jensen tugs his leather jacket straight",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a3_2022:game_box+0.0",
+  "sfx": "papers-moving",
+  "gain": -12,
+  "see": "He lifts a gaming-card box into view",
+  "len": 0.6
+ }
+]

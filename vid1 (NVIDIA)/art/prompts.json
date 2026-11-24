@@ -1,0 +1,227 @@
+{
+ "keynote_stage": {
+  "batch": 1,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "../../_archive/denny-test/art/img/st_flat.jpg"
+  ],
+  "prompt": "Background art for a 2D cartoon business-history YouTube video, in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for lamp light, like a polished explainer-video background. Do NOT copy the reference's place: draw the NEW place below. Absolutely NO people, NO characters, NO animals. NO readable text, NO letters, NO numbers, NO logos anywhere (signs and screens are BLANK). Straight-on, eye-level, front-on stage-like view. SCENE: a huge tech-keynote stage in a dark arena, at night. A giant BLANK dark screen fills the top-centre 60% of the image (empty, black-blue, a thin frame). Under it a wide low stage platform whose front edge runs across the image about 78% of the way down, glossy dark floor. A lighting truss across the very top with six round spotlight cans hanging from it (all unlit). Tall black speaker stacks at the far left and far right of the stage. Along the bottom edge, the tops of the first rows of audience seats as dark simple shapes. Overall dark navy and charcoal with faint green-blue ambient glow; no light beams (they are added later)."
+ },
+ "office_1993": {
+  "batch": 1,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "../../_archive/denny-test/art/img/st_flat.jpg"
+  ],
+  "prompt": "Background art for a 2D cartoon business-history YouTube video, in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for lamp light, like a polished explainer-video background. Do NOT copy the reference's place: draw the NEW place below. Absolutely NO people, NO characters, NO animals. NO readable text, NO letters, NO numbers, NO logos anywhere (signs and screens are BLANK). Straight-on, eye-level, front-on stage-like view. SCENE: a tiny cheap rented startup office in California in 1993, daytime. Cream walls, a window on the left showing a low 1990s city under a blue sky, a BLANK rectangular sign plate on the back wall top-centre, a big BLANK white whiteboard right of centre on the back wall, a round wall clock and a BLANK paper wall calendar. Three plain grey desks against the back wall with chunky beige 1990s CRT monitors and keyboards, office chairs, a stack of brown cardboard boxes in the right corner, a coffee maker on a small cabinet. The floor meets the back wall about 83% of the way down the image, so the floor is a strip along the bottom sixth; keep the middle of the floor and the space in front of the back wall clear and uncluttered (cartoon characters will be added later, standing on that floor)."
+ },
+ "nvidia_lab": {
+  "batch": 1,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "../../_archive/denny-test/art/img/st_flat.jpg"
+  ],
+  "prompt": "Background art for a 2D cartoon business-history YouTube video, in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for lamp light, like a polished explainer-video background. Do NOT copy the reference's place: draw the NEW place below. Absolutely NO people, NO characters, NO animals. NO readable text, NO letters, NO numbers, NO logos anywhere (signs and screens are BLANK). Straight-on, eye-level, front-on stage-like view. SCENE: a bigger, tidier modern tech-company engineering lab (2000s to 2020s), daytime. The same kind of cream walls and a big window on the left with a city view, a long light-grey workbench along the back wall with modern flat monitors, an oscilloscope and tools, a tall EMPTY metal parts shelf on the right (empty shelves), a BLANK white whiteboard on the back wall, a BLANK sign plate top-centre, ceiling strip lights, a potted plant. The floor meets the back wall about 83% of the way down the image, so the floor is a strip along the bottom sixth; keep the middle of the floor and the space in front of the back wall clear and uncluttered (cartoon characters will be added later, standing on that floor)."
+ },
+ "wall_street": {
+  "batch": 1,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "../../_archive/denny-test/art/img/st_flat.jpg"
+  ],
+  "prompt": "Background art for a 2D cartoon business-history YouTube video, in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for lamp light, like a polished explainer-video background. Do NOT copy the reference's place: draw the NEW place below. Absolutely NO people, NO characters, NO animals. NO readable text, NO letters, NO numbers, NO logos anywhere (signs and screens are BLANK). Straight-on, eye-level, front-on stage-like view. SCENE: Wall Street in New York at street level, daytime. Centre: a grand white classical stock-exchange building facade with six tall columns, a triangular pediment (blank, no sculpture text) and wide stone steps. Left and right: tall office towers framing it. Two big BLANK dark rectangular screens mounted on the side buildings, one left, one right, at mid height. A wide grey pavement fills the bottom fifth of the image, empty and clear. A few small street details: a lamp post, a flag pole with a plain flag, a fire hydrant at the edge."
+ },
+ "pc_shop": {
+  "batch": 1,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "../../_archive/denny-test/art/img/st_flat.jpg"
+  ],
+  "prompt": "Background art for a 2D cartoon business-history YouTube video, in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for lamp light, like a polished explainer-video background. Do NOT copy the reference's place: draw the NEW place below. Absolutely NO people, NO characters, NO animals. NO readable text, NO letters, NO numbers, NO logos anywhere (signs and screens are BLANK). Straight-on, eye-level, front-on stage-like view. SCENE: inside a small computer and video-game shop, daytime. Along the back wall, three long EMPTY wooden shelves one above the other (completely empty, boxes are added later). A shop counter with a till on the right, a glass shop door with a bell on the left, a BLANK sign board above the shelves, a few posters as plain colour rectangles with no text, bright ceiling lights, a light tiled floor. The floor meets the back wall about 83% of the way down the image, so the floor is a strip along the bottom sixth; keep the middle of the floor and the space in front of the back wall clear and uncluttered (cartoon characters will be added later, standing on that floor)."
+ },
+ "school_hills": {
+  "batch": 2,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "../../_archive/denny-test/art/img/st_flat.jpg"
+  ],
+  "prompt": "Background art for a 2D cartoon business-history YouTube video, in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for lamp light, like a polished explainer-video background. Do NOT copy the reference's place: draw the NEW place below. Absolutely NO people, NO characters, NO animals. NO readable text, NO letters, NO numbers, NO logos anywhere (signs and screens are BLANK). Straight-on, eye-level wide exterior view. SCENE: rolling green Kentucky hills under a soft daytime blue sky with a few simple clouds. In the middle distance, a plain strict red-brick boarding school building with white-framed windows and a small bell tower on the roof. A lone green tree to the side. Across the bottom fifth of the image, a flat country road running horizontally across the foreground, completely empty and clear."
+ },
+ "school_bathroom": {
+  "batch": 2,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "../../_archive/denny-test/art/img/st_flat.jpg"
+  ],
+  "prompt": "Background art for a 2D cartoon business-history YouTube video, in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for lamp light, like a polished explainer-video background. Do NOT copy the reference's place: draw the NEW place below. Absolutely NO people, NO characters, NO animals. NO readable text, NO letters, NO numbers, NO logos anywhere (signs and screens are BLANK). Straight-on, eye-level, front-on stage-like interior view. SCENE: an old school washroom, daytime. Pale blue-grey tiled back wall, a row of four wooden/metal toilet stall doors along the back wall with one stall door standing slightly open showing a plain porcelain toilet inside, a high frosted window on the far left, a long fluorescent ceiling strip light, a mop bucket in the far corner. The floor meets the back wall about 83% of the way down the image, so the floor is a strip along the bottom sixth; keep the middle of the floor and the space in front of the back wall clear and uncluttered (cartoon characters will be added later, standing on that floor)."
+ },
+ "sega_office": {
+  "batch": 2,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "../../_archive/denny-test/art/img/st_flat.jpg"
+  ],
+  "prompt": "Background art for a 2D cartoon business-history YouTube video, in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for lamp light, like a polished explainer-video background. Do NOT copy the reference's place: draw the NEW place below. Absolutely NO people, NO characters, NO animals. NO readable text, NO letters, NO numbers, NO logos anywhere (signs and screens are BLANK). Straight-on, eye-level, front-on stage-like interior view. SCENE: a long 1990s Tokyo corporate executive office, daytime. Wide floor-to-ceiling windows across the back wall looking out over a hazy Tokyo city skyline, a long dark wooden executive desk on the right side (empty top, a chair behind it), a tall potted plant on the left, a round wall clock with no hands on the right pillar, clean grey carpet. The floor meets the back wall about 83% of the way down the image, so the floor is a strip along the bottom sixth; keep the middle of the floor and the space in front of the back wall clear and uncluttered (cartoon characters will be added later, standing on that floor)."
+ },
+ "exchange_floor": {
+  "batch": 2,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "../../_archive/denny-test/art/img/st_flat.jpg"
+  ],
+  "prompt": "Background art for a 2D cartoon business-history YouTube video, in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for lamp light, like a polished explainer-video background. Do NOT copy the reference's place: draw the NEW place below. Absolutely NO people, NO characters, NO animals. NO readable text, NO letters, NO numbers, NO logos anywhere (signs and screens are BLANK). Straight-on, eye-level, front-on stage-like interior view. SCENE: the New York Stock Exchange trading floor hall. Deep navy walls, a huge BLANK dark rectangular ticker board spanning across the upper back wall (no text or numbers), an elevated stone balcony on the left with a brass bell mounted on it, rows of low trader desks with blank monitors in the middle background. Wide clear trading floor strip across the bottom sixth."
+ },
+ "race_track": {
+  "batch": 2,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "../../_archive/denny-test/art/img/st_flat.jpg"
+  ],
+  "prompt": "Background art for a 2D cartoon business-history YouTube video, in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for lamp light, like a polished explainer-video background. Do NOT copy the reference's place: draw the NEW place below. Absolutely NO people, NO characters, NO animals. NO readable text, NO letters, NO numbers, NO logos anywhere (signs and screens are BLANK). Straight-on, side-on view of a stadium athletics race track, daytime. SCENE: along the top third, a stadium grandstand of tiered seats (empty, simple flat colour blocks); below it a strip of green turf infield; across the lower half, a flat two-lane terracotta-red running track running horizontally left to right with crisp white lane lines, and a metal finish-line gantry frame on the right (blank banner, no text)."
+ },
+ "boardroom": {
+  "batch": 2,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "../../_archive/denny-test/art/img/st_flat.jpg"
+  ],
+  "prompt": "Background art for a 2D cartoon business-history YouTube video, in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for lamp light, like a polished explainer-video background. Do NOT copy the reference's place: draw the NEW place below. Absolutely NO people, NO characters, NO animals. NO readable text, NO letters, NO numbers, NO logos anywhere (signs and screens are BLANK). Straight-on, eye-level, front-on stage-like interior view. SCENE: a modern corporate boardroom, daytime. Warm tan walls, two tall windows showing a city skyline, a BLANK white chart board mounted on the back wall, a potted plant on the left, a small wall shelf on the right. Across the lower third, a long dark polished wooden conference table with a tall black leather head chair behind the centre of it and simple chairs behind the sides. Clear floor strip along the bottom."
+ },
+ "alex_room": {
+  "batch": 2,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "../../_archive/denny-test/art/img/st_flat.jpg"
+  ],
+  "prompt": "Background art for a 2D cartoon business-history YouTube video, in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for lamp light, like a polished explainer-video background. Do NOT copy the reference's place: draw the NEW place below. Absolutely NO people, NO characters, NO animals. NO readable text, NO letters, NO numbers, NO logos anywhere (signs and screens are BLANK). Straight-on, eye-level, front-on stage-like interior view. SCENE: a dark university student bedroom in Toronto at night. Deep blue walls, a window in the centre-left showing dark night sky outside, a simple single bed on the left, a wooden desk on the right with a big black PC tower case and a BLANK dark computer monitor, a plain triangular pennant shape on the wall (completely blank, no letters). The floor meets the back wall about 83% of the way down the image, so the floor is a strip along the bottom sixth; keep the middle of the floor and the space in front of the back wall clear and uncluttered (cartoon characters will be added later, standing on that floor)."
+ },
+ "openai_office": {
+  "batch": 2,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "../../_archive/denny-test/art/img/st_flat.jpg"
+  ],
+  "prompt": "Background art for a 2D cartoon business-history YouTube video, in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for lamp light, like a polished explainer-video background. Do NOT copy the reference's place: draw the NEW place below. Absolutely NO people, NO characters, NO animals. NO readable text, NO letters, NO numbers, NO logos anywhere (signs and screens are BLANK). Straight-on, eye-level, front-on stage-like interior view. SCENE: a small bright San Francisco startup office, daytime. Clean white walls, a glass/wood office door on the far left, two simple modern desks with blank laptops in the background, a couple of green indoor plants, and an open empty corner space on the right floor where a server box will be placed later. Light wood floor. The floor meets the back wall about 83% of the way down the image, so the floor is a strip along the bottom sixth; keep the middle of the floor and the space in front of the back wall clear and uncluttered (cartoon characters will be added later, standing on that floor)."
+ },
+ "arm_street": {
+  "batch": 2,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "../../_archive/denny-test/art/img/st_flat.jpg"
+  ],
+  "prompt": "Background art for a 2D cartoon business-history YouTube video, in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for lamp light, like a polished explainer-video background. Do NOT copy the reference's place: draw the NEW place below. Absolutely NO people, NO characters, NO animals. NO readable text, NO letters, NO numbers, NO logos anywhere (signs and screens are BLANK). Straight-on, eye-level street view in Britain, daytime. SCENE: a row of classic British terraced stone and brick buildings on the left and right, a bright red British telephone box on the left pavement, and rising up behind the centre buildings a huge modern glass office tower shaped like a giant sleek smartphone (blank screen face, no logos or text). Wide flat grey pavement across the bottom fifth, completely empty."
+ },
+ "server_hall": {
+  "batch": 2,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "../../_archive/denny-test/art/img/st_flat.jpg"
+  ],
+  "prompt": "Background art for a 2D cartoon business-history YouTube video, in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for lamp light, like a polished explainer-video background. Do NOT copy the reference's place: draw the NEW place below. Absolutely NO people, NO characters, NO animals. NO readable text, NO letters, NO numbers, NO logos anywhere (signs and screens are BLANK). One-point perspective interior view down the central aisle of a dark modern AI data-centre hall. SCENE: two symmetrical rows of tall black server rack cabinets on the left and right receding to a central vanishing point, overhead cable trays and cool blue-teal ceiling light strips, a clean dark reflective floor aisle in the centre bottom. Rack faces are dark grey-black geometric grids with no text or logos."
+ },
+ "shop_street": {
+  "batch": 2,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "../../_archive/denny-test/art/img/st_flat.jpg"
+  ],
+  "prompt": "Background art for a 2D cartoon business-history YouTube video, in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for lamp light, like a polished explainer-video background. Do NOT copy the reference's place: draw the NEW place below. Absolutely NO people, NO characters, NO animals. NO readable text, NO letters, NO numbers, NO logos anywhere (signs and screens are BLANK). Straight-on, eye-level city street corner view, daytime. SCENE: a small tech shopfront on the right third with a glass door, a display window and a wide BLANK sign board above it (no letters); the grey pavement curves from the shop door around the block toward the left across the bottom fifth of the image, with tall modern city office buildings behind under a clear sky. Pavement completely empty."
+ },
+ "tsmc_fab": {
+  "batch": 2,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "../../_archive/denny-test/art/img/st_flat.jpg"
+  ],
+  "prompt": "Background art for a 2D cartoon business-history YouTube video, in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for lamp light, like a polished explainer-video background. Do NOT copy the reference's place: draw the NEW place below. Absolutely NO people, NO characters, NO animals. NO readable text, NO letters, NO numbers, NO logos anywhere (signs and screens are BLANK). Straight-on, eye-level, front-on stage-like interior view. SCENE: inside a giant ultra-clean semiconductor wafer fabrication clean-room factory. Long row of sleek white and light-grey photolithography machines along the back with glowing blue glass inspection windows, bright white ceiling light panels, a clean horizontal conveyor track running across the lower-middle, spotless glossy white-grey floor across the bottom sixth."
+ },
+ "keynote_arena": {
+  "batch": 2,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "../../_archive/denny-test/art/img/st_flat.jpg"
+  ],
+  "prompt": "Background art for a 2D cartoon business-history YouTube video, in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for lamp light, like a polished explainer-video background. Do NOT copy the reference's place: draw the NEW place below. Absolutely NO people, NO characters, NO animals. NO readable text, NO letters, NO numbers, NO logos anywhere (signs and screens are BLANK). Reverse angle from the front edge of a keynote stage looking out into a dark indoor arena bowl at night. SCENE: the bottom third is the wide dark glossy stage floor (empty, clear for a speaker). Above and behind it, a vast dark semicircular stadium bowl with tiered rows of seats rising into dark navy shadow, and an overhead metal lighting truss with unlit spotlight cans across the top."
+ },
+ "newsroom": {
+  "batch": 2,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "../../_archive/denny-test/art/img/st_flat.jpg"
+  ],
+  "prompt": "Background art for a 2D cartoon business-history YouTube video, in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for lamp light, like a polished explainer-video background. Do NOT copy the reference's place: draw the NEW place below. Absolutely NO people, NO characters, NO animals. NO readable text, NO letters, NO numbers, NO logos anywhere (signs and screens are BLANK). Straight-on, eye-level, front-on stage-like interior view. SCENE: a modern newspaper/TV newsroom at night. Along the back wall, a row of four BLANK dark rectangular TV screens mounted above a row of desks with desk lamps and blank monitors, vertical window blinds on the left showing dark night outside, warm lamp pools against cool dark blue shadows. The floor meets the back wall about 83% of the way down the image, so the floor is a strip along the bottom sixth; keep the middle of the floor and the space in front of the back wall clear and uncluttered (cartoon characters will be added later, standing on that floor)."
+ },
+ "grid_1": {
+  "batch": 3,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "../../_archive/denny-test/art/img/st_flat.jpg"
+  ],
+  "prompt": "A 2x2 GRID of FOUR separate 16:9 background panels (top-left, top-right, bottom-left, bottom-right) filling the whole frame edge-to-edge with no thick borders, all in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching. Absolutely NO people, NO characters, NO readable text, NO letters, NO numbers, NO logos in any panel. PANEL 1 (top-left): low angle looking up at a red-brick boarding school facade and small roof bell tower against a blue sky. PANEL 2 (top-right): exterior of a roadside 1980s diner in bright daylight across a sunny asphalt parking lot, blank yellow pole sign. PANEL 3 (bottom-left): inside a university lecture hall, front-on: a wide blank green chalkboard on the back wall and wooden front-row benches. PANEL 4 (bottom-right): a 1980s chip-engineer cubicle desk with a beige monitor, drafting pad and a window."
+ },
+ "grid_2": {
+  "batch": 3,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "../../_archive/denny-test/art/img/st_flat.jpg"
+  ],
+  "prompt": "A 2x2 GRID of FOUR separate 16:9 background panels (top-left, top-right, bottom-left, bottom-right) filling the whole frame edge-to-edge with no thick borders, all in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching. Absolutely NO people, NO characters, NO readable text, NO letters, NO numbers, NO logos in any panel. PANEL 1 (top-left): inside a commercial diner kitchen, front-on: stainless-steel sink wall with deep wash basins, steam pipes and steel dish shelves. PANEL 2 (top-right): top-down bird's-eye view straight down onto a light-grey formica diner booth tabletop with red bench edges visible at top and bottom. PANEL 3 (bottom-left): exterior of a tall sleek 1990s Tokyo corporate office tower at golden hour against an orange-pink sky. PANEL 4 (bottom-right): reverse interior wall of a quiet Tokyo executive office: panelled wood wall, closed office door, potted plant."
+ },
+ "grid_3": {
+  "batch": 3,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "../../_archive/denny-test/art/img/st_flat.jpg"
+  ],
+  "prompt": "A 2x2 GRID of FOUR separate 16:9 background panels (top-left, top-right, bottom-left, bottom-right) filling the whole frame edge-to-edge with no thick borders, all in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching. Absolutely NO people, NO characters, NO readable text, NO letters, NO numbers, NO logos in any panel. PANEL 1 (top-left): inside a small quiet museum gallery room, front-on: cream wall, three empty display plinths with glass cases, soft spotlight cones. PANEL 2 (top-right): a PC gamer bedroom at night, front-on: purple-blue walls, a desk on the right with a PC tower and blank monitor, blank poster rectangles on the wall. PANEL 3 (bottom-left): exterior of a historic stone university hall with a gothic tower in falling snow at dusk. PANEL 4 (bottom-right): inside a dark tech conference hall seen from the back: rows of dark auditorium chairs facing a giant BLANK glowing white projection screen."
+ },
+ "grid_4": {
+  "batch": 3,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "../../_archive/denny-test/art/img/st_flat.jpg"
+  ],
+  "prompt": "A 2x2 GRID of FOUR separate 16:9 background panels (top-left, top-right, bottom-left, bottom-right) filling the whole frame edge-to-edge with no thick borders, all in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching. Absolutely NO people, NO characters, NO readable text, NO letters, NO numbers, NO logos in any panel. PANEL 1 (top-left): inside a vast dimly lit concrete warehouse, front-on: high clerestory windows, steel roof beams, wide empty concrete floor. PANEL 2 (top-right): dramatic low angle looking straight up the glass facade of a skyscraper shaped like a giant smartphone against clouds. PANEL 3 (bottom-left): an open modern city plaza by day, tall buildings behind, wide empty light-stone pavement in the foreground. PANEL 4 (bottom-right): exterior of a futuristic dark triangular-glass tech headquarters building set on green lawns under a blue sky, no smokestacks or factories."
+ },
+ "grid_5": {
+  "batch": 3,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "../../_archive/denny-test/art/img/st_flat.jpg"
+  ],
+  "prompt": "A 2x2 GRID of FOUR separate 16:9 background panels (top-left, top-right, bottom-left, bottom-right) filling the whole frame edge-to-edge with no thick borders, all in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching. Absolutely NO people, NO characters, NO readable text, NO letters, NO numbers, NO logos in any panel. PANEL 1 (top-left): inside a grand marble bank hall, front-on: stone columns, a polished wooden teller counter with brass bars on the right, marble floor. PANEL 2 (top-right): inside a steel bank vault room, front-on: a massive round steel vault door with wheel spokes standing ajar on the left, brushed-steel walls and a steel pedestal in the centre. PANEL 3 (bottom-left): a peaceful island coastline at sunset: gentle sea waves washing onto a sandy shore in the foreground, distant industrial factory silhouettes on the horizon. PANEL 4 (bottom-right): a modern open-plan tech office, front-on: two rows of desks with blank laptops, wide city windows."
+ },
+ "grid_6": {
+  "batch": 3,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "../../_archive/denny-test/art/img/st_flat.jpg"
+  ],
+  "prompt": "A 2x2 GRID of FOUR separate 16:9 background panels (top-left, top-right, bottom-left, bottom-right) filling the whole frame edge-to-edge with no thick borders, all in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching. Absolutely NO people, NO characters, NO readable text, NO letters, NO numbers, NO logos in any panel. PANEL 1 (top-left): top-down bird's-eye view straight down onto a dark walnut wooden desk surface lit by a warm desk lamp pool. PANEL 2 (top-right): exterior front of a plain modern glass-and-concrete office building at night with a lit glass lobby entrance door and empty pavement. PANEL 3 (bottom-left): a cold grey institutional corridor in one-point perspective ending at a single heavy closed grey security door with a small blank sign plate. PANEL 4 (bottom-right): wide night aerial street view of a small glowing roadside diner surrounded by a vast sea of city avenue lights stretching to the horizon."
+ }
+}

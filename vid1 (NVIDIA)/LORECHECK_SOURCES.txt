@@ -1,0 +1,20 @@
+Source URLs gathered by the lore check (19 Nov 2026), full verdicts in build/review/lore_checker.json
+https://ca.news.yahoo.com/lambda-secures-500-million-loan-172522899.html
+https://companiesmarketcap.com/nvidia/marketcap/
+https://en.wikipedia.org/wiki/Jensen_Huang
+https://finance.yahoo.com/markets/stocks/article/nvidia-stock-erases-earnings-pop-as-investors-face-life-after-jensen-huang-173547783.html
+https://gna.org.gh/2023/02/chatgpt-sets-record-for-fastest-growing-user-base/
+https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx
+https://siliconangle.com/2025/04/15/nvidia-faces-5-5b-sales-hit-new-constraints-h20-chip-exports-china/
+https://stockanalysis.com/news/nvda-q3-fy2027-earnings-beat/
+https://www.ibtimes.co.uk/dennys-reinstates-jensen-huang-nvidia-plaque-1832448
+https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm
+https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm
+https://www.techi.com/nvidia-stock-falls-day-after-earnings-ten-report-record/
+https://www.techspot.com/news/97486-chatgpt-adds-100-million-users-two-months-making.html
+https://www.thestar.com.my/tech/tech-news/2023/08/03/coreweave-raises-23-billion-in-debt-collateralized-by-nvidia-chips
+https://www.tomshardware.com/news/nvidias-h100-used-as-collateral-to-raise-dollar23-billion-credit-line
+https://www.tomshardware.com/news/us-prohibits-exports-of-nvidias-a800-and-h800-to-china-blacklists-chinese-gpu-developers
+https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-readies-cut-down-hgx-h20-gpu-for-china-to-comply-with-export-control-rules
+https://www.trefis.com/articles/583581/the-5-trillion-ai-risk-sitting-in-the-taiwan-strait/2025-11-21
+https://www.tweaktown.com/news/114387/nvidia-pushes-back-against-report-linking-ceo-jensen-huang-to-suspected-chinese-intelligence-asset/index.html

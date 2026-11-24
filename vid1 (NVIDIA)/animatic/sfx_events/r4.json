@@ -1,0 +1,534 @@
+[
+ {
+  "section": "Act IV \u00b7 ChatGPT"
+ },
+ {
+  "at": "word:a4_card:types",
+  "sfx": "keyboard-typing",
+  "gain": -12,
+  "see": "Fingers type the question into the chat box",
+  "len": 1.9
+ },
+ {
+  "at": "cut:a4_chatgpt:chat_box+0.05",
+  "sfx": "message-pop",
+  "gain": -12,
+  "see": "The chat box starts answering"
+ },
+ {
+  "at": "word:a4_chatgpt:signed",
+  "sfx": "sparkle-magic",
+  "gain": -10,
+  "see": "A glint runs across the signature on the DGX-1 lid",
+  "len": 1.0
+ },
+ {
+  "at": "cut:a4_chatgpt:users+0.0",
+  "sfx": "sparkle-arcade",
+  "gain": -12,
+  "see": "People dots fill the world map",
+  "len": 1.2
+ },
+ {
+  "at": "cut:a4_chatgpt:crowd_phones+0.3",
+  "sfx": "message-pop",
+  "gain": -14,
+  "see": "Little chat bubbles pop above the crowd's phones"
+ },
+ {
+  "at": "cut:a4_chatgpt:answer_cu+0.0",
+  "sfx": "typewriter-soft",
+  "gain": -12,
+  "see": "The answer types out word by word",
+  "len": 1.8
+ },
+ {
+  "at": "cut:a4_chatgpt:hall+0.0",
+  "sfx": "whoosh-air",
+  "gain": -10,
+  "see": "The camera pulls back from the monitor into the hall",
+  "len": 1.2
+ },
+ {
+  "at": "cut:a4_chatgpt:racks+0.2",
+  "sfx": "sweep-small",
+  "gain": -12,
+  "see": "Green pulses run along the cables between racks"
+ },
+ {
+  "at": "word:a4_chatgpt:Most+0",
+  "sfx": "light-switch",
+  "gain": -10,
+  "see": "NVIDIA logo 1 lights up on a rack"
+ },
+ {
+  "at": "word:a4_chatgpt:Most+0.22",
+  "sfx": "light-switch",
+  "gain": -10,
+  "see": "NVIDIA logo 2 lights up on a rack"
+ },
+ {
+  "at": "word:a4_chatgpt:Most+0.66",
+  "sfx": "light-switch",
+  "gain": -10,
+  "see": "NVIDIA logo 3 lights up on a rack"
+ },
+ {
+  "at": "word:a4_chatgpt:Most+0.88",
+  "sfx": "light-switch",
+  "gain": -10,
+  "see": "NVIDIA logo 4 lights up on a rack"
+ },
+ {
+  "section": "Act IV \u00b7 H100"
+ },
+ {
+  "at": "word:a4_h100:H100",
+  "sfx": "light-switch",
+  "gain": -10,
+  "see": "The H100 sign flashes"
+ },
+ {
+  "bed": "road-traffic",
+  "from": "shot:a4_h100",
+  "to": "cut:a4_h100:list+0.0",
+  "gain": -22,
+  "see": "The street with the queue round the block"
+ },
+ {
+  "at": "word:a4_h100:waiting",
+  "sfx": "paper-page-big",
+  "gain": -8,
+  "see": "The waiting list unrolls off the clipboard",
+  "len": 1.2
+ },
+ {
+  "at": "word:a4_h100:chips",
+  "sfx": "coin-slide",
+  "gain": -8,
+  "see": "The founder slides a chip across the counter",
+  "len": 0.9
+ },
+ {
+  "at": "word:a4_h100:loans",
+  "sfx": "paper-slide",
+  "gain": -10,
+  "see": "The teller slides cash back",
+  "len": 0.7
+ },
+ {
+  "at": "word:a4_h100:card",
+  "sfx": "choir-shine",
+  "gain": -8,
+  "see": "The graphics card glows on its velvet cushion",
+  "len": 1.2
+ },
+ {
+  "at": "word:a4_h100:house",
+  "sfx": "boing",
+  "gain": -8,
+  "see": "The little house bounces back from the vault door (gag)"
+ },
+ {
+  "section": "Act IV \u00b7 TSMC"
+ },
+ {
+  "at": "cut:a4_tsmc:blueprint+0.0",
+  "sfx": "pen-writing",
+  "gain": -12,
+  "see": "Jensen's pencil draws the chip outline",
+  "len": 2.0
+ },
+ {
+  "at": "word:a4_tsmc:manufacture+0.3",
+  "sfx": "marker-line",
+  "gain": -10,
+  "see": "Red crosses strike out the ghost chimneys"
+ },
+ {
+  "at": "word:a4_tsmc:draws",
+  "sfx": "whoosh-fast",
+  "gain": -10,
+  "see": "Blueprints fly out of the window",
+  "pan": [
+   0.2,
+   0.9
+  ]
+ },
+ {
+  "at": "cut:a4_tsmc:fab_wide+0.2",
+  "sfx": "camera-servo",
+  "gain": -14,
+  "see": "The conveyor and machines whir",
+  "len": 1.5
+ },
+ {
+  "at": "word:a4_tsmc:TSMC",
+  "sfx": "light-switch",
+  "gain": -10,
+  "see": "The TSMC sign lights up"
+ },
+ {
+  "bed": "sea-waves-birds",
+  "from": "cut:a4_tsmc:island+0.0",
+  "to": "cut:a4_tsmc:chip_glow+0.0",
+  "gain": -20,
+  "see": "The sea around Taiwan and the shore"
+ },
+ {
+  "at": "word:a4_tsmc:factories+0.3",
+  "sfx": "metal-tap-pin",
+  "gain": -8,
+  "see": "The map pin drops onto the island"
+ },
+ {
+  "at": "word:a4_tsmc:now",
+  "sfx": "light-switch",
+  "gain": -10,
+  "see": "The factory windows light up"
+ },
+ {
+  "at": "cut:a4_tsmc:chip_glow+0.0",
+  "sfx": "whoosh-air",
+  "gain": -12,
+  "see": "The gloved hand raises the chip",
+  "len": 0.8
+ },
+ {
+  "at": "word:a4_tsmc:sought",
+  "sfx": "choir-shine",
+  "gain": -8,
+  "see": "The chip glows bright",
+  "len": 1.5
+ },
+ {
+  "section": "Act IV \u00b7 China"
+ },
+ {
+  "at": "word:a4_china:governments",
+  "sfx": "pop-explainer",
+  "gain": -12,
+  "see": "Government buildings pop up on both sides"
+ },
+ {
+  "at": "word:a4_china:Washington",
+  "sfx": "heavy-sliding-door",
+  "gain": -8,
+  "see": "The wall rises between the countries",
+  "len": 0.7
+ },
+ {
+  "at": "word:a4_china:bans+0.33",
+  "sfx": "stamp-thud",
+  "gain": -4,
+  "see": "BANNED is stamped on the wall",
+  "peak": true
+ },
+ {
+  "at": "cut:a4_china:shadow+0.0",
+  "sfx": "suspense-bass",
+  "gain": -10,
+  "see": "A shadow creeps up on the China side",
+  "len": 2.0
+ },
+ {
+  "at": "cut:a4_china:small_chip+0.8",
+  "sfx": "metal-tap-pin",
+  "gain": -12,
+  "see": "The big chip bumps into the wall"
+ },
+ {
+  "at": "word:a4_china:weaker",
+  "sfx": "coin-slide",
+  "gain": -10,
+  "see": "The smaller chip slips through the gap",
+  "len": 1.2
+ },
+ {
+  "at": "word:a4_china:tightens",
+  "sfx": "heavy-sliding-door",
+  "gain": -8,
+  "see": "The wall grows taller and the gap closes",
+  "len": 0.7
+ },
+ {
+  "at": "cut:a4_china:reach+0.0",
+  "sfx": "whoosh-air",
+  "gain": -12,
+  "see": "Jensen's hand reaches over the wall",
+  "len": 0.8
+ },
+ {
+  "at": "word:a4_china:slipping",
+  "sfx": "coin-bag-touch",
+  "gain": -10,
+  "see": "The money bag slides out of reach"
+ },
+ {
+  "section": "Act IV \u00b7 Trillions"
+ },
+ {
+  "at": "cut:a4_trillions:stamp_1+0.5",
+  "sfx": "stamp-thud",
+  "gain": -3,
+  "see": "$1 TRILLION is stamped on the stage screen",
+  "peak": true
+ },
+ {
+  "at": "word:a4_trillions:first+0.22",
+  "sfx": "impact-blow",
+  "gain": -6,
+  "see": "The NVIDIA logo lands on the podium",
+  "peak": true
+ },
+ {
+  "at": "word:a4_trillions:first+0.4",
+  "sfx": "sparkle-whoosh",
+  "gain": -8,
+  "see": "Confetti bursts"
+ },
+ {
+  "at": "word:a4_trillions:doubles",
+  "sfx": "stamp-thud",
+  "gain": -3,
+  "see": "$2 TRILLION is stamped",
+  "peak": true
+ },
+ {
+  "at": "word:a4_trillions:three",
+  "sfx": "stamp-thud",
+  "gain": -3,
+  "see": "$3 TRILLION is stamped",
+  "peak": true
+ },
+ {
+  "at": "word:a4_trillions:Microsoft+0.5",
+  "sfx": "whoosh-fast",
+  "gain": -8,
+  "see": "NVIDIA's car overtakes Microsoft's",
+  "pan": [
+   -0.6,
+   0.6
+  ]
+ },
+ {
+  "at": "word:a4_trillions:valuable",
+  "sfx": "sparkle-arcade",
+  "gain": -8,
+  "see": "A crown pops onto NVIDIA's car"
+ },
+ {
+  "at": "cut:a4_trillions:counter_toy+0.0",
+  "sfx": "slot-machine-wheel",
+  "gain": -10,
+  "see": "The little counter's digits spin",
+  "len": 2.0
+ },
+ {
+  "at": "word:a4_trillions:up",
+  "sfx": "boing",
+  "gain": -10,
+  "see": "A spring pops out of the smoking counter (gag)"
+ },
+ {
+  "at": "cut:a4_trillions:arena+0.0",
+  "sfx": "fair-crowd",
+  "gain": -12,
+  "see": "The stadium fills with people",
+  "len": 3.0
+ },
+ {
+  "at": "word:a4_trillions:leather",
+  "sfx": "sparkle-magic",
+  "gain": -12,
+  "see": "A glint on Jensen's leather jacket",
+  "len": 0.8
+ },
+ {
+  "at": "word:a4_trillions:rock",
+  "sfx": "drum-impact-subtle",
+  "gain": -6,
+  "see": "Jensen raises his fist",
+  "peak": true
+ },
+ {
+  "at": "word:a4_trillions:like",
+  "sfx": "fair-crowd",
+  "gain": -10,
+  "see": "The crowd's phones go up",
+  "len": 1.8
+ },
+ {
+  "at": "word:a4_trillions:Blackwell",
+  "sfx": "sparkle-magic",
+  "gain": -12,
+  "see": "A glint on the BLACKWELL box",
+  "len": 0.8
+ },
+ {
+  "at": "word:a4_trillions:sold+0.33",
+  "sfx": "stamp-thud",
+  "gain": -4,
+  "see": "SOLD OUT is stamped on the box",
+  "peak": true
+ },
+ {
+  "section": "Act IV \u00b7 DeepSeek"
+ },
+ {
+  "at": "word:a4_deepseek:DeepSeek",
+  "sfx": "pop-long",
+  "gain": -8,
+  "see": "The whale logo pops up on the big screen"
+ },
+ {
+  "at": "cut:a4_deepseek:ai_brain+0.0",
+  "sfx": "sparkle-whoosh",
+  "gain": -8,
+  "see": "The AI brain spins up"
+ },
+ {
+  "at": "cut:a4_deepseek:stacks+0.0",
+  "sfx": "wood-plank-pile",
+  "gain": -12,
+  "see": "The chip stacks build up",
+  "len": 2.1
+ },
+ {
+  "at": "cut:a4_deepseek:crash+0.0",
+  "sfx": "whoosh-transition",
+  "gain": -10,
+  "see": "Whip into the stage"
+ },
+ {
+  "at": "word:a4_deepseek:one",
+  "sfx": "tv-news-sting",
+  "gain": -8,
+  "see": "The stage screen turns red"
+ },
+ {
+  "at": "word:a4_deepseek:loses",
+  "sfx": "impact-cinematic-big",
+  "gain": -5,
+  "see": "The line plunges and the arrow drops",
+  "peak": true
+ },
+ {
+  "at": "word:a4_deepseek:six+0.33",
+  "sfx": "stamp-thud",
+  "gain": -3,
+  "see": "-$600 BILLION slams down",
+  "peak": true
+ },
+ {
+  "at": "word:a4_deepseek:any",
+  "sfx": "pen-writing",
+  "gain": -10,
+  "see": "A red pen writes NVIDIA in the record book",
+  "len": 1.0
+ },
+ {
+  "bed": "road-traffic",
+  "from": "cut:a4_deepseek:queue_back+0.0",
+  "to": "end:a4_deepseek",
+  "gain": -22,
+  "see": "The street as the queue comes back"
+ },
+ {
+  "at": "cut:a4_deepseek:queue_back+0.1",
+  "sfx": "footsteps-tunnel",
+  "gain": -14,
+  "see": "Buyers walk back into the queue",
+  "len": 2.0
+ },
+ {
+  "section": "Act IV \u00b7 The top"
+ },
+ {
+  "at": "word:a4_top:July",
+  "sfx": "stamp-thud",
+  "gain": -3,
+  "see": "$4 TRILLION is stamped",
+  "peak": true
+ },
+ {
+  "at": "word:a4_top:first",
+  "sfx": "metal-sliding-door",
+  "gain": -8,
+  "see": "A taller gold podium rises",
+  "len": 0.8
+ },
+ {
+  "at": "word:a4_top:four-0.3",
+  "sfx": "whoosh-fast",
+  "gain": -10,
+  "see": "The NVIDIA logo hops up",
+  "pan": [
+   0,
+   0.6
+  ]
+ },
+ {
+  "at": "word:a4_top:four+0.2",
+  "sfx": "impact-blow",
+  "gain": -6,
+  "see": "The logo lands on the tall podium",
+  "peak": true
+ },
+ {
+  "at": "word:a4_top:four+0.25",
+  "sfx": "sparkle-whoosh",
+  "gain": -8,
+  "see": "Confetti bursts"
+ },
+ {
+  "at": "cut:a4_top:stamp_5+0.5",
+  "sfx": "stamp-thud",
+  "gain": -3,
+  "see": "$5 TRILLION is stamped",
+  "peak": true
+ },
+ {
+  "at": "cut:a4_top:lights_on+0.24",
+  "sfx": "light-switch",
+  "gain": -8,
+  "see": "Stage light row 2 switches on"
+ },
+ {
+  "at": "cut:a4_top:lights_on+0.47",
+  "sfx": "light-switch",
+  "gain": -8,
+  "see": "Stage light row 3 switches on"
+ },
+ {
+  "at": "cut:a4_top:lights_on+0.71",
+  "sfx": "light-switch",
+  "gain": -8,
+  "see": "Stage light row 4 switches on"
+ },
+ {
+  "at": "cut:a4_top:lights_on+0.95",
+  "sfx": "light-switch",
+  "gain": -8,
+  "see": "Stage light row 5 switches on"
+ },
+ {
+  "at": "cut:a4_top:lights_on+1.19",
+  "sfx": "light-switch",
+  "gain": -8,
+  "see": "Stage light row 6 switches on"
+ },
+ {
+  "at": "word:a4_top:closes",
+  "sfx": "choir-shine",
+  "gain": -6,
+  "see": "Jensen opens his arms; confetti falls",
+  "len": 1.5
+ },
+ {
+  "at": "word:a4_top:number",
+  "sfx": "sparkle-whoosh",
+  "gain": -10,
+  "see": "The logo flares at full light"
+ }
+]

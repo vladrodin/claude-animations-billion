@@ -1,0 +1,143 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>@font-face{font-family:Hand;src:url(../../../../toolkit/fonts/ComicNeue-Bold.ttf)}@font-face{font-family:Anton;src:url(../../../../toolkit/fonts/Anton-Regular.ttf)}html,body{margin:0;background:#000}</style></head>
+<body><canvas id="c" width="1280" height="720"></canvas>
+<script src="../../../Heists/kit/flat.js"></script>
+<script src="../../kit/fig.js"></script>
+<script src="cuts.js"></script>
+<script src="kit.js"></script>
+<script>
+// NVIDIA ANIMATIC ENGINE (19 Nov 2026), the Heists engine (2D/Heists/vid1 (Brinks-Mat)/animatic/index.html) at 1280x720:
+// one registry entry per script angle; the cut list (build_cuts.py) says which angle plays when.
+// def('shot:angle', draw, {push:[z0,z1], focus:[x,y], cam(c)->{x,y,z,rot}, hand, whipIn}) or def('angle', ...) shared by every shot using that angle name.
+// c = {t, tc, u, dur, start, shot, angle, desc, w(word, from), since(word, from), sh}. w('word') = time the word starts in this shot (1e9 if not found).
+const A = {};
+function def(name, draw, o = {}) { A[name] = Object.assign({ draw, push: [1, 1.04], focus: [640, 360] }, o); }
+const nrm = s => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+function ctxFor(t) {
+  const cuts = CUTS.cuts; let i = 0; while (i + 1 < cuts.length && cuts[i + 1].t <= t) i++;
+  const cut = cuts[i], end = i + 1 < cuts.length ? cuts[i + 1].t : CUTS.duration, sh = CUTS.shots.find(s => s.id === cut.shot);
+  const w = (word, from = sh.start) => { const k = nrm(word); const hit = CUTS.words.find(x => x[1] >= from - 0.3 && x[1] <= sh.end && nrm(x[0]).startsWith(k)); return hit ? hit[1] : 1e9; };
+  return { t, tc: t - cut.t, u: clamp((t - cut.t) / (end - cut.t)), dur: end - cut.t, start: cut.t, shot: cut.shot, angle: cut.angle, desc: cut.desc, sh, i,
+           w, since: (word, from) => t - w(word, from) };
+}
+// ---------- overlays: value counter (top right), act/title/quote cards, subtitles (bottom 110 px) ----------
+const TL = { counter: CUTS.counter };
+function money(v) { return '$' + Math.round(v).toLocaleString('en-US'); }
+function counterAt(t) { const K = TL.counter; if (!K.length || t < K[0][0]) return null; let i = 0; while (i + 1 < K.length && K[i + 1][0] <= t) i++;
+  const [t0, v0] = K[i], prev = i ? K[i - 1][1] : v0, u = ease(clamp((t - t0) / 1.4)); return { v: Math.exp(lerp(Math.log(prev), Math.log(v0), u)), up: v0 >= prev, moving: u < 1 }; }
+function drawCounter(t) { const c = counterAt(t); if (!c) return; const s = money(c.v); X.font = '40px Anton'; const w = Math.max(260, X.measureText(s).width + 40);
+  rr(1280 - w - 24, 22, w, 92, 12); X.fillStyle = 'rgba(12,16,22,.86)'; X.fill(); X.lineWidth = 3; X.strokeStyle = c.moving ? (c.up ? GREEN : '#e74c3c') : '#3a3f4a'; X.stroke();
+  txt(1280 - w / 2 - 24, 46, "NVIDIA'S VALUE", 18, '#9aa3ad'); txt(1280 - w / 2 - 24, 84, s, 40, c.moving ? (c.up ? '#a6e35a' : '#ff7b7b') : '#fff'); }
+function wrap(s, max) { const w = s.split(' '), out = []; let l = ''; for (const x of w) { if ((l + ' ' + x).trim().length > max) { out.push(l.trim()); l = x; } else l += ' ' + x; } if (l.trim()) out.push(l.trim()); return out; }
+function drawCards(t) { for (const c of CUTS.cards) { const u = t - c.t, q = c.text.startsWith('"'), L = q ? 7 : 3.2; if (u < 0 || u > L) continue; const a = clamp(Math.min(u / 0.3, (L - u) / 0.4));
+    X.save(); X.globalAlpha = a; if (q) { const ql = wrap(c.text, 60); rr(140, 440, 1000, 60 + ql.length * 34, 12); X.fillStyle = 'rgba(12,16,22,.9)'; X.fill(); ql.forEach((l, k) => { X.font = 'bold 28px Hand'; X.fillStyle = '#fff'; X.textAlign = 'center'; X.textBaseline = 'middle'; X.fillText(l, 640, 470 + 17 + k * 34); }); }
+    else { X.fillStyle = 'rgba(0,0,0,.35)'; X.fillRect(0, 0, 1280, 720); otxt(640, 330, c.text, c.text.length > 24 ? 64 : 80, GOLD, 'center', 12); } X.restore(); } }
+// subtitles: Style D (Bold Outline, No Box — Avenir Next Heavy 36px, max 42 chars).
+// Hard break on every sentence end (. ? !) and line end; long single sentences split into balanced chunks.
+const SUBS = []; (() => {
+  const MAX = 42;
+  function splitSentence(items) {
+    const full = items.map(x => x.tk).join(' ');
+    if (full.length <= MAX) return [items];
+    const n = Math.ceil(full.length / 36), out = [];
+    let start = 0;
+    for (let p = 1; p < n; p++) {
+      const target = Math.round(full.length * p / n);
+      let best = -1, bestScore = 1e9, acc = 0;
+      for (let i = start; i < items.length - 1; i++) {
+        acc += (i > start ? 1 : 0) + items[i].tk.length;
+        const leftLen = acc;
+        if (leftLen > MAX) break;
+        const absStart = items.slice(0, i + 1).map(x => x.tk).join(' ').length;
+        const punctBonus = /[,;:—]$/.test(items[i].tk) ? -14 : 0;
+        const score = Math.abs(absStart - target) + punctBonus;
+        if (score < bestScore) { bestScore = score; best = i + 1; }
+      }
+      if (best > start && best < items.length) { out.push(items.slice(start, best)); start = best; }
+    }
+    if (start < items.length) out.push(items.slice(start));
+    // safety: if any piece still > MAX, wrap greedily
+    const final = [];
+    for (const grp of out) {
+      let cur = [];
+      for (const it of grp) {
+        if (cur.length && (cur.map(x => x.tk).join(' ') + ' ' + it.tk).length > MAX) { final.push(cur); cur = []; }
+        cur.push(it);
+      }
+      if (cur.length) final.push(cur);
+    }
+    return final;
+  }
+  let wi = 0;
+  for (const ln of CUTS.lines) {
+    const toks = ln.text.split(' ');
+    let sents = [], cur = [];
+    for (const tk of toks) {
+      while (wi < CUTS.words.length && CUTS.words[wi][0] !== tk) wi++;
+      const tt = wi < CUTS.words.length ? CUTS.words[wi][1] : ln.start; wi++;
+      cur.push({ tk, t: tt });
+      if (/[.?!]["”’')]*$/.test(tk)) { sents.push(cur); cur = []; }
+    }
+    if (cur.length) sents.push(cur);
+    sents.forEach((sent, si) => {
+      const pieces = splitSentence(sent);
+      pieces.forEach((pc, pi) => {
+        SUBS.push({ text: pc.map(x => x.tk).join(' '), t0: pc[0].t, t1: null,
+                    end: (si === sents.length - 1 && pi === pieces.length - 1) ? ln.end : null });
+      });
+    });
+  }
+  for (let i = 0; i < SUBS.length; i++) {
+    const nxt = i + 1 < SUBS.length ? SUBS[i + 1].t0 : CUTS.duration;
+    SUBS[i].t1 = SUBS[i].end ? Math.min(SUBS[i].end + 0.15, nxt) : nxt;
+  }
+})();
+function drawSub(t) { const s = SUBS.find(x => t >= x.t0 - 0.03 && t < x.t1 - 0.03); if (!s) return;
+  X.save(); X.font = '800 36px "Avenir Next", "Arial Black", sans-serif'; X.textAlign = 'center'; X.textBaseline = 'middle';
+  X.lineJoin = 'round'; X.lineWidth = 8; X.strokeStyle = 'rgba(0,0,0,0.92)';
+  X.shadowColor = 'rgba(0,0,0,0.75)'; X.shadowBlur = 10; X.shadowOffsetY = 3;
+  X.strokeText(s.text, 640, 662);
+  X.shadowBlur = 0; X.shadowOffsetY = 0; X.fillStyle = '#ffffff'; X.fillText(s.text, 640, 662); X.restore(); }
+// ---------- frame ----------
+const OFF = document.createElement('canvas'); OFF.width = C.width; OFF.height = C.height; const OX = OFF.getContext('2d');
+function whip(k, dir = 1) { OX.clearRect(0, 0, OFF.width, OFF.height); OX.drawImage(C, 0, 0); X.save(); X.setTransform(1, 0, 0, 1, 0, 0);
+  const d = dir * k * k * 160; X.filter = `blur(${Math.round(k * 10)}px)`; X.drawImage(OFF, -d, 0); X.filter = 'none'; for (let i = 1; i <= 5; i++) { X.globalAlpha = 0.16 * k; X.drawImage(OFF, -d * i / 5, 0); } X.restore(); }
+function draw(t) {
+  const c = ctxFor(t), a = A[c.shot + ':' + c.angle] || A[c.angle];
+  X.setTransform(1, 0, 0, 1, 0, 0); X.globalAlpha = 1; X.fillStyle = '#000'; X.fillRect(0, 0, 1280, 720);
+  if (!a) { X.fillStyle = '#222'; X.fillRect(0, 0, 1280, 720); txt(640, 300, '[' + c.angle + '] not drawn yet', 40, '#fff'); X.font = 'bold 24px Hand'; X.fillStyle = '#aaa'; X.textAlign = 'center'; X.fillText(c.desc.slice(0, 90), 640, 370); }
+  else {
+    const [z0, z1] = typeof a.push === 'function' ? a.push(c) : a.push, z = lerp(z0, z1, ease(c.u)), [fx, fy] = a.focus, cam = a.cam ? a.cam(c) : {}, hh = a.hand || 0;
+    const hx = hh * (Math.sin(t * 1.3) + 0.5 * Math.sin(t * 2.9 + 1)), hy = hh * (Math.sin(t * 1.7 + 2) + 0.5 * Math.sin(t * 3.3));
+    X.save(); X.translate(fx + hx, fy + hy); X.rotate(cam.rot || 0); X.scale(z * (cam.z || 1), z * (cam.z || 1)); X.translate(-fx + (cam.x || 0), -fy + (cam.y || 0));
+    a.draw(c); X.restore(); X.globalAlpha = 1;
+    if (a.whipIn && c.tc < 0.2) whip(1 - c.tc / 0.2, a.whipIn);
+  }
+  X.setTransform(1, 0, 0, 1, 0, 0);
+  // a short dip to black when the chapter changes, and a fade at the very end
+  const shI = CUTS.shots.findIndex(s => s.id === c.shot), sh = CUTS.shots[shI], prev = CUTS.shots[shI - 1];
+  let blk = 0; if (prev && prev.ch !== sh.ch) blk = 1 - clamp((t - sh.start) / 0.4); if (t > CUTS.duration - 1.5) blk = Math.max(blk, clamp((t - CUTS.duration + 1.5) / 1.2));
+  if (blk > 0) { X.fillStyle = `rgba(0,0,0,${blk})`; X.fillRect(0, 0, 1280, 720); }
+  const keepRec = REC; REC = null; drawCounter(t); drawCards(t); if (!window.NOSUB) drawSub(t); REC = keepRec;
+  return c;
+}
+window.draw = draw;
+// reading-time probe (retime.py): every tag / bigText drawn by an angle is recorded while REC is set; overlays are not recorded
+{ const _tag = tag, _big = bigText; tag = function (x, y, text, ...r) { if (REC && r[0] > 0.5) REC.s.push(String(text)); return _tag(x, y, text, ...r); };
+  bigText = function (x, y, text, ...r) { if (REC) REC.s.push(String(text)); return _big(x, y, text, ...r); }; }
+window.probe = (t) => { REC = { s: [], f: [], t: [] }; let out; try { const k = REC; draw(t); out = k.s; } finally { REC = null; } return out; };
+</script>
+<script src="angles/a0_open.js"></script>
+<script src="angles/a1_thirty.js"></script>
+<script src="angles/a2_war.js"></script>
+<script src="angles/a3_ai.js"></script>
+<script src="angles/a4_rocket.js"></script>
+<script src="angles/a5_fall.js"></script>
+<!-- colour pass: painted-plate overrides (later def() replaces earlier) -->
+<script src="angles/p_keynote_stage.js"></script>
+<script src="angles/p_office_1993.js"></script>
+<script src="angles/p_nvidia_lab.js"></script>
+<script src="angles/p_wall_street.js"></script>
+<script src="angles/p_pc_shop.js"></script>
+<script src="angles/p_all.js"></script>
+</body></html>

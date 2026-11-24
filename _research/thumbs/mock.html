@@ -1,0 +1,69 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>@font-face{font-family:Anton;src:url(../../../../toolkit/fonts/Anton-Regular.ttf)}@font-face{font-family:Hand;src:url(../../../../toolkit/fonts/ComicNeue-Bold.ttf)}html,body{margin:0;background:#000}</style></head>
+<body><canvas id="c" width="1280" height="720"></canvas>
+<script src="../../../Heists/kit/flat.js"></script>
+<script src="../../kit/fig.js"></script>
+<script>
+// THUMBNAIL MOCKS (19 Nov): 3 free code-drawn directions for the NVIDIA video in the approved look. ?c=A|B|C
+const GREEN = '#76b900';
+const booth = new Image(); booth.src = '../../_archive/denny-test/art/img/st_flat.jpg';
+window.ready = Promise.all([new Promise(r => booth.onload = r), document.fonts.load('80px Anton'), document.fonts.load('bold 30px Hand')]);
+function title(x, y, txt, size, col, align = 'left', stroke = INK, sw = 14) {
+  X.font = `${size}px Anton`; X.textAlign = align; X.textBaseline = 'alphabetic'; X.lineJoin = 'round';
+  X.lineWidth = sw; X.strokeStyle = stroke; X.strokeText(txt, x, y); X.fillStyle = col; X.fillText(txt, x, y);
+}
+function chip(x, y, s) { X.save(); X.translate(x, y); X.scale(s, s);
+  for (let i = -3; i <= 3; i++) for (const k of [-1, 1]) { line(i * 12, k * 44, i * 12, k * 56, 5); line(k * 44, i * 12, k * 56, i * 12, 5); }
+  rr(-46, -46, 92, 92, 12); fs('#2c2f36', 4); rr(-28, -28, 56, 56, 8); fs(GREEN, 3);
+  X.restore(); }
+// Jensen now: grey swept hair, black leather jacket, no glasses
+const JEN = { hair: 'side', hairCol: '#a9adb3', col: '#1b1c20', col2: '#3a3d44', legCol: '#24262c' };
+const YOUNG = { ...JEN, hairCol: '#1d1d22', col: '#34495e', col2: '#dfe6ee' };
+function crossed(x, y, s, extra = {}) { fig({ x, y, s, f: 0, rise: 1, t: 0.4, ...JEN, eyes: 'dot', mouth: 'smile', L: [x + 40 * s, y - 134 * s], R: [x - 40 * s, y - 142 * s], elbow: 0.2, ...extra });
+  X.save(); X.translate(x, y); X.scale(s, s); const cy = -138;
+  for (const k of [1, -1]) { X.save(); X.translate(0, cy + k * 6); X.rotate(k * 0.18); rr(-44, -11, 88, 22, 11); fs('#3a3d45', 3.5); circ(k * 40, 0, 9); fs(FIG.HEAD, 2.5); X.restore(); }
+  X.restore(); }
+function bldg(x, y, w, h, col, roof) { rr(x, y - h, w, h, 4); fs(col, 3); for (let r = 0; r < h / 26 - 1; r++) for (let c = 0; c < w / 22 - 1; c++) { X.fillStyle = 'rgba(255,255,255,.55)'; X.fillRect(x + 9 + c * 22, y - h + 12 + r * 26, 10, 12); } if (roof) { rr(x - 4, y - h - 10, w + 8, 12, 4); fs(roof, 3); } }
+
+const MOCK = {
+  // A: CEOzoned's proven layout, our look. Twist shown: the company is a little town that grows (the video's hub map).
+  A() {
+    const g = X.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#9fd3f2'); g.addColorStop(1, '#e6f4fb'); X.fillStyle = g; X.fillRect(0, 0, W, H);
+    X.beginPath(); X.moveTo(0, 430); X.bezierCurveTo(300, 360, 700, 420, 1280, 380); X.lineTo(1280, 720); X.lineTo(0, 720); fs('#9ccc65', 4);
+    X.beginPath(); X.moveTo(0, 520); X.bezierCurveTo(400, 470, 900, 540, 1280, 500); X.lineTo(1280, 720); X.lineTo(0, 720); fs('#7cb342', 4);
+    // the town, left to right = 1993 to now
+    rr(470, 560, 120, 70, 8); fs('#f4e2c0', 3); rr(462, 548, 136, 18, 6); fs('#e8b33a', 3); bigText(530, 600, "DENNY'S", 20, INK, 'center', 'Hand');
+    bldg(630, 600, 110, 130, '#cfd8dc', '#90a4ae'); bldg(760, 580, 150, 190, '#b0bec5', GREEN);
+    for (let i = 0; i < 4; i++) { rr(930 + i * 80, 470 + i * 6, 70, 150, 6); fs('#37474f', 3); for (let k = 0; k < 6; k++) { X.fillStyle = k % 2 ? GREEN : '#a5d6a7'; X.fillRect(940 + i * 80, 488 + i * 6 + k * 22, 50, 8); } }
+    for (let i = 0; i < 9; i++) { circ(450 + i * 95, 680 - (i % 2) * 20, 26); fs('#558b2f', 3); }
+    chip(1180, 330, 0.7); glow(1180, 330, 120, 'rgba(118,185,0,A)', 0.5);
+    crossed(250, 800, 2.6);
+    title(1235, 150, 'NVIDIA', 150, '#fff', 'right'); title(1235, 250, '1993 – 2026', 84, '#fff', 'right', INK, 12);
+  },
+  // B: then -> now. Twist shown: a value counter runs through the whole video.
+  B() {
+    X.save(); X.beginPath(); X.rect(0, 0, 560, H); X.clip(); X.drawImage(booth, -260, 0, 1280, 720); X.fillStyle = 'rgba(0,0,0,.25)'; X.fillRect(0, 0, 560, H);
+    fig({ x: 300, y: 690, s: 1.9, f: 0, rise: 0, t: 0.2, ...YOUNG, eyes: 'dot', mouth: 'talk', L: [250, 480], R: [350, 470], elbow: 0.4 });
+    rr(120, 500, 380, 40, 6); fs('#c46a3a', 3); X.restore();
+    X.fillStyle = '#0d1410'; X.fillRect(560, 0, 720, H);
+    for (let i = 0; i < 30; i++) { X.fillStyle = `rgba(118,185,0,${0.04 + rnd(i) * 0.06})`; X.fillRect(560 + i * 24, 0, 2, H); }
+    X.beginPath(); X.moveTo(600, 660); [[700, 640], [800, 650], [900, 600], [1000, 560], [1080, 420], [1150, 260], [1230, 110]].forEach(p => X.lineTo(...p));
+    X.lineWidth = 16; X.strokeStyle = GREEN; X.lineJoin = 'round'; X.stroke(); glow(1230, 110, 180, 'rgba(118,185,0,A)', 0.7);
+    crossed(1000, 760, 1.9, { mouth: 'smile' });
+    X.beginPath(); X.moveTo(530, 0); X.lineTo(590, 0); X.lineTo(560, H); X.lineTo(500, H); fs('#fff', 0);
+    title(40, 120, '1993', 96, '#fff'); title(1240, 140, '2026', 96, '#fff', 'right');
+    rr(300, 560, 680, 140, 24); fs('#ffd84a', 6); title(640, 665, '$0 → $5 TRILLION', 96, INK, 'center', '#ffd84a', 2);
+  },
+  // C: one big face, one object, a short hook. Twist shown: every video hangs on one small thing that changed everything.
+  C() {
+    const g = X.createRadialGradient(820, 380, 50, 820, 380, 800); g.addColorStop(0, '#3a2a1c'); g.addColorStop(1, '#120c08'); X.fillStyle = g; X.fillRect(0, 0, W, H);
+    X.globalAlpha = 0.35; X.drawImage(booth, 0, 0, W, H); X.globalAlpha = 1; X.fillStyle = 'rgba(20,12,6,.45)'; X.fillRect(0, 0, W, H);
+    fig({ x: 360, y: 1330, s: 4.4, f: 0, rise: 1, t: 0.9, ...YOUNG, eyes: 'wide', mouth: 'o', look: 0.3, L: [560, 560], R: [700, 520], elbow: 0.6 });
+    X.save(); X.translate(840, 470); X.rotate(-0.08); rr(-150, -110, 300, 220, 10); fs('#fbf7ee', 5);
+    X.strokeStyle = '#2b6cb0'; X.lineWidth = 6; X.beginPath(); X.moveTo(-50, -10); X.lineTo(10, -40); X.lineTo(70, -10); X.lineTo(10, 20); X.closePath(); X.moveTo(-50, -10); X.lineTo(-50, 60); X.lineTo(10, 90); X.lineTo(70, 60); X.lineTo(70, -10); X.moveTo(10, 20); X.lineTo(10, 90); X.stroke();
+    X.restore(); glow(840, 470, 260, 'rgba(255,220,140,A)', 0.35);
+    title(640, 120, 'A NAPKIN SKETCH', 100, '#fff', 'center'); title(640, 690, 'WORTH $5 TRILLION', 100, '#ffd84a', 'center');
+  },
+};
+function draw(c) { X.clearRect(0, 0, W, H); MOCK[c](); }
+</script></body></html>

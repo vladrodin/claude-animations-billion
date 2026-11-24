@@ -1,0 +1,813 @@
+# The ENTIRE History of NVIDIA: one long video, script v1.2 (19 Nov 2026). Words = v1.1 as approved by the owner; v1.2 adds the camera plan: @angle = the opening view of a shot, @cut "phrase": [angle] = the cut lands on that phrase (Heists method, a new view every ~2.5-4 s). Beat sheet: BEATS.md v1 + SCRIPT_FORMULA.md.
+# Written to toolkit/SCRIPT_TEMPLATE.md (present tense, scenes not summaries, a button on every beat), adapted to this channel:
+# narrator only (owner, 19 Nov): real people act in silence, nobody speaks. Sourced quotes appear only as on-screen text.
+# [card "COUNTER: …"] = the company-value counter moves here (FORMAT.md). Every counter figure is in facts.json.
+# Times are estimates until voiced (check_script counts ~180 words/min; this narrator at ~150 runs about 20% longer: TARGET 650-850 s estimated = about 13-17 min voiced). Shot directions are short on purpose: full blocking comes after the narration is approved.
+# VOICES: NARRATOR=am_michael@1.0
+# PLACES: booth=dennys_booth kentucky=boarding_school sega=sega_office lab=nvidia_lab street=wall_street toronto=bedroom_toronto openai=openai_office stage=keynote_stage newsroom=news_desk fab=tsmc_fab
+# NARRATOR: The Scorekeeper = the voice who keeps NVIDIA's score on the counter in the corner of the screen
+# PERSONA: dry, quick, fond of the underdog, plain about money | lens: the number, and what it costs to move it | moves: talks to the counter, turns money into everyday things, one dry aside per beat | never: jokes about the layoffs, the affairs or the spying claim; never takes a side on unproven claims
+# CAST: Jensen Huang=co-founder and CEO, the hero of this story | Jensen=Jensen Huang | Chris Malachowsky=co-founder, engineer | Curtis Priem=co-founder, chip designer | Shoichiro Irimajiri=Sega's president | Alex Krizhevsky=Toronto student who trains AlexNet | Geoffrey Hinton=his professor | Ilya Sutskever=Alex's classmate from Toronto, now at OpenAI | Alice Huang=former Megaspeed executive (no relation) | Colette Kress=NVIDIA's finance chief, interim CEO
+# NAMES: NVIDIA, Denny's, Sega, NV1, DirectX, RIVA 128, GeForce 256, GPU, 3dfx, Voodoo, Xbox, CUDA, ImageNet, AlexNet, DGX-1, OpenAI, Arm, ChatGPT, H100, H20, Blackwell, DeepSeek, Mellanox, TSMC, Taiwan, America, Kentucky, Oregon, Oregon State, AMD, LSI Logic, East San Jose, Latin, Microsoft, Windows, Japan, Wall Street, Toronto, University of Toronto, Israel, China, Washington, Beijing, Europe, Britain, New York Times
+# DEVICES: counter ledger
+# TARGET: 650-850
+
+# CHAPTER: Cold open
+= cold_1 | keynote_stage | WIDE | 4 | the top: the counter at its record
+@action: an empty keynote stage, the giant NVIDIA logo; the counter in the corner rolls up and stops
+@cast: none
+@mood: grand, hollow
+@angle: [stage_wide] LowAngle, Wide: the empty keynote stage, the giant NVIDIA logo glowing, spotlights sweeping; PushIn
+@cut "is the value": [stage_screen] Medium on the giant stage screen: a big arrow on it swings up toward the counter in the corner
+@cut "Five point seven": [stage_logo] CloseUp on the logo at full light; the counter rolls up and stops
+@cut "Six weeks later": [stage_lights] Wide: the spotlights switch off, row by row
+@cut "And the man": [stage_mic] CloseUp: an empty mic stand at centre stage in one last light, which goes out
+{why: cold open: the highest number, before we know how it got there}
+{setup: peak}
+{question: fall: how does a company worth almost six trillion dollars lose two trillion and its founder in six weeks?}
+[card "COUNTER: $5,760,000,000,000"]
+{fact: F31}
+NARRATOR (low, unhurried): October 2026. The number in the corner of your screen is the value of one company. Five point seven six trillion dollars.
+~ 0.4
+NARRATOR (low): Six weeks later, two trillion of it is gone. And the man who built it is gone too.
+
+= cold_2 | dennys_booth | WIDE | 4 | the rewind to the booth
+@action: the stage spins away like a rewinding tape; a Denny's booth at night, three coffee cups; the counter spins down
+@cast: none yet (three empty cups)
+@mood: warm, small
+@angle: [rewind] Wide: the dark stage smears sideways like a rewinding tape; calendar pages fly backward, 2026 to 1993
+@cut "Picture a booth": [dennys_ext] Wide: the Denny's sign glowing at night, a car's lights passing
+@cut "the cheap all-night": [booth_wide] Wide: the empty booth, three coffee cups steaming; PushIn
+@cut "where the whole company": [booth_cups] CloseUp: the three cups and a few crumpled dollar bills on the table
+@cut "Keep an eye": [booth_window] Medium: the booth window at night; the counter in the corner pulses
+{why: where it all started}
+{persona: talks to the counter}
+[card "COUNTER: $40,000"]
+{fact: F03}
+NARRATOR (warm): To see how that happens, rewind thirty-three years. Picture a booth in a Denny's, the cheap all-night diner, where the whole company starts with about forty thousand dollars.
+~ 0.3
+NARRATOR (warm, dry): Keep an eye on the number. It's in for a rough ride.
+
+# CHAPTER: Title
+= title | dennys_booth | CLOSE | 3 | title card
+@action: the title card drops over the booth; the counter glints
+@cast: none
+@mood: playful
+@angle: [booth_wide] Wide: the title card drops over the booth
+@cut "Every rise": [title_strip] Medium: a strip of little charts slides past: one shoots up, one crashes
+@cut "I'll be keeping": [booth_pad] CloseUp: a waitress's order pad on the table; a pen ticks a score mark
+{persona: the scorekeeper}
+[card "THE ENTIRE HISTORY OF NVIDIA"]
+NARRATOR (warm): This is the entire history of NVIDIA. Every rise, every crash, and the number that tracks them all. I'll be keeping score.
+
+# CHAPTER: ACT I · Thirty days
+= a1_card | boarding_school | WIDE | 3 | act card
+@action: the act card drops in
+@mood: calm
+@angle: [school_gate] Wide: the act card over green Kentucky hills; a small boy with a suitcase walks up to a plain brick school, seen from behind
+{why: Jensen's childhood: where the grit comes from}
+[card "ACT I · THIRTY DAYS"]
+NARRATOR (warm, quiet): Before the booth, there's a boy who has to learn to survive.
+
+= a1_kid | boarding_school | WIDE | 5 | a nine-year-old arrives in Kentucky
+@action: a small boy with a suitcase and his older brother step off a bus in green Kentucky hills; a plain brick school
+@cast: young Jensen (9), his brother
+@mood: lonely
+@angle: [bus_stop] Wide: a bus pulls away; the boy (9) and his older brother stand with suitcases in green hills
+@cut "is nine years old": [kid_close] CloseUp: young Jensen looking up; an age tag pops: 9
+@cut "His parents have sent": [plane_map] Wide: a little plane flies a dotted line across a map to America
+@cut "for a better education": [brothers] Medium: the brothers side by side; the older one takes his hand
+@cut "They end up": [school_low] LowAngle: the strict brick school looms over the two boys; a bell swings
+@cut "rural Kentucky": [school_hills] Wide: the school alone in the hills; tag KENTUCKY
+{intro: Jensen Huang}
+{fact: F01}
+NARRATOR (gentle): Jensen Huang, the man who will build NVIDIA, is nine years old. His parents have sent him and his older brother to America, for a better education.
+NARRATOR (gentle): They end up at a strict boarding school in rural Kentucky.
+
+= a1_toilets | boarding_school | CLOSE | 4 | the chore
+@action: Jensen scrubs a toilet, sleeves rolled up; the next day, the same toilet, the same brush
+@cast: young Jensen
+@mood: hard
+@angle: [bath_wide] Wide: a row of stalls; Jensen scrubs one, sleeves rolled up
+@cut "Every single day": [bath_days] Medium: same toilet, same brush; a day tag flips MON, TUE, WED, THU fast
+@cut "A future billionaire": [bath_low] LowAngle hero shot: the boy holds the brush up like a sword
+@cut "with a toilet brush": [bath_brush] CloseUp: the brush; one drip falls
+{fact: F01}
+{joke: deadpan}
+NARRATOR (dry): His chore there is cleaning the bathrooms. Every single day.
+NARRATOR (dry): A future billionaire, nine years old, with a toilet brush.
+
+= a1_teen | dennys_booth | MED | 4 | the teenager at Denny's
+@action: teenage Jensen in an apron carries a stack of plates past the same kind of booth
+@cast: teenage Jensen
+@mood: busy
+@angle: [dennys_day] Wide: a Denny's in daylight, tag PORTLAND, OREGON; teenage Jensen in an apron walks in
+@cut "He washes dishes": [sink] Medium: teen Jensen at the sink, a tower of plates
+@cut "and waits on them": [pour] CloseUp: he pours coffee for a customer
+@cut "After that": [lecture] Wide: a lecture hall; he sits in the front row, a circuit diagram on the board
+@cut "design chips": [chip_desk] Medium: a young engineer at a desk drawing a chip layout
+{setup: dennys}
+{fact: F02}
+NARRATOR (warm): At fifteen, he gets a job at a Denny's in Portland, Oregon. He washes dishes, clears tables, and waits on them.
+NARRATOR (warm): After that, he studies electrical engineering and goes on to design chips for a living.
+
+= a1_meet | dennys_booth | WIDE | 6 | three engineers, one booth
+@action: three men slide into a booth; the waitress pours coffee; the clock on the wall jumps forward hours
+@cast: Jensen, Chris Malachowsky, Curtis Priem
+@mood: excited
+@angle: [booth_wide] Wide: Jensen slides into the booth
+@cut "Chris Malachowsky": [friends_in] Medium: Chris and then Curtis slide in, each name tag popping on his name
+@cut "PCs are about": [pc_game] Insert: a beige PC with a 3D game stuttering frame by frame
+@cut "can't draw them": [cpu_sweat] CloseUp: a little CPU chip sweating, drawing one triangle at a time
+@cut "They want to build": [napkin] TopDown: the napkin; Jensen's pen draws a chip labelled DRAW
+@cut "The three of them": [dennys_ext] Wide: the Denny's at night; tag SAN JOSE
+@cut "keep talking for hours": [booth_clock] Wide: the waitress pours three coffees; the three talk; the wall clock spins forward hours, cups refilled
+{intro: Chris Malachowsky}
+{intro: Curtis Priem}
+{fact: F03}
+NARRATOR (warm): He has two friends with a plan: Chris Malachowsky and Curtis Priem. PCs are about to run 3D games, and a computer's main processor can't draw them fast enough.
+NARRATOR (warm): They want to build a chip that does nothing but draw. The three of them meet at a Denny's in San Jose, order coffee, and keep talking for hours.
+
+= a1_found | dennys_booth | CLOSE | 5 | the company is born
+@action: Jensen draws on a napkin; the three shake hands; three piles of savings slide into the middle of the table
+@cast: Jensen, Chris, Curtis
+@mood: hopeful
+@angle: [booth_shake] Medium: three hands meet over the table; tag APRIL 1993
+@cut "Together they put": [booth_cash] TopDown: three piles of savings slide into the middle of the table
+@cut "In the chip business": [booth_wide] Wide: the three look at the small pile; tag $40,000
+@cut "rounding error": [calc] CloseUp: a calculator: 40,000 rounds to 0
+{fact: F03}
+{persona: everyday money}
+{joke: understatement}
+NARRATOR (warm): In April 1993, they make it official. Together they put in about forty thousand dollars.
+NARRATOR (dry): In the chip business, that's a rounding error.
+
+= a1_name | nvidia_lab | MED | 5 | the name
+@action: a tiny rented office; folders labelled NV, NV, NV; the word INVIDIA appears, then loses its I
+@cast: Jensen, Chris, Curtis
+@mood: playful
+@angle: [office_wide] Wide: a tiny rented office, three desks, cardboard boxes
+@cut "starts with NV": [screen_files] Insert: a monitor listing files NV1, NV2, NV3
+@cut "They want a name": [name_board] Medium: Jensen at the whiteboard, names crossed out
+@cut "in Latin": [latin_book] CloseUp: a fat Latin dictionary flips open to INVIDIA
+@cut "It means envy": [name_envy] Medium: the board says INVIDIA, the first I wipes off to NVIDIA; the three friends' eyes turn green for a beat
+{why: the first office, where the company's chips are made and nearly lost}
+{setup: envy}
+{fact: F04}
+NARRATOR (warm): Every file on their computers starts with NV, for next version. They want a name with those letters in it, and they find one in Latin. Invidia. It means envy.
+
+= a1_nv1 | nvidia_lab | WIDE | 6 | NV1 bets on curves
+@action: a 3D teapot drawn in smooth curves on one screen; on every other screen, worlds built from little flat triangles
+@cast: Curtis at the screen, Jensen behind him
+@mood: proud, then uneasy
+@angle: [lab_wide] Wide: the lab; Curtis unboxes the NV1 card; tag 1995
+@cut "their first product": [nv1_card] CloseUp: the NV1 card on a cloth; a die rolls beside it
+@cut "Every other company": [tri_screens] Medium: the other screens: worlds made of flat triangles
+@cut "The NV1 builds": [teapot] CloseUp: Curtis's screen: a smooth curved teapot; Jensen leans in, proud
+@cut "Then Microsoft": [ms_letter] Insert: a letter slides onto the desk: ONE STANDARD FOR EVERY WINDOWS GAME
+@cut "It's called": [dx_sign] Medium: a sign DIRECTX on a tower of triangles
+@cut "built on triangles": [j_uneasy] CloseUp: Jensen's smile drops
+{fact: F05}
+NARRATOR (brisk): Two years later, in 1995, their first product comes out: the NV1. It's a bet. Every other company builds 3D worlds out of flat triangles. The NV1 builds them out of curved surfaces.
+NARRATOR (brisk): Then Microsoft picks one standard for every Windows game. It's called DirectX, and it's built on triangles.
+
+= a1_flop | nvidia_lab | MED | 4 | nobody buys it
+@action: boxes of NV1 cards stacked to the ceiling; one customer walks past the shelf
+@cast: Jensen, a pile of boxes
+@mood: deflated
+@angle: [nv1_talk] Medium: an NV1 box gives off a bubble of curly squiggles; nobody answers
+@cut "nobody else uses": [shop_shelf] Wide: a shop; a customer walks past the NV1 shelf without looking
+@cut "It doesn't sell": [boxes_stack] Wide: NV1 boxes stacked to the ceiling in the office; Jensen slumps
+{joke: deadpan}
+NARRATOR (dry): The NV1 is a brilliant piece of silicon that speaks a language nobody else uses. It doesn't sell.
+
+= a1_sega1 | nvidia_lab | CLOSE | 5 | the last customer, the wrong design
+@action: a Sega contract pinned to the wall; engineers stare at a diagram, then at Jensen; one shakes his head
+@cast: Jensen, Curtis, Chris
+@mood: tense
+@angle: [contract] CloseUp: a Sega contract pinned to the wall
+@cut "Sega, the console": [console] Insert: a console box with a question mark: NEXT MACHINE
+@cut "has hired NVIDIA": [lab_cheer] Wide: the team cheers around the contract
+@cut "The engineers can see": [diagram] Medium: engineers stare at a diagram of curved surfaces
+@cut "the same dead-end": [dead_end] CloseUp: a DEAD END road sign pinned over the diagram; the engineers turn to Jensen
+{setup: sega}
+{fact: F06}
+NARRATOR (serious): One customer is still paying them. Sega, the console maker, has hired NVIDIA to build the graphics for its next machine.
+NARRATOR (serious): The engineers can see the problem. The Sega chip rests on the same dead-end idea as the NV1.
+
+= a1_sega2 | sega_office | WIDE | 7 | Jensen flies to Japan
+@action: Jensen bows in a big Tokyo office; Sega's president listens across a long desk
+@cast: Jensen, Shoichiro Irimajiri
+@mood: quiet, tense
+@angle: [sega_tower] Wide: a tall Tokyo office tower; tag TOKYO
+@cut "Shoichiro Irimajiri": [sega_wide] Wide: the long office; Irimajiri behind a long desk, name tag; Jensen walks in, small
+@cut "tells him the truth": [bow] Medium: Jensen bows deeply
+@cut "design is wrong": [iri_cu] CloseUp: Irimajiri's eyebrows rise
+@cut "Then he does": [sega_ots] OverShoulder from behind Irimajiri: Jensen straightens up
+@cut "He asks to be paid": [j_hand] CloseUp: Jensen holds out an open hand, a sweat drop
+@cut "or NVIDIA goes under": [sinking] Insert: a tiny NVIDIA logo sinking in water
+{why: the one customer who can save them}
+{intro: Shoichiro Irimajiri}
+{fact: F06}
+NARRATOR (low): Jensen goes to see the company's president, Shoichiro Irimajiri, and tells him the truth. NVIDIA's design is wrong. They should find someone else.
+NARRATOR (low): Then he does something strange. He asks to be paid anyway, or NVIDIA goes under.
+
+= a1_sega3 | sega_office | CLOSE | 5 | the yes
+@action: a long pause; Irimajiri nods; a cheque slides across the desk
+@cast: Irimajiri, Jensen
+@mood: relief
+@angle: [sega_wide] Wide: a long silence; the wall clock ticks; both stay still
+@cut "Instead": [iri_nod] CloseUp: Irimajiri nods
+@cut "five million": [cheque] TopDown: a cheque for $5,000,000 slides across the desk
+@cut "Years later": [hourglass] CloseUp: an hourglass labelled 6 MONTHS starts running
+@cut "I'd put that on the counter": [cheque_fly] Medium: the cheque flutters up toward the counter in the corner and bounces off
+{payoff: sega}
+{fact: F06}
+{persona: fond of the underdog}
+NARRATOR (warm): Irimajiri has every reason to say no. Instead, Sega puts five million dollars into NVIDIA as an investment.
+NARRATOR (warm): Years later, Jensen says it gave them six months to live. I'd put that on the counter if I could.
+
+= a1_thirty | nvidia_lab | MED | 6 | thirty days
+@action: empty desks with chairs pushed in; a calendar on the wall with thirty days circled; Jensen writes "30" on a whiteboard
+@cast: Jensen, a small team
+@mood: grim
+@angle: [lab_desks] Wide: rows of desks; staff stand and carry boxes out, chairs pushed in
+@cut "more than half": [empty_desks] Wide: half the desks empty, one plant left
+@cut "one month of payroll": [calendar] CloseUp: the calendar with thirty days circled; a pen crosses them off
+@cut "From then on": [board_30] Medium: Jensen writes a big 30 on the whiteboard
+@cut "year after year": [years] Wide: the same board; the calendar flips 1997, 1998, 1999 as the team changes
+@cut "thirty days from": [team_cu] CloseUp: the team's faces looking at the 30
+{serious}
+{setup: thirty}
+{fact: F07}
+NARRATOR (serious): Even with that cheque, more than half the staff have to go. The company is down to about one month of payroll.
+NARRATOR (serious): From then on, Jensen tells his team the same thing, year after year: we're thirty days from going out of business.
+
+= a1_riva | nvidia_lab | WIDE | 6 | the card everyone wants
+@action: the team builds a new chip in record time; a shop shelf empties of RIVA 128 boxes in fast cuts
+@cast: Jensen, Chris, Curtis, the team
+@mood: rising
+@angle: [lab_clock] CloseUp: the wall clock ticking fast
+@cut "they build": [lab_night] Wide: the team works through the night, pizza boxes, screens full of triangles
+@cut "Triangles": [want_icons] Insert: three icons pop in time: a triangle, DIRECTX, a speed arrow
+@cut "The RIVA 128": [riva_box] CloseUp: a RIVA 128 box lands; tag 1997
+@cut "a million cards": [shop_empty] Wide: the shop shelf empties of RIVA boxes in fast jumps; a tally counts to 1,000,000
+@cut "They survive": [lab_breath] Medium: Jensen sits down and breathes out; the team slumps in relief
+{fact: F08}
+NARRATOR (brisk): With the clock running, they build what everyone actually wants. Triangles, DirectX, and speed.
+NARRATOR (brisk): The RIVA 128 comes out in 1997, and it sells about a million cards in four months.
+~ 0.3
+NARRATOR (dry): They survive.
+
+# CHAPTER: ACT II · The graphics war
+= a2_card | wall_street | WIDE | 3 | act card
+@action: the act card drops in
+@mood: bold
+@angle: [j_hungry] Wide: the act card over Wall Street; Jensen cracks his knuckles, eyes on the exchange
+{why: NVIDIA goes public: from now on, the counter is public too}
+[card "ACT II · THE GRAPHICS WAR"]
+NARRATOR (warm): Surviving makes them hungry.
+
+= a2_ipo | wall_street | MED | 5 | the IPO
+@action: a stock ticker scrolls NVDA $12; Jensen rings a bell; the counter wakes up
+@cast: Jensen
+@mood: celebratory
+@angle: [exchange_wide] Wide: the exchange floor; Jensen on the balcony rings the bell
+@cut "Anyone can now": [pie] Insert: an NVIDIA pie; one slice lifts off with a price tag
+@cut "twelve dollars": [ticker] CloseUp: the ticker: NVDA $12.00 up
+@cut "By the end": [floor_cheer] Wide: traders' arms go up; confetti
+@cut "my counter reads": [j_glance] Medium: Jensen glances up toward the counter in the corner
+{fact: F09}
+[card "COUNTER: $960,000,000"]
+{persona: talks to the counter}
+NARRATOR (warm): In January 1999, NVIDIA goes public. Anyone can now buy a piece of it, at twelve dollars a share.
+NARRATOR (warm): By the end of that year, my counter reads just under a billion.
+
+= a2_gpu | nvidia_lab | CLOSE | 6 | the world's first GPU
+@action: a GeForce 256 box spins in; the letters G-P-U light up on the box; then the same letters on every other box in a shop
+@cast: none (the box)
+@mood: proud
+@angle: [gf_box] CloseUp: the GeForce 256 box spins in
+@cut "and calls it": [gpu_letters] Insert: the letters G, P, U stamp onto the box one by one
+@cut "short for": [gpu_spell] Medium: the letters unfold into GRAPHICS PROCESSING UNIT
+@cut "Plenty of chips": [old_chips] Wide: a museum shelf of older chips, each doodling a picture
+@cut "print the word": [gpu_stamp] CloseUp: a stamp prints GPU on a box
+@cut "the word sticks": [shop_gpu] Wide: a shop where every box now says GPU
+{fact: F09}
+{joke: irony}
+NARRATOR (brisk): Later in 1999, NVIDIA launches the GeForce 256 and calls it the world's first GPU, short for graphics processing unit.
+NARRATOR (dry): Plenty of chips drew pictures before it. But NVIDIA is the first to print the word on the box, and the word sticks.
+
+= a2_3dfx | nvidia_lab | WIDE | 7 | the race
+@action: a race: NVIDIA's runners hand off a new chip every lap; the Voodoo runner falls behind; an Xbox lands on NVIDIA's side of the track
+@cast: Jensen at the finish line
+@mood: fast, competitive
+@angle: [stands] Medium: gamers in the stands wave Voodoo flags
+@cut "and its Voodoo": [track_wide] Wide: a race track with two lanes: NVIDIA green and VOODOO; the Voodoo runner waves to the crowd
+@cut "a new chip every": [relay] Medium: NVIDIA runners hand off a new chip baton every lap; tag EVERY 6 MONTHS
+@cut "can't keep up": [voodoo_tired] CloseUp: the Voodoo runner panting, falling behind
+@cut "Microsoft picks": [xbox] Wide: an Xbox drops from the sky onto NVIDIA's lane
+@cut "By December": [finish] Wide: Jensen at the finish line; the Voodoo runner sits down
+@cut "buys what's left": [flag_fold] CloseUp: Jensen picks up the Voodoo flag and folds it into his pocket
+{fact: F10}
+NARRATOR (brisk): Back then, gamers love a rival company, 3dfx, and its Voodoo cards. NVIDIA answers with a new chip every six months, and 3dfx can't keep up.
+NARRATOR (brisk): In 2000, Microsoft picks NVIDIA to power its first Xbox. By December, the old rival is finished, and NVIDIA buys what's left of it.
+
+= a2_peak01 | wall_street | MED | 4 | the counter climbs
+@action: the counter climbs; Jensen in a suit, waving at a crowd
+@cast: Jensen
+@mood: confident
+@angle: [street_crowd] Wide: Jensen in a suit waves to a crowd on Wall Street
+@cut "the counter passes": [j_wave] CloseUp: Jensen waving, confetti falling
+[card "COUNTER: $6,440,000,000"]
+{fact: F11}
+NARRATOR (warm): By the end of 2001, the counter passes six billion.
+
+= a2_crash02 | wall_street | WIDE | 4 | the dot-com crash
+@action: tech logos fall off a building like loose tiles; the counter drops
+@cast: Jensen, watching
+@mood: sinking
+@angle: [bubble] Wide: a giant soap bubble holds tech logos above the street
+@cut "and it pops": [pop] Medium: the bubble pops; the logos fall like loose tiles
+@cut "and a year later": [logo_bounce] CloseUp: the NVIDIA logo hits the pavement and bounces
+@cut "back down": [j_watch] Medium: Jensen on the pavement, hands in pockets, watching
+@cut "Easy come": [j_shrug] CloseUp: Jensen shrugs
+{fact: F11}
+[card "COUNTER: $1,200,000,000"]
+{joke: understatement}
+{persona: talks to the counter}
+NARRATOR (dry): But the dot-com boom that lifts every tech stock is a bubble, and it pops. NVIDIA stumbles with it, and a year later the counter is back down to one point two billion.
+NARRATOR (dry): Easy come.
+
+= a2_cuda1 | nvidia_lab | CLOSE | 7 | what's inside a graphics chip
+@action: zoom into a chip: thousands of tiny workers, each doing one small sum at the same moment; beside it, one big worker doing sums one at a time
+@cast: Jensen, looking at the diagram
+@mood: curious
+@angle: [chip_zoom] CloseUp: the camera dives into a graphics chip
+@cut "thousands of tiny": [workers] Wide: inside the chip, thousands of tiny workers each do one sum at once; one big worker beside them does sums one at a time
+@cut "That's perfect": [pixels] Medium: each tiny worker colours one pixel of a game frame
+@cut "Jensen sees": [j_diagram] Medium: Jensen at the diagram; a lightbulb pops
+@cut "weather, medicine": [icons] Insert: icons pop in time: a cloud, a pill, an atom
+@cut "The catch is": [scientist] Medium: a scientist in a lab coat at the chip, stuck
+@cut "disguising their math": [disguise] CloseUp: an equation in a fake moustache, framed like a picture
+{setup: cuda}
+NARRATOR (warm): Inside a graphics chip, thousands of tiny calculators work at the same time. That's perfect for drawing a game, with each one handling a pixel.
+NARRATOR (warm): Jensen sees that it's just as useful for weather, medicine and physics. The catch is that scientists can only use it by disguising their math as pictures.
+
+= a2_cuda2 | nvidia_lab | MED | 6 | CUDA
+@action: Jensen unveils a banner: CUDA; extra parts click into every chip on the conveyor, even the cheapest
+@cast: Jensen, engineers
+@mood: determined
+@angle: [banner] Wide: Jensen pulls a cloth off a banner: CUDA; tag 2006
+@cut "lets anyone program": [keyboard] CloseUp: a keyboard; code flows in and the chip lights up
+@cut "To make it work": [conveyor] Wide: a conveyor of chips; a CUDA part clicks into each one
+@cut "even the cheap": [cheap_chip] CloseUp: a cheap gaming card with a small price tag; CUDA clicks in too
+@cut "That costs a fortune": [cash_bin] Medium: cash falls off the end of the conveyor into a bin
+{fact: F12}
+NARRATOR (brisk): In 2006, NVIDIA comes up with the fix. It's called CUDA, and it lets anyone program the chip for anything.
+NARRATOR (brisk): To make it work everywhere, NVIDIA builds it into every chip it sells, even the cheap gaming ones. That costs a fortune.
+
+= a2_cuda3 | wall_street | WIDE | 5 | Wall Street hates it
+@action: investors in a boardroom fold their arms; a chart labelled CUDA REVENUE is blank
+@cast: Jensen, investors
+@mood: frosty
+@angle: [lab_hug] Medium: two scientists hug a CUDA card
+@cut "Gamers don't care": [gamer_meh] CloseUp: a gamer shrugs and keeps playing
+@cut "Shareholders": [boardroom] Wide: investors fold their arms round a table; a chart CUDA REVENUE is blank
+@cut "Gaming money": [shop_line] Wide: gamers queue at a shop and buy cards; the counter climbs
+@cut "almost nineteen": [j_smile] CloseUp: Jensen in the boardroom, a small smile
+{fact: F12}
+{joke: deadpan}
+NARRATOR (dry): A few science labs love it. Gamers don't care. Shareholders don't see the point.
+[card "COUNTER: $18,900,000,000"]
+NARRATOR (warm): Gaming money still pushes the counter up, to almost nineteen billion by the end of 2007.
+
+= a2_2008 | wall_street | WIDE | 7 | 2008
+@action: a laptop smokes on a desk; a headline about failing chips; then the whole skyline goes grey as the financial crisis hits; the counter falls hard
+@cast: Jensen at a window
+@mood: dark
+@angle: [laptop] CloseUp: a laptop smoking on a desk; tag JULY 2008
+@cut "failing inside": [laptops] Wide: rows of laptops flicker off
+@cut "It sets aside": [money_bag] Medium: a money bag $200M goes on a shelf labelled REPAIRS
+@cut "to cover the damage": [repair] CloseUp: a screwdriver opens a dead laptop; a new chip goes in
+@cut "The stock drops": [ticker_drop] CloseUp: the ticker drops a third
+@cut "Two months later": [skyline] Wide: the whole skyline turns grey; tag FINANCIAL CRISIS
+@cut "by the end of the year": [pie_lost] Insert: the NVIDIA pie; three quarters vanish
+@cut "Jensen keeps paying": [cuda_jar] Medium: Jensen at a window slides a coin into a jar labelled CUDA
+{serious}
+{fact: F13}
+[card "COUNTER: $4,330,000,000"]
+NARRATOR (serious): In July 2008, NVIDIA admits that some of its laptop chips are failing inside customers' computers. It sets aside about two hundred million dollars to cover the damage.
+NARRATOR (serious): The stock drops by about a third in one day. Two months later, the financial crisis hits, and by the end of the year the counter has lost three-quarters of its value.
+~ 0.3
+NARRATOR (low): Jensen keeps paying for CUDA anyway.
+
+# CHAPTER: ACT III · The accidental AI company
+= a3_card | bedroom_toronto | WIDE | 3 | act card
+@action: the act card drops in over a dark bedroom lit by a screen
+@mood: mysterious
+@angle: [street_dark] Wide: the act card over the dark exchange
+@cut "It comes from": [bedroom_wide] Wide: a dark bedroom in Toronto lit by a screen, snow outside; tag TORONTO
+{why: where CUDA finally finds its customer}
+[card "ACT III · THE ACCIDENTAL AI COMPANY"]
+NARRATOR (warm, quiet): The payoff doesn't come from Wall Street. It comes from a bedroom in Toronto.
+
+= a3_imagenet | bedroom_toronto | MED | 6 | the contest
+@action: a wall of photos (a cat, a car, a mushroom); a computer guesses labels, and red crosses appear on one in four
+@cast: none (the photos)
+@mood: puzzled
+@angle: [photowall] Wide: a wall of photos; tag IMAGENET 2012
+@cut "asks computers": [guess_screen] Medium: a computer screen guesses labels under the photos
+@cut "over a million": [photos_more] Medium: the wall pulls back into endless photos
+@cut "A cat": [labels] CloseUp: photos get labels on the words: CAT, CAR, MUSHROOM
+@cut "The best programs": [crosses] Medium: red crosses land on one photo in four
+{fact: F14}
+NARRATOR (warm): In 2012, a contest called ImageNet asks computers to name what's in over a million photos. A cat, a car, a mushroom. The best programs still get about one in four wrong.
+
+= a3_alex | bedroom_toronto | CLOSE | 7 | two gaming cards
+@action: a student in a hoodie slots two GeForce cards into a desktop PC; fans whirr; his professor and a classmate lean in
+@cast: Alex Krizhevsky, Geoffrey Hinton, a classmate
+@mood: focused
+@angle: [uoft] Wide: the University of Toronto in snow
+@cut "a student named": [alex_desk] Medium: Alex in a hoodie at his desk; name tag
+@cut "a program that learns": [learn] Insert: a little network looks at cat photos and learns, tick by tick
+@cut "His professor": [hinton] Medium: Hinton leans in over Alex's shoulder; name tag
+@cut "He trains it": [cards_in] CloseUp: two GeForce cards slot into the PC
+@cut "using CUDA": [fans] CloseUp: the fans whirr; the CUDA logo glows on the card
+{intro: Alex Krizhevsky}
+{payoff: cuda}
+{fact: F14}
+NARRATOR (warm): At the University of Toronto, a student named Alex Krizhevsky builds a neural network, a program that learns from examples instead of rules. His professor, Geoffrey Hinton, works on it with him.
+NARRATOR (warm): He trains it on two NVIDIA gaming cards, using CUDA.
+
+= a3_win | bedroom_toronto | WIDE | 6 | AlexNet wins
+@action: the scoreboard flips: AlexNet 15 percent wrong, runner-up 26; a room full of researchers turns around in their chairs
+@cast: Alex, Hinton, Sutskever; researchers
+@mood: shock
+@angle: [score] Wide: a scoreboard flips; ALEXNET goes to the top
+@cut "fifteen percent": [score_cu] CloseUp: 15% wrong against 26%
+@cut "The whole field": [conf] Wide: a conference room; researchers turn round in their chairs
+@cut "Neural networks need": [puzzle] Insert: two puzzle pieces, NEURAL NETWORKS and GPU, click together
+@cut "For years": [gamer_night] Medium: a gamer playing at night, the card glowing
+@cut "the hardware AI": [card_brain] CloseUp: the card under the desk, a tiny AI brain glowing inside it
+@cut "You're welcome": [gamer_bow] CloseUp: the gamer takes a little bow
+{fact: F14}
+{joke: reveal}
+[card "COUNTER: $7,660,000,000"]
+NARRATOR (brisk): Their network, AlexNet, wins by a mile. It gets about fifteen percent wrong, against twenty-six percent for the runner-up.
+NARRATOR (warm): The whole field sees it at once. Neural networks need exactly the kind of maths that graphics chips do.
+{persona: dry aside}
+NARRATOR (dry): For years, gamers have been paying for the hardware AI would need, without knowing it. You're welcome, science.
+
+= a3_dgx | openai_office | MED | 6 | the first DGX-1
+@action: Jensen wheels a big gold-and-black box into a small office; a handful of researchers clap; he signs the lid
+@cast: Jensen, OpenAI researchers
+@mood: warm
+@angle: [jacket_on] Medium: Jensen, now grey, shrugs on the black leather jacket
+@cut "turns the whole company": [lab_turn] Wide: the lab; every desk swivels toward a sign: AI
+@cut "Its new DGX-1": [dgx] CloseUp: the gold-and-black DGX-1 box
+@cut "In 2016": [openai_door] Wide: Jensen wheels the box into a small office; tag OPENAI, 2016
+@cut "small new lab": [researchers] Medium: a handful of researchers clap
+@cut "He signs the lid": [sign_lid] TopDown: his pen signs the lid; a bow pops on top
+{why: the small lab that will matter most later}
+{persona: dry aside}
+{setup: openai}
+{fact: F15}
+[card "COUNTER: $57,500,000,000"]
+NARRATOR (warm): Jensen, by now never seen without his black leather jacket, turns the whole company toward AI. Its new DGX-1 is an AI supercomputer in a single box.
+NARRATOR (warm): In 2016, he delivers the first one himself, to a small new lab called OpenAI.
+NARRATOR (dry): He signs the lid, like a birthday card.
+
+= a3_crypto | nvidia_lab | WIDE | 7 | crypto boom and bust
+@action: miners with pickaxes empty a shop of graphics cards; a gamer stares at an empty shelf; the coin price falls; boxes pile up in a warehouse
+@cast: miners, a gamer, Jensen in the warehouse
+@mood: chaotic, then flat
+@angle: [miners_in] Wide: miners with pickaxes and headlamps march into a shop
+@cut "They earn digital": [rigs] Medium: rows of cards in rigs; coins pop out
+@cut "They buy every": [armfuls] Wide: miners carry cards out in armfuls
+@cut "gamers can't find": [gamer_shelf] CloseUp: a gamer staring at an empty shelf; a tumbleweed rolls
+@cut "The counter passes": [miner_cheer] Medium: miners cheer under a coin chart going up
+@cut "crypto crashes": [coin_crack] CloseUp: a big coin cracks and falls
+@cut "The miners stop": [miners_out] Wide: the miners drop their pickaxes and walk out
+@cut "a warehouse full": [warehouse] Wide: Jensen alone in a warehouse of unsold boxes
+{fact: F16}
+{joke: absurd}
+[card "COUNTER: $117,000,000,000"]
+NARRATOR (brisk): Then crypto miners discover the same chips. They earn digital coins by running the same kind of math, nonstop. They buy every card in the stores, and gamers can't find one at any price. The counter passes a hundred billion.
+[card "COUNTER: $81,400,000,000"]
+NARRATOR (dry): In 2018, crypto crashes. The miners stop buying, and NVIDIA is left with a warehouse full of cards nobody wants.
+
+= a3_mellanox | nvidia_lab | MED | 6 | wiring the chips together
+@action: two NVIDIA chips connected by a cable; then a hundred; then a room where thousands of chips are wired into one giant machine
+@cast: Jensen, engineers
+@mood: building
+@angle: [j_idea] Medium: Jensen at a whiteboard in the lab
+@cut "One chip is fast": [one_chip] CloseUp: one chip on a table
+@cut "thousands of them": [many_chips] Wide: two chips and a cable, then a hundred, then a hall of thousands wired as one
+@cut "In 2019": [mellanox] Medium: a cable spool with the MELLANOX name; tag ISRAEL
+@cut "that wires computers": [wires] Medium: cables snake out and connect a row of computers
+@cut "The price is": [price] CloseUp: a price tag $6.9B flips onto the spool
+{setup: datacenter}
+{fact: F28}
+NARRATOR (warm): Jensen has a bigger idea anyway. One chip is fast, but the future needs thousands of them working as one machine.
+NARRATOR (warm): In 2019, NVIDIA agrees to buy Mellanox, an Israeli company that wires computers together. The price is six point nine billion.
+
+= a3_arm | wall_street | WIDE | 7 | the Arm deal
+@action: Jensen reaches for a huge phone-shaped building labelled ARM; rival logos link arms in front of it; a regulator stamps DENIED
+@cast: Jensen, rival CEOs (silent), regulators
+@mood: tense
+@angle: [j_look_up] Medium: Jensen looks up and up, past the top of the frame
+@cut "Arm is the British": [arm_bldg] LowAngle, Wide: a huge phone-shaped building labelled ARM, a small Union flag on top
+@cut "inside almost every": [phones] Medium: rows of phones, each with a tiny ARM chip glowing
+@cut "NVIDIA offers": [offer] Medium: Jensen holds up a giant cheque: $40B
+@cut "Rivals and regulators": [chain] Wide: rival logos link arms in front of the building
+@cut "fight it": [flags] Medium: three flags (USA, EU, UK); a calendar flips through eighteen months
+@cut "NVIDIA gives up": [denied] CloseUp: a regulator's stamp lands DENIED on the cheque
+@cut "That's a lot": [j_walk] Wide: Jensen walks away with the crumpled cheque
+{fact: F17}
+{persona: plain about money}
+{joke: deadpan}
+NARRATOR (brisk): In 2020, he aims higher. Arm is the British company whose designs are inside almost every phone on Earth. NVIDIA offers forty billion for it.
+NARRATOR (brisk): Rivals and regulators in America, Europe and Britain fight it for a year and a half. In February 2022, NVIDIA gives up.
+NARRATOR (dry): That's a lot of money to be told no.
+
+= a3_2022 | wall_street | MED | 4 | down again
+@action: the counter falls; Jensen straightens his leather jacket
+@cast: Jensen
+@mood: flat
+@angle: [street_grey] Wide: a grey street; red arrows down on every screen
+@cut "loses half": [half] Insert: the NVIDIA logo splits; one half falls away
+@cut "NVIDIA is big": [j_jacket] Medium: Jensen straightens his leather jacket
+@cut "makes gaming cards": [game_box] CloseUp: a gaming card box in his hands
+{fact: F18}
+[card "COUNTER: $364,000,000,000"]
+NARRATOR (dry): That year, chip stocks slump, and the counter loses half its value. NVIDIA is big and rich, but it's still mostly a company that makes gaming cards.
+
+# CHAPTER: ACT IV · The rocket
+= a4_card | openai_office | WIDE | 3 | act card
+@action: the act card drops in over a single chat box
+@mood: anticipation
+@angle: [typing] Wide: the act card over a dark screen with one chat box; fingers type into it, the cursor blinks
+[card "ACT IV · THE ROCKET"]
+NARRATOR (warm, quiet): Then someone types a question into a chat box.
+
+= a4_chatgpt | openai_office | CLOSE | 6 | ChatGPT
+@action: a chat box answers; zoom out: the answer is coming from a hall of humming NVIDIA chips; the signed DGX-1 sits in a corner
+@cast: none (the screen, the hall)
+@mood: wonder
+@angle: [chat_box] Medium: the chat box answers, words spilling out
+@cut "Yes, the lab": [signed_dgx] CloseUp: the signed DGX-1 in a corner; the signature glints
+@cut "Within two months": [users] Wide: a world map fills with people dots; tag 100 MILLION
+@cut "a hundred million": [crowd_phones] Wide: crowds of people typing on their phones
+@cut "Every answer": [answer_cu] CloseUp: one answer appearing in the chat box
+@cut "thousands of graphics": [hall] Wide: pull back from the chat box: the answer comes from a hall of humming chips
+@cut "exactly the machine": [racks] Medium: rows of racks wired together, green lights
+@cut "Most of them": [rack_logos] CloseUp: NVIDIA logos on most of the racks
+{payoff: openai}
+{payoff: datacenter}
+{fact: F19}
+NARRATOR (warm): In November 2022, OpenAI releases ChatGPT. Yes, the lab with the signed DGX-1. Within two months, a hundred million people are using it.
+NARRATOR (warm): Every answer it gives runs on thousands of graphics processors wired together, exactly the machine Jensen has been building. Most of them are NVIDIA's.
+
+= a4_h100 | keynote_stage | WIDE | 6 | the queue for the H100
+@action: a queue of tech CEOs (silhouettes) stretches out of a shop door and round the block; the sign says H100
+@cast: Jensen behind the counter of the shop
+@mood: frenzy
+@angle: [shop_queue] Wide: a queue of tech bosses (silhouettes) out of a shop door and round the block; sign H100
+@cut "There's a waiting": [list] CloseUp: a very long waiting list unrolls off a clipboard
+@cut "Some startups": [bank_counter] Medium: a founder slides a chip across a bank counter
+@cut "Imagine a bank": [vault_card] CloseUp: a bank vault with a graphics card on a velvet cushion; a little house is turned away at the door
+{fact: F19}
+{joke: absurd}
+{persona: everyday money}
+NARRATOR (brisk): Every tech company wants NVIDIA's newest chip, the H100. There's a waiting list. Some startups even use their chips as collateral for loans.
+NARRATOR (dry): Imagine a bank taking your graphics card instead of your house.
+
+= a4_tsmc | tsmc_fab | WIDE | 6 | made in Taiwan
+@action: a giant clean-room factory on an island; workers in white suits; NVIDIA's chip designs arrive as blueprints and leave as chips
+@cast: workers in white suits
+@mood: precise
+@angle: [blueprint] Medium: Jensen draws a chip blueprint
+@cut "doesn't manufacture": [no_factory] Wide: NVIDIA's building with no chimneys; a question mark
+@cut "a company called TSMC": [fab_wide] Wide: a giant clean-room factory; workers in white suits; blueprints go in, chips come out
+@cut "in factories in Taiwan": [island] Wide: an island on a map; tag TAIWAN
+@cut "The island Jensen": [boy_shore] Medium: a faint picture of the boy with his suitcase on the island's shore
+@cut "the most sought-after": [chip_glow] CloseUp: a chip held up in a white glove, glowing
+{why: who actually makes NVIDIA's chips}
+{fact: F29}
+NARRATOR (warm): Here's the strange part. NVIDIA doesn't manufacture anything. It draws the designs, and a company called TSMC makes most of the chips, in factories in Taiwan.
+NARRATOR (warm): The island Jensen left as a boy now makes the most sought-after product on Earth.
+
+= a4_china | wall_street | MED | 7 | Washington and Beijing
+@action: a map: chips flow from America toward China; a wall goes up; NVIDIA ships a smaller chip through a gap; the wall grows taller
+@cast: Jensen, silhouettes of officials
+@mood: tense
+@angle: [map] Wide: the map; chips flow from America toward China
+@cut "Washington bans": [wall] Medium: a wall rises in the middle of the map; stamp BANNED
+@cut "The fear is": [shadow] CloseUp: a shadow on the China side; a question mark
+@cut "NVIDIA designs weaker": [small_chip] Medium: a smaller chip slips through a gap in the wall
+@cut "tightens the rules": [wall_taller] Wide: the wall grows taller and the gap closes
+@cut "A huge market": [reach] CloseUp: Jensen's hand reaches over the wall, short of a bag of money
+{fact: F30}
+NARRATOR (serious): The bigger NVIDIA gets, the more governments care. Washington bans its best chips from China. The fear is what China's military could do with them.
+NARRATOR (serious): NVIDIA designs weaker models that fit the rules, and Washington tightens the rules again. A huge market keeps slipping out of reach.
+
+= a4_trillions | keynote_stage | WIDE | 8 | one, two, three trillion
+@action: the counter rolls through each milestone with a stamp; a stadium fills; Jensen walks out in the leather jacket
+@cast: Jensen
+@mood: euphoric
+@angle: [stamp_1] CloseUp: a stamp slams $1 TRILLION; tag MAY 2023
+@cut "the first chipmaker": [podium] Medium: the NVIDIA logo alone on a winners' podium
+@cut "It doubles": [stamp_2] CloseUp: stamp $2 TRILLION
+@cut "In June": [stamp_3] CloseUp: stamp $3 TRILLION
+@cut "passes Microsoft": [overtake] Wide: two logos race; NVIDIA overtakes MICROSOFT
+@cut "My counter can barely": [counter_toy] Insert: a little desk counter spins so fast it smokes
+@cut "Jensen, still": [arena] Wide: a stadium fills; Jensen walks out in the leather jacket under the lights
+@cut "like a rock star": [rock] CloseUp: Jensen raises a fist; the crowd's phones go up
+@cut "His next design": [blackwell] Medium: a BLACKWELL box on a shelf; stamp SOLD OUT
+{fact: F20}
+{persona: talks to the counter}
+[card "COUNTER: $1,000,000,000,000"]
+NARRATOR (brisk): On May 30th, 2023, NVIDIA touches a trillion dollars, the first chipmaker ever to get there.
+[card "COUNTER: $2,000,000,000,000"]
+NARRATOR (brisk): It doubles by March 2024.
+[card "COUNTER: $3,340,000,000,000"]
+NARRATOR (brisk): In June it hits three, and two weeks later it passes Microsoft as the most valuable company in the world.
+NARRATOR (dry): My counter can barely keep up. Jensen, still in his black leather jacket, now fills arenas like a rock star.
+NARRATOR (brisk): His next design, Blackwell, is sold out before it ships.
+
+= a4_deepseek | keynote_stage | MED | 6 | DeepSeek
+@action: a small whale logo pops up on a screen; the counter crashes; the next shot, it climbs back
+@cast: Jensen, watching a screen
+@mood: shock, then recovery
+@angle: [whale] Medium: a small whale logo pops up on a big screen; tag JAN 2025
+@cut "a powerful AI": [ai_brain] Insert: a small bright AI brain spins up
+@cut "far fewer chips": [stacks] Insert: a short stack of chips next to a tall stack
+@cut "In one day": [crash] Wide: the stage screen turns red; the counter crashes
+@cut "nearly six hundred": [minus600] CloseUp: a tag -$600 BILLION slams down
+@cut "more than any": [record_book] CloseUp: a record book; NVIDIA's name written in red
+@cut "Within months": [queue_back] Wide: the queue of buyers comes back round the block
+{fact: F21}
+{joke: understatement}
+NARRATOR (brisk): In January 2025, a Chinese lab called DeepSeek says it has trained a powerful AI with far fewer chips than its rivals use. In one day, NVIDIA loses nearly six hundred billion dollars in market value, more than any company had ever lost.
+NARRATOR (dry): Within months, the buyers are back.
+
+= a4_top | keynote_stage | WIDE | 7 | four, five, almost six
+@action: the counter stamps 4, then 5, then climbs toward 6 and stops just short; the stage from the cold open, now full of light
+@cast: Jensen on stage, arms wide
+@mood: triumphant
+@angle: [stamp_4] CloseUp: stamp $4 TRILLION; tag JULY 2025
+@cut "the first company ever": [podium4] Medium: the NVIDIA logo climbs onto a taller podium
+@cut "That October": [stamp_5] CloseUp: stamp $5 TRILLION
+@cut "On October 5th": [lights_on] Wide: the stage lights come on, row by row
+@cut "it closes at": [stage_full] Wide: the stage from the cold open, now full of light; Jensen with his arms wide
+@cut "That's the number": [stage_logo] CloseUp: the logo at full light, the same view as the opening
+{payoff: peak}
+{fact: F22}
+[card "COUNTER: $5,000,000,000,000"]
+NARRATOR (brisk): In July 2025, NVIDIA becomes the first company ever worth four trillion. That October, it's the first worth five.
+[card "COUNTER: $5,760,000,000,000"]
+NARRATOR (warm): On October 5th, 2026, it closes at about five point seven six trillion.
+~ 0.3
+NARRATOR (low): That's the number from the start of this video.
+
+# CHAPTER: ACT V · The fall
+= a5_card | news_desk | WIDE | 4 | act card
+@action: the act card drops in over a newsroom; the stage lights go off one by one
+@mood: sober
+@angle: [lights_off] Wide: the act card; the stage lights go off one by one
+@cut "some of it": [newsroom] Wide: a newsroom at night, screens on
+@cut "I'll say which": [two_stamps] CloseUp: two stamps on a desk: REPORTED and PROVEN
+{why: the news that ends Jensen's run}
+{persona: plain and careful}
+{serious}
+[card "ACT V · THE FALL"]
+NARRATOR (serious): The last part of the story is still unfolding, and some of it has only been reported, not proven. I'll say which is which.
+
+= a5_report | news_desk | MED | 7 | the report
+@action: a newspaper lands on a desk; a silhouette of a woman beside a Megaspeed logo; NVIDIA's statement on a screen: REJECTED
+@cast: none (paper, silhouettes)
+@mood: uneasy
+@angle: [paper_land] TopDown: a newspaper lands on the desk; tag OCT 2026
+@cut "a woman named": [silhouette] Medium: a woman's silhouette, no face; name tag ALICE HUANG
+@cut "She used to be": [megaspeed] Medium: the silhouette beside a company building; a box of NVIDIA chips goes in
+@cut "isn't related": [no_relation] CloseUp: tag NO RELATION TO JENSEN
+@cut "The New York Times": [paper_cu] CloseUp: the paper's front page; tag REPORTED
+@cut "American intelligence suspects": [intel] Medium: a closed door marked US INTELLIGENCE with a question mark; tag SUSPICION
+@cut "NVIDIA rejects": [statement] Medium: a screen with NVIDIA's statement: NVIDIA REJECTS IT
+@cut "nothing has been": [not_proven] CloseUp: a stamp: NOT PROVEN
+@cut "The same report": [two_sil] Wide: her silhouette and Jensen's, far apart; tag REPORTED
+{serious}
+{intro: Alice Huang}
+{fact: F23}
+NARRATOR (serious): Three weeks after the record, the trouble starts with a woman named Alice Huang. She used to be an executive at a company that buys NVIDIA chips, and she isn't related to Jensen.
+NARRATOR (serious): The New York Times reports that American intelligence suspects her of passing information to China. NVIDIA rejects the report, and nothing has been proven.
+NARRATOR (serious): The same report says she grew close to Jensen.
+
+= a5_email | news_desk | CLOSE | 6 | the email
+@action: an email arrives on thousands of NVIDIA laptops at once; employees read in silence
+@cast: NVIDIA staff
+@mood: stunned
+@angle: [send] CloseUp: a SEND button pressed; tag NOV 8
+@cut "to his staff": [laptops_email] Wide: an envelope lands on rows of laptops at once; staff read in silence
+@cut "he admits": [reader] CloseUp: one employee reading, very still
+@cut "Reporters identify": [reporters] Medium: reporters typing at desks
+@cut "NVIDIA's board orders": [board_folder] Wide: a boardroom; a folder INVESTIGATION slides onto the table
+{serious}
+{fact: F24}
+NARRATOR (serious): On November 8th, Jensen sends an email to his staff. In it, he admits to an affair, without naming the woman.
+NARRATOR (serious): Reporters identify her as Alice Huang. NVIDIA's board orders an independent investigation.
+
+= a5_resign | news_desk | WIDE | 7 | the resignation
+@action: a boardroom table at night, lights on; a single empty chair at the head; the next morning, a press release on screen
+@cast: board members (silent), the empty chair
+@mood: heavy
+@angle: [paper2] TopDown: a second newspaper lands on the first; tag NOV 11; REPORTED
+@cut "with an NVIDIA vice": [vp_sil] Medium: a second silhouette, no face; tag REPORTED
+@cut "That same day": [boardroom_night] Wide: the boardroom at night; board members silent; one empty chair at the head
+@cut "accepts his resignation": [chair] CloseUp: the empty chair
+@cut "The company announces": [release] Medium: a press release on a screen: CEO TRANSITION
+@cut "and gives no reason": [no_reason] CloseUp: the release; a blank line where a reason would be
+@cut "Colette Kress": [kress] Medium: Kress walks into the boardroom with a folder; name tag COLETTE KRESS, INTERIM CEO
+{serious}
+{intro: Colette Kress}
+{fact: F25}
+NARRATOR (serious): Three days later, the Times reports a second affair, with an NVIDIA vice president who worked under him. That same day, the board accepts his resignation.
+NARRATOR (serious): The company announces it the next morning and gives no reason. Its finance chief, Colette Kress, becomes the interim CEO.
+
+= a5_number | wall_street | MED | 6 | the counter
+@action: the counter drops step by step; the chart line from the thumbnail breaks
+@cast: none (the counter)
+@mood: grim
+@angle: [results] CloseUp: a results sheet with green ticks: BEAT; tag NOV 17
+@cut "results that beat": [forecast] Medium: the results bar shoots past the forecast bar
+@cut "The next day": [ticker_red] Wide: the exchange screens turn red
+@cut "The counter reads": [chart] Medium: the chart from the thumbnail on its own board; the line breaks downward
+@cut "Two trillion dollars": [gap] CloseUp: a bracket on the chart: -$2 TRILLION
+{serious}
+{answer: fall}
+{fact: F26}
+[card "COUNTER: $3,650,000,000,000"]
+NARRATOR (serious): On November 17th, NVIDIA reports results that beat Wall Street's forecasts. The next day, the stock falls anyway.
+NARRATOR (serious): The counter reads about three point six five trillion. Two trillion dollars below the top, in six weeks.
+
+= a5_thirty | nvidia_lab | CLOSE | 5 | thirty days, one last time
+@action: the whiteboard from Act I, with "30" on it, now dusty; the calendar on the wall
+@cast: none
+@mood: quiet
+@angle: [board_dusty] Medium: the old whiteboard with the faded 30, dusty
+@cut "thirty days from": [calendar_old] CloseUp: the old calendar with thirty days circled
+@cut "In the end": [lab_empty] Wide: the empty lab at night; a leather jacket over a chair
+@cut "ran out of time": [clock_stop] CloseUp: the wall clock stops
+{serious}
+{persona: quiet}
+{payoff: thirty}
+NARRATOR (low): For thirty years, Jensen warned his staff they were thirty days from going out of business.
+~ 0.4
+NARRATOR (low): In the end, it wasn't NVIDIA that ran out of time.
+
+# CHAPTER: End
+= end_recap | keynote_stage | WIDE | 7 | the pattern
+@action: quick callbacks in a row: the NV1 boxes, the Sega cheque, the blank CUDA chart, the two gaming cards, the signed DGX-1
+@cast: Jensen at each age
+@mood: reflective
+@angle: [r_line] Wide: the stage; a big screen shows the counter's whole history as one line, and each rescue lights up
+@cut "Jensen kills": [r_nv1] CloseUp: the NV1 boxes; a bin lid closes on them
+@cut "He pays for CUDA": [r_cuda] CloseUp: the blank CUDA chart; a line starts to climb
+@cut "He bets on AI": [r_cards] CloseUp: the two gaming cards, then the signed DGX-1 beside them
+@cut "The luck shows up": [r_ages] Wide: Jensen at each age in a row: boy, teenager, young engineer, today
+@cut "still standing": [r_now] CloseUp: today's Jensen; the quote card shows
+{persona: the scorekeeper}
+[card "\"My will to survive exceeds almost everybody else's will to kill me.\" Jensen Huang, 2003"]
+NARRATOR (warm): Look back at the counter, and you'll see the same habit saving NVIDIA again and again. Jensen kills the wrong chip before it kills the company. He pays for CUDA through six lean years. He bets on AI before almost anyone.
+NARRATOR (warm): The luck shows up late every time, and they're still standing when it does.
+
+= end_booth | dennys_booth | WIDE | 6 | back at the booth
+@action: the Denny's booth today, a small plaque on the wall above it; the counter in the corner rolls all the way down to $40,000 and holds
+@cast: none
+@mood: bittersweet
+@angle: [booth_today] Wide: the booth today; tag 2023
+@cut "a plaque above": [plaque] CloseUp: the plaque on the wall
+@cut "the booth that launched": [plaque_words] ExtremeCloseUp: the plaque's words, one at a time
+@cut "The day his exit": [plaque_off] Medium: hands unscrew the plaque; a bare patch on the wall
+@cut "Two days later": [plaque_note] CloseUp: a note on the bare patch: BACK SOON
+@cut "Three engineers": [booth_ghost] Wide: the three from 1993, faint, at the booth with their coffee
+@cut "forty thousand": [booth_cups] CloseUp: the three cups and the bills from the opening
+@cut "They named the company": [envy_eyes] Medium: diners at other tables glance at the booth, eyes green
+@cut "the whole world": [pullback] Wide: pull back: the diner, the street, the city lights
+{payoff: dennys}
+{payoff: envy}
+{fact: F27}
+[card "COUNTER: $40,000"]
+NARRATOR (warm): In 2023, Denny's put a plaque above that booth: the booth that launched a trillion-dollar company.
+NARRATOR (dry): The day his exit was announced, they took it down. Two days later, they promised to put it back.
+NARRATOR (warm): Three engineers, bottomless cups of coffee and forty thousand dollars. They named the company after envy, and for a while, the whole world was envious.
+
+= end_question | dennys_booth | CLOSE | 4 | the comment question
+@action: the camera pushes slowly in on the empty booth; three coffee cups
+@cast: none
+@mood: thoughtful
+@angle: [booth_push] Wide: a slow push on the empty booth, three cups
+@cut "without the man": [jacket_hook] CloseUp: a leather jacket on the coat hook by the booth
+@cut "Tell me": [booth_end] Wide: the booth; the counter rolls down to $40,000 and holds
+NARRATOR (warm): Can NVIDIA stay on top without the man in the leather jacket? Tell me what you think in the comments.

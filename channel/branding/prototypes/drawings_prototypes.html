@@ -1,0 +1,245 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url(../../../../../toolkit/fonts/Anton-Regular.ttf)}
+@font-face{font-family:Hand;src:url(../../../../../toolkit/fonts/ComicNeue-Bold.ttf)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0c0d10;font-family:"Avenir Next","Helvetica Neue",sans-serif;padding:24px;width:1360px}
+.row{margin-bottom:26px;background:#14161c;border:1px solid #262a34;border-radius:16px;overflow:hidden}
+.hdr{padding:10px 18px;background:#1a1d26;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #262a34}
+.hdr h2{color:#fff;font-size:17px;font-weight:700}
+.hdr span{color:#9aa3ad;font-size:13px}
+.body{display:flex;gap:22px;padding:18px;align-items:center}
+canvas{display:block;box-shadow:0 8px 28px rgba(0,0,0,.45)}
+.av{border-radius:50%;width:260px;height:260px}
+.bn{border-radius:12px;width:980px;height:280px}
+</style></head><body>
+
+<div class="row">
+  <div class="hdr"><h2>D1 · Origin-to-Empire Split (Your Painted Booth → Keynote Arena + fig.js Founder)</h2><span>Combines st_flat + keynote_stage + fig.js + live counter</span></div>
+  <div class="body"><canvas id="av1" width="520" height="520" class="av"></canvas><canvas id="bn1" width="1960" height="560" class="bn"></canvas></div>
+</div>
+
+<div class="row">
+  <div class="hdr"><h2>D2 · Wall Street Storyteller (Your Wall Street Plate + Cream Paper Masthead + fig.js)</h2><span>Combines wall_street + flat.js ink tags + warm paper contrast</span></div>
+  <div class="body"><canvas id="av2" width="520" height="520" class="av"></canvas><canvas id="bn2" width="1960" height="560" class="bn"></canvas></div>
+</div>
+
+<div class="row">
+  <div class="hdr"><h2>D3 · The Keynote Counter Stage (Your Arena Plate + Giant Screen Title + Spotlight Mascot)</h2><span>Combines keynote_stage + sweeping beams + fig.js founder on stage</span></div>
+  <div class="body"><canvas id="av3" width="520" height="520" class="av"></canvas><canvas id="bn3" width="1960" height="560" class="bn"></canvas></div>
+</div>
+
+<div class="row" style="margin-bottom:0">
+  <div class="hdr"><h2>D4 · 4-Era Film Strip (Booth → 1993 Office → Wall Street → Arena)</h2><span>Combines all 4 of your painted worlds + fig.js + gold/green counter</span></div>
+  <div class="body"><canvas id="av4" width="520" height="520" class="av"></canvas><canvas id="bn4" width="1960" height="560" class="bn"></canvas></div>
+</div>
+
+<canvas id="c" width="10" height="10" style="display:none"></canvas>
+<script src="../../../../Heists/kit/flat.js"></script>
+<script src="../../../kit/fig.js"></script>
+<script>
+const IMGS = {};
+const SRCS = {
+  booth: "../../../_archive/denny-test/art/img/st_flat.jpg",
+  office: "../../../vid1 (NVIDIA)/art/img/office_1993.jpg",
+  wall: "../../../vid1 (NVIDIA)/art/img/wall_street.jpg",
+  stage: "../../../vid1 (NVIDIA)/art/img/keynote_stage.jpg",
+};
+function loadAll() {
+  return Promise.all(Object.entries(SRCS).map(([k, src]) => new Promise(res => {
+    const im = new Image(); im.onload = () => { IMGS[k] = im; res(); }; im.onerror = res; im.src = src;
+  })));
+}
+
+let _targetId = null;
+function flushCanvas() {
+  if (!_targetId) return;
+  const dst = document.getElementById(_targetId);
+  dst.getContext("2d").drawImage(C, 0, 0);
+}
+function useCanvas(id) {
+  flushCanvas();
+  _targetId = id;
+  const dst = document.getElementById(id);
+  C.width = dst.width; C.height = dst.height;
+  return [C, X];
+}
+
+function drawCover(im, x, y, w, h, alignY = 0.5) {
+  const ir = im.naturalWidth / im.naturalHeight, r = w / h;
+  let sx = 0, sy = 0, sw = im.naturalWidth, sh = im.naturalHeight;
+  if (ir > r) { sw = sh * r; sx = (im.naturalWidth - sw) / 2; }
+  else { sh = sw / r; sy = (im.naturalHeight - sh) * alignY; }
+  X.drawImage(im, sx, sy, sw, sh, x, y, w, h);
+}
+
+function otxt2(x, y, s, size, col, sw = 12, font = "Anton", stroke = "#151820") {
+  X.save(); X.font = `${size}px ${font}`; X.textAlign = "center"; X.textBaseline = "middle";
+  X.lineJoin = "round"; X.lineWidth = sw; X.strokeStyle = stroke; X.strokeText(s, x, y);
+  X.fillStyle = col; X.fillText(s, x, y); X.restore();
+}
+
+function drawFounderFig(x, y, s, opts = {}) {
+  fig({
+    x, y, s, f: 0, rise: 1, t: 0, look: opts.look ?? 0,
+    hair: "side", hairCol: opts.hairCol || "#1d1d22",
+    col: opts.col || "#222733", col2: opts.col2 || "#f4f6fa",
+    eyes: "dot", mouth: "smile",
+    L: opts.L || null, R: opts.R || null,
+    holdR: opts.holdR || null,
+  });
+  // Optional gold tie over shirt V
+  if (opts.tie !== false) {
+    X.save(); X.translate(x, y); X.scale(s, s);
+    const ty = -184;
+    poly([[-4, ty], [4, ty], [6, ty + 26], [0, ty + 36], [-6, ty + 26]]);
+    fs("#ffd84a", 2);
+    X.restore();
+  }
+}
+
+window.renderAll = async function() {
+  await loadAll();
+  await Promise.all([document.fonts.load("60px Anton"), document.fonts.load("bold 40px Hand")]);
+
+  // ==================== D1: Origin-to-Empire Split ====================
+  {
+    const [cv] = useCanvas("av1");
+    drawCover(IMGS.booth, 0, 0, 520, 520, 0.45);
+    // warm twilight vignette
+    const g = X.createRadialGradient(260, 220, 40, 260, 260, 290);
+    g.addColorStop(0, "rgba(255,216,120,0.18)"); g.addColorStop(1, "rgba(10,14,22,0.72)");
+    X.fillStyle = g; X.fillRect(0, 0, 520, 520);
+    drawFounderFig(260, 745, 2.55, { col: "#1f2533", hairCol: "#1d1d22" });
+    // clean ink + green outer ring
+    X.beginPath(); X.arc(260, 260, 248, 0, Math.PI * 2); X.lineWidth = 14; X.strokeStyle = "#76b900"; X.stroke();
+  }
+  {
+    const [cv] = useCanvas("bn1");
+    // Left half: warm Denny booth
+    X.save(); X.beginPath(); X.moveTo(0, 0); X.lineTo(1060, 0); X.lineTo(900, 560); X.lineTo(0, 560); X.closePath(); X.clip();
+    drawCover(IMGS.booth, 0, 0, 1120, 560, 0.42);
+    X.fillStyle = "rgba(16,12,8,0.28)"; X.fillRect(0, 0, 1120, 560); X.restore();
+    // Right half: dark keynote stage
+    X.save(); X.beginPath(); X.moveTo(1060, 0); X.lineTo(1960, 0); X.lineTo(1960, 560); X.lineTo(900, 560); X.closePath(); X.clip();
+    drawCover(IMGS.stage, 840, 0, 1140, 560, 0.35);
+    X.fillStyle = "rgba(8,12,20,0.25)"; X.fillRect(840, 0, 1140, 560); X.restore();
+    // Crisp gold diagonal divider
+    line(1060, 0, 900, 560, 10, "#ffd84a");
+    // Young founder on left, seasoned founder on right
+    drawFounderFig(280, 625, 1.85, { col: "#34495e", hairCol: "#1d1d22", look: 0.4, tie: false });
+    drawFounderFig(1685, 625, 1.85, { col: "#1b1c20", hairCol: "#a9adb3", look: -0.4, tie: false });
+    // Center floating dark-ink counter card (exact video style)
+    rr(510, 110, 940, 340, 26); X.fillStyle = "rgba(12,16,22,0.92)"; X.fill(); X.lineWidth = 6; X.strokeStyle = "#76b900"; X.stroke();
+    otxt2(980, 224, "BILLION COUNTER", 136, "#ffffff", 12);
+    // Live value strip
+    rr(610, 326, 740, 76, 14); X.fillStyle = "#18202c"; X.fill(); X.lineWidth = 3; X.strokeStyle = "#3a4556"; X.stroke();
+    otxt2(980, 365, "$0  →  $5.76T   ·   EVERY RISE & CRASH", 38, "#a6e35a", 6);
+  }
+
+  // ==================== D2: Wall Street Storyteller ====================
+  {
+    useCanvas("av2");
+    X.fillStyle = "#f5efe0"; X.fillRect(0, 0, 520, 520);
+    // Soft mint/gold circle behind founder
+    circ(260, 260, 210); fs("#e6dec8", 6);
+    // Rising green vector arrow behind head
+    X.save(); X.strokeStyle = "#1e8449"; X.lineWidth = 22; X.lineCap = "round"; X.lineJoin = "round";
+    X.beginPath(); X.moveTo(95, 365); X.lineTo(195, 290); X.lineTo(245, 318); X.lineTo(405, 148); X.stroke();
+    poly([[428, 124], [362, 142], [406, 188]]); fs("#1e8449", 4); X.restore();
+    drawFounderFig(260, 720, 2.38, { col: "#253042", hairCol: "#1d1d22" });
+    X.beginPath(); X.arc(260, 260, 248, 0, Math.PI * 2); X.lineWidth = 14; X.strokeStyle = "#1b1c26"; X.stroke();
+  }
+  {
+    useCanvas("bn2");
+    drawCover(IMGS.wall, 0, 0, 1960, 560, 0.45);
+    X.fillStyle = "rgba(18,22,30,0.42)"; X.fillRect(0, 0, 1960, 560);
+    // Rising green + red crash curve across Wall Street
+    X.save(); X.lineWidth = 12; X.lineJoin = "round"; X.lineCap = "round";
+    X.strokeStyle = "#76b900"; X.beginPath(); X.moveTo(40, 460); X.lineTo(420, 340); X.lineTo(740, 390); X.lineTo(1320, 175); X.lineTo(1920, 80); X.stroke();
+    X.restore();
+    // Cream-paper editorial card (flat.js ink outline + hard shadow)
+    rr(428, 118, 1120, 324, 22); X.fillStyle = "#1b1c26"; X.fill();
+    rr(416, 106, 1120, 324, 22); fs("#f7f2e4", 8);
+    // Founder standing inside left of card
+    X.save(); X.beginPath(); X.roundRect(420, 110, 1112, 316, 18); X.clip();
+    drawFounderFig(585, 598, 1.85, { col: "#253042", hairCol: "#1d1d22", look: 0.3 });
+    X.restore();
+    otxt2(1115, 222, "BILLION COUNTER", 128, "#1b1c26", 0);
+    // Red/green flat.js tag pill
+    rr(765, 312, 700, 68, 12); fs("#1e8449", 5);
+    otxt2(1115, 348, "ANIMATED HISTORIES · SOURCED NUMBERS", 34, "#ffffff", 4);
+  }
+
+  // ==================== D3: The Keynote Counter Stage ====================
+  {
+    useCanvas("av3");
+    drawCover(IMGS.stage, 0, 0, 520, 520, 0.35);
+    X.fillStyle = "rgba(6,10,16,0.45)"; X.fillRect(0, 0, 520, 520);
+    // Warm spotlight cone from top
+    X.save(); X.globalCompositeOperation = "lighter";
+    const sg = X.createRadialGradient(260, 210, 10, 260, 260, 250);
+    sg.addColorStop(0, "rgba(166,227,90,0.42)"); sg.addColorStop(0.55, "rgba(118,185,0,0.14)"); sg.addColorStop(1, "rgba(0,0,0,0)");
+    X.fillStyle = sg; X.fillRect(0, 0, 520, 520); X.restore();
+    drawFounderFig(260, 748, 2.55, { col: "#1b1c20", hairCol: "#262a34", tie: true });
+    X.beginPath(); X.arc(260, 260, 248, 0, Math.PI * 2); X.lineWidth = 12; X.strokeStyle = "#a6e35a"; X.stroke();
+  }
+  {
+    useCanvas("bn3");
+    drawCover(IMGS.stage, 0, 0, 1960, 560, 0.38);
+    // Sweeping arena spotlights
+    for (const sx of [320, 700, 1260, 1640]) {
+      X.save(); X.globalCompositeOperation = "lighter"; X.globalAlpha = 0.14; X.fillStyle = "#fff6dc";
+      poly([[sx - 18, 0], [sx + 18, 0], [sx + 180, 560], [sx - 180, 560]]); X.fill(); X.restore();
+    }
+    // Giant stage screen glow
+    glow(980, 250, 520, "rgba(118,185,0,A)", 0.42);
+    otxt2(980, 226, "BILLION COUNTER", 162, "#ffffff", 14);
+    otxt2(980, 354, "THE ENTIRE HISTORY OF EMPIRES  ·  $0 → $TRILLIONS", 38, "#ffd84a", 8);
+    // Small founder figure standing on stage lip left & right looking up
+    drawFounderFig(340, 585, 1.35, { col: "#1b1c20", hairCol: "#1d1d22", look: 0.7, tie: true });
+  }
+
+  // ==================== D4: 4-Era Film Strip ====================
+  {
+    useCanvas("av4");
+    drawCover(IMGS.office, 0, 0, 520, 520, 0.45);
+    X.fillStyle = "rgba(14,20,30,0.48)"; X.fillRect(0, 0, 520, 520);
+    // Gold coin halo behind mascot
+    circ(260, 236, 178); X.fillStyle = "rgba(255,216,74,0.18)"; X.fill();
+    drawFounderFig(260, 735, 2.48, { col: "#2c3e50", hairCol: "#1d1d22", tie: true });
+    // Small flat-vector gold badge bottom right
+    circ(398, 392, 54); fs("#ffd84a", 7);
+    otxt2(398, 395, "$", 72, "#1b1c26", 0);
+    X.beginPath(); X.arc(260, 260, 248, 0, Math.PI * 2); X.lineWidth = 12; X.strokeStyle = "#ffd84a"; X.stroke();
+  }
+  {
+    useCanvas("bn4");
+    const panels = ["booth", "office", "wall", "stage"];
+    const pw = 490;
+    panels.forEach((k, i) => {
+      X.save(); X.beginPath();
+      const x0 = i * pw, skew = 48;
+      X.moveTo(i === 0 ? 0 : x0 + skew, 0);
+      X.lineTo(i === 3 ? 1960 : x0 + pw + skew, 0);
+      X.lineTo(i === 3 ? 1960 : x0 + pw - skew, 560);
+      X.lineTo(i === 0 ? 0 : x0 - skew, 560);
+      X.closePath(); X.clip();
+      drawCover(IMGS[k], x0 - 60, 0, pw + 120, 560, 0.42);
+      X.fillStyle = "rgba(10,14,22,0.34)"; X.fillRect(x0 - 60, 0, pw + 120, 560);
+      X.restore();
+      if (i > 0) line(x0 + skew, 0, x0 - skew, 560, 8, "#141820");
+    });
+    // Centered dark-ink title plaque
+    rr(460, 128, 1040, 304, 24); X.fillStyle = "rgba(12,16,22,0.92)"; X.fill(); X.lineWidth = 6; X.strokeStyle = "#ffd84a"; X.stroke();
+    otxt2(980, 232, "BILLION COUNTER", 140, "#ffffff", 12);
+    // 4 era chips underneath
+    const eras = ["$40K DINER", "FIRST OFFICE", "WALL STREET", "$5T ARENA"];
+    eras.forEach((e, i) => {
+      const ex = 550 + i * 286;
+      rr(ex - 122, 336, 244, 52, 10); fs(i === 3 ? "#76b900" : "#222a38", 3);
+      otxt2(ex, 363, e, 26, i === 3 ? "#12161e" : "#ffd84a", 0);
+    });
+  }
+  flushCanvas(); return "ok";
+};
+</script></body></html>

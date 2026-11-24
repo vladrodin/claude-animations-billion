@@ -1,0 +1,450 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url(../../../../../toolkit/fonts/Anton-Regular.ttf)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0b0c10;font-family:"Avenir Next","Helvetica Neue",sans-serif;padding:26px;width:1420px}
+.row{margin-bottom:28px;background:#14171f;border:1px solid #262b36;border-radius:16px;overflow:hidden}
+.hdr{padding:12px 20px;background:#1a1e28;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #262b36}
+.hdr h2{color:#fff;font-size:17px;font-weight:700}
+.hdr span{color:#9aa3ad;font-size:13px}
+.body{display:flex;gap:24px;padding:20px;align-items:center}
+.av{width:260px;height:260px;flex-shrink:0;border-radius:50%;overflow:hidden;box-shadow:0 10px 28px rgba(0,0,0,.5)}
+
+/* True 16:9 banner frame (1066x600 scaled from 2560x1440 -> mobile safe zone is 644x176 centered!) */
+.bn{width:1066px;height:600px;position:relative;border-radius:12px;overflow:hidden;flex-shrink:0;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.bn img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* Mobile safe area guide (exact 1546/2560 = 60.4% width, 423/1440 = 29.4% height) */
+.safe{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:644px;height:176px;border:1.5px dashed rgba(255,216,74,.55);border-radius:10px;display:flex;align-items:center;justify-content:center;z-index:10}
+.safe-lbl{position:absolute;top:-20px;left:4px;font-size:10px;font-weight:700;letter-spacing:1.5px;color:rgba(255,216,74,.75)}
+
+/* Ergonomic hero lockup inside safe zone */
+.lockup{display:flex;align-items:center;gap:22px;padding:18px 28px;border-radius:18px;width:612px;height:148px}
+.lockup .mini-av{width:106px;height:106px;flex-shrink:0}
+.lockup .copy{flex:1;min-width:0}
+.lockup .eyebrow{font-size:11px;font-weight:700;letter-spacing:3px;margin-bottom:2px;text-transform:uppercase}
+.lockup h1{font-family:Anton;font-size:58px;line-height:.96;letter-spacing:1.2px}
+.lockup .sub-row{display:flex;align-items:center;gap:12px;margin-top:8px}
+.lockup .tag{font-size:13px;font-weight:600;letter-spacing:.3px}
+.lockup .pill{font-family:Anton;font-size:15px;letter-spacing:1px;padding:3px 11px;border-radius:6px;white-space:nowrap}
+
+/* E1: Keynote Stage */
+.e1-dim{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(10,16,26,.35),rgba(6,9,15,.72))}
+.e1-lock{background:rgba(10,14,22,.84);backdrop-filter:blur(8px);border:2px solid rgba(118,185,0,.85);box-shadow:0 12px 32px rgba(0,0,0,.55)}
+.e1-lock .eyebrow{color:#a6e35a}
+.e1-lock h1{color:#ffffff}
+.e1-lock .tag{color:#cfd6e0}
+.e1-lock .pill{background:#76b900;color:#0c1016}
+
+/* E2: Booth to Arena Split */
+.e2-left{position:absolute;inset:0;clip-path:polygon(0 0,56% 0,44% 100%,0 100%)}
+.e2-right{position:absolute;inset:0;clip-path:polygon(56% 0,100% 0,100% 100%,44% 100%)}
+.e2-dim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,12,18,.42),rgba(10,12,18,.28) 50%,rgba(10,12,18,.58))}
+.e2-lock{background:rgba(14,17,24,.90);backdrop-filter:blur(8px);border:2px solid #ffd84a;box-shadow:0 12px 34px rgba(0,0,0,.6)}
+.e2-lock .eyebrow{color:#ffd84a}
+.e2-lock h1{color:#ffffff}
+.e2-lock .tag{color:#d5dce6}
+.e2-lock .pill{background:#ffd84a;color:#12151c}
+
+/* E3: Wall Street Editorial */
+.e3-dim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,22,30,.52),rgba(18,22,30,.36) 50%,rgba(18,22,30,.62))}
+.e3-lock{background:#f7f2e4;border:3.5px solid #1b1c26;box-shadow:7px 7px 0 #1b1c26}
+.e3-lock .eyebrow{color:#1e8449}
+.e3-lock h1{color:#1b1c26}
+.e3-lock .tag{color:#3f4754}
+.e3-lock .pill{background:#1e8449;color:#ffffff}
+</style></head><body>
+
+<div class="row">
+  <div class="hdr"><h2>E1 · Keynote Arena (Dark Tech Luxury · Upgraded Flat-Vector Mascot)</h2><span>Full 16:9 YouTube geometry · 100% phone-safe ergonomic lockup · 0 gems</span></div>
+  <div class="body">
+    <div class="av">
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <clipPath id="cp_e1"><circle cx="200" cy="200" r="190"/></clipPath>
+    <radialGradient id="bg_e1" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#1e3448"/>
+      <stop offset="100%" stop-color="#0b111c"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#cp_e1)">
+    <rect width="400" height="400" fill="url(#bg_e1)"/>
+    <!-- subtle studio halo -->
+    <circle cx="200" cy="185" r="130" fill="#76b900" opacity="0.22"/>
+    <!-- Shoulders / tailored dark suit -->
+    <path d="M58 410 C64 316, 114 282, 200 282 C286 282, 336 316, 342 410 Z" fill="#1f2636" stroke="#1b1c26" stroke-width="8" stroke-linejoin="round"/>
+    <!-- Suit flat shadow on right shoulder -->
+    <path d="M250 288 C306 298, 336 332, 342 410 L292 410 C288 352, 272 314, 250 288 Z" fill="#141822" opacity="0.45"/>
+    <!-- Crisp white shirt V -->
+    <polygon points="154,284 246,284 200,378" fill="#f7f5ef" stroke="#1b1c26" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Suit lapels -->
+    <polygon points="154,284 128,318 148,334 134,352 194,386 174,316" fill="#2c364c" stroke="#1b1c26" stroke-width="6" stroke-linejoin="round"/>
+    <polygon points="246,284 272,318 252,334 266,352 206,386 226,316" fill="#2c364c" stroke="#1b1c26" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Gold silk tie -->
+    <polygon points="188,292 212,292 220,368 200,398 180,368" fill="#ffd84a" stroke="#1b1c26" stroke-width="6" stroke-linejoin="round"/>
+    <rect x="186" y="284" width="28" height="22" rx="6" fill="#ffd84a" stroke="#1b1c26" stroke-width="6"/>
+    <!-- Neck + flat shadow under chin -->
+    <rect x="174" y="236" width="52" height="54" rx="14" fill="#f5e6cf" stroke="#1b1c26" stroke-width="7"/>
+    <path d="M174 248 Q200 272 226 248 L226 266 Q200 282 174 266 Z" fill="#e2cbb0"/>
+    <!-- Ears -->
+    <circle cx="116" cy="186" r="20" fill="#f5e6cf" stroke="#1b1c26" stroke-width="7"/>
+    <path d="M111 180 Q119 186 113 194" fill="none" stroke="#cfb699" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="284" cy="186" r="20" fill="#e8d4b9" stroke="#1b1c26" stroke-width="7"/>
+    <path d="M289 180 Q281 186 287 194" fill="none" stroke="#c8ad8d" stroke-width="4" stroke-linecap="round"/>
+    <!-- Head (clean rounded cartoon silhouette, fig.js family) -->
+    <rect x="122" y="96" width="156" height="162" rx="74" fill="#f6efe0" stroke="#1b1c26" stroke-width="8"/>
+    <!-- One flat cel-shadow crescent on right cheek -->
+    <path d="M250 118 C272 142, 276 196, 254 232 C240 250, 218 256, 200 256 C236 248, 254 216, 254 176 C254 148, 252 130, 250 118 Z" fill="#e6d6bc"/>
+    <!-- Friendly minimal eyes with tiny catchlights -->
+    <ellipse cx="168" cy="178" rx="9" ry="11" fill="#1b1c26"/>
+    <circle cx="165" cy="174" r="3" fill="#ffffff"/>
+    <ellipse cx="232" cy="178" rx="9" ry="11" fill="#1b1c26"/>
+    <circle cx="229" cy="174" r="3" fill="#ffffff"/>
+    <!-- Subtle clean eyebrows -->
+    <path d="M150 156 Q168 148 184 155" fill="none" stroke="#1b1c26" stroke-width="6" stroke-linecap="round"/>
+    <path d="M216 155 Q232 148 250 156" fill="none" stroke="#1b1c26" stroke-width="6" stroke-linecap="round"/>
+    <!-- Warm confident smile -->
+    <path d="M174 214 Q200 234 226 214" fill="none" stroke="#1b1c26" stroke-width="6.5" stroke-linecap="round"/>
+    <!-- Smooth swept flat-vector hair (no jagged notches) -->
+    <path d="M116 172 C108 112, 146 68, 206 70 C258 72, 290 108, 284 170 C276 140, 258 124, 236 122 C202 120, 174 134, 144 136 C128 138, 120 154, 116 172 Z" fill="#1f2430" stroke="#1b1c26" stroke-width="8" stroke-linejoin="round"/>
+    <!-- Single clean hair highlight wave -->
+    <path d="M158 98 C184 86, 224 88, 248 102" fill="none" stroke="#4d5972" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  </g>
+  <!-- Crisp outer ring -->
+  <circle cx="200" cy="200" r="188" fill="none" stroke="#76b900" stroke-width="10"/>
+</svg>
+</div>
+    <div class="bn">
+      <img class="bg" src="../../../vid1 (NVIDIA)/art/img/keynote_stage.jpg"/>
+      <div class="e1-dim"></div>
+      <div class="safe"><div class="safe-lbl">PHONE SAFE AREA (1546 × 423)</div>
+        <div class="lockup e1-lock">
+          <div class="mini-av">
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <clipPath id="cp_e1m"><circle cx="200" cy="200" r="190"/></clipPath>
+    <radialGradient id="bg_e1m" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#1e3448"/>
+      <stop offset="100%" stop-color="#0b111c"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#cp_e1m)">
+    <rect width="400" height="400" fill="url(#bg_e1m)"/>
+    <!-- subtle studio halo -->
+    <circle cx="200" cy="185" r="130" fill="#76b900" opacity="0.22"/>
+    <!-- Shoulders / tailored dark suit -->
+    <path d="M58 410 C64 316, 114 282, 200 282 C286 282, 336 316, 342 410 Z" fill="#1f2636" stroke="#1b1c26" stroke-width="8" stroke-linejoin="round"/>
+    <!-- Suit flat shadow on right shoulder -->
+    <path d="M250 288 C306 298, 336 332, 342 410 L292 410 C288 352, 272 314, 250 288 Z" fill="#141822" opacity="0.45"/>
+    <!-- Crisp white shirt V -->
+    <polygon points="154,284 246,284 200,378" fill="#f7f5ef" stroke="#1b1c26" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Suit lapels -->
+    <polygon points="154,284 128,318 148,334 134,352 194,386 174,316" fill="#2c364c" stroke="#1b1c26" stroke-width="6" stroke-linejoin="round"/>
+    <polygon points="246,284 272,318 252,334 266,352 206,386 226,316" fill="#2c364c" stroke="#1b1c26" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Gold silk tie -->
+    <polygon points="188,292 212,292 220,368 200,398 180,368" fill="#ffd84a" stroke="#1b1c26" stroke-width="6" stroke-linejoin="round"/>
+    <rect x="186" y="284" width="28" height="22" rx="6" fill="#ffd84a" stroke="#1b1c26" stroke-width="6"/>
+    <!-- Neck + flat shadow under chin -->
+    <rect x="174" y="236" width="52" height="54" rx="14" fill="#f5e6cf" stroke="#1b1c26" stroke-width="7"/>
+    <path d="M174 248 Q200 272 226 248 L226 266 Q200 282 174 266 Z" fill="#e2cbb0"/>
+    <!-- Ears -->
+    <circle cx="116" cy="186" r="20" fill="#f5e6cf" stroke="#1b1c26" stroke-width="7"/>
+    <path d="M111 180 Q119 186 113 194" fill="none" stroke="#cfb699" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="284" cy="186" r="20" fill="#e8d4b9" stroke="#1b1c26" stroke-width="7"/>
+    <path d="M289 180 Q281 186 287 194" fill="none" stroke="#c8ad8d" stroke-width="4" stroke-linecap="round"/>
+    <!-- Head (clean rounded cartoon silhouette, fig.js family) -->
+    <rect x="122" y="96" width="156" height="162" rx="74" fill="#f6efe0" stroke="#1b1c26" stroke-width="8"/>
+    <!-- One flat cel-shadow crescent on right cheek -->
+    <path d="M250 118 C272 142, 276 196, 254 232 C240 250, 218 256, 200 256 C236 248, 254 216, 254 176 C254 148, 252 130, 250 118 Z" fill="#e6d6bc"/>
+    <!-- Friendly minimal eyes with tiny catchlights -->
+    <ellipse cx="168" cy="178" rx="9" ry="11" fill="#1b1c26"/>
+    <circle cx="165" cy="174" r="3" fill="#ffffff"/>
+    <ellipse cx="232" cy="178" rx="9" ry="11" fill="#1b1c26"/>
+    <circle cx="229" cy="174" r="3" fill="#ffffff"/>
+    <!-- Subtle clean eyebrows -->
+    <path d="M150 156 Q168 148 184 155" fill="none" stroke="#1b1c26" stroke-width="6" stroke-linecap="round"/>
+    <path d="M216 155 Q232 148 250 156" fill="none" stroke="#1b1c26" stroke-width="6" stroke-linecap="round"/>
+    <!-- Warm confident smile -->
+    <path d="M174 214 Q200 234 226 214" fill="none" stroke="#1b1c26" stroke-width="6.5" stroke-linecap="round"/>
+    <!-- Smooth swept flat-vector hair (no jagged notches) -->
+    <path d="M116 172 C108 112, 146 68, 206 70 C258 72, 290 108, 284 170 C276 140, 258 124, 236 122 C202 120, 174 134, 144 136 C128 138, 120 154, 116 172 Z" fill="#1f2430" stroke="#1b1c26" stroke-width="8" stroke-linejoin="round"/>
+    <!-- Single clean hair highlight wave -->
+    <path d="M158 98 C184 86, 224 88, 248 102" fill="none" stroke="#4d5972" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  </g>
+  <!-- Crisp outer ring -->
+  <circle cx="200" cy="200" r="188" fill="none" stroke="#76b900" stroke-width="10"/>
+</svg>
+</div>
+          <div class="copy">
+            <div class="eyebrow">Animated Business Histories</div>
+            <h1>BILLION COUNTER</h1>
+            <div class="sub-row"><span class="pill">$0 → $TRILLIONS</span><span class="tag">Every rise. Every crash. Every dollar.</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="row">
+  <div class="hdr"><h2>E2 · Diner-to-Empire Split (Warm Amber + Midnight Navy · Upgraded Mascot)</h2><span>Combines st_flat + keynote_stage · Balanced left-to-right reading flow</span></div>
+  <div class="body">
+    <div class="av">
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <clipPath id="cp_e2"><circle cx="200" cy="200" r="190"/></clipPath>
+    <radialGradient id="bg_e2" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#3a2b22"/>
+      <stop offset="100%" stop-color="#121722"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#cp_e2)">
+    <rect width="400" height="400" fill="url(#bg_e2)"/>
+    <!-- subtle studio halo -->
+    <circle cx="200" cy="185" r="130" fill="#ffd84a" opacity="0.22"/>
+    <!-- Shoulders / tailored dark suit -->
+    <path d="M58 410 C64 316, 114 282, 200 282 C286 282, 336 316, 342 410 Z" fill="#1f2738" stroke="#1b1c26" stroke-width="8" stroke-linejoin="round"/>
+    <!-- Suit flat shadow on right shoulder -->
+    <path d="M250 288 C306 298, 336 332, 342 410 L292 410 C288 352, 272 314, 250 288 Z" fill="#141822" opacity="0.45"/>
+    <!-- Crisp white shirt V -->
+    <polygon points="154,284 246,284 200,378" fill="#f7f5ef" stroke="#1b1c26" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Suit lapels -->
+    <polygon points="154,284 128,318 148,334 134,352 194,386 174,316" fill="#2d384f" stroke="#1b1c26" stroke-width="6" stroke-linejoin="round"/>
+    <polygon points="246,284 272,318 252,334 266,352 206,386 226,316" fill="#2d384f" stroke="#1b1c26" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Gold silk tie -->
+    <polygon points="188,292 212,292 220,368 200,398 180,368" fill="#ffd84a" stroke="#1b1c26" stroke-width="6" stroke-linejoin="round"/>
+    <rect x="186" y="284" width="28" height="22" rx="6" fill="#ffd84a" stroke="#1b1c26" stroke-width="6"/>
+    <!-- Neck + flat shadow under chin -->
+    <rect x="174" y="236" width="52" height="54" rx="14" fill="#f5e6cf" stroke="#1b1c26" stroke-width="7"/>
+    <path d="M174 248 Q200 272 226 248 L226 266 Q200 282 174 266 Z" fill="#e2cbb0"/>
+    <!-- Ears -->
+    <circle cx="116" cy="186" r="20" fill="#f5e6cf" stroke="#1b1c26" stroke-width="7"/>
+    <path d="M111 180 Q119 186 113 194" fill="none" stroke="#cfb699" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="284" cy="186" r="20" fill="#e8d4b9" stroke="#1b1c26" stroke-width="7"/>
+    <path d="M289 180 Q281 186 287 194" fill="none" stroke="#c8ad8d" stroke-width="4" stroke-linecap="round"/>
+    <!-- Head (clean rounded cartoon silhouette, fig.js family) -->
+    <rect x="122" y="96" width="156" height="162" rx="74" fill="#f6efe0" stroke="#1b1c26" stroke-width="8"/>
+    <!-- One flat cel-shadow crescent on right cheek -->
+    <path d="M250 118 C272 142, 276 196, 254 232 C240 250, 218 256, 200 256 C236 248, 254 216, 254 176 C254 148, 252 130, 250 118 Z" fill="#e6d6bc"/>
+    <!-- Friendly minimal eyes with tiny catchlights -->
+    <ellipse cx="168" cy="178" rx="9" ry="11" fill="#1b1c26"/>
+    <circle cx="165" cy="174" r="3" fill="#ffffff"/>
+    <ellipse cx="232" cy="178" rx="9" ry="11" fill="#1b1c26"/>
+    <circle cx="229" cy="174" r="3" fill="#ffffff"/>
+    <!-- Subtle clean eyebrows -->
+    <path d="M150 156 Q168 148 184 155" fill="none" stroke="#1b1c26" stroke-width="6" stroke-linecap="round"/>
+    <path d="M216 155 Q232 148 250 156" fill="none" stroke="#1b1c26" stroke-width="6" stroke-linecap="round"/>
+    <!-- Warm confident smile -->
+    <path d="M174 214 Q200 234 226 214" fill="none" stroke="#1b1c26" stroke-width="6.5" stroke-linecap="round"/>
+    <!-- Smooth swept flat-vector hair (no jagged notches) -->
+    <path d="M116 172 C108 112, 146 68, 206 70 C258 72, 290 108, 284 170 C276 140, 258 124, 236 122 C202 120, 174 134, 144 136 C128 138, 120 154, 116 172 Z" fill="#1f2430" stroke="#1b1c26" stroke-width="8" stroke-linejoin="round"/>
+    <!-- Single clean hair highlight wave -->
+    <path d="M158 98 C184 86, 224 88, 248 102" fill="none" stroke="#556078" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  </g>
+  <!-- Crisp outer ring -->
+  <circle cx="200" cy="200" r="188" fill="none" stroke="#ffd84a" stroke-width="10"/>
+</svg>
+</div>
+    <div class="bn">
+      <div class="e2-left"><img class="bg" src="../../../_archive/denny-test/art/img/st_flat.jpg"/></div>
+      <div class="e2-right"><img class="bg" src="../../../vid1 (NVIDIA)/art/img/keynote_stage.jpg"/></div>
+      <div class="e2-dim"></div>
+      <div class="safe"><div class="safe-lbl">PHONE SAFE AREA (1546 × 423)</div>
+        <div class="lockup e2-lock">
+          <div class="mini-av">
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <clipPath id="cp_e2m"><circle cx="200" cy="200" r="190"/></clipPath>
+    <radialGradient id="bg_e2m" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#3a2b22"/>
+      <stop offset="100%" stop-color="#121722"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#cp_e2m)">
+    <rect width="400" height="400" fill="url(#bg_e2m)"/>
+    <!-- subtle studio halo -->
+    <circle cx="200" cy="185" r="130" fill="#ffd84a" opacity="0.22"/>
+    <!-- Shoulders / tailored dark suit -->
+    <path d="M58 410 C64 316, 114 282, 200 282 C286 282, 336 316, 342 410 Z" fill="#1f2738" stroke="#1b1c26" stroke-width="8" stroke-linejoin="round"/>
+    <!-- Suit flat shadow on right shoulder -->
+    <path d="M250 288 C306 298, 336 332, 342 410 L292 410 C288 352, 272 314, 250 288 Z" fill="#141822" opacity="0.45"/>
+    <!-- Crisp white shirt V -->
+    <polygon points="154,284 246,284 200,378" fill="#f7f5ef" stroke="#1b1c26" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Suit lapels -->
+    <polygon points="154,284 128,318 148,334 134,352 194,386 174,316" fill="#2d384f" stroke="#1b1c26" stroke-width="6" stroke-linejoin="round"/>
+    <polygon points="246,284 272,318 252,334 266,352 206,386 226,316" fill="#2d384f" stroke="#1b1c26" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Gold silk tie -->
+    <polygon points="188,292 212,292 220,368 200,398 180,368" fill="#ffd84a" stroke="#1b1c26" stroke-width="6" stroke-linejoin="round"/>
+    <rect x="186" y="284" width="28" height="22" rx="6" fill="#ffd84a" stroke="#1b1c26" stroke-width="6"/>
+    <!-- Neck + flat shadow under chin -->
+    <rect x="174" y="236" width="52" height="54" rx="14" fill="#f5e6cf" stroke="#1b1c26" stroke-width="7"/>
+    <path d="M174 248 Q200 272 226 248 L226 266 Q200 282 174 266 Z" fill="#e2mcbb0"/>
+    <!-- Ears -->
+    <circle cx="116" cy="186" r="20" fill="#f5e6cf" stroke="#1b1c26" stroke-width="7"/>
+    <path d="M111 180 Q119 186 113 194" fill="none" stroke="#cfb699" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="284" cy="186" r="20" fill="#e8d4b9" stroke="#1b1c26" stroke-width="7"/>
+    <path d="M289 180 Q281 186 287 194" fill="none" stroke="#c8ad8d" stroke-width="4" stroke-linecap="round"/>
+    <!-- Head (clean rounded cartoon silhouette, fig.js family) -->
+    <rect x="122" y="96" width="156" height="162" rx="74" fill="#f6efe0" stroke="#1b1c26" stroke-width="8"/>
+    <!-- One flat cel-shadow crescent on right cheek -->
+    <path d="M250 118 C272 142, 276 196, 254 232 C240 250, 218 256, 200 256 C236 248, 254 216, 254 176 C254 148, 252 130, 250 118 Z" fill="#e6d6bc"/>
+    <!-- Friendly minimal eyes with tiny catchlights -->
+    <ellipse cx="168" cy="178" rx="9" ry="11" fill="#1b1c26"/>
+    <circle cx="165" cy="174" r="3" fill="#ffffff"/>
+    <ellipse cx="232" cy="178" rx="9" ry="11" fill="#1b1c26"/>
+    <circle cx="229" cy="174" r="3" fill="#ffffff"/>
+    <!-- Subtle clean eyebrows -->
+    <path d="M150 156 Q168 148 184 155" fill="none" stroke="#1b1c26" stroke-width="6" stroke-linecap="round"/>
+    <path d="M216 155 Q232 148 250 156" fill="none" stroke="#1b1c26" stroke-width="6" stroke-linecap="round"/>
+    <!-- Warm confident smile -->
+    <path d="M174 214 Q200 234 226 214" fill="none" stroke="#1b1c26" stroke-width="6.5" stroke-linecap="round"/>
+    <!-- Smooth swept flat-vector hair (no jagged notches) -->
+    <path d="M116 172 C108 112, 146 68, 206 70 C258 72, 290 108, 284 170 C276 140, 258 124, 236 122 C202 120, 174 134, 144 136 C128 138, 120 154, 116 172 Z" fill="#1f2430" stroke="#1b1c26" stroke-width="8" stroke-linejoin="round"/>
+    <!-- Single clean hair highlight wave -->
+    <path d="M158 98 C184 86, 224 88, 248 102" fill="none" stroke="#556078" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  </g>
+  <!-- Crisp outer ring -->
+  <circle cx="200" cy="200" r="188" fill="none" stroke="#ffd84a" stroke-width="10"/>
+</svg>
+</div>
+          <div class="copy">
+            <div class="eyebrow">The Entire History of Empires</div>
+            <h1>BILLION COUNTER</h1>
+            <div class="sub-row"><span class="pill">LIVE COUNTER</span><span class="tag">From garage bets to trillion-dollar giants.</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="row" style="margin-bottom:0">
+  <div class="hdr"><h2>E3 · Wall Street Editorial (Cream Paper &amp; Ink · Upgraded Mascot)</h2><span>Your Wall Street plate + crisp flat.js ink card · High contrast in YouTube dark mode</span></div>
+  <div class="body">
+    <div class="av">
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <clipPath id="cp_e3"><circle cx="200" cy="200" r="190"/></clipPath>
+    <radialGradient id="bg_e3" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#f7f2e6"/>
+      <stop offset="100%" stop-color="#e6ddc7"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#cp_e3)">
+    <rect width="400" height="400" fill="url(#bg_e3)"/>
+    <!-- subtle studio halo -->
+    <circle cx="200" cy="185" r="130" fill="#1e8449" opacity="0.22"/>
+    <!-- Shoulders / tailored dark suit -->
+    <path d="M58 410 C64 316, 114 282, 200 282 C286 282, 336 316, 342 410 Z" fill="#1e293b" stroke="#1b1c26" stroke-width="8" stroke-linejoin="round"/>
+    <!-- Suit flat shadow on right shoulder -->
+    <path d="M250 288 C306 298, 336 332, 342 410 L292 410 C288 352, 272 314, 250 288 Z" fill="#141822" opacity="0.45"/>
+    <!-- Crisp white shirt V -->
+    <polygon points="154,284 246,284 200,378" fill="#f7f5ef" stroke="#1b1c26" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Suit lapels -->
+    <polygon points="154,284 128,318 148,334 134,352 194,386 174,316" fill="#303f57" stroke="#1b1c26" stroke-width="6" stroke-linejoin="round"/>
+    <polygon points="246,284 272,318 252,334 266,352 206,386 226,316" fill="#303f57" stroke="#1b1c26" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Gold silk tie -->
+    <polygon points="188,292 212,292 220,368 200,398 180,368" fill="#e09f3e" stroke="#1b1c26" stroke-width="6" stroke-linejoin="round"/>
+    <rect x="186" y="284" width="28" height="22" rx="6" fill="#e09f3e" stroke="#1b1c26" stroke-width="6"/>
+    <!-- Neck + flat shadow under chin -->
+    <rect x="174" y="236" width="52" height="54" rx="14" fill="#f5e6cf" stroke="#1b1c26" stroke-width="7"/>
+    <path d="M174 248 Q200 272 226 248 L226 266 Q200 282 174 266 Z" fill="#e2cbb0"/>
+    <!-- Ears -->
+    <circle cx="116" cy="186" r="20" fill="#f5e6cf" stroke="#1b1c26" stroke-width="7"/>
+    <path d="M111 180 Q119 186 113 194" fill="none" stroke="#cfb699" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="284" cy="186" r="20" fill="#e8d4b9" stroke="#1b1c26" stroke-width="7"/>
+    <path d="M289 180 Q281 186 287 194" fill="none" stroke="#c8ad8d" stroke-width="4" stroke-linecap="round"/>
+    <!-- Head (clean rounded cartoon silhouette, fig.js family) -->
+    <rect x="122" y="96" width="156" height="162" rx="74" fill="#f6efe0" stroke="#1b1c26" stroke-width="8"/>
+    <!-- One flat cel-shadow crescent on right cheek -->
+    <path d="M250 118 C272 142, 276 196, 254 232 C240 250, 218 256, 200 256 C236 248, 254 216, 254 176 C254 148, 252 130, 250 118 Z" fill="#e6d6bc"/>
+    <!-- Friendly minimal eyes with tiny catchlights -->
+    <ellipse cx="168" cy="178" rx="9" ry="11" fill="#1b1c26"/>
+    <circle cx="165" cy="174" r="3" fill="#ffffff"/>
+    <ellipse cx="232" cy="178" rx="9" ry="11" fill="#1b1c26"/>
+    <circle cx="229" cy="174" r="3" fill="#ffffff"/>
+    <!-- Subtle clean eyebrows -->
+    <path d="M150 156 Q168 148 184 155" fill="none" stroke="#1b1c26" stroke-width="6" stroke-linecap="round"/>
+    <path d="M216 155 Q232 148 250 156" fill="none" stroke="#1b1c26" stroke-width="6" stroke-linecap="round"/>
+    <!-- Warm confident smile -->
+    <path d="M174 214 Q200 234 226 214" fill="none" stroke="#1b1c26" stroke-width="6.5" stroke-linecap="round"/>
+    <!-- Smooth swept flat-vector hair (no jagged notches) -->
+    <path d="M116 172 C108 112, 146 68, 206 70 C258 72, 290 108, 284 170 C276 140, 258 124, 236 122 C202 120, 174 134, 144 136 C128 138, 120 154, 116 172 Z" fill="#1c202a" stroke="#1b1c26" stroke-width="8" stroke-linejoin="round"/>
+    <!-- Single clean hair highlight wave -->
+    <path d="M158 98 C184 86, 224 88, 248 102" fill="none" stroke="#4a5368" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  </g>
+  <!-- Crisp outer ring -->
+  <circle cx="200" cy="200" r="188" fill="none" stroke="#1b1c26" stroke-width="10"/>
+</svg>
+</div>
+    <div class="bn">
+      <img class="bg" src="../../../vid1 (NVIDIA)/art/img/wall_street.jpg"/>
+      <div class="e3-dim"></div>
+      <div class="safe"><div class="safe-lbl">PHONE SAFE AREA (1546 × 423)</div>
+        <div class="lockup e3-lock">
+          <div class="mini-av">
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <clipPath id="cp_e3m"><circle cx="200" cy="200" r="190"/></clipPath>
+    <radialGradient id="bg_e3m" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#f7f2e6"/>
+      <stop offset="100%" stop-color="#e6ddc7"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#cp_e3m)">
+    <rect width="400" height="400" fill="url(#bg_e3m)"/>
+    <!-- subtle studio halo -->
+    <circle cx="200" cy="185" r="130" fill="#1e8449" opacity="0.22"/>
+    <!-- Shoulders / tailored dark suit -->
+    <path d="M58 410 C64 316, 114 282, 200 282 C286 282, 336 316, 342 410 Z" fill="#1e293b" stroke="#1b1c26" stroke-width="8" stroke-linejoin="round"/>
+    <!-- Suit flat shadow on right shoulder -->
+    <path d="M250 288 C306 298, 336 332, 342 410 L292 410 C288 352, 272 314, 250 288 Z" fill="#141822" opacity="0.45"/>
+    <!-- Crisp white shirt V -->
+    <polygon points="154,284 246,284 200,378" fill="#f7f5ef" stroke="#1b1c26" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Suit lapels -->
+    <polygon points="154,284 128,318 148,334 134,352 194,386 174,316" fill="#303f57" stroke="#1b1c26" stroke-width="6" stroke-linejoin="round"/>
+    <polygon points="246,284 272,318 252,334 266,352 206,386 226,316" fill="#303f57" stroke="#1b1c26" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Gold silk tie -->
+    <polygon points="188,292 212,292 220,368 200,398 180,368" fill="#e09f3e" stroke="#1b1c26" stroke-width="6" stroke-linejoin="round"/>
+    <rect x="186" y="284" width="28" height="22" rx="6" fill="#e09f3e" stroke="#1b1c26" stroke-width="6"/>
+    <!-- Neck + flat shadow under chin -->
+    <rect x="174" y="236" width="52" height="54" rx="14" fill="#f5e6cf" stroke="#1b1c26" stroke-width="7"/>
+    <path d="M174 248 Q200 272 226 248 L226 266 Q200 282 174 266 Z" fill="#e2cbb0"/>
+    <!-- Ears -->
+    <circle cx="116" cy="186" r="20" fill="#f5e6cf" stroke="#1b1c26" stroke-width="7"/>
+    <path d="M111 180 Q119 186 113 194" fill="none" stroke="#cfb699" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="284" cy="186" r="20" fill="#e8d4b9" stroke="#1b1c26" stroke-width="7"/>
+    <path d="M289 180 Q281 186 287 194" fill="none" stroke="#c8ad8d" stroke-width="4" stroke-linecap="round"/>
+    <!-- Head (clean rounded cartoon silhouette, fig.js family) -->
+    <rect x="122" y="96" width="156" height="162" rx="74" fill="#f6efe0" stroke="#1b1c26" stroke-width="8"/>
+    <!-- One flat cel-shadow crescent on right cheek -->
+    <path d="M250 118 C272 142, 276 196, 254 232 C240 250, 218 256, 200 256 C236 248, 254 216, 254 176 C254 148, 252 130, 250 118 Z" fill="#e6d6bc"/>
+    <!-- Friendly minimal eyes with tiny catchlights -->
+    <ellipse cx="168" cy="178" rx="9" ry="11" fill="#1b1c26"/>
+    <circle cx="165" cy="174" r="3" fill="#ffffff"/>
+    <ellipse cx="232" cy="178" rx="9" ry="11" fill="#1b1c26"/>
+    <circle cx="229" cy="174" r="3" fill="#ffffff"/>
+    <!-- Subtle clean eyebrows -->
+    <path d="M150 156 Q168 148 184 155" fill="none" stroke="#1b1c26" stroke-width="6" stroke-linecap="round"/>
+    <path d="M216 155 Q232 148 250 156" fill="none" stroke="#1b1c26" stroke-width="6" stroke-linecap="round"/>
+    <!-- Warm confident smile -->
+    <path d="M174 214 Q200 234 226 214" fill="none" stroke="#1b1c26" stroke-width="6.5" stroke-linecap="round"/>
+    <!-- Smooth swept flat-vector hair (no jagged notches) -->
+    <path d="M116 172 C108 112, 146 68, 206 70 C258 72, 290 108, 284 170 C276 140, 258 124, 236 122 C202 120, 174 134, 144 136 C128 138, 120 154, 116 172 Z" fill="#1c202a" stroke="#1b1c26" stroke-width="8" stroke-linejoin="round"/>
+    <!-- Single clean hair highlight wave -->
+    <path d="M158 98 C184 86, 224 88, 248 102" fill="none" stroke="#4a5368" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  </g>
+  <!-- Crisp outer ring -->
+  <circle cx="200" cy="200" r="188" fill="none" stroke="#1b1c26" stroke-width="10"/>
+</svg>
+</div>
+          <div class="copy">
+            <div class="eyebrow">Animated Company Histories</div>
+            <h1>BILLION COUNTER</h1>
+            <div class="sub-row"><span class="pill">$0 → $1T+</span><span class="tag">Every rise. Every crash. Every dollar.</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body></html>

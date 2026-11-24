@@ -1,0 +1,499 @@
+[
+ {
+  "section": "Act II \u00b7 Going public"
+ },
+ {
+  "at": "cut:a2_card:j_hungry+0.4",
+  "sfx": "lock-tap",
+  "gain": -8.0,
+  "see": "Jensen cracks his knuckles",
+  "len": 0.3
+ },
+ {
+  "at": "cut:a2_card:j_hungry+1.0",
+  "sfx": "lock-tap",
+  "gain": -9.0,
+  "see": "Second knuckle crack",
+  "len": 0.3
+ },
+ {
+  "bed": "crowd-talking",
+  "from": "cut:a2_ipo:exchange_wide",
+  "to": "end:a2_ipo",
+  "gain": -15.2,
+  "see": "Traders murmur on the exchange floor"
+ },
+ {
+  "at": "cut:a2_ipo:exchange_wide+1.0",
+  "sfx": "church-bell-hit",
+  "gain": -6,
+  "see": "Jensen strikes the bell on the balcony",
+  "len": 1.5
+ },
+ {
+  "at": "word:a2_ipo:buy+0.0",
+  "sfx": "quick-swoosh-accent",
+  "gain": -9,
+  "see": "A pie slice lifts out with its price tag"
+ },
+ {
+  "at": "word:a2_ipo:twelve+0.0",
+  "sfx": "slot-machine-wheel",
+  "gain": -9.0,
+  "see": "Ticker digits scramble",
+  "len": 0.4
+ },
+ {
+  "at": "word:a2_ipo:twelve+0.4",
+  "sfx": "correct-ding",
+  "gain": -10,
+  "see": "Ticker settles on $12.00 with the up arrow"
+ },
+ {
+  "at": "cut:a2_ipo:floor_cheer+0.1",
+  "sfx": "fair-crowd",
+  "gain": -8,
+  "see": "Traders throw their arms up, confetti falls",
+  "len": 1.5
+ },
+ {
+  "section": "Act II \u00b7 The first GPU"
+ },
+ {
+  "at": "cut:a2_gpu:gf_box+0.0",
+  "sfx": "whoosh-fast",
+  "gain": -8,
+  "see": "The GeForce 256 box spins in"
+ },
+ {
+  "at": "cut:a2_gpu:gf_box+1.1",
+  "sfx": "sparkle-whoosh",
+  "gain": -9,
+  "see": "Glints circle the box as it settles"
+ },
+ {
+  "at": "word:a2_gpu:world+0.0",
+  "sfx": "stamp-thud",
+  "gain": -5,
+  "see": "A letter stamps onto the box (world)",
+  "peak": true
+ },
+ {
+  "at": "word:a2_gpu:first+0.0",
+  "sfx": "stamp-thud",
+  "gain": -5,
+  "see": "A letter stamps onto the box (first)",
+  "peak": true
+ },
+ {
+  "at": "word:a2_gpu:gpu+0.0",
+  "sfx": "stamp-thud",
+  "gain": -5,
+  "see": "A letter stamps onto the box (gpu)",
+  "peak": true
+ },
+ {
+  "at": "word:a2_gpu:graphics-0.15",
+  "sfx": "sweep-small",
+  "gain": -6.5,
+  "see": "The letter unfolds into GRAPHICS"
+ },
+ {
+  "at": "word:a2_gpu:processing-0.15",
+  "sfx": "sweep-small",
+  "gain": -6.5,
+  "see": "The letter unfolds into PROCESSING"
+ },
+ {
+  "at": "word:a2_gpu:unit-0.15",
+  "sfx": "sweep-small",
+  "gain": -6.5,
+  "see": "The letter unfolds into UNIT"
+ },
+ {
+  "at": "cut:a2_gpu:old_chips+0.1",
+  "sfx": "marker-line",
+  "gain": -12,
+  "see": "Old chips doodle pictures in their frames",
+  "len": 2.5
+ },
+ {
+  "at": "word:a2_gpu:word+0.0",
+  "sfx": "stamp-thud",
+  "gain": -3,
+  "see": "The big stamp prints GPU on the box",
+  "peak": true
+ },
+ {
+  "section": "Act II \u00b7 The race with 3dfx"
+ },
+ {
+  "bed": "fair-crowd",
+  "from": "cut:a2_3dfx:stands",
+  "to": "end:a2_3dfx",
+  "gain": -15.8,
+  "see": "Fans cheering in the stands"
+ },
+ {
+  "at": "cut:a2_3dfx:track_wide+0.0",
+  "sfx": "running-forest",
+  "gain": -3.5,
+  "see": "Two runners pound down the track",
+  "len": 2.4
+ },
+ {
+  "at": "word:a2_3dfx:chip+0.0",
+  "sfx": "quick-swoosh-accent",
+  "gain": -8,
+  "see": "The chip baton passes to the next NVIDIA runner"
+ },
+ {
+  "at": "cut:a2_3dfx:voodoo_tired+0.0",
+  "sfx": "breathing-strong",
+  "gain": -10,
+  "see": "The Voodoo runner pants",
+  "len": 1.9
+ },
+ {
+  "at": "word:a2_3dfx:can+0.0",
+  "sfx": "whoosh-fast",
+  "gain": -8,
+  "see": "An NVIDIA runner streaks past",
+  "pan": [
+   -1,
+   1
+  ]
+ },
+ {
+  "at": "word:a2_3dfx:microsoft+0.4",
+  "sfx": "whoosh-air",
+  "gain": -9,
+  "see": "The Xbox falls from the sky"
+ },
+ {
+  "at": "word:a2_3dfx:microsoft+1.4",
+  "sfx": "impact-big",
+  "gain": -4,
+  "see": "The Xbox lands on NVIDIA's lane in a puff of dust",
+  "peak": true
+ },
+ {
+  "at": "word:a2_3dfx:finished+0.1",
+  "sfx": "body-fall-sand",
+  "gain": -10,
+  "see": "The Voodoo runner sits down on the track"
+ },
+ {
+  "at": "cut:a2_3dfx:flag_fold+0.1",
+  "sfx": "paper-flick",
+  "gain": -8.5,
+  "see": "Jensen picks up the Voodoo flag"
+ },
+ {
+  "at": "cut:a2_3dfx:flag_fold+0.5",
+  "sfx": "papers-moving",
+  "gain": -8.5,
+  "see": "He folds the flag",
+  "len": 0.8
+ },
+ {
+  "at": "cut:a2_3dfx:flag_fold+1.5",
+  "sfx": "sweep-small",
+  "gain": -6.5,
+  "see": "The folded flag slips into his pocket"
+ },
+ {
+  "section": "Act II \u00b7 Peak and dot-com crash"
+ },
+ {
+  "bed": "fair-crowd",
+  "from": "cut:a2_peak01:street_crowd",
+  "to": "end:a2_peak01",
+  "gain": -14,
+  "see": "The crowd on Wall Street cheers"
+ },
+ {
+  "bed": "road-traffic",
+  "from": "cut:a2_crash02:bubble",
+  "to": "end:a2_crash02",
+  "gain": -15.8,
+  "see": "Wall Street traffic"
+ },
+ {
+  "at": "word:a2_crash02:pops+0.0",
+  "sfx": "pop-bubble",
+  "gain": -4,
+  "see": "The giant bubble pops"
+ },
+ {
+  "at": "word:a2_crash02:pops+0.7",
+  "sfx": "debris-fall",
+  "gain": -8,
+  "see": "The logo tiles clatter onto the pavement",
+  "len": 1.2
+ },
+ {
+  "at": "cut:a2_crash02:logo_bounce+0.45",
+  "sfx": "wood-hard-hit",
+  "gain": -4,
+  "see": "The NVIDIA logo smacks the pavement",
+  "peak": true
+ },
+ {
+  "at": "cut:a2_crash02:logo_bounce+0.9",
+  "sfx": "wood-hard-hit",
+  "gain": -8.5,
+  "see": "It bounces once more"
+ },
+ {
+  "at": "cut:a2_crash02:j_shrug+0.2",
+  "sfx": "sweep-small",
+  "gain": -8.5,
+  "see": "Jensen shrugs"
+ },
+ {
+  "section": "Act II \u00b7 Inside the chip"
+ },
+ {
+  "at": "cut:a2_cuda1:chip_zoom+0.0",
+  "sfx": "whoosh-air",
+  "gain": -8,
+  "see": "The camera dives into the chip",
+  "len": 2.0
+ },
+ {
+  "at": "cut:a2_cuda1:workers+0.0",
+  "sfx": "typewriter-soft",
+  "gain": -16,
+  "see": "Thousands of tiny workers flick their arms together",
+  "len": 4.0
+ },
+ {
+  "at": "cut:a2_cuda1:workers+0.2",
+  "sfx": "pen-writing",
+  "gain": -14,
+  "see": "The big worker writes sums one at a time",
+  "len": 3.5
+ },
+ {
+  "at": "cut:a2_cuda1:pixels+0.3",
+  "sfx": "magic-glitter",
+  "gain": -9.2,
+  "see": "Every pixel of the game frame fills at once",
+  "len": 2.4
+ },
+ {
+  "at": "word:a2_cuda1:sees+0.0",
+  "sfx": "pop-explainer",
+  "gain": -6,
+  "see": "A lightbulb pops over Jensen's head"
+ },
+ {
+  "at": "word:a2_cuda1:weather+0.0",
+  "sfx": "pop-explainer",
+  "gain": -10,
+  "see": "The weather icon pops in"
+ },
+ {
+  "at": "word:a2_cuda1:medicine+0.0",
+  "sfx": "pop-explainer",
+  "gain": -10,
+  "see": "The medicine icon pops in"
+ },
+ {
+  "at": "word:a2_cuda1:physics+0.0",
+  "sfx": "pop-explainer",
+  "gain": -10,
+  "see": "The physics icon pops in"
+ },
+ {
+  "at": "word:a2_cuda1:their+0.2",
+  "sfx": "pop-hard",
+  "gain": -10,
+  "see": "Fake glasses slap onto the framed equation"
+ },
+ {
+  "at": "word:a2_cuda1:math+0.3",
+  "sfx": "boing",
+  "gain": -10,
+  "see": "The fake moustache lands and wiggles (gag)"
+ },
+ {
+  "section": "Act II \u00b7 CUDA"
+ },
+ {
+  "at": "word:a2_cuda2:called-0.2",
+  "sfx": "whoosh-fast",
+  "gain": -8,
+  "see": "Jensen yanks the cloth off the banner"
+ },
+ {
+  "at": "word:a2_cuda2:called+0.4",
+  "sfx": "sparkle-whoosh",
+  "gain": -8,
+  "see": "The CUDA banner is revealed"
+ },
+ {
+  "at": "cut:a2_cuda2:keyboard+0.0",
+  "sfx": "keyboard-typing",
+  "gain": -10,
+  "see": "Hands type code into the computer",
+  "len": 3.0
+ },
+ {
+  "at": "cut:a2_cuda2:keyboard+1.2",
+  "sfx": "sparkle-magic",
+  "gain": -8.5,
+  "see": "The chip on screen lights up"
+ },
+ {
+  "at": "cut:a2_cuda2:conveyor+0.6",
+  "sfx": "gear-metal-lock",
+  "gain": -8,
+  "see": "The press clicks a CUDA part into a chip",
+  "len": 0.6
+ },
+ {
+  "at": "cut:a2_cuda2:conveyor+1.8",
+  "sfx": "gear-metal-lock",
+  "gain": -8,
+  "see": "The press clicks a CUDA part into a chip",
+  "len": 0.6
+ },
+ {
+  "at": "cut:a2_cuda2:conveyor+3.0",
+  "sfx": "gear-metal-lock",
+  "gain": -8,
+  "see": "The press clicks a CUDA part into a chip",
+  "len": 0.6
+ },
+ {
+  "at": "word:a2_cuda2:cheap+0.0",
+  "sfx": "quick-swoosh-accent",
+  "gain": -8.5,
+  "see": "The CUDA part drops toward the cheap card"
+ },
+ {
+  "at": "word:a2_cuda2:cheap+0.35",
+  "sfx": "gear-metal-lock",
+  "gain": -4,
+  "see": "CUDA clicks into the cheap card",
+  "peak": true
+ },
+ {
+  "at": "cut:a2_cuda2:cash_bin+0.0",
+  "sfx": "papers-moving",
+  "gain": -6.5,
+  "see": "Bills tumble off the conveyor into the bin",
+  "len": 2.5
+ },
+ {
+  "at": "cut:a2_cuda3:lab_hug+0.3",
+  "sfx": "sparkle-magic",
+  "gain": -8.5,
+  "see": "Two scientists hug the CUDA card, hearts float up"
+ },
+ {
+  "at": "cut:a2_cuda3:gamer_meh+0.0",
+  "sfx": "sparkle-arcade",
+  "gain": -8.7,
+  "see": "The gamer's game blips on",
+  "len": 1.5
+ },
+ {
+  "at": "word:a2_cuda3:shareholders-0.1",
+  "sfx": "sweep-small",
+  "gain": -6.5,
+  "see": "The investors fold their arms"
+ },
+ {
+  "at": "cut:a2_cuda3:shop_line+1.0",
+  "sfx": "correct-ding",
+  "gain": -10,
+  "see": "The till rings as the first gamer lifts his card"
+ },
+ {
+  "section": "Act II \u00b7 2008"
+ },
+ {
+  "at": "cut:a2_2008:laptop+0.0",
+  "sfx": "fire-crackle",
+  "gain": -8.6,
+  "see": "The laptop smokes and flickers",
+  "len": 4.0
+ },
+ {
+  "at": "cut:a2_2008:laptops+0.25",
+  "sfx": "light-switch",
+  "gain": 3.8,
+  "see": "Laptop screens go dark"
+ },
+ {
+  "at": "cut:a2_2008:laptops+0.6",
+  "sfx": "light-switch",
+  "gain": 3.8,
+  "see": "Laptop screens go dark"
+ },
+ {
+  "at": "cut:a2_2008:laptops+0.95",
+  "sfx": "light-switch",
+  "gain": 3.8,
+  "see": "Laptop screens go dark"
+ },
+ {
+  "at": "cut:a2_2008:laptops+1.3",
+  "sfx": "light-switch",
+  "gain": 3.8,
+  "see": "Laptop screens go dark"
+ },
+ {
+  "at": "cut:a2_2008:money_bag+1.3",
+  "sfx": "money-bag-drop",
+  "gain": -6,
+  "see": "Jensen sets the $200M bag on the REPAIRS shelf"
+ },
+ {
+  "at": "cut:a2_2008:repair+0.1",
+  "sfx": "metal-tap-pin",
+  "gain": -8.5,
+  "see": "The screwdriver turns a screw"
+ },
+ {
+  "at": "cut:a2_2008:repair+0.35",
+  "sfx": "sweep-small",
+  "gain": -6.5,
+  "see": "The back panel slides off"
+ },
+ {
+  "at": "cut:a2_2008:repair+1.35",
+  "sfx": "gear-metal-lock",
+  "gain": -8,
+  "see": "The new chip clicks in"
+ },
+ {
+  "at": "word:a2_2008:drops+0.0",
+  "sfx": "suspense-bass",
+  "gain": -8,
+  "see": "The ticker plunges by a third",
+  "len": 1.5
+ },
+ {
+  "at": "word:a2_2008:financial-0.2",
+  "sfx": "thunder-rumble",
+  "gain": -8,
+  "see": "Grey clouds roll in as the skyline loses its colour",
+  "len": 2.5
+ },
+ {
+  "at": "word:a2_2008:three-0.1",
+  "sfx": "whoosh-air",
+  "gain": -10,
+  "see": "Three quarters of the pie fall away"
+ },
+ {
+  "at": "word:a2_2008:paying+0.8",
+  "sfx": "coin-ding",
+  "gain": -8,
+  "see": "Jensen's coin drops into the CUDA jar"
+ }
+]

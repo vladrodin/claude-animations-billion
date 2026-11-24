@@ -1,0 +1,143 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url(../../../../toolkit/fonts/Anton-Regular.ttf)}
+@font-face{font-family:Garamond;src:url(../../../../toolkit/fonts/EBGaramond.ttf)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0b0c10;font-family:"Avenir Next","Helvetica Neue",sans-serif;padding:24px;width:1360px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.card{background:#14171f;border:1px solid #262b36;border-radius:14px;overflow:hidden}
+.hdr{padding:10px 16px;background:#1a1e28;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #262b36}
+.hdr h2{color:#fff;font-size:15px;font-weight:700}
+.sws{display:flex;gap:6px}
+.sw{width:14px;height:14px;border-radius:50%;border:1px solid rgba(255,255,255,.25)}
+.th{width:640px;height:360px;position:relative;overflow:hidden;background:#000}
+
+/* T1: Dramatic Fall Split (Obsidian + Crimson) */
+.t1-img{position:absolute;left:-270px;top:0;width:910px;height:360px;object-fit:cover;object-position:85% 20%}
+.t1-grad{position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,10,14,.15) 0%,rgba(8,10,14,.35) 52%,rgba(14,10,14,.94) 66%,#14090d 100%)}
+.t1-r{position:absolute;right:0;top:0;bottom:0;width:255px;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:18px;text-align:center;border-left:4px solid #e63946}
+.t1-r .tag{background:#e63946;color:#fff;font-family:Anton;font-size:20px;letter-spacing:2px;padding:3px 14px;border-radius:6px;margin-bottom:8px}
+.t1-r .big{font-family:Anton;font-size:78px;color:#ffffff;line-height:.92;text-shadow:0 4px 16px rgba(230,57,70,.6)}
+.t1-r .big span{color:#ff4757}
+.t1-r .sub{font-family:Anton;font-size:28px;color:#ffd84a;margin-top:8px;letter-spacing:1px}
+.t1-l{position:absolute;left:18px;top:16px;font-family:Anton;font-size:32px;color:#a6e35a;-webkit-text-stroke:2px #0b0d12;paint-order:stroke fill}
+
+/* T2: Editorial Cream & Ink (Light Mode Pop) */
+.t2{background:#f6f1e3;padding:16px;display:flex;flex-direction:column;justify-content:space-between}
+.t2-top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px solid #14161d;padding-bottom:6px}
+.t2-top h1{font-family:Anton;font-size:48px;color:#14161d;line-height:1;letter-spacing:1px}
+.t2-top h1 b{color:#1e8449;font-weight:400}
+.t2-top span{font-family:Garamond;font-size:20px;font-weight:700;color:#c0392b;letter-spacing:1px}
+.t2-pics{display:grid;grid-template-columns:1fr 1fr;gap:14px;flex:1;margin:12px 0;position:relative}
+.t2-p{border:4px solid #14161d;border-radius:8px;overflow:hidden;position:relative;box-shadow:4px 4px 0 #14161d}
+.t2-p img{position:absolute;top:0;height:100%;width:200%;object-fit:cover}
+.t2-p.l img{left:0}.t2-p.r img{right:0}
+.t2-p .yr{position:absolute;bottom:6px;left:8px;background:#14161d;color:#f6f1e3;font-family:Anton;font-size:22px;padding:1px 10px;border-radius:4px}
+.t2-stamp{position:absolute;right:24px;top:18px;border:4px solid #c0392b;color:#c0392b;background:rgba(246,241,227,.92);font-family:Anton;font-size:26px;padding:2px 10px;border-radius:6px;transform:rotate(10deg);z-index:5}
+.t2-bot{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:800;letter-spacing:2px;color:#14161d}
+
+/* T3: Big Number Hero (Minimalist MagnatesMedia / Bloomberg) */
+.t3{background:#0a0d12}
+.t3 img{position:absolute;right:-35px;top:0;width:720px;height:360px;object-fit:cover;object-position:92% 18%}
+.t3-grad{position:absolute;inset:0;background:linear-gradient(90deg,#090c10 0%,#090c10 38%,rgba(9,12,16,.72) 55%,rgba(9,12,16,.08) 78%,rgba(9,12,16,.2) 100%)}
+.t3-txt{position:absolute;left:28px;top:0;bottom:0;width:300px;display:flex;flex-direction:column;justify-content:center}
+.t3-txt .k{font-size:14px;font-weight:800;letter-spacing:3px;color:#8ce024;margin-bottom:4px}
+.t3-txt .n{font-family:Anton;font-size:112px;color:#ffd84a;line-height:.88;text-shadow:0 6px 24px rgba(255,216,74,.25)}
+.t3-txt .s{font-family:Anton;font-size:32px;color:#ffffff;margin-top:10px;letter-spacing:1px}
+.t3-txt .d{display:inline-block;margin-top:12px;background:rgba(230,57,70,.2);border:1.5px solid #e63946;color:#ff6b7a;font-family:Anton;font-size:20px;padding:3px 12px;border-radius:6px;width:fit-content}
+
+/* T4: 3-Act Timeline Strip */
+.t4{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;background:#0c0f16}
+.t4-col{position:relative;overflow:hidden}
+.t4-col img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.t4-col.c1 img{width:220%;left:-10%}.t4-col.c2 img{filter:saturate(.18) brightness(.75)}.t4-col.c3 img{width:220%;right:-15%;left:auto}
+.t4-col .ov{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,14,22,.65) 0%,rgba(10,14,22,.12) 45%,rgba(10,14,22,.82) 100%)}
+.t4-col .top{position:absolute;top:12px;left:0;right:0;text-align:center;font-family:Anton;font-size:34px;color:#fff;-webkit-text-stroke:2px #0c0f16;paint-order:stroke fill}
+.t4-col .bot{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-family:Anton;font-size:30px;letter-spacing:1px}
+
+/* T5: Pop-Art Canary & Black (Maximum Feed Punch) */
+.t5{background:#ffd60a;position:relative}
+.t5-split{position:absolute;inset:14px;border:5px solid #111216;border-radius:12px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;background:#111216;gap:6px}
+.t5-p{position:relative;overflow:hidden}
+.t5-p img{position:absolute;top:0;height:100%;width:205%;object-fit:cover}
+.t5-p.l img{left:0}.t5-p.r img{right:0}
+.t5-banner{position:absolute;left:50%;bottom:24px;transform:translateX(-50%) rotate(-2deg);background:#111216;border:4px solid #ffd60a;padding:6px 28px;border-radius:10px;box-shadow:6px 6px 0 #ff2e4c;z-index:8;white-space:nowrap}
+.t5-banner span{font-family:Anton;font-size:48px;color:#ffd60a;letter-spacing:1.5px}
+.t5-banner b{color:#00e676;font-weight:400}
+.t5-badge{position:absolute;left:26px;top:24px;background:#ff2e4c;color:#fff;border:3px solid #111216;font-family:Anton;font-size:26px;padding:2px 14px;border-radius:8px;transform:rotate(-4deg);z-index:8;box-shadow:3px 3px 0 #111216}
+
+/* T6: Clean Cinema Teal & Glass Ticker */
+.t6{background:#0b1e24}
+.t6 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:contrast(1.06) saturate(.95)}
+.t6-tint{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,22,28,.32) 0%,rgba(8,22,28,.05) 45%,rgba(8,22,28,.86) 100%)}
+.t6-top{position:absolute;top:16px;left:22px;right:22px;display:flex;justify-content:space-between}
+.t6-pill{background:rgba(10,24,30,.75);backdrop-filter:blur(6px);border:1.5px solid rgba(255,255,255,.25);color:#f4f1de;font-family:Anton;font-size:28px;padding:2px 16px;border-radius:99px;letter-spacing:2px}
+.t6-glass{position:absolute;left:22px;right:22px;bottom:16px;background:rgba(9,20,26,.82);backdrop-filter:blur(10px);border:1.5px solid rgba(46,229,157,.45);border-radius:14px;padding:10px 22px;display:flex;justify-content:space-between;align-items:center}
+.t6-g1{font-family:Anton;font-size:38px;color:#e09f3e}.t6-g2{font-family:Anton;font-size:44px;color:#2ee59d}.t6-g3{font-family:Anton;font-size:38px;color:#ff5c5c}
+.t6-ar{color:#9aa3ad;font-family:Anton;font-size:28px}
+</style></head><body>
+<div class="grid">
+
+  <div class="card">
+    <div class="hdr"><h2>T1 · The Fall Split (Obsidian &amp; Crimson — Curiosity Hook)</h2><div class="sws"><div class="sw" style="background:#090b0e"></div><div class="sw" style="background:#e63946"></div><div class="sw" style="background:#76b900"></div><div class="sw" style="background:#ffd84a"></div></div></div>
+    <div class="th">
+      <img class="t1-img" src="nvidia_thumb_mage_raw.jpg"/>
+      <div class="t1-grad"></div>
+      <div class="t1-l">$5.76T PEAK</div>
+      <div class="t1-r"><div class="tag">6 WEEKS LATER</div><div class="big"><span>-$2T</span></div><div class="sub">AND HE&#39;S GONE</div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="hdr"><h2>T2 · Editorial Cream &amp; Ink (Light Mode — Economist Pop)</h2><div class="sws"><div class="sw" style="background:#f6f1e3"></div><div class="sw" style="background:#14161d"></div><div class="sw" style="background:#1e8449"></div><div class="sw" style="background:#c0392b"></div></div></div>
+    <div class="th t2">
+      <div class="t2-top"><h1>$40K → <b>$5.76 TRILLION</b></h1><span>THE FULL STORY</span></div>
+      <div class="t2-pics">
+        <div class="t2-p l"><img src="nvidia_thumb_mage_raw.jpg"/><div class="yr">1993</div></div>
+        <div class="t2-p r"><img src="nvidia_thumb_mage_raw.jpg"/><div class="yr">2026</div></div>
+        <div class="t2-stamp">-$2T FALL</div>
+      </div>
+      <div class="t2-bot"><span>DINER BOOTH TO WORLD&#39;S #1</span><span style="color:#1e8449">BILLION COUNTER</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="hdr"><h2>T3 · Big Number Hero (Minimalist Bloomberg / Magnates)</h2><div class="sws"><div class="sw" style="background:#0a0d12"></div><div class="sw" style="background:#ffd84a"></div><div class="sw" style="background:#8ce024"></div><div class="sw" style="background:#e63946"></div></div></div>
+    <div class="th t3">
+      <img src="nvidia_thumb_mage_raw.jpg"/>
+      <div class="t3-grad"></div>
+      <div class="t3-txt"><div class="k">STARTED WITH $40K</div><div class="n">$5.76T</div><div class="s">THEN LOST $2T</div><div class="d">▼ 6 WEEKS</div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="hdr"><h2>T4 · 3-Act Timeline Strip (Rise → Crash → Empire)</h2><div class="sws"><div class="sw" style="background:#f59e0b"></div><div class="sw" style="background:#64748b"></div><div class="sw" style="background:#76b900"></div><div class="sw" style="background:#0c0f16"></div></div></div>
+    <div class="th t4">
+      <div class="t4-col c1"><img src="nvidia_thumb_mage_raw.jpg"/><div class="ov"></div><div class="top">1993</div><div class="bot" style="color:#ffd84a">$40,000</div></div>
+      <div class="t4-col c2"><img src="../art/img/wall_street.jpg"/><div class="ov"></div><div class="top">2008</div><div class="bot" style="color:#ff5c5c">-75% CRASH</div></div>
+      <div class="t4-col c3"><img src="nvidia_thumb_mage_raw.jpg"/><div class="ov"></div><div class="top">2026</div><div class="bot" style="color:#a6e35a">$5.76T</div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="hdr"><h2>T5 · Pop-Art Canary &amp; Black (Maximum Mobile CTR)</h2><div class="sws"><div class="sw" style="background:#ffd60a"></div><div class="sw" style="background:#111216"></div><div class="sw" style="background:#00e676"></div><div class="sw" style="background:#ff2e4c"></div></div></div>
+    <div class="th t5">
+      <div class="t5-split">
+        <div class="t5-p l"><img src="nvidia_thumb_mage_raw.jpg"/></div>
+        <div class="t5-p r"><img src="nvidia_thumb_mage_raw.jpg"/></div>
+      </div>
+      <div class="t5-badge">33 YEARS</div>
+      <div class="t5-banner"><span>$0 → <b>$5.76 TRILLION</b></span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="hdr"><h2>T6 · Cinema Teal &amp; Glass Ticker (Sleek Modern Doc)</h2><div class="sws"><div class="sw" style="background:#0d2b33"></div><div class="sw" style="background:#e09f3e"></div><div class="sw" style="background:#2ee59d"></div><div class="sw" style="background:#ff5c5c"></div></div></div>
+    <div class="th t6">
+      <img src="nvidia_thumb_mage_raw.jpg"/>
+      <div class="t6-tint"></div>
+      <div class="t6-top"><div class="t6-pill">1993</div><div class="t6-pill" style="border-color:#2ee59d;color:#2ee59d">2026</div></div>
+      <div class="t6-glass"><span class="t6-g1">$40K</span><span class="t6-ar">→</span><span class="t6-g2">$5.76T</span><span class="t6-ar">→</span><span class="t6-g3">-$2T</span></div>
+    </div>
+  </div>
+
+</div></body></html>

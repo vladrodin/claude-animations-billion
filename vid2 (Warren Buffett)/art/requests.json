@@ -1,0 +1,210 @@
+{
+ "buffett_grocery": {
+  "request_id": "4cf95476-71d2-4a8f-800a-cd1a4d9f20c0",
+  "status": "completed",
+  "architecture": "gpt_image_2",
+  "model_id": "gpt-image-2.5-sunburst",
+  "created_at": "2026-11-21T09:23:47.466Z",
+  "updated_at": "2026-11-21T09:24:06.901Z",
+  "billing": {
+   "mode": "gems",
+   "gems_charged": 37
+  },
+  "result": {
+   "type": "image",
+   "url": "https://cdn3.mage.space/temp/30d/creations/YPyF34acTGZ2R63hCHydipKmgNf1/image/cb61788619604da41df6d1f14b41402d.jpg",
+   "width": 2688,
+   "height": 1536,
+   "seed": -1,
+   "expires_at": "2026-12-21T09:23:47.466Z",
+   "moderation": {
+    "nsfw": false
+   }
+  },
+  "error": null,
+  "status_url": "https://api.mage.space/v1/requests/4cf95476-71d2-4a8f-800a-cd1a4d9f20c0/status",
+  "cancel_url": "https://api.mage.space/v1/requests/4cf95476-71d2-4a8f-800a-cd1a4d9f20c0/cancel"
+ },
+ "nebraska_farm": {
+  "request_id": "02ebd99d-1d65-4c81-ab24-b21957490d31",
+  "status": "completed",
+  "architecture": "gpt_image_2",
+  "model_id": "gpt-image-2.5-sunburst",
+  "created_at": "2026-11-21T09:23:48.402Z",
+  "updated_at": "2026-11-21T09:24:07.719Z",
+  "billing": {
+   "mode": "gems",
+   "gems_charged": 37
+  },
+  "result": {
+   "type": "image",
+   "url": "https://cdn3.mage.space/temp/30d/creations/YPyF34acTGZ2R63hCHydipKmgNf1/image/d264963816bdef537315918bfc0302f8.jpg",
+   "width": 2688,
+   "height": 1536,
+   "seed": -1,
+   "expires_at": "2026-12-21T09:23:48.402Z",
+   "moderation": {
+    "nsfw": false
+   }
+  },
+  "error": null,
+  "status_url": "https://api.mage.space/v1/requests/02ebd99d-1d65-4c81-ab24-b21957490d31/status",
+  "cancel_url": "https://api.mage.space/v1/requests/02ebd99d-1d65-4c81-ab24-b21957490d31/cancel"
+ },
+ "omaha_street": {
+  "request_id": "303c03dd-3270-4345-9f23-31e06db9714b",
+  "status": "completed",
+  "architecture": "gpt_image_2",
+  "model_id": "gpt-image-2.5-sunburst",
+  "created_at": "2026-11-21T09:23:44.197Z",
+  "updated_at": "2026-11-21T09:24:03.462Z",
+  "billing": {
+   "mode": "gems",
+   "gems_charged": 37
+  },
+  "result": {
+   "type": "image",
+   "url": "https://cdn3.mage.space/temp/30d/creations/YPyF34acTGZ2R63hCHydipKmgNf1/image/02661a27ca3ecdf363a4d15e5240fec6.jpg",
+   "width": 2688,
+   "height": 1536,
+   "seed": -1,
+   "expires_at": "2026-12-21T09:23:44.197Z",
+   "moderation": {
+    "nsfw": false
+   }
+  },
+  "error": null,
+  "status_url": "https://api.mage.space/v1/requests/303c03dd-3270-4345-9f23-31e06db9714b/status",
+  "cancel_url": "https://api.mage.space/v1/requests/303c03dd-3270-4345-9f23-31e06db9714b/cancel"
+ },
+ "omaha_house": {
+  "request_id": "83bf666f-148e-40bf-9fc5-d40f23f2ea51",
+  "status": "completed",
+  "architecture": "gpt_image_2",
+  "model_id": "gpt-image-2.5-sunburst",
+  "created_at": "2026-11-21T09:23:56.357Z",
+  "updated_at": "2026-11-21T09:24:19.436Z",
+  "billing": {
+   "mode": "gems",
+   "gems_charged": 37
+  },
+  "result": {
+   "type": "image",
+   "url": "https://cdn3.mage.space/temp/30d/creations/YPyF34acTGZ2R63hCHydipKmgNf1/image/97bd048d2716fbb921371299b8fea5ef.jpg",
+   "width": 2688,
+   "height": 1536,
+   "seed": -1,
+   "expires_at": "2026-12-21T09:23:56.357Z",
+   "moderation": {
+    "nsfw": false
+   }
+  },
+  "error": null,
+  "status_url": "https://api.mage.space/v1/requests/83bf666f-148e-40bf-9fc5-d40f23f2ea51/status",
+  "cancel_url": "https://api.mage.space/v1/requests/83bf666f-148e-40bf-9fc5-d40f23f2ea51/cancel"
+ },
+ "omaha_bedroom_office": {
+  "request_id": "a02577f4-f3f1-4e9e-84dd-380b4f5b2b8f",
+  "status": "completed",
+  "architecture": "gpt_image_2",
+  "model_id": "gpt-image-2.5-sunburst",
+  "created_at": "2026-11-21T09:24:19.112Z",
+  "updated_at": "2026-11-21T09:24:36.094Z",
+  "billing": {
+   "mode": "gems",
+   "gems_charged": 37
+  },
+  "result": {
+   "type": "image",
+   "url": "https://cdn3.mage.space/temp/30d/creations/YPyF34acTGZ2R63hCHydipKmgNf1/image/5a7fa636d4f34ea72984778c95680449.jpg",
+   "width": 2688,
+   "height": 1536,
+   "seed": -1,
+   "expires_at": "2026-12-21T09:24:19.112Z",
+   "moderation": {
+    "nsfw": false
+   }
+  },
+  "error": null,
+  "status_url": "https://api.mage.space/v1/requests/a02577f4-f3f1-4e9e-84dd-380b4f5b2b8f/status",
+  "cancel_url": "https://api.mage.space/v1/requests/a02577f4-f3f1-4e9e-84dd-380b4f5b2b8f/cancel"
+ },
+ "berkshire_mill": {
+  "request_id": "6b1d5752-96bf-4487-8a03-d33104839b8a",
+  "status": "completed",
+  "architecture": "gpt_image_2",
+  "model_id": "gpt-image-2.5-sunburst",
+  "created_at": "2026-11-21T09:24:14.252Z",
+  "updated_at": "2026-11-21T09:24:33.393Z",
+  "billing": {
+   "mode": "gems",
+   "gems_charged": 37
+  },
+  "result": {
+   "type": "image",
+   "url": "https://cdn3.mage.space/temp/30d/creations/YPyF34acTGZ2R63hCHydipKmgNf1/image/8d9a4eaa00e12c2ae303a495776b614e.jpg",
+   "width": 2688,
+   "height": 1536,
+   "seed": -1,
+   "expires_at": "2026-12-21T09:24:14.252Z",
+   "moderation": {
+    "nsfw": false
+   }
+  },
+  "error": null,
+  "status_url": "https://api.mage.space/v1/requests/6b1d5752-96bf-4487-8a03-d33104839b8a/status",
+  "cancel_url": "https://api.mage.space/v1/requests/6b1d5752-96bf-4487-8a03-d33104839b8a/cancel"
+ },
+ "geico_hq": {
+  "request_id": "202817f5-efa2-41fd-9903-118503ac1f31",
+  "status": "completed",
+  "architecture": "gpt_image_2",
+  "model_id": "gpt-image-2.5-sunburst",
+  "created_at": "2026-11-21T09:24:25.777Z",
+  "updated_at": "2026-11-21T09:24:44.903Z",
+  "billing": {
+   "mode": "gems",
+   "gems_charged": 37
+  },
+  "result": {
+   "type": "image",
+   "url": "https://cdn3.mage.space/temp/30d/creations/YPyF34acTGZ2R63hCHydipKmgNf1/image/4b6218b582457cdff8c4dcd403d39bf3.jpg",
+   "width": 2688,
+   "height": 1536,
+   "seed": -1,
+   "expires_at": "2026-12-21T09:24:25.777Z",
+   "moderation": {
+    "nsfw": false
+   }
+  },
+  "error": null,
+  "status_url": "https://api.mage.space/v1/requests/202817f5-efa2-41fd-9903-118503ac1f31/status",
+  "cancel_url": "https://api.mage.space/v1/requests/202817f5-efa2-41fd-9903-118503ac1f31/cancel"
+ },
+ "sees_shop": {
+  "request_id": "9ab59b0b-8577-481b-9eab-80100beed532",
+  "status": "completed",
+  "architecture": "gpt_image_2",
+  "model_id": "gpt-image-2.5-sunburst",
+  "created_at": "2026-11-21T09:24:29.129Z",
+  "updated_at": "2026-11-21T09:24:50.753Z",
+  "billing": {
+   "mode": "gems",
+   "gems_charged": 37
+  },
+  "result": {
+   "type": "image",
+   "url": "https://cdn3.mage.space/temp/30d/creations/YPyF34acTGZ2R63hCHydipKmgNf1/image/8b3c1ecd1af3817ec278c257f1fed6e3.jpg",
+   "width": 2688,
+   "height": 1536,
+   "seed": -1,
+   "expires_at": "2026-12-21T09:24:29.129Z",
+   "moderation": {
+    "nsfw": false
+   }
+  },
+  "error": null,
+  "status_url": "https://api.mage.space/v1/requests/9ab59b0b-8577-481b-9eab-80100beed532/status",
+  "cancel_url": "https://api.mage.space/v1/requests/9ab59b0b-8577-481b-9eab-80100beed532/cancel"
+ }
+}

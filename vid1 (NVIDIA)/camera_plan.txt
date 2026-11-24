@@ -1,0 +1,338 @@
+## cold_1
+@angle: [stage_wide] LowAngle, Wide: the empty keynote stage, the giant NVIDIA logo glowing, spotlights sweeping; PushIn
+@cut "is the value": [stage_screen] Medium on the giant stage screen: a big arrow on it swings up toward the counter in the corner
+@cut "Five point seven": [stage_logo] CloseUp on the logo at full light; the counter rolls up and stops
+@cut "Six weeks later": [stage_lights] Wide: the spotlights switch off, row by row
+@cut "And the man": [stage_mic] CloseUp: an empty mic stand at centre stage in one last light, which goes out
+## cold_2
+@angle: [rewind] Wide: the dark stage smears sideways like a rewinding tape; calendar pages fly backward, 2026 to 1993
+@cut "Picture a booth": [dennys_ext] Wide: the Denny's sign glowing at night, a car's lights passing
+@cut "the cheap all-night": [booth_wide] Wide: the empty booth, three coffee cups steaming; PushIn
+@cut "where the whole company": [booth_cups] CloseUp: the three cups and a few crumpled dollar bills on the table
+@cut "Keep an eye": [booth_window] Medium: the booth window at night; the counter in the corner pulses
+## title
+@angle: [booth_wide] Wide: the title card drops over the booth
+@cut "Every rise": [title_strip] Medium: a strip of little charts slides past: one shoots up, one crashes
+@cut "I'll be keeping": [booth_pad] CloseUp: a waitress's order pad on the table; a pen ticks a score mark
+## a1_card
+@angle: [school_gate] Wide: the act card over green Kentucky hills; a small boy with a suitcase walks up to a plain brick school, seen from behind
+## a1_kid
+@angle: [bus_stop] Wide: a bus pulls away; the boy (9) and his older brother stand with suitcases in green hills
+@cut "is nine years old": [kid_close] CloseUp: young Jensen looking up; an age tag pops: 9
+@cut "His parents have sent": [plane_map] Wide: a little plane flies a dotted line across a map to America
+@cut "for a better education": [brothers] Medium: the brothers side by side; the older one takes his hand
+@cut "They end up": [school_low] LowAngle: the strict brick school looms over the two boys; a bell swings
+@cut "rural Kentucky": [school_hills] Wide: the school alone in the hills; tag KENTUCKY
+## a1_toilets
+@angle: [bath_wide] Wide: a row of stalls; Jensen scrubs one, sleeves rolled up
+@cut "Every single day": [bath_days] Medium: same toilet, same brush; a day tag flips MON, TUE, WED, THU fast
+@cut "A future billionaire": [bath_low] LowAngle hero shot: the boy holds the brush up like a sword
+@cut "with a toilet brush": [bath_brush] CloseUp: the brush; one drip falls
+## a1_teen
+@angle: [dennys_day] Wide: a Denny's in daylight, tag PORTLAND, OREGON; teenage Jensen in an apron walks in
+@cut "He washes dishes": [sink] Medium: teen Jensen at the sink, a tower of plates
+@cut "and waits on them": [pour] CloseUp: he pours coffee for a customer
+@cut "After that": [lecture] Wide: a lecture hall; he sits in the front row, a circuit diagram on the board
+@cut "design chips": [chip_desk] Medium: a young engineer at a desk drawing a chip layout
+## a1_meet
+@angle: [booth_wide] Wide: Jensen slides into the booth
+@cut "Chris Malachowsky": [friends_in] Medium: Chris and then Curtis slide in, each name tag popping on his name
+@cut "PCs are about": [pc_game] Insert: a beige PC with a 3D game stuttering frame by frame
+@cut "can't draw them": [cpu_sweat] CloseUp: a little CPU chip sweating, drawing one triangle at a time
+@cut "They want to build": [napkin] TopDown: the napkin; Jensen's pen draws a chip labelled DRAW
+@cut "The three of them": [dennys_ext] Wide: the Denny's at night; tag SAN JOSE
+@cut "keep talking for hours": [booth_clock] Wide: the waitress pours three coffees; the three talk; the wall clock spins forward hours, cups refilled
+## a1_found
+@angle: [booth_shake] Medium: three hands meet over the table; tag APRIL 1993
+@cut "Together they put": [booth_cash] TopDown: three piles of savings slide into the middle of the table
+@cut "In the chip business": [booth_wide] Wide: the three look at the small pile; tag $40,000
+@cut "rounding error": [calc] CloseUp: a calculator: 40,000 rounds to 0
+## a1_name
+@angle: [office_wide] Wide: a tiny rented office, three desks, cardboard boxes
+@cut "starts with NV": [screen_files] Insert: a monitor listing files NV1, NV2, NV3
+@cut "They want a name": [name_board] Medium: Jensen at the whiteboard, names crossed out
+@cut "in Latin": [latin_book] CloseUp: a fat Latin dictionary flips open to INVIDIA
+@cut "It means envy": [name_envy] Medium: the board says INVIDIA, the first I wipes off to NVIDIA; the three friends' eyes turn green for a beat
+## a1_nv1
+@angle: [lab_wide] Wide: the lab; Curtis unboxes the NV1 card; tag 1995
+@cut "their first product": [nv1_card] CloseUp: the NV1 card on a cloth; a die rolls beside it
+@cut "Every other company": [tri_screens] Medium: the other screens: worlds made of flat triangles
+@cut "The NV1 builds": [teapot] CloseUp: Curtis's screen: a smooth curved teapot; Jensen leans in, proud
+@cut "Then Microsoft": [ms_letter] Insert: a letter slides onto the desk: ONE STANDARD FOR EVERY WINDOWS GAME
+@cut "It's called": [dx_sign] Medium: a sign DIRECTX on a tower of triangles
+@cut "built on triangles": [j_uneasy] CloseUp: Jensen's smile drops
+## a1_flop
+@angle: [nv1_talk] Medium: an NV1 box gives off a bubble of curly squiggles; nobody answers
+@cut "nobody else uses": [shop_shelf] Wide: a shop; a customer walks past the NV1 shelf without looking
+@cut "It doesn't sell": [boxes_stack] Wide: NV1 boxes stacked to the ceiling in the office; Jensen slumps
+## a1_sega1
+@angle: [contract] CloseUp: a Sega contract pinned to the wall
+@cut "Sega, the console": [console] Insert: a console box with a question mark: NEXT MACHINE
+@cut "has hired NVIDIA": [lab_cheer] Wide: the team cheers around the contract
+@cut "The engineers can see": [diagram] Medium: engineers stare at a diagram of curved surfaces
+@cut "the same dead-end": [dead_end] CloseUp: a DEAD END road sign pinned over the diagram; the engineers turn to Jensen
+## a1_sega2
+@angle: [sega_tower] Wide: a tall Tokyo office tower; tag TOKYO
+@cut "Shoichiro Irimajiri": [sega_wide] Wide: the long office; Irimajiri behind a long desk, name tag; Jensen walks in, small
+@cut "tells him the truth": [bow] Medium: Jensen bows deeply
+@cut "design is wrong": [iri_cu] CloseUp: Irimajiri's eyebrows rise
+@cut "Then he does": [sega_ots] OverShoulder from behind Irimajiri: Jensen straightens up
+@cut "He asks to be paid": [j_hand] CloseUp: Jensen holds out an open hand, a sweat drop
+@cut "or NVIDIA goes under": [sinking] Insert: a tiny NVIDIA logo sinking in water
+## a1_sega3
+@angle: [sega_wide] Wide: a long silence; the wall clock ticks; both stay still
+@cut "Instead": [iri_nod] CloseUp: Irimajiri nods
+@cut "five million": [cheque] TopDown: a cheque for $5,000,000 slides across the desk
+@cut "Years later": [hourglass] CloseUp: an hourglass labelled 6 MONTHS starts running
+@cut "I'd put that on the counter": [cheque_fly] Medium: the cheque flutters up toward the counter in the corner and bounces off
+## a1_thirty
+@angle: [lab_desks] Wide: rows of desks; staff stand and carry boxes out, chairs pushed in
+@cut "more than half": [empty_desks] Wide: half the desks empty, one plant left
+@cut "one month of payroll": [calendar] CloseUp: the calendar with thirty days circled; a pen crosses them off
+@cut "From then on": [board_30] Medium: Jensen writes a big 30 on the whiteboard
+@cut "year after year": [years] Wide: the same board; the calendar flips 1997, 1998, 1999 as the team changes
+@cut "thirty days from": [team_cu] CloseUp: the team's faces looking at the 30
+## a1_riva
+@angle: [lab_clock] CloseUp: the wall clock ticking fast
+@cut "they build": [lab_night] Wide: the team works through the night, pizza boxes, screens full of triangles
+@cut "Triangles": [want_icons] Insert: three icons pop in time: a triangle, DIRECTX, a speed arrow
+@cut "The RIVA 128": [riva_box] CloseUp: a RIVA 128 box lands; tag 1997
+@cut "a million cards": [shop_empty] Wide: the shop shelf empties of RIVA boxes in fast jumps; a tally counts to 1,000,000
+@cut "They survive": [lab_breath] Medium: Jensen sits down and breathes out; the team slumps in relief
+## a2_card
+@angle: [j_hungry] Wide: the act card over Wall Street; Jensen cracks his knuckles, eyes on the exchange
+## a2_ipo
+@angle: [exchange_wide] Wide: the exchange floor; Jensen on the balcony rings the bell
+@cut "Anyone can now": [pie] Insert: an NVIDIA pie; one slice lifts off with a price tag
+@cut "twelve dollars": [ticker] CloseUp: the ticker: NVDA $12.00 up
+@cut "By the end": [floor_cheer] Wide: traders' arms go up; confetti
+@cut "my counter reads": [j_glance] Medium: Jensen glances up toward the counter in the corner
+## a2_gpu
+@angle: [gf_box] CloseUp: the GeForce 256 box spins in
+@cut "and calls it": [gpu_letters] Insert: the letters G, P, U stamp onto the box one by one
+@cut "short for": [gpu_spell] Medium: the letters unfold into GRAPHICS PROCESSING UNIT
+@cut "Plenty of chips": [old_chips] Wide: a museum shelf of older chips, each doodling a picture
+@cut "print the word": [gpu_stamp] CloseUp: a stamp prints GPU on a box
+@cut "the word sticks": [shop_gpu] Wide: a shop where every box now says GPU
+## a2_3dfx
+@angle: [stands] Medium: gamers in the stands wave Voodoo flags
+@cut "and its Voodoo": [track_wide] Wide: a race track with two lanes: NVIDIA green and VOODOO; the Voodoo runner waves to the crowd
+@cut "a new chip every": [relay] Medium: NVIDIA runners hand off a new chip baton every lap; tag EVERY 6 MONTHS
+@cut "can't keep up": [voodoo_tired] CloseUp: the Voodoo runner panting, falling behind
+@cut "Microsoft picks": [xbox] Wide: an Xbox drops from the sky onto NVIDIA's lane
+@cut "By December": [finish] Wide: Jensen at the finish line; the Voodoo runner sits down
+@cut "buys what's left": [flag_fold] CloseUp: Jensen picks up the Voodoo flag and folds it into his pocket
+## a2_peak01
+@angle: [street_crowd] Wide: Jensen in a suit waves to a crowd on Wall Street
+@cut "the counter passes": [j_wave] CloseUp: Jensen waving, confetti falling
+## a2_crash02
+@angle: [bubble] Wide: a giant soap bubble holds tech logos above the street
+@cut "and it pops": [pop] Medium: the bubble pops; the logos fall like loose tiles
+@cut "and a year later": [logo_bounce] CloseUp: the NVIDIA logo hits the pavement and bounces
+@cut "back down": [j_watch] Medium: Jensen on the pavement, hands in pockets, watching
+@cut "Easy come": [j_shrug] CloseUp: Jensen shrugs
+## a2_cuda1
+@angle: [chip_zoom] CloseUp: the camera dives into a graphics chip
+@cut "thousands of tiny": [workers] Wide: inside the chip, thousands of tiny workers each do one sum at once; one big worker beside them does sums one at a time
+@cut "That's perfect": [pixels] Medium: each tiny worker colours one pixel of a game frame
+@cut "Jensen sees": [j_diagram] Medium: Jensen at the diagram; a lightbulb pops
+@cut "weather, medicine": [icons] Insert: icons pop in time: a cloud, a pill, an atom
+@cut "The catch is": [scientist] Medium: a scientist in a lab coat at the chip, stuck
+@cut "disguising their math": [disguise] CloseUp: an equation in a fake moustache, framed like a picture
+## a2_cuda2
+@angle: [banner] Wide: Jensen pulls a cloth off a banner: CUDA; tag 2006
+@cut "lets anyone program": [keyboard] CloseUp: a keyboard; code flows in and the chip lights up
+@cut "To make it work": [conveyor] Wide: a conveyor of chips; a CUDA part clicks into each one
+@cut "even the cheap": [cheap_chip] CloseUp: a cheap gaming card with a small price tag; CUDA clicks in too
+@cut "That costs a fortune": [cash_bin] Medium: cash falls off the end of the conveyor into a bin
+## a2_cuda3
+@angle: [lab_hug] Medium: two scientists hug a CUDA card
+@cut "Gamers don't care": [gamer_meh] CloseUp: a gamer shrugs and keeps playing
+@cut "Shareholders": [boardroom] Wide: investors fold their arms round a table; a chart CUDA REVENUE is blank
+@cut "Gaming money": [shop_line] Wide: gamers queue at a shop and buy cards; the counter climbs
+@cut "almost nineteen": [j_smile] CloseUp: Jensen in the boardroom, a small smile
+## a2_2008
+@angle: [laptop] CloseUp: a laptop smoking on a desk; tag JULY 2008
+@cut "failing inside": [laptops] Wide: rows of laptops flicker off
+@cut "It sets aside": [money_bag] Medium: a money bag $200M goes on a shelf labelled REPAIRS
+@cut "to cover the damage": [repair] CloseUp: a screwdriver opens a dead laptop; a new chip goes in
+@cut "The stock drops": [ticker_drop] CloseUp: the ticker drops a third
+@cut "Two months later": [skyline] Wide: the whole skyline turns grey; tag FINANCIAL CRISIS
+@cut "by the end of the year": [pie_lost] Insert: the NVIDIA pie; three quarters vanish
+@cut "Jensen keeps paying": [cuda_jar] Medium: Jensen at a window slides a coin into a jar labelled CUDA
+## a3_card
+@angle: [street_dark] Wide: the act card over the dark exchange
+@cut "It comes from": [bedroom_wide] Wide: a dark bedroom in Toronto lit by a screen, snow outside; tag TORONTO
+## a3_imagenet
+@angle: [photowall] Wide: a wall of photos; tag IMAGENET 2012
+@cut "asks computers": [guess_screen] Medium: a computer screen guesses labels under the photos
+@cut "over a million": [photos_more] Medium: the wall pulls back into endless photos
+@cut "A cat": [labels] CloseUp: photos get labels on the words: CAT, CAR, MUSHROOM
+@cut "The best programs": [crosses] Medium: red crosses land on one photo in four
+## a3_alex
+@angle: [uoft] Wide: the University of Toronto in snow
+@cut "a student named": [alex_desk] Medium: Alex in a hoodie at his desk; name tag
+@cut "a program that learns": [learn] Insert: a little network looks at cat photos and learns, tick by tick
+@cut "His professor": [hinton] Medium: Hinton leans in over Alex's shoulder; name tag
+@cut "He trains it": [cards_in] CloseUp: two GeForce cards slot into the PC
+@cut "using CUDA": [fans] CloseUp: the fans whirr; the CUDA logo glows on the card
+## a3_win
+@angle: [score] Wide: a scoreboard flips; ALEXNET goes to the top
+@cut "fifteen percent": [score_cu] CloseUp: 15% wrong against 26%
+@cut "The whole field": [conf] Wide: a conference room; researchers turn round in their chairs
+@cut "Neural networks need": [puzzle] Insert: two puzzle pieces, NEURAL NETWORKS and GPU, click together
+@cut "For years": [gamer_night] Medium: a gamer playing at night, the card glowing
+@cut "the hardware AI": [card_brain] CloseUp: the card under the desk, a tiny AI brain glowing inside it
+@cut "You're welcome": [gamer_bow] CloseUp: the gamer takes a little bow
+## a3_dgx
+@angle: [jacket_on] Medium: Jensen, now grey, shrugs on the black leather jacket
+@cut "turns the whole company": [lab_turn] Wide: the lab; every desk swivels toward a sign: AI
+@cut "Its new DGX-1": [dgx] CloseUp: the gold-and-black DGX-1 box
+@cut "In 2016": [openai_door] Wide: Jensen wheels the box into a small office; tag OPENAI, 2016
+@cut "small new lab": [researchers] Medium: a handful of researchers clap
+@cut "He signs the lid": [sign_lid] TopDown: his pen signs the lid; a bow pops on top
+## a3_crypto
+@angle: [miners_in] Wide: miners with pickaxes and headlamps march into a shop
+@cut "They earn digital": [rigs] Medium: rows of cards in rigs; coins pop out
+@cut "They buy every": [armfuls] Wide: miners carry cards out in armfuls
+@cut "gamers can't find": [gamer_shelf] CloseUp: a gamer staring at an empty shelf; a tumbleweed rolls
+@cut "The counter passes": [miner_cheer] Medium: miners cheer under a coin chart going up
+@cut "crypto crashes": [coin_crack] CloseUp: a big coin cracks and falls
+@cut "The miners stop": [miners_out] Wide: the miners drop their pickaxes and walk out
+@cut "a warehouse full": [warehouse] Wide: Jensen alone in a warehouse of unsold boxes
+## a3_mellanox
+@angle: [j_idea] Medium: Jensen at a whiteboard in the lab
+@cut "One chip is fast": [one_chip] CloseUp: one chip on a table
+@cut "thousands of them": [many_chips] Wide: two chips and a cable, then a hundred, then a hall of thousands wired as one
+@cut "In 2019": [mellanox] Medium: a cable spool with the MELLANOX name; tag ISRAEL
+@cut "that wires computers": [wires] Medium: cables snake out and connect a row of computers
+@cut "The price is": [price] CloseUp: a price tag $6.9B flips onto the spool
+## a3_arm
+@angle: [j_look_up] Medium: Jensen looks up and up, past the top of the frame
+@cut "Arm is the British": [arm_bldg] LowAngle, Wide: a huge phone-shaped building labelled ARM, a small Union flag on top
+@cut "inside almost every": [phones] Medium: rows of phones, each with a tiny ARM chip glowing
+@cut "NVIDIA offers": [offer] Medium: Jensen holds up a giant cheque: $40B
+@cut "Rivals and regulators": [chain] Wide: rival logos link arms in front of the building
+@cut "fight it": [flags] Medium: three flags (USA, EU, UK); a calendar flips through eighteen months
+@cut "NVIDIA gives up": [denied] CloseUp: a regulator's stamp lands DENIED on the cheque
+@cut "That's a lot": [j_walk] Wide: Jensen walks away with the crumpled cheque
+## a3_2022
+@angle: [street_grey] Wide: a grey street; red arrows down on every screen
+@cut "loses half": [half] Insert: the NVIDIA logo splits; one half falls away
+@cut "NVIDIA is big": [j_jacket] Medium: Jensen straightens his leather jacket
+@cut "makes gaming cards": [game_box] CloseUp: a gaming card box in his hands
+## a4_card
+@angle: [typing] Wide: the act card over a dark screen with one chat box; fingers type into it, the cursor blinks
+## a4_chatgpt
+@angle: [chat_box] Medium: the chat box answers, words spilling out
+@cut "Yes, the lab": [signed_dgx] CloseUp: the signed DGX-1 in a corner; the signature glints
+@cut "Within two months": [users] Wide: a world map fills with people dots; tag 100 MILLION
+@cut "a hundred million": [crowd_phones] Wide: crowds of people typing on their phones
+@cut "Every answer": [answer_cu] CloseUp: one answer appearing in the chat box
+@cut "thousands of graphics": [hall] Wide: pull back from the chat box: the answer comes from a hall of humming chips
+@cut "exactly the machine": [racks] Medium: rows of racks wired together, green lights
+@cut "Most of them": [rack_logos] CloseUp: NVIDIA logos on most of the racks
+## a4_h100
+@angle: [shop_queue] Wide: a queue of tech bosses (silhouettes) out of a shop door and round the block; sign H100
+@cut "There's a waiting": [list] CloseUp: a very long waiting list unrolls off a clipboard
+@cut "Some startups": [bank_counter] Medium: a founder slides a chip across a bank counter
+@cut "Imagine a bank": [vault_card] CloseUp: a bank vault with a graphics card on a velvet cushion; a little house is turned away at the door
+## a4_tsmc
+@angle: [blueprint] Medium: Jensen draws a chip blueprint
+@cut "doesn't manufacture": [no_factory] Wide: NVIDIA's building with no chimneys; a question mark
+@cut "a company called TSMC": [fab_wide] Wide: a giant clean-room factory; workers in white suits; blueprints go in, chips come out
+@cut "in factories in Taiwan": [island] Wide: an island on a map; tag TAIWAN
+@cut "The island Jensen": [boy_shore] Medium: a faint picture of the boy with his suitcase on the island's shore
+@cut "the most sought-after": [chip_glow] CloseUp: a chip held up in a white glove, glowing
+## a4_china
+@angle: [map] Wide: the map; chips flow from America toward China
+@cut "Washington bans": [wall] Medium: a wall rises in the middle of the map; stamp BANNED
+@cut "The fear is": [shadow] CloseUp: a shadow on the China side; a question mark
+@cut "NVIDIA designs weaker": [small_chip] Medium: a smaller chip slips through a gap in the wall
+@cut "tightens the rules": [wall_taller] Wide: the wall grows taller and the gap closes
+@cut "A huge market": [reach] CloseUp: Jensen's hand reaches over the wall, short of a bag of money
+## a4_trillions
+@angle: [stamp_1] CloseUp: a stamp slams $1 TRILLION; tag MAY 2023
+@cut "the first chipmaker": [podium] Medium: the NVIDIA logo alone on a winners' podium
+@cut "It doubles": [stamp_2] CloseUp: stamp $2 TRILLION
+@cut "In June": [stamp_3] CloseUp: stamp $3 TRILLION
+@cut "passes Microsoft": [overtake] Wide: two logos race; NVIDIA overtakes MICROSOFT
+@cut "My counter can barely": [counter_toy] Insert: a little desk counter spins so fast it smokes
+@cut "Jensen, still": [arena] Wide: a stadium fills; Jensen walks out in the leather jacket under the lights
+@cut "like a rock star": [rock] CloseUp: Jensen raises a fist; the crowd's phones go up
+@cut "His next design": [blackwell] Medium: a BLACKWELL box on a shelf; stamp SOLD OUT
+## a4_deepseek
+@angle: [whale] Medium: a small whale logo pops up on a big screen; tag JAN 2025
+@cut "a powerful AI": [ai_brain] Insert: a small bright AI brain spins up
+@cut "far fewer chips": [stacks] Insert: a short stack of chips next to a tall stack
+@cut "In one day": [crash] Wide: the stage screen turns red; the counter crashes
+@cut "nearly six hundred": [minus600] CloseUp: a tag -$600 BILLION slams down
+@cut "more than any": [record_book] CloseUp: a record book; NVIDIA's name written in red
+@cut "Within months": [queue_back] Wide: the queue of buyers comes back round the block
+## a4_top
+@angle: [stamp_4] CloseUp: stamp $4 TRILLION; tag JULY 2025
+@cut "the first company ever": [podium4] Medium: the NVIDIA logo climbs onto a taller podium
+@cut "That October": [stamp_5] CloseUp: stamp $5 TRILLION
+@cut "On October 5th": [lights_on] Wide: the stage lights come on, row by row
+@cut "it closes at": [stage_full] Wide: the stage from the cold open, now full of light; Jensen with his arms wide
+@cut "That's the number": [stage_logo] CloseUp: the logo at full light, the same view as the opening
+## a5_card
+@angle: [lights_off] Wide: the act card; the stage lights go off one by one
+@cut "some of it": [newsroom] Wide: a newsroom at night, screens on
+@cut "I'll say which": [two_stamps] CloseUp: two stamps on a desk: REPORTED and PROVEN
+## a5_report
+@angle: [paper_land] TopDown: a newspaper lands on the desk; tag OCT 2026
+@cut "a woman named": [silhouette] Medium: a woman's silhouette, no face; name tag ALICE HUANG
+@cut "She used to be": [megaspeed] Medium: the silhouette beside a company building; a box of NVIDIA chips goes in
+@cut "isn't related": [no_relation] CloseUp: tag NO RELATION TO JENSEN
+@cut "The New York Times": [paper_cu] CloseUp: the paper's front page; tag REPORTED
+@cut "American intelligence suspects": [intel] Medium: a closed door marked US INTELLIGENCE with a question mark; tag SUSPICION
+@cut "NVIDIA rejects": [statement] Medium: a screen with NVIDIA's statement: NVIDIA REJECTS IT
+@cut "nothing has been": [not_proven] CloseUp: a stamp: NOT PROVEN
+@cut "The same report": [two_sil] Wide: her silhouette and Jensen's, far apart; tag REPORTED
+## a5_email
+@angle: [send] CloseUp: a SEND button pressed; tag NOV 8
+@cut "to his staff": [laptops_email] Wide: an envelope lands on rows of laptops at once; staff read in silence
+@cut "he admits": [reader] CloseUp: one employee reading, very still
+@cut "Reporters identify": [reporters] Medium: reporters typing at desks
+@cut "NVIDIA's board orders": [board_folder] Wide: a boardroom; a folder INVESTIGATION slides onto the table
+## a5_resign
+@angle: [paper2] TopDown: a second newspaper lands on the first; tag NOV 11; REPORTED
+@cut "with an NVIDIA vice": [vp_sil] Medium: a second silhouette, no face; tag REPORTED
+@cut "That same day": [boardroom_night] Wide: the boardroom at night; board members silent; one empty chair at the head
+@cut "accepts his resignation": [chair] CloseUp: the empty chair
+@cut "The company announces": [release] Medium: a press release on a screen: CEO TRANSITION
+@cut "and gives no reason": [no_reason] CloseUp: the release; a blank line where a reason would be
+@cut "Colette Kress": [kress] Medium: Kress walks into the boardroom with a folder; name tag COLETTE KRESS, INTERIM CEO
+## a5_number
+@angle: [results] CloseUp: a results sheet with green ticks: BEAT; tag NOV 17
+@cut "results that beat": [forecast] Medium: the results bar shoots past the forecast bar
+@cut "The next day": [ticker_red] Wide: the exchange screens turn red
+@cut "The counter reads": [chart] Medium: the chart from the thumbnail on its own board; the line breaks downward
+@cut "Two trillion dollars": [gap] CloseUp: a bracket on the chart: -$2 TRILLION
+## a5_thirty
+@angle: [board_dusty] Medium: the old whiteboard with the faded 30, dusty
+@cut "thirty days from": [calendar_old] CloseUp: the old calendar with thirty days circled
+@cut "In the end": [lab_empty] Wide: the empty lab at night; a leather jacket over a chair
+@cut "ran out of time": [clock_stop] CloseUp: the wall clock stops
+## end_recap
+@angle: [r_line] Wide: the stage; a big screen shows the counter's whole history as one line, and each rescue lights up
+@cut "Jensen kills": [r_nv1] CloseUp: the NV1 boxes; a bin lid closes on them
+@cut "He pays for CUDA": [r_cuda] CloseUp: the blank CUDA chart; a line starts to climb
+@cut "He bets on AI": [r_cards] CloseUp: the two gaming cards, then the signed DGX-1 beside them
+@cut "The luck shows up": [r_ages] Wide: Jensen at each age in a row: boy, teenager, young engineer, today
+@cut "still standing": [r_now] CloseUp: today's Jensen; the quote card shows
+## end_booth
+@angle: [booth_today] Wide: the booth today; tag 2023
+@cut "a plaque above": [plaque] CloseUp: the plaque on the wall
+@cut "the booth that launched": [plaque_words] ExtremeCloseUp: the plaque's words, one at a time
+@cut "The day his exit": [plaque_off] Medium: hands unscrew the plaque; a bare patch on the wall
+@cut "Two days later": [plaque_note] CloseUp: a note on the bare patch: BACK SOON
+@cut "Three engineers": [booth_ghost] Wide: the three from 1993, faint, at the booth with their coffee
+@cut "forty thousand": [booth_cups] CloseUp: the three cups and the bills from the opening
+@cut "They named the company": [envy_eyes] Medium: diners at other tables glance at the booth, eyes green
+@cut "the whole world": [pullback] Wide: pull back: the diner, the street, the city lights
+## end_question
+@angle: [booth_push] Wide: a slow push on the empty booth, three cups
+@cut "without the man": [jacket_hook] CloseUp: a leather jacket on the coat hook by the booth
+@cut "Tell me": [booth_end] Wide: the booth; the counter rolls down to $40,000 and holds

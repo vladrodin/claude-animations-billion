@@ -1,0 +1,28 @@
+{
+  "episode": "The ENTIRE History of Warren Buffett",
+  "target_minutes": "18-20",
+  "target_words": "2900-3200",
+  "facts": {
+    "F01": {"date": "1936", "counter": "$0.25", "label": "WARREN'S CAPITAL", "fact": "Age 6: buys 6-pack of Coca-Cola for 25 cents, sells bottles for 5 cents each (5 cent profit)."},
+    "F02": {"date": "1942", "counter": "$114.75", "label": "WARREN'S CAPITAL", "fact": "Age 11: buys 3 shares of Cities Service Preferred at $38.25 ($114.75); drops to $27, sells at $40, later hits $202."},
+    "F03": {"date": "1945", "counter": "$1,200", "label": "WARREN'S CAPITAL", "fact": "Age 14-15: Washington Post paper routes + barbershop pinball machines buy a 40-acre Nebraska farm for $1,200."},
+    "F04": {"date": "1951", "counter": "$9,800", "label": "WARREN'S CAPITAL", "fact": "Age 20-21: rejected by Harvard, studies under Benjamin Graham at Columbia, knocks on GEICO's locked door on a Saturday and meets Lorimer Davidson."},
+    "F05": {"date": "1956", "counter": "$174,000", "label": "WARREN'S CAPITAL", "fact": "Age 25: returns to Omaha with $174,000 savings, starts Buffett Partnership Ltd. with $105,000 from 7 partners + $100 of his own."},
+    "F06": {"date": "1958", "counter": "$31,500 house", "label": "WARREN'S CAPITAL", "fact": "Buys modest Omaha stucco home for $31,500; still lives there."},
+    "F07": {"date": "1960", "counter": "$1,000,000", "label": "WARREN'S CAPITAL", "fact": "Age 30: crosses $1 million personal net worth."},
+    "F08": {"date": "1964-1965", "counter": "$18,000,000", "label": "BERKSHIRE HATHAWAY", "fact": "Seabury Stanton shaves 12.5 cents off $11.50 verbal offer ($11.375 written); Buffett buys control of Berkshire Hathaway in May 1965 (~$18M market cap) and fires him."},
+    "F09": {"date": "1967", "counter": "$8.6M deal", "label": "BERKSHIRE HATHAWAY", "fact": "Buys National Indemnity for $8.6 million, unlocking insurance float."},
+    "F10": {"date": "1969", "counter": "$104M partnership", "label": "BERKSHIRE HATHAWAY", "fact": "Winds down Buffett Partnership Ltd. (~$104M) and makes Berkshire his permanent vehicle."},
+    "F11": {"date": "1972", "counter": "$25M deal", "label": "BERKSHIRE HATHAWAY", "fact": "Buys See's Candies for $25 million at Charlie Munger's urging."},
+    "F12": {"date": "1973-1974", "counter": "$10.6M stake", "label": "BERKSHIRE HATHAWAY", "fact": "Buys $10.6M of The Washington Post during Watergate crash (trading at $80M vs $400M+ value)."},
+    "F13": {"date": "1985", "counter": "$2,800,000,000", "label": "BERKSHIRE HATHAWAY", "fact": "Closes original textile mills; Berkshire hits ~$2.8B; Buffett crosses $1B personal net worth at age 55."},
+    "F14": {"date": "1988", "counter": "$5,400,000,000", "label": "BERKSHIRE HATHAWAY", "fact": "Invests ~$1.3B total in Coca-Cola after 1987 crash; now pays >$776M/yr in dividends."},
+    "F15": {"date": "1991", "counter": "$10,000,000,000", "label": "BERKSHIRE HATHAWAY", "fact": "Salomon Brothers Treasury scandal; interim chairman; congressional testimony on reputation."},
+    "F16": {"date": "1996", "counter": "$40,000,000,000", "label": "BERKSHIRE HATHAWAY", "fact": "Buys remaining 49% of GEICO for $2.3 billion."},
+    "F17": {"date": "1999", "counter": "$90,000,000,000", "label": "BERKSHIRE HATHAWAY", "fact": "Dot-com bubble: Barron's 'What's Wrong, Warren?' (Dec 27, 1999); Berkshire lags then rebounds past $115B in 2000."},
+    "F18": {"date": "2008", "counter": "$150,000,000,000", "label": "BERKSHIRE HATHAWAY", "fact": "Financial crisis: $5B Goldman Sachs (10% + warrants), $3B GE, NYT 'Buy American. I Am.'"},
+    "F19": {"date": "2016-2023", "counter": "$750,000,000,000", "label": "BERKSHIRE HATHAWAY", "fact": "Invests ~$36B in Apple (grows past $170B peak). Charlie Munger passes away Nov 28, 2023 at age 99."},
+    "F20": {"date": "2024", "counter": "$1,000,000,000,000", "label": "BERKSHIRE HATHAWAY", "fact": "Aug 28, 2024: Berkshire Hathaway hits $1 trillion market cap (first non-tech U.S. company)."},
+    "F21": {"date": "2026", "counter": "$1,220,000,000,000", "label": "BERKSHIRE HATHAWAY", "fact": "Greg Abel takes over as CEO Jan 1, 2026; Buffett becomes chairman emeritus; Berkshire ~$1.22T; Buffett personal net worth ~$145B after $60B+ donated."}
+  }
+}

@@ -1,0 +1,422 @@
+[
+[
+"cold_1__001",
+"October 2026. The number in the corner of your screen is the value of one company. Five point seven six trillion dollars."
+],
+[
+"cold_1__002",
+"Six weeks later, two trillion of it is gone. And the man who built it is gone too."
+],
+[
+"cold_2__003",
+"To see how that happens, rewind thirty-three years. Picture a booth in a Denny's, the cheap all-night diner, where the whole company starts with about forty thousand dollars."
+],
+[
+"cold_2__004",
+"Keep an eye on the number. It's in for a rough ride."
+],
+[
+"title__005",
+"This is the entire history of NVIDIA. Every rise, every crash, and the number that tracks them all. I'll be keeping score."
+],
+[
+"a1_card__006",
+"Before the booth, there's a boy who has to learn to survive."
+],
+[
+"a1_kid__007",
+"Jensen Huang, the man who will build NVIDIA, is nine years old. His parents have sent him and his older brother to America, for a better education."
+],
+[
+"a1_kid__008",
+"They end up at a strict boarding school in rural Kentucky."
+],
+[
+"a1_toilets__009",
+"His chore there is cleaning the bathrooms. Every single day."
+],
+[
+"a1_toilets__010",
+"A future billionaire, nine years old, with a toilet brush."
+],
+[
+"a1_teen__011",
+"At fifteen, he gets a job at a Denny's in Portland, Oregon. He washes dishes, clears tables, and waits on them."
+],
+[
+"a1_teen__012",
+"After that, he studies electrical engineering and goes on to design chips for a living."
+],
+[
+"a1_meet__013",
+"He has two friends with a plan: Chris Malachowsky and Curtis Priem. PCs are about to run three D games, and a computer's main processor can't draw them fast enough."
+],
+[
+"a1_meet__014",
+"They want to build a chip that does nothing but draw. The three of them meet at a Denny's in San Jose, order coffee, and keep talking for hours."
+],
+[
+"a1_found__015",
+"In April 1993, they make it official. Together they put in about forty thousand dollars."
+],
+[
+"a1_found__016",
+"In the chip business, that's a rounding error."
+],
+[
+"a1_name__017",
+"Every file on their computers starts with N V, for next version. They want a name with those letters in it, and they find one in Latin. Invidia. It means envy."
+],
+[
+"a1_nv1__018",
+"Two years later, in 1995, their first product comes out: the N V one. It's a bet. Every other company builds three D worlds out of flat triangles. The N V one builds them out of curved surfaces."
+],
+[
+"a1_nv1__019",
+"Then Microsoft picks one standard for every Windows game. It's called DirectX, and it's built on triangles."
+],
+[
+"a1_flop__020",
+"The N V one is a brilliant piece of silicon that speaks a language nobody else uses. It doesn't sell."
+],
+[
+"a1_sega1__021",
+"One customer is still paying them. Sega, the console maker, has hired NVIDIA to build the graphics for its next machine."
+],
+[
+"a1_sega1__022",
+"The engineers can see the problem. The Sega chip rests on the same dead-end idea as the N V one."
+],
+[
+"a1_sega2__023",
+"Jensen goes to see the company's president, Shoichiro Irimajiri, and tells him the truth. NVIDIA's design is wrong. They should find someone else."
+],
+[
+"a1_sega2__024",
+"Then he does something strange. He asks to be paid anyway, or NVIDIA goes under."
+],
+[
+"a1_sega3__025",
+"Irimajiri has every reason to say no. Instead, Sega puts five million dollars into NVIDIA as an investment."
+],
+[
+"a1_sega3__026",
+"Years later, Jensen says it gave them six months to live. I'd put that on the counter if I could."
+],
+[
+"a1_thirty__027",
+"Even with that cheque, more than half the staff have to go. The company is down to about one month of payroll."
+],
+[
+"a1_thirty__028",
+"From then on, Jensen tells his team the same thing, year after year: we're thirty days from going out of business."
+],
+[
+"a1_riva__029",
+"With the clock running, they build what everyone actually wants. Triangles, DirectX, and speed."
+],
+[
+"a1_riva__030",
+"The Riva one twenty eight comes out in 1997, and it sells about a million cards in four months."
+],
+[
+"a1_riva__031",
+"They survive."
+],
+[
+"a2_card__032",
+"Surviving makes them hungry."
+],
+[
+"a2_ipo__033",
+"In January 1999, NVIDIA goes public. Anyone can now buy a piece of it, at twelve dollars a share."
+],
+[
+"a2_ipo__034",
+"By the end of that year, my counter reads just under a billion."
+],
+[
+"a2_gpu__035",
+"Later in 1999, NVIDIA launches the GeForce two fifty six and calls it the world's first GPU, short for graphics processing unit."
+],
+[
+"a2_gpu__036",
+"Plenty of chips drew pictures before it. But NVIDIA is the first to print the word on the box, and the word sticks."
+],
+[
+"a2_3dfx__037",
+"Back then, gamers love a rival company, three D F X, and its Voodoo cards. NVIDIA answers with a new chip every six months, and three D F X can't keep up."
+],
+[
+"a2_3dfx__038",
+"In 2000, Microsoft picks NVIDIA to power its first Xbox. By December, the old rival is finished, and NVIDIA buys what's left of it."
+],
+[
+"a2_peak01__039",
+"By the end of 2001, the counter passes six billion."
+],
+[
+"a2_crash02__040",
+"But the dot-com boom that lifts every tech stock is a bubble, and it pops. NVIDIA stumbles with it, and a year later the counter is back down to one point two billion."
+],
+[
+"a2_crash02__041",
+"Easy come."
+],
+[
+"a2_cuda1__042",
+"Inside a graphics chip, thousands of tiny calculators work at the same time. That's perfect for drawing a game, with each one handling a pixel."
+],
+[
+"a2_cuda1__043",
+"Jensen sees that it's just as useful for weather, medicine and physics. The catch is that scientists can only use it by disguising their math as pictures."
+],
+[
+"a2_cuda2__044",
+"In 2006, NVIDIA comes up with the fix. It's called Cuda, and it lets anyone program the chip for anything."
+],
+[
+"a2_cuda2__045",
+"To make it work everywhere, NVIDIA builds it into every chip it sells, even the cheap gaming ones. That costs a fortune."
+],
+[
+"a2_cuda3__046",
+"A few science labs love it. Gamers don't care. Shareholders don't see the point."
+],
+[
+"a2_cuda3__047",
+"Gaming money still pushes the counter up, to almost nineteen billion by the end of 2007."
+],
+[
+"a2_2008__048",
+"In July 2008, NVIDIA admits that some of its laptop chips are failing inside customers' computers. It sets aside about two hundred million dollars to cover the damage."
+],
+[
+"a2_2008__049",
+"The stock drops by about a third in one day. Two months later, the financial crisis hits, and by the end of the year the counter has lost three-quarters of its value."
+],
+[
+"a2_2008__050",
+"Jensen keeps paying for Cuda anyway."
+],
+[
+"a3_card__051",
+"The payoff doesn't come from Wall Street. It comes from a bedroom in Toronto."
+],
+[
+"a3_imagenet__052",
+"In 2012, a contest called ImageNet asks computers to name what's in over a million photos. A cat, a car, a mushroom. The best programs still get about one in four wrong."
+],
+[
+"a3_alex__053",
+"At the University of Toronto, a student named Alex Krizhevsky builds a neural network, a program that learns from examples instead of rules. His professor, Geoffrey Hinton, works on it with him."
+],
+[
+"a3_alex__054",
+"He trains it on two NVIDIA gaming cards, using Cuda."
+],
+[
+"a3_win__055",
+"Their network, AlexNet, wins by a mile. It gets about fifteen percent wrong, against twenty-six percent for the runner-up."
+],
+[
+"a3_win__056",
+"The whole field sees it at once. Neural networks need exactly the kind of maths that graphics chips do."
+],
+[
+"a3_win__057",
+"For years, gamers have been paying for the hardware AI would need, without knowing it. You're welcome, science."
+],
+[
+"a3_dgx__058",
+"Jensen, by now never seen without his black leather jacket, turns the whole company toward AI. Its new D G X one is an AI supercomputer in a single box."
+],
+[
+"a3_dgx__059",
+"In 2016, he delivers the first one himself, to a small new lab called OpenAI."
+],
+[
+"a3_dgx__060",
+"He signs the lid, like a birthday card."
+],
+[
+"a3_crypto__061",
+"Then crypto miners discover the same chips. They earn digital coins by running the same kind of math, nonstop. They buy every card in the stores, and gamers can't find one at any price. The counter passes a hundred billion."
+],
+[
+"a3_crypto__062",
+"In 2018, crypto crashes. The miners stop buying, and NVIDIA is left with a warehouse full of cards nobody wants."
+],
+[
+"a3_mellanox__063",
+"Jensen has a bigger idea anyway. One chip is fast, but the future needs thousands of them working as one machine."
+],
+[
+"a3_mellanox__064",
+"In 2019, NVIDIA agrees to buy Mellanox, an Israeli company that wires computers together. The price is six point nine billion."
+],
+[
+"a3_arm__065",
+"In 2020, he aims higher. Arm is the British company whose designs are inside almost every phone on Earth. NVIDIA offers forty billion for it."
+],
+[
+"a3_arm__066",
+"Rivals and regulators in America, Europe and Britain fight it for a year and a half. In February 2022, NVIDIA gives up."
+],
+[
+"a3_arm__067",
+"That's a lot of money to be told no."
+],
+[
+"a3_2022__068",
+"That year, chip stocks slump, and the counter loses half its value. NVIDIA is big and rich, but it's still mostly a company that makes gaming cards."
+],
+[
+"a4_card__069",
+"Then someone types a question into a chat box."
+],
+[
+"a4_chatgpt__070",
+"In November 2022, OpenAI releases ChatGPT. Yes, the lab with the signed D G X one. Within two months, a hundred million people are using it."
+],
+[
+"a4_chatgpt__071",
+"Every answer it gives runs on thousands of graphics processors wired together, exactly the machine Jensen has been building. Most of them are NVIDIA's."
+],
+[
+"a4_h100__072",
+"Every tech company wants NVIDIA's newest chip, the H one hundred. There's a waiting list. Some startups even use their chips as collateral for loans."
+],
+[
+"a4_h100__073",
+"Imagine a bank taking your graphics card instead of your house."
+],
+[
+"a4_tsmc__074",
+"Here's the strange part. NVIDIA doesn't manufacture anything. It draws the designs, and a company called TSMC makes most of the chips, in factories in Taiwan."
+],
+[
+"a4_tsmc__075",
+"The island Jensen left as a boy now makes the most sought-after product on Earth."
+],
+[
+"a4_china__076",
+"The bigger NVIDIA gets, the more governments care. Washington bans its best chips from China. The fear is what China's military could do with them."
+],
+[
+"a4_china__077",
+"NVIDIA designs weaker models that fit the rules, and Washington tightens the rules again. A huge market keeps slipping out of reach."
+],
+[
+"a4_trillions__078",
+"On May 30th, 2023, NVIDIA touches a trillion dollars, the first chipmaker ever to get there."
+],
+[
+"a4_trillions__079",
+"It doubles by March 2024."
+],
+[
+"a4_trillions__080",
+"In June it hits three, and two weeks later it passes Microsoft as the most valuable company in the world."
+],
+[
+"a4_trillions__081",
+"My counter can barely keep up. Jensen, still in his black leather jacket, now fills arenas like a rock star."
+],
+[
+"a4_trillions__082",
+"His next design, Blackwell, is sold out before it ships."
+],
+[
+"a4_deepseek__083",
+"In January 2025, a Chinese lab called DeepSeek says it has trained a powerful AI with far fewer chips than its rivals use. In one day, NVIDIA loses nearly six hundred billion dollars in market value, more than any company had ever lost."
+],
+[
+"a4_deepseek__084",
+"Within months, the buyers are back."
+],
+[
+"a4_top__085",
+"In July 2025, NVIDIA becomes the first company ever worth four trillion. That October, it's the first worth five."
+],
+[
+"a4_top__086",
+"On October 5th, 2026, it closes at about five point seven six trillion."
+],
+[
+"a4_top__087",
+"That's the number from the start of this video."
+],
+[
+"a5_card__088",
+"The last part of the story is still unfolding, and some of it has only been reported, not proven. I'll say which is which."
+],
+[
+"a5_report__089",
+"Three weeks after the record, the trouble starts with a woman named Alice Huang. She used to be an executive at a company that buys NVIDIA chips, and she isn't related to Jensen."
+],
+[
+"a5_report__090",
+"The New York Times reports that American intelligence suspects her of passing information to China. NVIDIA rejects the report, and nothing has been proven."
+],
+[
+"a5_report__091",
+"The same report says she grew close to Jensen."
+],
+[
+"a5_email__092",
+"On November 8th, Jensen sends an email to his staff. In it, he admits to an affair, without naming the woman."
+],
+[
+"a5_email__093",
+"Reporters identify her as Alice Huang. NVIDIA's board orders an independent investigation."
+],
+[
+"a5_resign__094",
+"Three days later, the Times reports a second affair, with an NVIDIA vice president who worked under him. That same day, the board accepts his resignation."
+],
+[
+"a5_resign__095",
+"The company announces it the next morning and gives no reason. Its finance chief, Colette Kress, becomes the interim CEO."
+],
+[
+"a5_number__096",
+"On November 17th, NVIDIA reports results that beat Wall Street's forecasts. The next day, the stock falls anyway."
+],
+[
+"a5_number__097",
+"The counter reads about three point six five trillion. Two trillion dollars below the top, in six weeks."
+],
+[
+"a5_thirty__098",
+"For thirty years, Jensen warned his staff they were thirty days from going out of business."
+],
+[
+"a5_thirty__099",
+"In the end, it wasn't NVIDIA that ran out of time."
+],
+[
+"end_recap__100",
+"Look back at the counter, and you'll see the same habit saving NVIDIA again and again. Jensen kills the wrong chip before it kills the company. He pays for Cuda through six lean years. He bets on AI before almost anyone."
+],
+[
+"end_recap__101",
+"The luck shows up late every time, and they're still standing when it does."
+],
+[
+"end_booth__102",
+"In 2023, Denny's put a plaque above that booth: the booth that launched a trillion-dollar company."
+],
+[
+"end_booth__103",
+"The day his exit was announced, they took it down. Two days later, they promised to put it back."
+],
+[
+"end_booth__104",
+"Three engineers, bottomless cups of coffee and forty thousand dollars. They named the company after envy, and for a while, the whole world was envious."
+],
+[
+"end_question__105",
+"Can NVIDIA stay on top without the man in the leather jacket? Tell me what you think in the comments."
+]
+]

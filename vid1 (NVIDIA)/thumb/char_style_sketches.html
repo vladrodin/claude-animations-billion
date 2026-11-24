@@ -1,0 +1,196 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url(../../../../toolkit/fonts/Anton-Regular.ttf)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#090a0e;font-family:"Avenir Next","Helvetica Neue",sans-serif;padding:24px;width:1360px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.card{background:#13161e;border:1px solid #262b36;border-radius:14px;overflow:hidden}
+.hdr{padding:10px 16px;background:#1a1e28;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #262b36}
+.hdr h2{color:#fff;font-size:15px;font-weight:700}
+.hdr span{color:#9aa3ad;font-size:12px}
+.th{width:640px;height:360px;position:relative;overflow:hidden}
+</style></head><body>
+<div class="grid">
+
+  <!-- S1: Two-Tone Noir Silhouette + Rim Light -->
+  <div class="card">
+    <div class="hdr"><h2>S1 · Iconic Silhouette + Rim Light (Ultra-Minimalist)</h2><span>No busy face details · Maximum contrast · Noir + Neon Green</span></div>
+    <div class="th" style="background:#080a0e">
+      <svg viewBox="0 0 640 360" width="640" height="360">
+        <defs>
+          <radialGradient id="g1" cx="72%" cy="46%" r="55%">
+            <stop offset="0%" stop-color="#76b900" stop-opacity="0.34"/>
+            <stop offset="65%" stop-color="#0b140d" stop-opacity="0.1"/>
+            <stop offset="100%" stop-color="#080a0e" stop-opacity="0"/>
+          </radialGradient>
+          <filter id="gl1"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        </defs>
+        <rect width="640" height="360" fill="#080a0e"/>
+        <rect width="640" height="360" fill="url(#g1)"/>
+        <!-- Minimal rising & crashing line -->
+        <polyline points="20,315 240,290 360,210 510,64" fill="none" stroke="#8ce024" stroke-width="6" stroke-linecap="round" filter="url(#gl1)"/>
+        <polyline points="510,64 615,172" fill="none" stroke="#ff3b5c" stroke-width="6" stroke-linecap="round" filter="url(#gl1)"/>
+        <!-- Left giant minimalist stat -->
+        <text x="34" y="96" font-family="Anton" font-size="22" fill="#8ce024" letter-spacing="3">STARTED WITH $40K</text>
+        <text x="30" y="216" font-family="Anton" font-size="116" fill="#ffffff" letter-spacing="1">$5.76T</text>
+        <rect x="34" y="242" width="166" height="44" rx="8" fill="#ff3b5c"/>
+        <text x="117" y="273" font-family="Anton" font-size="28" fill="#ffffff" text-anchor="middle" letter-spacing="1">LOST $2T</text>
+        <!-- Right: Iconic two-tone Jensen silhouette with sharp silver hair + rim light -->
+        <g transform="translate(345,28)">
+          <!-- Jacket silhouette -->
+          <path d="M18 334 C26 244, 68 214, 134 214 C200 214, 244 244, 254 334 Z" fill="#101319" stroke="#8ce024" stroke-width="3.5"/>
+          <!-- Collar + zip glint -->
+          <path d="M98 214 L134 274 L170 214" fill="none" stroke="#2d3442" stroke-width="5"/>
+          <line x1="134" y1="274" x2="134" y2="334" stroke="#8ce024" stroke-width="3" stroke-dasharray="6 5" opacity="0.7"/>
+          <!-- Head silhouette (stark dark with bright right rim) -->
+          <path d="M84 108 C84 58, 184 58, 184 108 C184 164, 166 206, 134 206 C102 206, 84 164, 84 108 Z" fill="#12161e"/>
+          <!-- Rim-lit right cheek edge -->
+          <path d="M178 106 C182 152, 168 192, 144 203 C162 188, 170 152, 168 112 Z" fill="#c8ff66" opacity="0.85"/>
+          <!-- Signature swept silver-grey hair (instant Jensen recognition!) -->
+          <path d="M76 112 C68 58, 104 28, 150 32 C186 35, 200 66, 192 108 C182 78, 162 66, 136 68 C108 70, 90 88, 76 112 Z" fill="#d8dee8"/>
+          <path d="M104 56 C128 44, 160 46, 178 60" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <!-- S2: Editorial Pen & Ink Portrait (Matches E3 Branding!) -->
+  <div class="card">
+    <div class="hdr"><h2>S2 · Editorial Ink Portrait (Paper Billions / E3 Match)</h2><span>Clean black ink + flat blocks on cream · High light-mode contrast</span></div>
+    <div class="th" style="background:#f6f1e3">
+      <svg viewBox="0 0 640 360" width="640" height="360">
+        <rect width="640" height="360" fill="#f6f1e3"/>
+        <!-- Subtle graph lines -->
+        <g stroke="#e6decb" stroke-width="1">
+          <line x1="0" y1="90" x2="640" y2="90"/><line x1="0" y1="180" x2="640" y2="180"/><line x1="0" y1="270" x2="640" y2="270"/>
+          <line x1="160" y1="0" x2="160" y2="360"/><line x1="320" y1="0" x2="320" y2="360"/><line x1="480" y1="0" x2="480" y2="360"/>
+        </g>
+        <!-- Crisp black outer editorial border -->
+        <rect x="14" y="14" width="612" height="332" rx="10" fill="none" stroke="#14161d" stroke-width="4"/>
+        <!-- Emerald rising line + red drop behind -->
+        <polyline points="26,314 190,285 280,220 355,64" fill="none" stroke="#1e8449" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+        <polyline points="355,64 405,152" fill="none" stroke="#c0392b" stroke-width="9" stroke-linecap="round"/>
+        <circle cx="355" cy="64" r="9" fill="#ffd84a" stroke="#14161d" stroke-width="4"/>
+        <!-- Left clean editorial typography -->
+        <text x="36" y="76" font-family="Anton" font-size="24" fill="#1e8449" letter-spacing="2">1993 → 2026</text>
+        <text x="34" y="180" font-family="Anton" font-size="98" fill="#14161d" letter-spacing="1">$5.76T</text>
+        <line x1="36" y1="204" x2="295" y2="204" stroke="#14161d" stroke-width="4"/>
+        <text x="36" y="250" font-family="Anton" font-size="36" fill="#c0392b" letter-spacing="1">THEN -$2T GONE</text>
+        <!-- Right: Editorial 2-tone ink Jensen portrait -->
+        <g transform="translate(362,36)">
+          <!-- Solid black leather jacket -->
+          <path d="M18 310 C26 228, 66 202, 128 202 C190 202, 232 228, 240 310 Z" fill="#14161d"/>
+          <polygon points="96,204 160,204 128,258" fill="#252936"/>
+          <path d="M92 202 L68 232 L92 254 L118 238" fill="#2d3242" stroke="#14161d" stroke-width="4"/>
+          <path d="M164 202 L188 232 L164 254 L138 238" fill="#2d3242" stroke="#14161d" stroke-width="4"/>
+          <!-- Neck -->
+          <rect x="104" y="168" width="48" height="40" rx="10" fill="#f2dfc4" stroke="#14161d" stroke-width="5"/>
+          <path d="M104 178 Q128 196 152 178 L152 190 Q128 206 104 190 Z" fill="#14161d" opacity="0.18"/>
+          <!-- Ears -->
+          <path d="M68 122 C54 122, 54 148, 70 150" fill="#f2dfc4" stroke="#14161d" stroke-width="5"/>
+          <path d="M188 122 C202 122, 202 148, 186 150" fill="#e5cda9" stroke="#14161d" stroke-width="5"/>
+          <!-- Jaw/Face (more sculpted editorial contour, minimal features) -->
+          <path d="M70 96 C70 52, 186 52, 186 96 L184 142 C182 174, 158 194, 128 194 C98 194, 74 174, 72 142 Z" fill="#f8ecda" stroke="#14161d" stroke-width="5.5"/>
+          <!-- Graphic shadow plane on right side -->
+          <path d="M162 76 C182 96, 184 148, 166 176 C154 188, 140 192, 128 192 C154 184, 168 158, 168 122 C168 100, 166 86, 162 76 Z" fill="#e3cfb2"/>
+          <!-- Clean editorial brows, eyes, minimal nose line, confident mouth -->
+          <path d="M88 112 Q103 105 117 111" fill="none" stroke="#14161d" stroke-width="5" stroke-linecap="round"/>
+          <path d="M139 111 Q153 105 168 112" fill="none" stroke="#14161d" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="103" cy="126" r="5.5" fill="#14161d"/><circle cx="153" cy="126" r="5.5" fill="#14161d"/>
+          <path d="M128 122 L126 144 L133 146" fill="none" stroke="#14161d" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M108 164 Q128 175 148 162" fill="none" stroke="#14161d" stroke-width="4.5" stroke-linecap="round"/>
+          <!-- Crisp silver-grey swept hair block -->
+          <path d="M66 116 C58 62, 92 32, 142 36 C178 39, 196 68, 188 114 C178 86, 160 72, 134 74 C106 76, 86 90, 66 116 Z" fill="#b4bcc8" stroke="#14161d" stroke-width="5.5" stroke-linejoin="round"/>
+          <path d="M98 58 C124 48, 156 50, 174 64" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <!-- S3: Geometric Split-Plane Vector (Modern Kurzgesagt / Vox Minimal) -->
+  <div class="card">
+    <div class="hdr"><h2>S3 · Geometric Split-Light Face (Modern Vector Minimal)</h2><span>Bold half-shadow face · Clean 2-colour split layout</span></div>
+    <div class="th" style="background:#0d1322">
+      <svg viewBox="0 0 640 360" width="640" height="360">
+        <!-- Stark 50/50 split background: warm amber-slate left vs deep emerald-black right -->
+        <rect x="0" y="0" width="320" height="360" fill="#1e2430"/>
+        <rect x="320" y="0" width="320" height="360" fill="#09170f"/>
+        <line x1="320" y1="0" x2="320" y2="360" stroke="#ffd84a" stroke-width="5"/>
+        <!-- Centered single half-young / half-old geometric Jensen face! -->
+        <g transform="translate(190,26)">
+          <!-- Left half (1993 young) -->
+          <clipPath id="cl3"><rect x="0" y="0" width="130" height="330"/></clipPath>
+          <clipPath id="cr3"><rect x="130" y="0" width="140" height="330"/></clipPath>
+          <g clip-path="url(#cl3)">
+            <path d="M26 334 C32 252, 68 228, 130 228 L130 334 Z" fill="#34495e"/>
+            <rect x="104" y="190" width="26" height="44" fill="#e8cfa8"/>
+            <rect x="64" y="76" width="132" height="136" rx="58" fill="#f7e8d0"/>
+            <path d="M58 128 C54 74, 88 46, 130 48 L130 92 C98 92, 74 106, 58 128 Z" fill="#181b22"/>
+            <circle cx="102" cy="140" r="7" fill="#181b22"/>
+            <path d="M86 122 L114 125" stroke="#181b22" stroke-width="5" stroke-linecap="round"/>
+            <path d="M108 176 Q120 182 130 182" fill="none" stroke="#181b22" stroke-width="5" stroke-linecap="round"/>
+          </g>
+          <!-- Right half (2026 silver + leather) -->
+          <g clip-path="url(#cr3)">
+            <path d="M234 334 C228 252, 192 228, 130 228 L130 334 Z" fill="#12151a"/>
+            <rect x="130" y="190" width="26" height="44" fill="#d4bc96"/>
+            <rect x="64" y="76" width="132" height="136" rx="58" fill="#e6d3b5"/>
+            <path d="M202 128 C206 74, 172 46, 130 48 L130 92 C162 92, 186 106, 202 128 Z" fill="#c4ccd8"/>
+            <circle cx="158" cy="140" r="7" fill="#181b22"/>
+            <path d="M174 122 L146 125" stroke="#4a5260" stroke-width="5" stroke-linecap="round"/>
+            <path d="M152 174 Q140 182 130 182" fill="none" stroke="#181b22" stroke-width="5" stroke-linecap="round"/>
+          </g>
+          <!-- Crisp shared outline -->
+          <rect x="64" y="76" width="132" height="136" rx="58" fill="none" stroke="#11131a" stroke-width="6"/>
+        </g>
+        <!-- Minimalist labels left & right -->
+        <text x="32" y="68" font-family="Anton" font-size="44" fill="#9aa3ad">1993</text>
+        <text x="32" y="114" font-family="Anton" font-size="36" fill="#ffd84a">$40K</text>
+        <text x="608" y="68" font-family="Anton" font-size="44" fill="#a6e35a" text-anchor="end">2026</text>
+        <text x="608" y="114" font-family="Anton" font-size="36" fill="#ffffff" text-anchor="end">$5.76T</text>
+        <!-- Clean bottom pill -->
+        <rect x="172" y="294" width="296" height="50" rx="12" fill="#ffd84a" stroke="#11131a" stroke-width="5"/>
+        <text x="320" y="330" font-family="Anton" font-size="32" fill="#11131a" text-anchor="middle" letter-spacing="1">$0 → $5.76 TRILLION</text>
+      </svg>
+    </div>
+  </div>
+
+  <!-- S4: Minimalist Mascot Close-Up (E3 Family, High-Contrast Split) -->
+  <div class="card">
+    <div class="hdr"><h2>S4 · Minimalist Cartoon Close-Up (E3 Family · Clean)</h2><span>Matches your channel avatar · Zero clutter · Pure contrast</span></div>
+    <div class="th" style="background:#0a0e14">
+      <svg viewBox="0 0 640 360" width="640" height="360">
+        <rect width="640" height="360" fill="#0a0e14"/>
+        <!-- Giant glowing green backdrop circle behind Jensen -->
+        <circle cx="455" cy="185" r="142" fill="#132914" stroke="#76b900" stroke-width="5"/>
+        <!-- Minimal upward arrow inside circle -->
+        <polyline points="348,255 432,190 475,212 548,108" fill="none" stroke="#76b900" stroke-width="10" stroke-linecap="round" opacity="0.5"/>
+        <!-- Upgraded minimalist E3-style Jensen (silver hair + black leather jacket) -->
+        <g transform="translate(328,58) scale(0.64)">
+          <path d="M52 440 C60 324, 114 288, 200 288 C286 288, 340 324, 348 440 Z" fill="#1b1e26" stroke="#0b0d12" stroke-width="10"/>
+          <polygon points="164,290 236,290 200,352" fill="#101216"/>
+          <polygon points="160,288 126,320 156,348 184,328" fill="#2c313d" stroke="#0b0d12" stroke-width="8"/>
+          <polygon points="240,288 274,320 244,348 216,328" fill="#2c313d" stroke="#0b0d12" stroke-width="8"/>
+          <rect x="174" y="238" width="52" height="54" rx="14" fill="#f5e6cf" stroke="#1b1c26" stroke-width="8"/>
+          <circle cx="114" cy="188" r="21" fill="#f5e6cf" stroke="#1b1c26" stroke-width="8"/>
+          <circle cx="286" cy="188" r="21" fill="#e5d1b4" stroke="#1b1c26" stroke-width="8"/>
+          <rect x="120" y="96" width="160" height="164" rx="76" fill="#f6efe0" stroke="#1b1c26" stroke-width="10"/>
+          <path d="M252 118 C274 144, 278 198, 256 234 C242 252, 220 258, 200 258 C238 250, 256 218, 256 178 Z" fill="#e4d2b4"/>
+          <ellipse cx="166" cy="180" rx="10" ry="12" fill="#1b1c26"/><circle cx="163" cy="175" r="3.5" fill="#fff"/>
+          <ellipse cx="234" cy="180" rx="10" ry="12" fill="#1b1c26"/><circle cx="231" cy="175" r="3.5" fill="#fff"/>
+          <path d="M148 158 Q168 150 186 156" fill="none" stroke="#4a505c" stroke-width="8" stroke-linecap="round"/>
+          <path d="M214 156 Q232 150 252 158" fill="none" stroke="#4a505c" stroke-width="8" stroke-linecap="round"/>
+          <path d="M174 218 Q200 236 226 216" fill="none" stroke="#1b1c26" stroke-width="8" stroke-linecap="round"/>
+          <path d="M114 174 C106 110, 146 66, 206 68 C260 70, 292 108, 286 172 C278 140, 260 124, 236 122 C202 120, 174 134, 144 136 C126 138, 118 154, 114 174 Z" fill="#b4bcc8" stroke="#1b1c26" stroke-width="10" stroke-linejoin="round"/>
+          <path d="M156 98 C184 85, 226 87, 250 102" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity="0.7"/>
+        </g>
+        <!-- Left ultra-clean stacked typography -->
+        <text x="36" y="102" font-family="Anton" font-size="30" fill="#a6e35a" letter-spacing="2">NVIDIA</text>
+        <text x="34" y="210" font-family="Anton" font-size="108" fill="#ffffff">$5.76T</text>
+        <text x="36" y="262" font-family="Anton" font-size="34" fill="#ffd84a" letter-spacing="1">$0 → WORLD&#39;S #1</text>
+        <rect x="36" y="284" width="142" height="36" rx="7" fill="#e63946"/>
+        <text x="107" y="310" font-family="Anton" font-size="22" fill="#ffffff" text-anchor="middle">-$2T CRASH</text>
+      </svg>
+    </div>
+  </div>
+
+</div></body></html>

@@ -1,0 +1,193 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url(../../../../../toolkit/fonts/Anton-Regular.ttf)}
+@font-face{font-family:Garamond;src:url(../../../../../toolkit/fonts/EBGaramond.ttf)}
+@font-face{font-family:Hand;src:url(../../../../../toolkit/fonts/ComicNeue-Bold.ttf)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0c0d10;font-family:"Avenir Next","Helvetica Neue",sans-serif;padding:24px;width:1360px}
+.row{margin-bottom:26px;background:#14161c;border:1px solid #262a34;border-radius:16px;overflow:hidden}
+.hdr{padding:10px 18px;background:#1a1d26;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #262a34}
+.hdr h2{color:#fff;font-size:17px;font-weight:700;letter-spacing:.3px}
+.hdr .swatches{display:flex;gap:8px;align-items:center}
+.sw{width:18px;height:18px;border-radius:50%;border:1px solid rgba(255,255,255,.25)}
+.hdr span{color:#9aa3ad;font-size:13px;margin-left:8px}
+.body{display:flex;gap:22px;padding:18px;align-items:center}
+.av-wrap{width:260px;height:260px;border-radius:50%;overflow:hidden;flex-shrink:0;position:relative;box-shadow:0 8px 28px rgba(0,0,0,.45)}
+.bn-wrap{width:980px;height:280px;border-radius:12px;overflow:hidden;flex-shrink:0;position:relative;box-shadow:0 8px 28px rgba(0,0,0,.45)}
+
+/* P1: Bloomberg Amber Terminal */
+.p1-av{background:radial-gradient(circle at 50% 42%,#1c1f24,#090a0c);display:flex;flex-direction:column;align-items:center;justify-content:center;border:3px solid #ff9f1c}
+.p1-av .ring{width:214px;height:214px;border-radius:50%;border:1.5px dashed rgba(255,159,28,.45);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.p1-av .mono{font-family:Menlo,monospace;font-size:11px;color:#ff9f1c;letter-spacing:3px;margin-bottom:4px}
+.p1-av .big{font-family:Anton;font-size:102px;color:#f5f0e6;line-height:.92;letter-spacing:2px}
+.p1-av .big b{color:#ff9f1c;font-weight:400}
+.p1-av .tick{font-family:Menlo,monospace;font-size:12px;color:#2ecc71;margin-top:8px;background:rgba(46,204,113,.12);padding:3px 10px;border-radius:4px}
+.p1-bn{background:#0b0c0e;background-image:linear-gradient(rgba(255,159,28,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,159,28,.06) 1px,transparent 1px);background-size:36px 36px;display:flex;flex-direction:column;justify-content:space-between}
+.p1-strip{background:#121418;border-bottom:1px solid rgba(255,159,28,.25);padding:7px 24px;font-family:Menlo,monospace;font-size:12px;color:#9aa3ad;display:flex;justify-content:space-between}
+.p1-strip .up{color:#2ecc71}.p1-strip .dn{color:#e74c3c}.p1-strip .am{color:#ff9f1c}
+.p1-mid{padding:0 54px;display:flex;justify-content:space-between;align-items:center}
+.p1-left .kicker{font-family:Menlo,monospace;font-size:12px;color:#ff9f1c;letter-spacing:3px;margin-bottom:6px}
+.p1-left h1{font-family:Anton;font-size:74px;color:#f5f0e6;letter-spacing:2px;line-height:1}
+.p1-left p{color:#9aa3ad;font-size:15px;margin-top:8px;letter-spacing:.5px}
+.p1-card{background:#13151a;border:1.5px solid #ff9f1c;border-radius:10px;padding:16px 24px;text-align:right}
+.p1-card .lbl{font-family:Menlo,monospace;font-size:11px;color:#9aa3ad;letter-spacing:2px}
+.p1-card .val{font-family:Anton;font-size:46px;color:#2ecc71;line-height:1.1}
+.p1-card .sub{font-family:Menlo,monospace;font-size:11px;color:#ff9f1c}
+
+/* P2: Emerald Editorial / New Yorker Luxury */
+.p2-av{background:#f7f3ea;display:flex;align-items:center;justify-content:center;border:6px solid #0e4d3b}
+.p2-av .inner{width:214px;height:214px;border-radius:50%;border:1.5px solid #c89b3c;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.p2-av .crest{font-family:Garamond;font-size:128px;color:#0e4d3b;font-weight:700;line-height:.85}
+.p2-av .bar{width:64px;height:3px;background:#c89b3c;margin:6px 0}
+.p2-av .sub{font-family:"Avenir Next";font-size:11px;font-weight:700;letter-spacing:3.5px;color:#15181c}
+.p2-bn{background:#f7f3ea;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}
+.p2-bn::before{content:"";position:absolute;inset:16px;border:1.5px solid #c89b3c;border-radius:6px;pointer-events:none}
+.p2-bn::after{content:"";position:absolute;inset:22px;border:1px solid rgba(14,77,59,.25);border-radius:4px;pointer-events:none}
+.p2-bn .top{font-size:12px;font-weight:700;letter-spacing:5px;color:#0e4d3b;margin-bottom:8px}
+.p2-bn h1{font-family:Garamond;font-size:82px;color:#15181c;font-weight:700;letter-spacing:2px;line-height:1}
+.p2-bn .rule{display:flex;align-items:center;gap:14px;margin:10px 0}
+.p2-bn .rule i{display:block;width:110px;height:1.5px;background:#c89b3c}
+.p2-bn .rule b{font-family:Anton;font-size:18px;color:#0e4d3b;letter-spacing:2px}
+.p2-bn .sub{font-size:14px;color:#4a5058;letter-spacing:1.5px;font-weight:500}
+
+/* P3: Swiss Bauhaus Bold */
+.p3-av{background:#f2efe9;position:relative;display:flex;align-items:center;justify-content:center}
+.p3-av .diag{position:absolute;right:0;top:0;width:52%;height:100%;background:#111215}
+.p3-av .bars{position:relative;z-index:2;display:flex;align-items:flex-end;gap:10px}
+.p3-av .b1{width:34px;height:64px;background:#111215;border:3px solid #111215}
+.p3-av .b2{width:34px;height:106px;background:#e63946}
+.p3-av .b3{width:34px;height:152px;background:#ffb703}
+.p3-av .dot{position:absolute;top:44px;left:50px;width:46px;height:46px;border-radius:50%;background:#e63946;color:#fff;font-family:Anton;font-size:30px;display:flex;align-items:center;justify-content:center;z-index:3}
+.p3-bn{background:#f2efe9;display:flex;position:relative;overflow:hidden}
+.p3-bn .blk{position:absolute;right:-40px;top:0;width:360px;height:100%;background:#111215;transform:skewX(-12deg)}
+.p3-bn .red{position:absolute;right:310px;top:0;width:24px;height:100%;background:#e63946;transform:skewX(-12deg)}
+.p3-bn .content{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;width:100%;padding:0 64px}
+.p3-bn .t h1{font-family:Anton;font-size:78px;color:#111215;line-height:.95;letter-spacing:1px}
+.p3-bn .t h1 span{color:#e63946}
+.p3-bn .t p{margin-top:12px;font-size:15px;font-weight:700;letter-spacing:2px;color:#111215;text-transform:uppercase}
+.p3-bn .r{display:flex;align-items:flex-end;gap:14px;padding-right:10px}
+.p3-bn .r div{width:38px;border-radius:3px 3px 0 0}
+
+/* P4: Midnight Cobalt & Neon Mint (Modern Tech / Vox) */
+.p4-av{background:radial-gradient(circle at 30% 25%,#1e2d68,#0a0f24);display:flex;align-items:center;justify-content:center;position:relative}
+.p4-av svg{width:190px;height:190px;filter:drop-shadow(0 0 16px rgba(46,229,157,.55))}
+.p4-bn{background:radial-gradient(ellipse at 70% 35%,#1a295e,#090d1f 75%);position:relative;display:flex;align-items:center;justify-content:center}
+.p4-bn svg.bg{position:absolute;inset:0;width:100%;height:100%}
+.p4-bn .glass{position:relative;z-index:2;background:rgba(13,19,43,.68);backdrop-filter:blur(10px);border:1px solid rgba(96,165,250,.35);border-radius:20px;padding:28px 54px;text-align:center;box-shadow:0 12px 40px rgba(0,0,0,.4)}
+.p4-bn .pill{display:inline-block;background:rgba(46,229,157,.16);border:1px solid #2ee59d;color:#2ee59d;font-size:12px;font-weight:700;letter-spacing:3px;padding:4px 14px;border-radius:99px;margin-bottom:10px}
+.p4-bn h1{font-size:58px;font-weight:800;color:#fff;letter-spacing:-1px;line-height:1}
+.p4-bn p{color:#a8b8d8;font-size:15px;margin-top:10px;font-weight:500}
+
+/* P5: Brutalist Obsidian & Acid Lime */
+.p5-av{background:#08090b;border:6px solid #c8ff00;display:flex;align-items:center;justify-content:center;position:relative}
+.p5-av .slash{position:absolute;width:300px;height:38px;background:#c8ff00;transform:rotate(-35deg);opacity:.12}
+.p5-av .mark{font-family:Anton;font-size:156px;color:#c8ff00;line-height:1;position:relative;z-index:2;text-shadow:6px 6px 0 #ff3b5c}
+.p5-bn{background:#08090b;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.p5-bn .tape{position:absolute;top:18px;left:-40px;right:-40px;background:#c8ff00;color:#08090b;font-family:Anton;font-size:15px;letter-spacing:4px;padding:4px 0;text-align:center;transform:rotate(-1.2deg)}
+.p5-bn .tape2{position:absolute;bottom:16px;left:-40px;right:-40px;background:#ff3b5c;color:#fff;font-family:Anton;font-size:14px;letter-spacing:4px;padding:4px 0;text-align:center;transform:rotate(1deg)}
+.p5-bn .mid{position:relative;z-index:2;text-align:center}
+.p5-bn h1{font-family:Anton;font-size:88px;color:#fff;letter-spacing:3px;line-height:.95;text-shadow:5px 5px 0 #c8ff00}
+.p5-bn p{color:#c8ff00;font-weight:800;font-size:15px;letter-spacing:3px;margin-top:10px;text-transform:uppercase}
+
+/* P6: Warm Terracotta & Deep Teal (Mid-Century Modern) */
+.p6-av{background:#12343b;display:flex;align-items:center;justify-content:center;position:relative}
+.p6-av .sun{width:146px;height:146px;border-radius:50%;background:#e07a5f;position:absolute;top:40px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 12px rgba(242,204,143,.18)}
+.p6-av .sun span{font-family:Anton;font-size:86px;color:#f4f1de;margin-top:-6px}
+.p6-av .hill{position:absolute;bottom:0;left:0;right:0;height:86px;background:#0c2429;border-top:5px solid #f2cc8f}
+.p6-bn{background:linear-gradient(135deg,#12343b 0%,#0b2227 100%);position:relative;display:flex;align-items:center;padding:0 72px;justify-content:space-between;overflow:hidden}
+.p6-bn .arc{position:absolute;right:70px;bottom:-120px;width:360px;height:360px;border-radius:50%;background:#e07a5f;box-shadow:0 0 0 28px rgba(242,204,143,.16)}
+.p6-bn .txt{position:relative;z-index:2}
+.p6-bn .eyebrow{color:#f2cc8f;font-weight:700;font-size:13px;letter-spacing:4px;margin-bottom:8px}
+.p6-bn h1{font-family:Anton;font-size:80px;color:#f4f1de;letter-spacing:2px;line-height:.95;text-shadow:4px 4px 0 #091a1e}
+.p6-bn p{color:#e07a5f;font-size:16px;font-weight:700;margin-top:10px;letter-spacing:1px}
+.p6-bn .badge{position:relative;z-index:2;background:#f4f1de;color:#12343b;padding:16px 26px;border-radius:14px;text-align:center;box-shadow:6px 6px 0 #091a1e}
+.p6-bn .badge .v{font-family:Anton;font-size:44px;line-height:1}
+.p6-bn .badge .l{font-size:11px;font-weight:800;letter-spacing:2px;color:#e07a5f;margin-top:4px}
+</style></head><body>
+
+<div class="row">
+  <div class="hdr"><h2>1 · Bloomberg Amber Terminal (Data-First Finance)</h2>
+    <div class="swatches"><div class="sw" style="background:#0b0c0e"></div><div class="sw" style="background:#ff9f1c"></div><div class="sw" style="background:#2ecc71"></div><div class="sw" style="background:#f5f0e6"></div><span>Asymmetric split · Monospace + Anton</span></div></div>
+  <div class="body">
+    <div class="av-wrap p1-av"><div class="ring"><div class="mono">LIVE CAP</div><div class="big"><b>$</b>B</div><div class="tick">▲ +5.76T</div></div></div>
+    <div class="bn-wrap p1-bn">
+      <div class="p1-strip"><span>NVDA <b class="up">▲ $5.76T</b></span><span>AAPL <b class="up">▲ $3.4T</b></span><span>AMZN <b class="up">▲ $2.1T</b></span><span>DOT-COM <b class="dn">▼ -80%</b></span><span class="am">LIVE VALUE COUNTER</span></div>
+      <div class="p1-mid"><div class="p1-left"><div class="kicker">ANIMATED COMPANY HISTORIES</div><h1>BILLION COUNTER</h1><p>Every founding bet, breakthrough, boom, and crash — tracked in real time.</p></div>
+        <div class="p1-card"><div class="lbl">COUNTER</div><div class="val">$0 → $5.76T</div><div class="sub">100% SOURCED FIGURES</div></div></div>
+      <div class="p1-strip" style="border-top:1px solid rgba(255,159,28,.2);border-bottom:none"><span>START TO TODAY</span><span class="am">EVERY RISE · EVERY CRASH · EVERY DOLLAR</span><span>NEW EPISODE EVERY FEW WEEKS</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="row">
+  <div class="hdr"><h2>2 · Emerald Editorial (Luxury Magazine / Light Mode)</h2>
+    <div class="swatches"><div class="sw" style="background:#f7f3ea"></div><div class="sw" style="background:#0e4d3b"></div><div class="sw" style="background:#c89b3c"></div><div class="sw" style="background:#15181c"></div><span>Centered masthead · EB Garamond + Brass rules</span></div></div>
+  <div class="body">
+    <div class="av-wrap p2-av"><div class="inner"><div class="crest">$</div><div class="bar"></div><div class="sub">BILLION</div></div></div>
+    <div class="bn-wrap p2-bn">
+      <div class="top">ANIMATED HISTORIES OF MODERN EMPIRES</div>
+      <h1>BILLION COUNTER</h1>
+      <div class="rule"><i></i><b>$0 TO TRILLIONS</b><i></i></div>
+      <div class="sub">Every rise, every crash, and the number that tracks them all.</div>
+    </div>
+  </div>
+</div>
+
+<div class="row">
+  <div class="hdr"><h2>3 · Swiss Bauhaus Bold (High-Contrast Geometric)</h2>
+    <div class="swatches"><div class="sw" style="background:#f2efe9"></div><div class="sw" style="background:#111215"></div><div class="sw" style="background:#e63946"></div><div class="sw" style="background:#ffb703"></div><span>Diagonal split · Geometric blocks · Pops in dark feed</span></div></div>
+  <div class="body">
+    <div class="av-wrap p3-av"><div class="diag"></div><div class="dot">$</div><div class="bars"><div class="b1"></div><div class="b2"></div><div class="b3"></div></div></div>
+    <div class="bn-wrap p3-bn"><div class="blk"></div><div class="red"></div>
+      <div class="content"><div class="t"><h1>BILLION<br><span>COUNTER</span></h1><p>Every rise · Every crash · Every dollar</p></div>
+        <div class="r"><div style="height:60px;background:#f2efe9"></div><div style="height:105px;background:#e63946"></div><div style="height:75px;background:#f2efe9"></div><div style="height:165px;background:#ffb703"></div></div></div>
+    </div>
+  </div>
+</div>
+
+<div class="row">
+  <div class="hdr"><h2>4 · Midnight Cobalt &amp; Neon Mint (Sleek Modern Tech)</h2>
+    <div class="swatches"><div class="sw" style="background:#0d132b"></div><div class="sw" style="background:#2ee59d"></div><div class="sw" style="background:#60a5fa"></div><div class="sw" style="background:#ffffff"></div><span>Glassmorphism card · Glowing area curve · Avenir Heavy</span></div></div>
+  <div class="body">
+    <div class="av-wrap p4-av">
+      <svg viewBox="0 0 200 200"><defs><linearGradient id="g4" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#60a5fa"/><stop offset="100%" stop-color="#2ee59d"/></linearGradient></defs>
+        <path d="M26 146 L72 104 L104 124 L166 48" fill="none" stroke="url(#g4)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+        <polygon points="178,34 138,44 166,74" fill="#2ee59d"/>
+        <circle cx="72" cy="104" r="9" fill="#0d132b" stroke="#60a5fa" stroke-width="5"/>
+        <circle cx="104" cy="124" r="9" fill="#0d132b" stroke="#f87171" stroke-width="5"/>
+      </svg>
+    </div>
+    <div class="bn-wrap p4-bn">
+      <svg class="bg" viewBox="0 0 980 280" preserveAspectRatio="none"><defs><linearGradient id="a4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2ee59d" stop-opacity=".28"/><stop offset="100%" stop-color="#2ee59d" stop-opacity="0"/></linearGradient></defs>
+        <path d="M0 245 L180 215 L360 190 L470 230 L680 120 L860 65 L980 28 L980 280 L0 280 Z" fill="url(#a4)"/>
+        <path d="M0 245 L180 215 L360 190 L470 230 L680 120 L860 65 L980 28" fill="none" stroke="#2ee59d" stroke-width="4"/></svg>
+      <div class="glass"><div class="pill">LIVE VALUE COUNTER</div><h1>Billion Counter</h1><p>The entire animated history of the world&#39;s biggest companies.</p></div>
+    </div>
+  </div>
+</div>
+
+<div class="row">
+  <div class="hdr"><h2>5 · Brutalist Obsidian &amp; Acid Lime (High-Energy YouTube)</h2>
+    <div class="swatches"><div class="sw" style="background:#08090b"></div><div class="sw" style="background:#c8ff00"></div><div class="sw" style="background:#ff3b5c"></div><div class="sw" style="background:#ffffff"></div><span>Tilted ticker tape · Hard offset shadow · Maximum click energy</span></div></div>
+  <div class="body">
+    <div class="av-wrap p5-av"><div class="slash"></div><div class="mark">$</div></div>
+    <div class="bn-wrap p5-bn">
+      <div class="tape">$0 → $1M → $1B → $1T · TRACKING EVERY EMPIRE · $0 → $1M → $1B → $1T · TRACKING EVERY EMPIRE</div>
+      <div class="mid"><h1>BILLION COUNTER</h1><p>Every rise · Every crash · Every dollar</p></div>
+      <div class="tape2">ANIMATED BUSINESS HISTORIES · ZERO FILLER · 100% SOURCED · ANIMATED BUSINESS HISTORIES</div>
+    </div>
+  </div>
+</div>
+
+<div class="row" style="margin-bottom:0">
+  <div class="hdr"><h2>6 · Terracotta &amp; Deep Teal (Warm Mid-Century Documentary)</h2>
+    <div class="swatches"><div class="sw" style="background:#12343b"></div><div class="sw" style="background:#e07a5f"></div><div class="sw" style="background:#f2cc8f"></div><div class="sw" style="background:#f4f1de"></div><span>Warm retro-modern poster · Offset card · Friendly &amp; timeless</span></div></div>
+  <div class="body">
+    <div class="av-wrap p6-av"><div class="sun"><span>$</span></div><div class="hill"></div></div>
+    <div class="bn-wrap p6-bn"><div class="arc"></div>
+      <div class="txt"><div class="eyebrow">ANIMATED FOUNDER HISTORIES</div><h1>BILLION COUNTER</h1><p>From garage bets to trillion-dollar empires.</p></div>
+      <div class="badge"><div class="v">$0 → $1T+</div><div class="l">LIVE VALUE COUNTER</div></div>
+    </div>
+  </div>
+</div>
+
+</body></html>

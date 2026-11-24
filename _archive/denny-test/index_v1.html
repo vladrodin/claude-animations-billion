@@ -1,0 +1,165 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>@font-face{font-family:Hand;src:url(../../../../toolkit/fonts/ComicNeue-Bold.ttf)}@font-face{font-family:Anton;src:url(../../../../toolkit/fonts/Anton-Regular.ttf)}html,body{margin:0;background:#000}</style></head>
+<body><canvas id="c" width="1280" height="720"></canvas>
+<script src="../../../Heists/kit/flat.js"></script>
+<script src="timeline.js"></script>
+<script>
+// CEOzoned-style test (19 Nov 2026): painted plates (art/img) + code-drawn figures that act every line.
+const IMG = {}; let loaded = 0;
+for (const k of ['dn_ext', 'dn_booth']) { const im = new Image(); im.onload = () => loaded++; im.src = 'art/img/' + k + '.jpg'; IMG[k] = im; }
+window.platesReady = new Promise(r => { const iv = setInterval(() => { if (loaded === 2) { clearInterval(iv); r(1); } }, 30); });
+const L = TL.lines, Wd = (line, word) => { const h = L[line].words.find(w => w[0].startsWith(word)); return h ? h[1] : L[line].start; };
+const plate = k => X.drawImage(IMG[k], 0, -5, 1280, 731);
+const HEAD = '#f6f1e6';   // CEOzoned-like: cream round heads for everyone
+const CAST = {
+  jensen: { hair: 'short', hairCol: '#1d1d22', glasses: true, col: '#34495e', col2: '#dfe6ee', legCol: '#2b2f3a' },
+  chris:  { hair: 'side',  hairCol: '#5a3a22', col: '#8a5a33', col2: '#f0e2c8', legCol: '#3a3a44' },
+  curtis: { hair: 'curly', hairCol: '#9a7b46', glasses: true, col: '#3f6e4a', legCol: '#2f3440' },
+};
+const who = (k, o) => person(Object.assign({ skin: HEAD, handCol: HEAD }, CAST[k], o));
+const SEAT = { jensen: 400, chris: 615, curtis: 830 }, SEAT_Y = 414, S = 1.45, STAND_Y = 505;
+
+// ---------- props ----------
+function signText(t) {   // the blank pole sign on the outside plate gets the name, with a soft buzz
+  X.save(); X.beginPath(); X.moveTo(1066, 70); X.lineTo(1092, 32); X.lineTo(1240, 30); X.lineTo(1244, 120); X.lineTo(1214, 146); X.lineTo(1068, 146); X.closePath(); X.clip();
+  X.save(); X.translate(1158, 90); X.rotate(-0.01); X.font = '50px Anton'; X.textAlign = 'center'; X.textBaseline = 'middle';
+  X.lineWidth = 5; X.strokeStyle = '#7a1414'; X.strokeText("DENNY'S", 0, 0); X.fillStyle = '#d42a1e'; X.fillText("DENNY'S", 0, 0); X.restore(); X.restore();
+  glow(1158, 90, 170, 'rgba(255,220,120,A)', 0.18 + 0.04 * Math.sin(t * 9));
+}
+function table(o = {}) {   // diner table in front of the bench: formica top, chrome band, one pedestal
+  const x0 = 300, x1 = 930, ty = 382;
+  line(615, ty + 26, 615, 548, 14, '#7c8088'); ell(615, 552, 70, 12); fs('#5d6168', 3);
+  poly([[x0 + 20, ty - 18], [x1 - 20, ty - 18], [x1, ty + 4], [x0, ty + 4]]); fs('#cfd8d4', 3);
+  X.save(); X.globalAlpha = 0.35; for (let i = 0; i < 40; i++) { circ(x0 + 30 + rnd(i) * (x1 - x0 - 60), ty - 14 + rnd(i + 9) * 16, 1.6); X.fillStyle = '#8fa29c'; X.fill(); } X.restore();
+  rr(x0, ty + 4, x1 - x0, 16, 4); fs('#b9bec6', 3); line(x0 + 8, ty + 9, x1 - 8, ty + 9, 2, 'rgba(255,255,255,.7)');
+}
+function mug(x, y, s = 1, t = 0, steam = 1) {
+  X.save(); X.translate(x, y); X.scale(s, s); rr(-16, -30, 32, 30, 5); fs('#f4f1ea', 2.5); rr(-16, -30, 32, 7, 3); fs('#5a3a22', 2);
+  X.beginPath(); X.arc(17, -15, 8, -Math.PI / 2, Math.PI / 2); X.lineWidth = 3; X.strokeStyle = INK; X.stroke();
+  if (steam) for (const d of [-6, 5]) { X.beginPath(); for (let k = 0; k <= 10; k++) { const yy = -36 - k * 4, xx = d + Math.sin(t * 3 + k * 0.7 + d) * 4; k ? X.lineTo(xx, yy) : X.moveTo(xx, yy); } X.lineWidth = 2.5; X.strokeStyle = `rgba(255,255,255,${0.45 * steam})`; X.stroke(); }
+  X.restore();
+}
+function pot(x, y, s, tilt) { X.save(); X.translate(x, y); X.scale(s, s); X.rotate(tilt);
+  X.beginPath(); X.moveTo(-18, -40); X.lineTo(18, -40); X.lineTo(26, 0); X.quadraticCurveTo(0, 12, -26, 0); X.closePath(); fs('#c8d6e0', 2.5); rr(-26, -16, 52, 16, 6); fs('#5a3a22', 2);
+  rr(-14, -52, 28, 12, 4); fs('#222', 2); poly([[24, -36], [40, -40], [26, -28]]); fs('#c8d6e0', 2); X.restore(); }
+function napkin(x, y, u, t) {   // the napkin plan: a wireframe cube draws itself, then turns
+  X.save(); X.translate(x, y); poly([[-70, -6], [72, -10], [78, 22], [-74, 26]]); fs('#fbf8ef', 2.5);
+  const a = t * 0.9 * clamp((u - 1) * 2), ca = Math.cos(a), sa = Math.sin(a), P = [];
+  for (const [i, j, k] of [[-1, -1, -1], [1, -1, -1], [1, 1, -1], [-1, 1, -1], [-1, -1, 1], [1, -1, 1], [1, 1, 1], [-1, 1, 1]]) { const xx = i * ca - k * sa, zz = i * sa + k * ca; P.push([xx * 18 + zz * 6, j * 9 - zz * 5 + 8]); }
+  const E = [[0, 1], [1, 2], [2, 3], [3, 0], [4, 5], [5, 6], [6, 7], [7, 4], [0, 4], [1, 5], [2, 6], [3, 7]], n = E.length * clamp(u);
+  E.forEach(([p, q], i) => { if (i >= n) return; const f = clamp(n - i); line(P[p][0], P[p][1], lerp(P[p][0], P[q][0], f), lerp(P[p][1], P[q][1], f), 2.2, '#2a4a8a'); });
+  X.restore();
+}
+function plaque(x, y, u) { if (u <= 0) return; X.save(); X.translate(x, y); const s = easeOutBack(clamp(u)); X.scale(s, s);
+  rr(-120, -34, 240, 68, 8); fs('#3a2a1a', 3); rr(-110, -26, 220, 52, 5); fs('#d8b45a', 2.5);
+  bigText(0, -9, 'NVIDIA', 20, '#3a2a10'); line(-80, 9, 80, 9, 2, 'rgba(58,42,16,.7)'); line(-60, 17, 60, 17, 2, 'rgba(58,42,16,.7)'); X.restore();
+  glint(x + 90, y - 18, 0.5, u * 3); }
+function clockFX(x, y, u) {   // overlay clock, hands racing through four hours
+  if (u <= 0) return; X.save(); X.translate(x, y); X.scale(easeOutBack(clamp(u * 3)), easeOutBack(clamp(u * 3)));
+  circ(0, 0, 46); fs('#f4efe2', 4); for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6; line(Math.cos(a) * 36, Math.sin(a) * 36, Math.cos(a) * 42, Math.sin(a) * 42, 2.5); }
+  const h = 9 + 4 * clamp(u), m = h * 12; line(0, 0, Math.cos(h / 12 * 2 * Math.PI - Math.PI / 2) * 22, Math.sin(h / 12 * 2 * Math.PI - Math.PI / 2) * 22, 5);
+  line(0, 0, Math.cos(m / 12 * 2 * Math.PI - Math.PI / 2) * 34, Math.sin(m / 12 * 2 * Math.PI - Math.PI / 2) * 34, 3); circ(0, 0, 4); fs(INK, 0); X.restore(); }
+function windowLife(t) {   // headlights sliding past the window, clipped to the glass
+  X.save(); X.beginPath(); X.rect(258, 8, 740, 286); X.clip();
+  for (const [p, sp] of [[0, 1], [0.55, -1]]) { const k = ((t * 0.18 + p) % 1), x = sp > 0 ? lerp(180, 1080, k) : lerp(1080, 180, k); glow(x, 262, 46, 'rgba(255,240,200,A)', 0.55); glow(x + 30 * sp, 262, 30, 'rgba(255,240,200,A)', 0.4); }
+  X.restore(); }
+function lampGlow(t) { glow(615, 120, 300, 'rgba(255,214,140,A)', 0.16 + 0.015 * Math.sin(t * 2)); }
+
+// ---------- shots ----------
+// each: [from, to, draw(t, tc), cam(tc,dur) -> {z, fx, fy}]
+const SHOTS = [];
+const shot = (from, to, f, cam) => SHOTS.push({ from, to, f, cam: cam || (() => ({ z: 1, fx: 640, fy: 360 })) });
+
+// 1. Outside at dusk: three walk across the lot to the door
+shot(0, L.l2.start - 0.25, (t, tc) => {
+  plate('dn_ext'); signText(t); glow(855, 165, 60, 'rgba(255,240,200,A)', 0.3 + 0.08 * Math.sin(t * 13)); glow(60, 185, 60, 'rgba(255,240,200,A)', 0.3);
+  const go = [['curtis', 0.0], ['chris', 0.35], ['jensen', 0.7]];
+  for (const [k, d] of go) { const u = clamp((tc - 0.2 - d) / 3.6), x = lerp(250, 905, u); if (u >= 1) continue;
+    X.save(); X.globalAlpha = clamp((905 - x) / 25); who(k, { x, y: 470, s: 0.32, face: 1, walk: 1, t }); X.restore(); }
+  tag(360, 585, 'EAST SAN JOSE, 1993', (tc - 0.6) / 0.35, 30);
+}, (tc, d) => ({ z: lerp(1, 1.18, ease(tc / d)), fx: 1050, fy: 150 }));
+
+// 2. Inside: they walk in behind the table and slide onto the bench
+const enter = (k, tc, d0) => {   // returns pose state for the slide-in
+  const u = clamp((tc - d0) / 1.5), x = lerp(1180, SEAT[k], ease(u)), sitU = clamp((tc - d0 - 1.5) / 0.35);
+  return sitU <= 0 ? { x, y: STAND_Y, walk: 1, face: -1, pose: 'stand' } : { x: SEAT[k], y: lerp(STAND_Y, SEAT_Y, ease(sitU)), face: 0, pose: sitU < 0.5 ? 'stand' : 'sit' };
+};
+function booth(t) { plate('dn_booth'); windowLife(t); lampGlow(t); }
+shot(L.l2.start - 0.25, L.l3.start - 0.25, (t, tc) => {
+  booth(t); window.LIGHT = -Math.PI / 2;
+  for (const [k, d0] of [['jensen', 0.1], ['chris', 0.7], ['curtis', 1.3]]) { const p = enter(k, tc, d0); if (p.x > 1170) continue; who(k, Object.assign({ s: S, t, mouth: '', eyes: 'dot' }, p)); }
+  table(); window.LIGHT = null;
+  const T0 = L.l2.start - 0.25;
+  tag(SEAT.jensen, 100, 'JENSEN HUANG', (Wd('l2', 'jensen') - T0 <= tc ? (tc - (Wd('l2', 'jensen') - T0)) / 0.35 : 0), 24);
+  tag(SEAT.chris, 52, 'CHRIS MALACHOWSKY', (tc - (Wd('l2', 'chris') - T0)) / 0.35, 24);
+  tag(SEAT.curtis, 100, 'CURTIS PRIEM', (tc - (Wd('l2', 'curtis') - T0)) / 0.35, 24);
+}, (tc, d) => ({ z: lerp(1, 1.04, ease(tc / d)), fx: 615, fy: 360 }));
+
+// 3. One bottomless coffee, four hours: the waitress pours, the clock races, they talk and slump
+shot(L.l3.start - 0.25, L.l4.start - 0.25, (t, tc) => {
+  booth(t); window.LIGHT = -Math.PI / 2;
+  const late = clamp((tc - 2.3) / 1.2), talker = Math.floor(tc * 1.6) % 3;
+  ['jensen', 'chris', 'curtis'].forEach((k, i) => {
+    const look = i === talker ? 0 : (i < talker ? 0.6 : -0.6);
+    who(k, { x: SEAT[k], y: SEAT_Y, s: S, pose: 'sit', face: late > 0.5 ? 0 : look, t, mouth: late > 0.5 ? '' : (i === talker ? 'talk' : 'smile'), eyes: late > 0.6 ? 'shut' : 'dot' });
+  });
+  table(); mug(760, 380, 1.2, t, 1);
+  // waitress: walks in from the right, reaches over the one mug and pours, walks out
+  const inU = clamp(tc / 0.9), outU = clamp((tc - 2.0) / 0.8), wx = outU > 0 ? lerp(985, 1350, ease(outU)) : lerp(1350, 985, ease(inU));
+  const pouring = inU >= 1 && outU <= 0, WS = 1.45; window.LIGHT = -Math.PI / 2;
+  const wo = { x: wx, y: 560, s: WS, face: outU > 0 ? 1 : -1, walk: pouring ? 0 : 1, hair: 'bob', hairCol: '#b0442c', col: '#d9e4ec', col2: '#c0392b', skin: HEAD, handCol: HEAD, t, mouth: 'smile' };
+  if (pouring) { person(Object.assign(wo, { pose: 'point' })); const hx = wx - 92 * WS, hy = 560 - 146 * WS; pot(hx + 4, hy + 6, 1.15, -0.85); line(hx - 30, hy + 22, 762, 352, 4, 'rgba(90,58,34,.9)'); }
+  else person(Object.assign(wo, { pose: 'carry', hold: (hx, hy) => pot(hx, hy - 4, 1.0, 0) }));
+  window.LIGHT = null;
+  clockFX(1130, 120, (tc - 2.1) / 2.0);
+  tag(1130, 205, '4 HOURS', (tc - 2.4) / 0.35, 26);
+}, (tc, d) => ({ z: 1.02, fx: 615, fy: 360 }));
+
+// 4. The plan on a napkin: a chip that draws 3D graphics for games (close on the table)
+shot(L.l4.start - 0.25, L.l5.start - 0.25, (t, tc) => {
+  booth(t); window.LIGHT = -Math.PI / 2;
+  who('chris', { x: SEAT.chris, y: SEAT_Y, s: S, pose: 'sit', face: 0, t, eyes: tc > 1.4 ? 'wide' : 'dot', mouth: tc > 1.4 ? 'o' : '' });
+  who('curtis', { x: SEAT.curtis, y: SEAT_Y, s: S, pose: 'sit', face: -0.5, t, eyes: tc > 1.4 ? 'wide' : 'dot', mouth: tc > 2 ? 'smile' : '' });
+  who('jensen', tc < 2.6 ? { x: SEAT.jensen, y: SEAT_Y + 64 * S, s: S, pose: 'write', face: 0.6, t, mouth: 'talk' } : { x: SEAT.jensen, y: SEAT_Y, s: S, pose: 'sit', face: 0.6, t, mouth: 'smile' });   // 'write' has standing hips: drop it by the hip difference so he stays seated
+  table(); mug(800, 380, 1.2, t, 0.6);
+  napkin(505, 370, (tc - 0.4) / 1.6, tc - 2);
+  const T0 = L.l4.start - 0.25;
+  tag(520, 455, '3D GRAPHICS CHIP', (tc - (Wd('l4', '3d') - T0)) / 0.35, 24);
+  tag(520, 500, 'FOR VIDEO GAMES', (tc - (Wd('l4', 'video') - T0)) / 0.35, 20);
+}, (tc, d) => ({ z: lerp(1.6, 1.72, ease(tc / d)), fx: 600, fy: 300 }));
+
+// 5. They make it official: stand, shake hands; NVIDIA
+shot(L.l5.start - 0.25, L.l6.start - 0.25, (t, tc) => {
+  booth(t); window.LIGHT = -Math.PI / 2;
+  const up = clamp((tc - 0.2) / 0.5), shake = tc > 0.9 ? Math.sin(tc * 14) * 5 * clamp((2.6 - tc) * 2) : 0;
+  const yS = lerp(SEAT_Y, STAND_Y, ease(up));
+  if (up < 1) for (const k of ['jensen', 'chris', 'curtis']) who(k, { x: SEAT[k], y: yS, s: S, pose: up < 0.5 ? 'sit' : 'stand', face: 0, t });
+  else {
+    who('jensen', { x: 470, y: STAND_Y + shake, s: S, pose: 'point', face: 1, t, mouth: 'smile' });
+    who('chris', { x: 470 + 2 * 92 * S - 6, y: STAND_Y + shake, s: S, pose: 'point', face: -1, t, mouth: 'smile' });
+    who('curtis', { x: 960, y: STAND_Y, s: S, pose: tc > 1 ? 'wave' : 'stand', face: -1, t, mouth: 'smile', eyes: 'shut' });
+  }
+  table(); mug(800, 380, 1.2, t, 0.3);
+  const T0 = L.l5.start - 0.25;
+  stamp(1060, 470, 'APRIL 1993', (tc - 0.6) / 0.4, '#c0392b', -0.12, 40);
+  tag(615, 70, 'NVIDIA', (tc - (Wd('l5', 'nvidia') - T0)) / 0.35, 54, '#46965a');
+}, (tc, d) => ({ z: lerp(1.0, 1.15, ease(tc / d)), fx: 615, fy: 330 }));
+
+// 6. Thirty years later: the empty booth gets a plaque
+shot(L.l6.start - 0.25, TL.dur, (t, tc) => {
+  booth(t); table(); mug(800, 380, 1.2, t, 0.5);
+  tag(380, 190, '2023', (tc - 0.3) / 0.35, 34);
+  plaque(615, 300, (tc - (Wd('l6', 'plaque') - (L.l6.start - 0.25))) / 0.5);
+}, (tc, d) => ({ z: lerp(1.05, 1.5, ease(tc / d)), fx: 615, fy: 320 }));
+
+// ---------- draw ----------
+function draw(t) {
+  window.CUR_T = t; uiReset(); X.setTransform(1, 0, 0, 1, 0, 0); X.fillStyle = '#000'; X.fillRect(0, 0, W, H);
+  let i = SHOTS.findIndex(s => t >= s.from && t < s.to); if (i < 0) i = SHOTS.length - 1;
+  const s = SHOTS[i], tc = t - s.from, c = s.cam(tc, s.to - s.from);
+  X.save(); X.translate(c.fx, c.fy); X.scale(c.z, c.z); X.translate(-c.fx, -c.fy); s.f(t, tc); X.restore();
+  if (i === 0) { const f = clamp((s.to - t) / 0.25); if (f < 1) shade(1 - f); }   // the only place change: dip to black
+  if (i === 1) { const f = clamp(tc / 0.25); if (f < 1) shade(1 - f); }
+  if (t < 0.3) shade(1 - t / 0.3);
+}
+</script></body></html>

@@ -1,0 +1,112 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url(../../../../../toolkit/fonts/Anton-Regular.ttf)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0b0c10;font-family:"Avenir Next","Helvetica Neue",sans-serif;padding:26px;width:1420px}
+.row{margin-bottom:28px;background:#14171f;border:1px solid #262b36;border-radius:16px;overflow:hidden}
+.hdr{padding:12px 20px;background:#1a1e28;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #262b36}
+.hdr h2{color:#fff;font-size:17px;font-weight:700}
+.hdr span{color:#9aa3ad;font-size:13px}
+.body{display:flex;gap:24px;padding:20px;align-items:center}
+
+/* Circle avatar preview */
+.av{width:260px;height:260px;flex-shrink:0;border-radius:50%;overflow:hidden;position:relative;box-shadow:0 10px 28px rgba(0,0,0,.55);border:6px solid #ffffff;outline:4px solid #0d1016}
+.av img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+
+/* True 16:9 banner (1066x600 -> phone safe zone 644x176 centered) */
+.bn{width:1066px;height:600px;position:relative;border-radius:12px;overflow:hidden;flex-shrink:0;box-shadow:0 10px 30px rgba(0,0,0,.55);font-family:Anton,sans-serif;background:#0a0d12}
+.bn img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.dim{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(8,12,20,.58) 0%,rgba(6,9,15,.35) 55%,rgba(6,9,15,.68) 100%)}
+.safe{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:644px;height:176px;border:1.5px dashed rgba(255,255,255,.45);border-radius:10px;display:flex;align-items:center;justify-content:center;z-index:10}
+.safe-lbl{position:absolute;top:-20px;left:4px;font-family:"Avenir Next",sans-serif;font-size:10px;font-weight:700;letter-spacing:1.5px;color:rgba(255,255,255,.65)}
+
+/* Thumbnail-matched typography: pure white Anton + thick black stroke, and black-on-white pill */
+.title{font-family:Anton;font-size:74px;color:#ffffff;letter-spacing:2px;line-height:.96;-webkit-text-stroke:5px #0d1016;paint-order:stroke fill;text-shadow:0 6px 20px rgba(0,0,0,.85)}
+.bw-pill{display:inline-flex;align-items:center;gap:10px;background:#ffffff;color:#0d1016;border:4px solid #0d1016;border-radius:10px;padding:3px 20px;font-family:Anton;font-size:22px;letter-spacing:1.5px;box-shadow:0 6px 18px rgba(0,0,0,.75);margin-top:10px}
+
+/* M1: Skyline + Illustrated Mascot lockup */
+.m1-in{display:flex;align-items:center;gap:24px}
+.m1-av{width:128px;height:128px;border-radius:50%;overflow:hidden;border:4px solid #ffffff;box-shadow:0 6px 20px rgba(0,0,0,.8);flex-shrink:0}
+.m1-av img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.m1-txt{display:flex;flex-direction:column;align-items:flex-start}
+
+/* M2: Diagonal split banner (booth left -> skyline right, exact thumbnail split!) */
+.m2-l{position:absolute;inset:0;clip-path:polygon(0 0,53% 0,47% 100%,0 100%)}
+.m2-r{position:absolute;inset:0;clip-path:polygon(53% 0,100% 0,100% 100%,47% 100%)}
+.m2-div{position:absolute;inset:0;width:100%;height:100%;z-index:4;pointer-events:none}
+.m2-in{display:flex;flex-direction:column;align-items:center;text-align:center}
+
+/* M3: Minimalist $B Emblem + Skyline */
+.m3-av{background:radial-gradient(circle at 50% 42%,#132818,#080b10);display:flex;align-items:center;justify-content:center}
+.m3-av svg{position:absolute;inset:0;width:100%;height:100%}
+.m3-av .badge{position:relative;z-index:3;background:#ffffff;color:#0d1016;border:6px solid #0d1016;border-radius:18px;padding:4px 26px;font-family:Anton;font-size:96px;line-height:1;box-shadow:0 10px 26px rgba(0,0,0,.8)}
+</style></head><body>
+
+<!-- M1: Illustrated Mascot + Skyline (Exact Thumbnail Typography) -->
+<div class="row">
+  <div class="hdr"><h2>M1 · Illustrated Mascot + Skyline (Exact Thumbnail Type &amp; Black-on-White Pill)</h2><span>Uses your existing illustrated art (0 gems) · Pure white title + black-on-white pill</span></div>
+  <div class="body">
+    <div class="av"><img src="../branding_avatar_raw.jpg"/></div>
+    <div class="bn">
+      <img class="bg" src="../branding_banner_raw.jpg"/>
+      <div class="dim"></div>
+      <div class="safe"><div class="safe-lbl">PHONE SAFE AREA (1546 × 423)</div>
+        <div class="m1-in">
+          <div class="m1-av"><img src="../branding_avatar_raw.jpg"/></div>
+          <div class="m1-txt">
+            <div class="title">BILLION COUNTER</div>
+            <div class="bw-pill">EVERY RISE · EVERY CRASH · EVERY DOLLAR</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- M2: Diagonal Split (Diner Booth -> Financial Skyline, Exact Thumbnail Composition) -->
+<div class="row">
+  <div class="hdr"><h2>M2 · Diagonal Split (1993 Booth → Skyline, Matching Your Thumbnail Split)</h2><span>Same diagonal white/black divider as your NVIDIA thumbnail · Centered hero lockup</span></div>
+  <div class="body">
+    <div class="av"><img src="../branding_avatar_raw.jpg"/></div>
+    <div class="bn">
+      <div class="m2-l"><img class="bg" src="../../../_archive/denny-test/art/img/st_flat.jpg"/></div>
+      <div class="m2-r"><img class="bg" src="../branding_banner_raw.jpg"/></div>
+      <div class="dim"></div>
+      <svg class="m2-div" viewBox="0 0 1066 600">
+        <line x1="565" y1="-10" x2="501" y2="610" stroke="#0d1016" stroke-width="20"/>
+        <line x1="565" y1="-10" x2="501" y2="610" stroke="#ffffff" stroke-width="10"/>
+      </svg>
+      <div class="safe"><div class="safe-lbl">PHONE SAFE AREA (1546 × 423)</div>
+        <div class="m2-in">
+          <div class="title" style="font-size:80px">BILLION COUNTER</div>
+          <div class="bw-pill">$0 → $TRILLIONS · ANIMATED COMPANY HISTORIES</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- M3: Minimalist Monochrome Emblem + Illustrated Skyline -->
+<div class="row" style="margin-bottom:0">
+  <div class="hdr"><h2>M3 · Minimalist $B Pill Avatar + Illustrated Skyline Banner</h2><span>Ultra-clean black-on-white $B avatar over green/red chart + matching banner</span></div>
+  <div class="body">
+    <div class="av m3-av">
+      <svg viewBox="0 0 260 260">
+        <polyline points="14,210 92,162 128,184 218,62" fill="none" stroke="#8ce024" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+        <polyline points="218,62 248,108" fill="none" stroke="#ff3b5c" stroke-width="11" stroke-linecap="round"/>
+      </svg>
+      <div class="badge">$B</div>
+    </div>
+    <div class="bn">
+      <img class="bg" src="../branding_banner_raw.jpg"/>
+      <div class="dim"></div>
+      <div class="safe"><div class="safe-lbl">PHONE SAFE AREA (1546 × 423)</div>
+        <div class="m2-in">
+          <div class="title" style="font-size:82px">BILLION COUNTER</div>
+          <div class="bw-pill">THE ENTIRE HISTORY OF EMPIRES</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body></html>

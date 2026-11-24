@@ -1,0 +1,117 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>@font-face{font-family:Hand;src:url(../../../../../toolkit/fonts/ComicNeue-Bold.ttf)}html,body{margin:0;background:#000}</style></head>
+<body><canvas id="c" width="1280" height="720"></canvas>
+<script src="../../../../Heists/kit/flat.js"></script>
+<script>
+// STYLE OPTIONS (19 Nov): one figure drawer, 4 character styles, a continuous sit<->stand (no pose swap), 4 motion feels.
+const IMG = {}; let loaded = 0; const KEYS = ['dn_booth', 'st_flat', 'st_engr', 'st_dior'];
+for (const k of KEYS) { const im = new Image(); im.onload = () => loaded++; im.src = '../art/img/' + k + '.jpg'; IMG[k] = im; }
+window.platesReady = new Promise(r => { const iv = setInterval(() => { if (loaded === KEYS.length) { clearInterval(iv); r(1); } }, 30); });
+const HEAD = '#f6f1e6';
+const CAST = [
+  { hair: 'black', glasses: 1, col: '#34495e', col2: '#dfe6ee' },
+  { hair: 'brown', col: '#8a5a33', col2: '#f0e2c8' },
+  { hair: 'curly', glasses: 1, col: '#3f6e4a', col2: '#e8efe6' },
+];
+const HAIR = { black: '#1d1d22', brown: '#5a3a22', curly: '#9a7b46' };
+// two-bone IK: from a to b with bone lengths l1,l2, bending toward side k (+1/-1) -> knee/elbow point
+function ik(ax, ay, bx, by, l1, l2, k) {
+  let dx = bx - ax, dy = by - ay, d = Math.hypot(dx, dy); const dd = Math.min(d, l1 + l2 - 0.01);
+  const a = Math.acos(clamp((l1 * l1 + dd * dd - l2 * l2) / (2 * l1 * dd), -1, 1)), base = Math.atan2(dy, dx);
+  return [ax + Math.cos(base + a * k) * l1, ay + Math.sin(base + a * k) * l1];
+}
+// fig: feet planted at (x, y). rise 0 = seated on a seat SEAT px above the feet, 1 = standing. f = facing (+1 right, -1 left, 0 front).
+// o.lean = forward lean (radians), o.sq = squash/stretch (1 = none), o.hand = [x,y] world target for the front hands (table), o.look
+function fig(style, o) {
+  const s = o.s, f = o.f ?? 0, r = clamp(o.rise), sq = o.sq || 1, side = f === 0 ? 1 : f;
+  X.save(); X.translate(o.x, o.y); X.scale(s / Math.sqrt(sq), s * sq);
+  const SEAT = 58, hipStand = -100, hipY = lerp(-SEAT, hipStand, r), hipX = lerp(-26 * side, 0, r);
+  const lean = o.lean || 0, torso = style === 'line' ? 78 : 86;
+  const neck = [hipX + Math.sin(lean) * torso * side, hipY - Math.cos(lean) * torso];
+  const ink = INK, lw = style === 'line' ? 4 : 5.5, hc = HAIR[o.hair];
+  // legs (both feet planted, knees by IK)
+  for (const k of [-1, 1]) { const fx = k * 10 + (f === 0 ? 0 : 6 * side), fy = 0, hx = hipX + k * 8;
+    const [kx, ky] = ik(hx, hipY, fx, fy - 4, 52, 52, -side * (f === 0 ? k : 1));
+    if (style === 'bean') { ell(fx + 4 * side, fy - 4, 13, 7); fs(o.legCol || '#2b2f3a', 2.5); continue; }
+    X.lineCap = 'round'; X.lineJoin = 'round'; X.lineWidth = lw; X.strokeStyle = o.legCol || '#2b2f3a'; X.beginPath(); X.moveTo(hx, hipY); X.lineTo(kx, ky); X.lineTo(fx, fy - 4); X.stroke();
+    if (style !== 'line') { ell(fx + 6 * side, fy - 4, 11, 6); fs('#2a2a2a', 2.5); } }
+  // body
+  X.save(); X.translate(hipX, hipY); X.rotate(lean * side);
+  if (style === 'line') { line(0, 0, 0, -torso, lw); }
+  else if (style === 'bean') { rr(-38, -torso - 70, 76, torso + 80, 38); fs(o.col); }
+  else { const bw = style === 'caric' ? 54 : 62; rr(-bw / 2, -torso, bw, torso + 6, 22); fs(o.col); X.beginPath(); X.moveTo(-12, -torso + 2); X.lineTo(0, -torso + 28); X.lineTo(12, -torso + 2); X.closePath(); fs(o.col2, 2); }
+  X.restore();
+  // arms: shoulder -> hand target (table) blended to hanging hands as he stands
+  const shx = neck[0], shy = neck[1] + 14;
+  for (const k of [-1, 1]) {
+    const hang = [shx + k * 30 + (o.wave && k === 1 ? 30 * side : 0), shy + 62 + (o.wave && k === 1 ? -100 + Math.sin(o.t * 10) * 8 : 0)];
+    const tgt = o.hand ? [(o.hand[0] - o.x) / s + k * 22, (o.hand[1] - o.y) / (s * sq)] : hang, u = o.hand ? clamp(1 - (r - 0.55) / 0.35) : 0;
+    const hx = lerp(hang[0], tgt[0], u), hy = lerp(hang[1], tgt[1], u), sx = shx + k * (style === 'line' ? 0 : 22);
+    if (style === 'bean') { circ(hx, hy, 10); fs(HEAD, 2.5); continue; }
+    const [ex, ey] = ik(sx, shy, hx, hy, 36, 36, k * (f === 0 ? -1 : -side));
+    X.lineCap = 'round'; X.lineWidth = lw; X.strokeStyle = ink; X.beginPath(); X.moveTo(sx, shy); X.lineTo(ex, ey); X.lineTo(hx, hy); X.stroke();
+    if (style !== 'line') { circ(hx, hy, 8.5); fs(HEAD, 2.5); }
+  }
+  // head
+  const ex0 = (o.look ?? f) * 14;
+  if (style === 'line') { const R = 30, hy = neck[1] - R - 2; circ(neck[0], hy, R); fs('#fff', 4);
+    if (o.hair === 'curly') for (let i = 0; i < 6; i++) { circ(neck[0] - 24 + i * 10, hy - 24 + (i % 2) * 4, 7); fs(null, 3); }
+    else { X.beginPath(); X.arc(neck[0], hy, R, Math.PI * 1.1, Math.PI * 1.9); X.lineWidth = 7; X.strokeStyle = INK; X.stroke(); }
+    for (const k of [-1, 1]) { circ(neck[0] + ex0 + k * 10, hy, 3.5); fs(INK, 0); if (o.glasses) { circ(neck[0] + ex0 + k * 10, hy, 8); fs(null, 2.5); } }
+    X.beginPath(); X.arc(neck[0] + ex0, hy + 12, 6, 0.2 * Math.PI, 0.8 * Math.PI); X.lineWidth = 2.5; X.stroke(); }
+  else if (style === 'bean') { const hy = neck[1] - 26; for (const k of [-1, 1]) { ell(neck[0] + ex0 + k * 13, hy, 6, 8); fs('#fff', 2); circ(neck[0] + ex0 * 1.2 + k * 13, hy + 1, 3.5); fs(INK, 0); if (o.glasses) { circ(neck[0] + ex0 + k * 13, hy, 12); fs(null, 3); } }
+    X.beginPath(); X.arc(neck[0] + ex0, hy + 16, 8, 0.2 * Math.PI, 0.8 * Math.PI); X.lineWidth = 3; X.strokeStyle = INK; X.stroke();
+    if (o.hair === 'curly') for (let i = 0; i < 6; i++) { circ(neck[0] - 30 + i * 12, neck[1] - 66 + (i % 2) * 5, 9); fs(hc, 2); }
+    else { X.beginPath(); X.arc(neck[0], neck[1] - 38, 38, Math.PI * 1.08, Math.PI * 1.92); X.quadraticCurveTo(neck[0], neck[1] - 66, neck[0] - 36, neck[1] - 50); fs(hc, 2.5); } }
+  else { const caric = style === 'caric', RX = caric ? 54 : 58, RY = caric ? 70 : 58, hy = neck[1] - RY + 4;
+    ell(neck[0], hy, RX, RY); fs(HEAD);
+    if (o.hair === 'curly') for (let i = 0; i < 7; i++) { circ(neck[0] - RX * 0.8 + i * RX * 0.27, hy - RY * 0.78 + (i % 2) * 6, caric ? 20 : 17); fs(hc, 2); }
+    else if (caric && o.hair === 'black') { X.beginPath(); X.moveTo(neck[0] - RX, hy - 10); X.quadraticCurveTo(neck[0] - RX, hy - RY - 22, neck[0] + 10, hy - RY - 16); X.quadraticCurveTo(neck[0] + RX + 6, hy - RY - 8, neck[0] + RX, hy - 18); X.quadraticCurveTo(neck[0] + 20, hy - RY * 0.55, neck[0] - RX * 0.4, hy - RY * 0.5); X.closePath(); fs(hc); }
+    else { X.beginPath(); X.ellipse(neck[0], hy, RX, RY, 0, Math.PI * 1.05, Math.PI * 1.95); X.quadraticCurveTo(neck[0] + (caric ? 30 : 0) * (o.hair === 'brown' ? 1 : 0), hy - RY * 0.55, neck[0] - RX * 0.98, hy - 10); fs(hc); }
+    const ey = hy - 2;
+    for (const k of [-1, 1]) { const x = neck[0] + ex0 + k * (caric ? 20 : 18);
+      if (caric) { ell(x, ey, 8, 9); fs('#fff', 2.5); circ(x + ex0 * 0.15, ey + 1, 4); fs(INK, 0); line(x - 10, ey - 18 - k * 2, x + 10, ey - 17 + k * 2, 4); }
+      else { ell(x, ey, 4.5, 6); fs(INK, 0); }
+      if (o.glasses) { if (caric) { rr(x - 16, ey - 13, 32, 26, 6); fs(null, 3.5); } else { circ(x, ey, 12); fs(null, 3); } } }
+    if (o.glasses) line(neck[0] + ex0 - 6, ey, neck[0] + ex0 + 6, ey, 3);
+    if (caric) { X.beginPath(); X.moveTo(neck[0] + ex0 + 2, ey + 6); X.quadraticCurveTo(neck[0] + ex0 + 12, ey + 20, neck[0] + ex0, ey + 24); X.lineWidth = 3; X.strokeStyle = INK; X.stroke(); }
+    X.beginPath(); X.arc(neck[0] + ex0, ey + (caric ? 30 : 22), caric ? 13 : 10, 0.15 * Math.PI, 0.85 * Math.PI); X.lineWidth = 3; X.strokeStyle = INK; X.stroke(); }
+  X.restore();
+}
+function table(x0, x1, ty) { const mx = (x0 + x1) / 2; line(mx, ty + 26, mx, ty + 166, 14, '#7c8088'); ell(mx, ty + 170, 70, 12); fs('#5d6168', 3);
+  poly([[x0 + 20, ty - 18], [x1 - 20, ty - 18], [x1, ty + 4], [x0, ty + 4]]); fs('#cfd8d4', 3); rr(x0, ty + 4, x1 - x0, 16, 4); fs('#b9bec6', 3); }
+const plate = k => X.drawImage(IMG[k], 0, -5, 1280, 731);
+const label = (txt, sub) => { X.save(); X.fillStyle = 'rgba(10,12,18,.78)'; X.fillRect(0, 0, 1280, 74); bigText(30, 28, txt, 36, '#f4efe2', 'left'); if (sub) bigText(30, 58, sub, 22, 'rgba(244,239,226,.75)', 'left'); X.restore(); };
+// a booth scene: 3 seated figures, rise per figure
+const SEATS = [400, 615, 830], FEET = 498, S = 1.45;
+function booth(style, k, rises, o = {}) {
+  plate(k); for (let i = 0; i < 3; i++) fig(style, Object.assign({ x: SEATS[i], y: FEET, s: S, f: 0, rise: rises[i], hand: [SEATS[i], 380], t: o.t || 0, legCol: '#2b2f3a' }, CAST[i], o.per ? o.per(i) : {}));
+  table(300, 930, 382);
+}
+// ---------- modes ----------
+const Q = new URLSearchParams(location.search), MODE = Q.get('mode') || 'chars', OPT = Q.get('opt') || '';
+const CHAR = { round: ['A. Round heads (now)', 'CEOzoned-like, neutral'], caric: ['B. Caricature heads', 'bigger features, recognisable people'], line: ['C. Thin-line stick figures', 'xkcd-like, clearest gestures'], bean: ['D. Bean bodies, floating hands', 'no joints to jitter, acting in the hands'] };
+const BG = { dn_booth: ['1. Painted comic ink (now)', 'warm, detailed, closest to CEOzoned'], st_flat: ['2. Flatter vector', 'cleaner shapes, less texture'], st_engr: ['3. Sepia engraving', 'old-newspaper ink, for older company stories'], st_dior: ['4. Miniature diorama', 'a model room-box, camera floats around it'] };
+// motion feels: rise curve over a 4 s loop (sit 0.7, rise, hold standing, sit back)
+function riseCurve(feel, t) {
+  const T = t % 4; let u = T < 0.7 ? 0 : T < 1.6 ? (T - 0.7) / 0.9 : T < 2.9 ? 1 : T < 3.8 ? 1 - (T - 2.9) / 0.9 : 0, up = T < 2.3;
+  if (feel === 'now') return { rise: u < 0.5 ? 0 : 1, jit: (T > 0.9 && T < 1.6) ? Math.sin(T * 40) * 0.04 : 0 };   // the current pose swap + shake
+  if (feel === 'twos') { const q = Math.floor(T * 12) / 12; u = q < 0.7 ? 0 : q < 1.6 ? (q - 0.7) / 0.9 : q < 2.9 ? 1 : q < 3.8 ? 1 - (q - 2.9) / 0.9 : 0; const keys = [0, 0.15, 0.85, 1]; u = keys[Math.round(u * 3)]; }
+  return { rise: ease(u), up };
+}
+function motionPanel(feel, t, title, sub) {
+  const c = riseCurve(feel, t), r = c.rise, mid = Math.sin(Math.PI * clamp(r)) ;
+  let lean = feel === 'now' ? 0 : mid * 0.38, sq = 1;
+  if (feel === 'bouncy') { sq = 1 + 0.12 * Math.sin(Math.PI * 2 * clamp(r * 1.5)) * (r < 1 ? 1 : 0) + 0.04 * Math.sin(t * 6); lean = mid * 0.5; }
+  if (feel === 'smooth' || feel === 'twos') { const T = t % 4; if (T > 0.45 && T < 0.75) lean = -0.06 * Math.sin((T - 0.45) / 0.3 * Math.PI); }   // anticipation: tiny lean back before the push
+  booth('round', 'dn_booth', [r, r, r], { t, per: i => ({ lean: lean + (c.jit || 0), sq, rise: clamp(r - i * 0.0) }) });
+  label(title, sub);
+}
+function draw(t) {
+  X.setTransform(1, 0, 0, 1, 0, 0); X.fillStyle = '#000'; X.fillRect(0, 0, W, H);
+  if (MODE === 'chars') { booth(OPT, 'dn_booth', [0, 0, 0], { t, per: i => ({ look: i === 1 ? 0 : (i ? -0.5 : 0.5) }) }); label(...CHAR[OPT]); }
+  if (MODE === 'charstand') { booth(OPT, 'dn_booth', [1, 1, 1], { t, per: i => ({ look: i === 1 ? 0 : (i ? -0.5 : 0.5) }) }); label(...CHAR[OPT]); }
+  if (MODE === 'bgs') { booth('round', OPT, [0, 0, 0], { t }); label(...BG[OPT]); }
+  if (MODE === 'motion') { const M = { now: ['Now: pose swap', 'jumps from sitting to standing in one frame, plus shake'], smooth: ['1. Smooth pose-to-pose', 'lean, push on the table, rise, settle'], twos: ['2. Snappy, on twos', 'held drawings, 12 a second, few in-betweens'], bouncy: ['3. Bouncy rubber-hose', 'squash and stretch, always a little alive'] }; motionPanel(OPT, t, ...M[OPT]); }
+}
+</script></body></html>

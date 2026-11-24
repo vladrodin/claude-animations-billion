@@ -1,0 +1,74 @@
+{
+  "omaha_house": {
+    "batch": 1,
+    "arch": "gpt_image_2",
+    "model": "gpt-image-2.5-sunburst",
+    "refs": [
+      "../../_archive/denny-test/art/img/st_flat.jpg"
+    ],
+    "prompt": "Background art for a 2D cartoon business-history YouTube video, in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for sky light, like a polished explainer-video background. Do NOT copy the reference's place: draw the NEW place below. Absolutely NO people, NO characters, NO animals. NO readable text, NO letters, NO numbers, NO logos anywhere. Straight-on, eye-level wide exterior view. SCENE: a quiet, charming American suburban street in Omaha, Nebraska in warm morning golden-hour light. Centre: a modest two-story pale grey stucco house with dark green shutters, a small front porch with wooden railing, and a neat green front lawn. Mature leafy green trees frame both sides of the house. A clean grey sidewalk and quiet residential street run horizontally across the bottom fifth of the image, empty and clear."
+  },
+  "buffett_grocery": {
+    "batch": 1,
+    "arch": "gpt_image_2",
+    "model": "gpt-image-2.5-sunburst",
+    "refs": [
+      "../../_archive/denny-test/art/img/st_flat.jpg"
+    ],
+    "prompt": "Background art for a 2D cartoon business-history YouTube video, in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for warm lamp light, like a polished explainer-video background. Do NOT copy the reference's place: draw the NEW place below. Absolutely NO people, NO characters, NO animals. NO readable text, NO letters, NO numbers, NO logos anywhere (jars, tins, and signs are BLANK). Straight-on, eye-level, front-on stage-like interior view. SCENE: a cozy 1930s neighborhood corner grocery store interior, daytime. Warm cream walls, tall wooden shelves along the back wall stocked with simple colourful blank tins, jars, and boxes. A long polished dark-wood shop counter with a vintage brass cash register on the right, a wooden cooler crate on the left, warm hanging pendant lamps, and warm wood floorboards across the bottom sixth. Keep the middle of the floor clear and uncluttered (cartoon characters will be added later)."
+  },
+  "omaha_street": {
+    "batch": 1,
+    "arch": "gpt_image_2",
+    "model": "gpt-image-2.5-sunburst",
+    "refs": [
+      "../../_archive/denny-test/art/img/st_flat.jpg"
+    ],
+    "prompt": "Background art for a 2D cartoon business-history YouTube video, in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for sky light, like a polished explainer-video background. Do NOT copy the reference's place: draw the NEW place below. Absolutely NO people, NO characters, NO animals. NO readable text, NO letters, NO numbers, NO logos anywhere. Straight-on, eye-level wide exterior view. SCENE: a sunny 1940s Midwest American neighborhood street in Omaha, daytime. A row of neat classic clapboard and brick family houses with front porches and white picket fences along the back, big leafy shade trees, a clear light-blue sky with soft simple clouds. A wide sunlit sidewalk runs straight across the bottom fifth of the image, completely empty and clear."
+  },
+  "nebraska_farm": {
+    "batch": 1,
+    "arch": "gpt_image_2",
+    "model": "gpt-image-2.5-sunburst",
+    "refs": [
+      "../../_archive/denny-test/art/img/st_flat.jpg"
+    ],
+    "prompt": "Background art for a 2D cartoon business-history YouTube video, in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for sky light, like a polished explainer-video background. Do NOT copy the reference's place: draw the NEW place below. Absolutely NO people, NO characters, NO animals. NO readable text, NO letters, NO numbers, NO logos anywhere. Straight-on, eye-level wide exterior view. SCENE: wide sunny green Nebraska farmland under a bright blue daytime sky with simple fluffy clouds. Rolling lush green crop fields stretching to the horizon, a classic red wooden barn and silver silo in the right middle distance, a simple wooden fence line along the left, and a flat grassy foreground strip across the bottom fifth, empty and clear."
+  },
+  "omaha_bedroom_office": {
+    "batch": 1,
+    "arch": "gpt_image_2",
+    "model": "gpt-image-2.5-sunburst",
+    "refs": [
+      "../../_archive/denny-test/art/img/st_flat.jpg"
+    ],
+    "prompt": "Background art for a 2D cartoon business-history YouTube video, in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for lamp light, like a polished explainer-video background. Do NOT copy the reference's place: draw the NEW place below. Absolutely NO people, NO characters, NO animals. NO readable text, NO letters, NO numbers, NO logos anywhere (books, papers, and frames are BLANK). Straight-on, eye-level, front-on stage-like interior view. SCENE: a quiet, modest home-study office in Omaha (1950s-1970s), daytime. Warm beige-cream walls, a tall window on the left looking out on green trees, a wooden bookshelf along the back wall packed with thick blank navy and burgundy financial manuals, a plain wooden desk on the right with a brass desk lamp, a rotary telephone, and neat stacks of blank paper reports, a single framed blank chart on the wall. The floor meets the back wall about 83% down; keep the centre floor clear and uncluttered."
+  },
+  "berkshire_mill": {
+    "batch": 1,
+    "arch": "gpt_image_2",
+    "model": "gpt-image-2.5-sunburst",
+    "refs": [
+      "../../_archive/denny-test/art/img/st_flat.jpg"
+    ],
+    "prompt": "Background art for a 2D cartoon business-history YouTube video, in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for window light, like a polished explainer-video background. Do NOT copy the reference's place: draw the NEW place below. Absolutely NO people, NO characters, NO animals. NO readable text, NO letters, NO numbers, NO logos anywhere. Straight-on, eye-level, front-on stage-like interior view. SCENE: inside an old, declining 1960s Massachusetts red-brick textile mill factory, overcast daytime. Tall arched factory windows along the back wall letting in cool grey-blue light, heavy iron pillars, rows of vintage industrial weaving looms with white cotton spools lined up in the midground, overhead hanging industrial metal lamps, worn plank wood floor across the bottom sixth. Keep the front floor clear and uncluttered."
+  },
+  "sees_shop": {
+    "batch": 1,
+    "arch": "gpt_image_2",
+    "model": "gpt-image-2.5-sunburst",
+    "refs": [
+      "../../_archive/denny-test/art/img/st_flat.jpg"
+    ],
+    "prompt": "Background art for a 2D cartoon business-history YouTube video, in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for warm interior lighting, like a polished explainer-video background. Do NOT copy the reference's place: draw the NEW place below. Absolutely NO people, NO characters, NO animals. NO readable text, NO letters, NO numbers, NO logos anywhere (boxes and signs are BLANK). Straight-on, eye-level, front-on stage-like interior view. SCENE: inside a bright, iconic classic 1970s California chocolate and candy shop. Crisp white walls with classic black trim, a gleaming white glass display counter along the back filled with neat rows of brown chocolates and white-and-black blank gift boxes, a blank arched sign panel above the back shelves, classic black-and-white checkered tile floor across the bottom sixth. Keep the front floor clear and uncluttered."
+  },
+  "geico_hq": {
+    "batch": 1,
+    "arch": "gpt_image_2",
+    "model": "gpt-image-2.5-sunburst",
+    "refs": [
+      "../../_archive/denny-test/art/img/st_flat.jpg"
+    ],
+    "prompt": "Background art for a 2D cartoon business-history YouTube video, in EXACTLY the art style of the reference image: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for overcast sky light, like a polished explainer-video background. Do NOT copy the reference's place: draw the NEW place below. Absolutely NO people, NO characters, NO animals. NO readable text, NO letters, NO numbers, NO logos anywhere (building frieze and door plaque are BLANK). Straight-on, eye-level exterior view. SCENE: the front entrance of a dignified 1950s Washington, D.C. limestone corporate office building on a crisp winter Saturday. Pale warm-grey stone facade with tall clean windows, a wide stone entrance archway in the centre with heavy dark-framed glass double doors, three broad granite steps leading up, a small blank brass plaque beside the doors, soft winter clouds in a pale blue sky, and a clear grey sidewalk across the bottom fifth."
+  }
+}

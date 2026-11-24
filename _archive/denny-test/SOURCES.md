@@ -1,0 +1,5 @@
+# Denny's test scene: sources (checked 19 Nov 2026)
+- 1993 meeting at a Denny's, Berryessa Road, East San Jose; incorporated 5 April 1993: https://sebfrey.com/nvidia-was-born-at-dennys-on-berryessa-in-san-jose/ , https://fortune.com/2023/06/01/nvidia-started-dennys-now-worth-trillion/
+- "order one bottomless cup of coffee, and then... work for four hours" (Malachowsky): https://www.businessinsider.in/tech/news/nvidias-founders-came-up-their-trillion-dollar-idea-while-spending-hours-drinking-dennys-coffee-and-eating-grand-slam-breakfasts-we-were-not-good-customers/articleshow/100686338.cms
+- Plaque on the booth, September 2023: https://www.pcgamer.com/nvidia-was-born-in-dennys-and-now-a-booth-in-the-east-san-jose-restaurant-has-been-dedicated-to-the-trillion-dollar-company , https://www.tweaktown.com/news/93486/nvidia-got-plaque-at-this-dennys-restaurant-the-birthplace-of-trillion-dollar-company/index.html
+- Chips for 3D graphics in games (NV1 aimed at PC gaming/multimedia): https://quartr.com/insights/edge/the-story-of-jensen-huang-and-nvidia

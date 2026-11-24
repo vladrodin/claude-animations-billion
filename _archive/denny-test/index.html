@@ -1,0 +1,161 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>@font-face{font-family:Hand;src:url(../../../../toolkit/fonts/ComicNeue-Bold.ttf)}@font-face{font-family:Anton;src:url(../../../../toolkit/fonts/Anton-Regular.ttf)}html,body{margin:0;background:#000}</style></head>
+<body><canvas id="c" width="1280" height="720"></canvas>
+<script src="../../../Heists/kit/flat.js"></script>
+<script src="../../kit/fig.js"></script>
+<script src="timeline.js"></script>
+<script>
+// v2 (19 Nov 2026): owner's pick = flatter vector plates + round heads + motion on twos (STYLE.md). v1 = index_v1.html.
+const IMG = {}; let loaded = 0; const PL = ['st_flat_ext', 'st_flat'];
+for (const k of PL) { const im = new Image(); im.onload = () => loaded++; im.src = 'art/img/' + k + '.jpg'; IMG[k] = im; }
+window.platesReady = new Promise(r => { const iv = setInterval(() => { if (loaded === PL.length) { clearInterval(iv); r(1); } }, 30); });
+const L = TL.lines, Wd = (line, word) => { const h = L[line].words.find(w => w[0].startsWith(word)); return h ? h[1] : L[line].start; };
+const plate = k => X.drawImage(IMG[k], 0, -5, 1280, 731);
+const CAST = {
+  jensen: { hair: 'short', hairCol: '#1d1d22', glasses: true, col: '#34495e', col2: '#dfe6ee', seed: 1 },
+  chris:  { hair: 'side', hairCol: '#5a3a22', col: '#8a5a33', col2: '#f0e2c8', seed: 2 },
+  curtis: { hair: 'curly', hairCol: '#9a7b46', glasses: true, col: '#3f6e4a', col2: '#e8efe6', seed: 3 },
+};
+const ARMS = [];   // seated people with hands on the table: arms are redrawn over the table (pass 2)
+const who = (k, o) => { const a = Object.assign({}, CAST[k], o); if (a.f === 0 && a.elbow == null) a.elbow = 0.4; fig(a); if (a.f === 0 && (a.L || a.R)) ARMS.push(a); };
+function tableAndArms() { table(); for (const a of ARMS) fig(Object.assign({}, a, { only: 'arms' })); ARMS.length = 0; }
+const SEAT = { jensen: 400, chris: 615, curtis: 830 }, FY = 500, S = 1.45, TOP = 372, MUG = 862;
+const onTable = x => ({ L: [x - 30, TOP], R: [x + 30, TOP] });
+
+// ---------- props ----------
+function signText(t) {
+  X.save(); X.beginPath(); X.moveTo(1066, 70); X.lineTo(1092, 30); X.lineTo(1244, 30); X.lineTo(1244, 120); X.lineTo(1214, 146); X.lineTo(1066, 146); X.closePath(); X.clip();
+  X.save(); X.translate(1156, 86); X.font = '50px Anton'; X.textAlign = 'center'; X.textBaseline = 'middle';
+  X.lineWidth = 5; X.strokeStyle = '#7a1414'; X.strokeText("DENNY'S", 0, 0); X.fillStyle = '#d42a1e'; X.fillText("DENNY'S", 0, 0); X.restore(); X.restore();
+  glow(1156, 86, 170, 'rgba(255,220,120,A)', 0.16 + 0.03 * Math.sin(t * 9));
+}
+function table() { const x0 = 300, x1 = 930, ty = 382;
+  line(615, ty + 26, 615, 548, 14, '#7c8088'); ell(615, 552, 70, 12); fs('#5d6168', 3);
+  poly([[x0 + 20, ty - 18], [x1 - 20, ty - 18], [x1, ty + 4], [x0, ty + 4]]); fs('#cfd8d4', 3);
+  rr(x0, ty + 4, x1 - x0, 16, 4); fs('#b9bec6', 3); line(x0 + 8, ty + 9, x1 - 8, ty + 9, 2, 'rgba(255,255,255,.7)'); }
+function mugAt(x, y, s = 1.2, t = 0, steam = 1) {
+  X.save(); X.translate(x, y); X.scale(s, s); rr(-16, -30, 32, 30, 5); fs('#f4f1ea', 2.5); rr(-16, -30, 32, 7, 3); fs('#5a3a22', 2);
+  X.beginPath(); X.arc(17, -15, 8, -Math.PI / 2, Math.PI / 2); X.lineWidth = 3; X.strokeStyle = INK; X.stroke();
+  if (steam) for (const d of [-6, 5]) { X.beginPath(); for (let k = 0; k <= 10; k++) { const yy = -36 - k * 4, xx = d + Math.sin(t * 3 + k * 0.7 + d) * 4; k ? X.lineTo(xx, yy) : X.moveTo(xx, yy); } X.lineWidth = 2.5; X.strokeStyle = `rgba(255,255,255,${0.45 * steam})`; X.stroke(); }
+  X.restore(); }
+function pot(x, y, s, tilt) { X.save(); X.translate(x, y); X.scale(s, s); X.rotate(tilt);
+  X.beginPath(); X.moveTo(-18, -10); X.lineTo(18, -10); X.lineTo(26, 30); X.quadraticCurveTo(0, 42, -26, 30); X.closePath(); fs('#c8d6e0', 2.5); rr(-26, 14, 52, 16, 6); fs('#5a3a22', 2);
+  rr(-14, -22, 28, 12, 4); fs('#222', 2); poly([[-24, -6], [-40, -12], [-26, 2]]); fs('#c8d6e0', 2); X.restore(); }
+function napkin(x, y, u, t) {
+  X.save(); X.translate(x, y); poly([[-70, -6], [72, -10], [78, 22], [-74, 26]]); fs('#fbf8ef', 2.5);
+  const a = t * 0.9 * clamp((u - 1) * 2), ca = Math.cos(a), sa = Math.sin(a), P = [];
+  for (const [i, j, k] of [[-1, -1, -1], [1, -1, -1], [1, 1, -1], [-1, 1, -1], [-1, -1, 1], [1, -1, 1], [1, 1, 1], [-1, 1, 1]]) { const xx = i * ca - k * sa, zz = i * sa + k * ca; P.push([xx * 18 + zz * 6, j * 9 - zz * 5 + 8]); }
+  const E = [[0, 1], [1, 2], [2, 3], [3, 0], [4, 5], [5, 6], [6, 7], [7, 4], [0, 4], [1, 5], [2, 6], [3, 7]], n = E.length * clamp(u);
+  E.forEach(([p, q], i) => { if (i >= n) return; const f = clamp(n - i); line(P[p][0], P[p][1], lerp(P[p][0], P[q][0], f), lerp(P[p][1], P[q][1], f), 2.2, '#2a4a8a'); });
+  X.restore(); }
+function plaque(x, y, u) { if (u <= 0) return; X.save(); X.translate(x, y); const s = easeOutBack(clamp(u)); X.scale(s, s);
+  rr(-120, -34, 240, 68, 8); fs('#3a2a1a', 3); rr(-110, -26, 220, 52, 5); fs('#d8b45a', 2.5);
+  bigText(0, -9, 'NVIDIA', 20, '#3a2a10'); line(-80, 9, 80, 9, 2, 'rgba(58,42,16,.7)'); line(-60, 17, 60, 17, 2, 'rgba(58,42,16,.7)'); X.restore(); glint(x + 90, y - 18, 0.5, u * 3); }
+function clockFX(x, y, u) { if (u <= 0) return; X.save(); X.translate(x, y); const k = easeOutBack(clamp(u * 3)); X.scale(k, k);
+  circ(0, 0, 46); fs('#f4efe2', 4); for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6; line(Math.cos(a) * 36, Math.sin(a) * 36, Math.cos(a) * 42, Math.sin(a) * 42, 2.5); }
+  const h = 9 + 4 * clamp(u), m = h * 12; line(0, 0, Math.cos(h / 12 * 2 * Math.PI - Math.PI / 2) * 22, Math.sin(h / 12 * 2 * Math.PI - Math.PI / 2) * 22, 5);
+  line(0, 0, Math.cos(m / 12 * 2 * Math.PI - Math.PI / 2) * 34, Math.sin(m / 12 * 2 * Math.PI - Math.PI / 2) * 34, 3); circ(0, 0, 4); fs(INK, 0); X.restore(); }
+function windowLife(t) { X.save(); X.beginPath(); X.rect(258, 8, 740, 286); X.clip();
+  for (const [p, sp] of [[0, 1], [0.55, -1]]) { const k = ((t * 0.18 + p) % 1), x = sp > 0 ? lerp(180, 1080, k) : lerp(1080, 180, k); glow(x, 262, 46, 'rgba(255,240,200,A)', 0.5); glow(x + 30 * sp, 262, 30, 'rgba(255,240,200,A)', 0.35); }
+  X.restore(); }
+function booth(t) { plate('st_flat'); windowLife(t); glow(615, 120, 300, 'rgba(255,214,140,A)', 0.12 + 0.012 * Math.sin(t * 2)); }
+
+// ---------- shots: f(t, tc, q) with q = character time on twos (seconds into the shot) ----------
+const SHOTS = [], shot = (from, to, f, cam) => SHOTS.push({ from, to, f, cam: cam || (() => ({ z: 1, fx: 640, fy: 360 })) });
+
+// 1. Outside at dusk: three walk across the lot to the door
+shot(0, L.l2.start - 0.25, (t, tc, q) => {
+  plate('st_flat_ext'); signText(t); glow(855, 165, 60, 'rgba(255,240,200,A)', 0.3 + 0.08 * Math.sin(t * 13)); glow(62, 182, 60, 'rgba(255,240,200,A)', 0.3);
+  for (const [k, d] of [['curtis', 0.0], ['chris', 0.35], ['jensen', 0.7]]) { const u = clamp((q - 0.2 - d) / 3.6), x = lerp(250, 930, u); if (u >= 1) continue;
+    X.save(); X.globalAlpha = clamp((930 - x) / 25); who(k, { x, y: 470, s: 0.32, f: 1, walk: true, t: q }); X.restore(); }
+  tag(360, 585, 'EAST SAN JOSE, 1993', (tc - 0.6) / 0.35, 30);
+}, (tc, d) => ({ z: lerp(1, 1.18, ease(tc / d)), fx: 1050, fy: 150 }));
+
+// 2. Inside: walk in behind the table, turn to camera, sit, hands on the table
+function enter(k, q, d0) {
+  const walkT = 1.4, u = clamp((q - d0) / walkT), x = lerp(1180, SEAT[k], u), sitU = clamp((q - d0 - walkT) / 0.42);
+  if (sitU <= 0) return { x, y: FY, f: -1, walk: true, rise: 1 };
+  return Object.assign({ x: SEAT[k], y: FY, f: 0, rise: 1 - ease(sitU) }, sitU > 0.5 ? onTable(SEAT[k]) : {});
+}
+shot(L.l2.start - 0.25, L.l3.start - 0.25, (t, tc, q) => {
+  booth(t);
+  for (const [k, d0] of [['jensen', 0.1], ['chris', 0.7], ['curtis', 1.3]]) { const p = enter(k, q, d0); if (p.x > 1170) continue; who(k, Object.assign({ s: S, t: q, mouth: '', look: p.f === 0 ? 0 : -1 }, p)); }
+  tableAndArms();
+  const T0 = L.l2.start - 0.25;
+  tag(SEAT.jensen, 100, 'JENSEN HUANG', (tc - (Wd('l2', 'jensen') - T0)) / 0.35, 24);
+  tag(SEAT.chris, 52, 'CHRIS MALACHOWSKY', (tc - (Wd('l2', 'chris') - T0)) / 0.35, 24);
+  tag(SEAT.curtis, 100, 'CURTIS PRIEM', (tc - (Wd('l2', 'curtis') - T0)) / 0.35, 24);
+}, (tc, d) => ({ z: lerp(1, 1.04, ease(tc / d)), fx: 615, fy: 360 }));
+
+// 3. One bottomless coffee, four hours: talk with hands, the waitress pours, the clock races, they sag
+shot(L.l3.start - 0.25, L.l4.start - 0.25, (t, tc, q) => {
+  booth(t);
+  const late = clamp((q - 2.4) / 0.6), talker = Math.floor(q * 1.5) % 3;
+  ['jensen', 'chris', 'curtis'].forEach((k, i) => {
+    const x = SEAT[k], talking = late < 0.5 && i === talker, g = Math.sin(q * 7 + i);
+    const hands = talking ? { L: [x - 34, TOP], R: [x + 46 + g * 12, 318 - Math.abs(g) * 22] } : onTable(x);
+    who(k, Object.assign({ x, y: FY, s: S, f: 0, rise: 0, t: q, look: late > 0.5 ? 0 : (i === talker ? 0 : (i < talker ? 0.6 : -0.6)),
+      mouth: late > 0.5 ? 'flat' : (talking ? 'talk' : 'smile'), eyes: late > 0.6 ? 'shut' : 'dot', sq: lerp(1, 0.94, late) }, hands));
+  });
+  tableAndArms(); mugAt(MUG, 380, 1.2, t, 1);
+  // waitress: walks in from the right with the pot, pours into the one mug, walks out
+  const inU = clamp(q / 0.9), outU = clamp((q - 2.0) / 0.8), wx = outU > 0 ? lerp(1005, 1350, outU) : lerp(1350, 1005, inU);
+  const pouring = inU >= 1 && outU <= 0, WS = 1.45, wo = { x: wx, y: 560, s: WS, f: outU > 0 ? 1 : -1, walk: !pouring, rise: 1, hair: 'bob', hairCol: '#b0442c', col: '#d9e4ec', col2: '#c0392b', t: q, mouth: 'smile', seed: 4 };
+  if (pouring) fig(Object.assign(wo, { R: [MUG + 52, 318], holdR: (x, y) => { pot(x, y, 1.1, -0.85); } }));
+  else fig(Object.assign(wo, { holdR: (x, y) => pot(x, y, 1.0, 0) }));
+  if (pouring) line(MUG + 16, 330, MUG + 2, 352, 4, 'rgba(90,58,34,.9)');
+  clockFX(1130, 120, (tc - 2.1) / 2.0);
+  tag(1130, 205, '4 HOURS', (tc - 2.4) / 0.35, 26);
+}, () => ({ z: 1.02, fx: 615, fy: 360 }));
+
+// 4. The plan on a napkin (close on the table)
+shot(L.l4.start - 0.25, L.l5.start - 0.25, (t, tc, q) => {
+  booth(t);
+  const wide = q > 1.4, writing = q < 2.6;
+  who('chris', Object.assign({ x: SEAT.chris, y: FY, s: S, f: 0, rise: 0, t: q, look: -0.5, eyes: wide ? 'wide' : 'dot', mouth: wide ? 'o' : '' }, onTable(SEAT.chris)));
+  who('curtis', Object.assign({ x: SEAT.curtis, y: FY, s: S, f: 0, rise: 0, t: q, look: -0.7, eyes: wide ? 'wide' : 'dot', mouth: q > 2 ? 'smile' : '' }, onTable(SEAT.curtis)));
+  const sx = 498 + Math.sin(q * 9) * 12, sy = 372 + Math.cos(q * 13) * 4;
+  who('jensen', { x: SEAT.jensen, y: FY, s: S, f: 0, rise: 0, t: q, look: 0.6, mouth: 'talk', L: [SEAT.jensen - 34, TOP], R: writing ? [sx, sy] : [SEAT.jensen + 70, TOP] });
+  tableAndArms(); mugAt(MUG, 380, 1.2, t, 0.6);
+  napkin(505, 370, (q - 0.4) / 1.6, q - 2);
+  const T0 = L.l4.start - 0.25;
+  tag(520, 455, '3D GRAPHICS CHIP', (tc - (Wd('l4', '3d') - T0)) / 0.35, 24);
+  tag(520, 500, 'FOR VIDEO GAMES', (tc - (Wd('l4', 'video') - T0)) / 0.35, 20);
+}, (tc, d) => ({ z: lerp(1.6, 1.72, ease(tc / d)), fx: 600, fy: 300 }));
+
+// 5. Official: push on the table, rise, turn, shake hands; Curtis claps. NVIDIA.
+shot(L.l5.start - 0.25, L.l6.start - 0.25, (t, tc, q) => {
+  booth(t);
+  const up = clamp((q - 0.25) / 0.6), turned = q > 1.0, shake = q > 1.1 && q < 2.6 ? Math.sin(q * 16) * 9 : 0;
+  const pre = q < 0.25 ? 0.96 : 1;   // anticipation: a small squash before the push
+  for (const k of ['jensen', 'chris', 'curtis']) {
+    const x = SEAT[k], o = { x, y: FY, s: S, rise: ease(up), t: q, sq: pre, mouth: 'smile' };
+    if (!turned) Object.assign(o, { f: 0, look: 0 }, up < 0.7 ? onTable(x) : {});
+    else if (k === 'jensen') Object.assign(o, { f: 1, R: [508, 332 + shake] });
+    else if (k === 'chris') Object.assign(o, { f: -1, R: [508, 332 + shake] });
+    else { const c = Math.abs(Math.sin(q * 9)) * 22; Object.assign(o, { f: -1, look: -0.6, eyes: 'shut', L: [x - 6 - c, 330], R: [x - 6 + c, 330] }); }
+    who(k, o);
+  }
+  tableAndArms(); mugAt(MUG, 380, 1.2, t, 0.3);
+  const T0 = L.l5.start - 0.25;
+  stamp(1060, 470, 'APRIL 1993', (tc - 0.6) / 0.4, '#c0392b', -0.12, 40);
+  tag(615, 600, 'NVIDIA', (tc - (Wd('l5', 'nvidia') - T0)) / 0.35, 54, '#46965a');
+}, (tc, d) => ({ z: lerp(1.0, 1.15, ease(tc / d)), fx: 615, fy: 330 }));
+
+// 6. Thirty years later: the empty booth gets a plaque
+shot(L.l6.start - 0.25, TL.dur, (t, tc) => {
+  booth(t); table(); mugAt(MUG, 380, 1.2, t, 0.5);
+  tag(380, 190, '2023', (tc - 0.3) / 0.35, 34);
+  plaque(615, 300, (tc - (Wd('l6', 'plaque') - (L.l6.start - 0.25))) / 0.5);
+}, (tc, d) => ({ z: lerp(1.05, 1.5, ease(tc / d)), fx: 615, fy: 320 }));
+
+function draw(t) {
+  window.CUR_T = t; uiReset(); X.setTransform(1, 0, 0, 1, 0, 0); X.fillStyle = '#000'; X.fillRect(0, 0, W, H);
+  let i = SHOTS.findIndex(s => t >= s.from && t < s.to); if (i < 0) i = SHOTS.length - 1;
+  const s = SHOTS[i], tc = t - s.from, q = twos(tc), c = s.cam(tc, s.to - s.from);
+  X.save(); X.translate(c.fx, c.fy); X.scale(c.z, c.z); X.translate(-c.fx, -c.fy); s.f(t, tc, q); X.restore();
+  if (i === 0) { const f = clamp((s.to - t) / 0.25); if (f < 1) shade(1 - f); }
+  if (i === 1) { const f = clamp(tc / 0.25); if (f < 1) shade(1 - f); }
+  if (t < 0.3) shade(1 - t / 0.3);
+}
+</script></body></html>

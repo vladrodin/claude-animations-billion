@@ -1,0 +1,575 @@
+# The ENTIRE History of Warren Buffett: one long video, script v1.0 (21 Nov 2026).
+# Target: 18-20 min voiced (~3,100-3,350 words at Carter Stealth 2.0 1.05x + clean sentence pauses).
+# Format: 2D/Billion Counter/FORMAT.md + SCRIPT_FORMULA.md (narrator only, silent acted scenes, sourced quotes as on-screen text only).
+# [card "COUNTER: ..."] = the live corner value counter moves here. Every figure is sourced in SOURCES.md and facts.json.
+# VOICES: NARRATOR=carter_s2@1.05
+# PLACES: omaha_house=omaha_stucco_house grocery=buffett_grocery omaha_street=omaha_1940s_street columbia=columbia_hall geico_hq=geico_dc_office omaha_office=omaha_bedroom_office textile_mill=berkshire_textile_mill insurance_desk=national_indemnity_office sees_shop=sees_candies_shop post_newsroom=washington_post_newsroom wall_street=wall_street_floor congress=congress_hearing_room omaha_arena=berkshire_annual_meeting
+# NARRATOR: The Scorekeeper = the voice who keeps Warren Buffett's score on the counter in the corner of the screen
+# PERSONA: dry, warm, plain about money, amused by Wall Street | lens: the number, and what patience does to it | moves: talks to the counter, translates billions into everyday things, one dry aside per beat | never: preachy; never invents dialogue
+# CAST: Warren Buffett=investor and CEO of Berkshire Hathaway | Doris Buffett=his older sister | Benjamin Graham=Columbia professor, father of value investing | Lorimer Davidson=GEICO executive | Seabury Stanton=CEO of Berkshire Hathaway textile mill | Charlie Munger=Buffett's lifelong partner and vice chairman | Katharine Graham=publisher of The Washington Post | Greg Abel=Buffett's successor as CEO | Howard Buffett=Warren's son, board chair
+# TARGET: 1080-1200
+
+# CHAPTER: Cold open
+= cold_1 | omaha_stucco_house | WIDE | 5 | the top: a modest house and a trillion-dollar counter
+@action: a quiet tree-lined street in Omaha; a modest grey stucco house; the counter in the corner rolls up to $1.22 trillion
+@cast: older Warren Buffett (95)
+@mood: quiet, astonishing
+@angle: [house_wide] Wide: a quiet Omaha street in morning light, a modest grey stucco house; PushIn
+@cut "one point two two": [counter_zoom] CloseUp: the corner counter rolls up fast and locks at $1,220,000,000,000
+@cut "invent a microchip": [tech_cross] Insert: a glowing server rack, a phone, and a rocket ship each get a neat red X
+@cut "stucco house": [house_tag] Medium: the modest Omaha house with a clean price tag popping: $31,500 (1958)
+@cut "handed over the keys": [keys_hand] CloseUp: an older hand sets a single brass key down on a plain wooden desk
+{why: cold open: the wildest contrast in business history}
+{setup: omaha_house}
+{question: how does a kid with a quarter build a $1.22 trillion empire without inventing a single piece of technology?}
+[card "COUNTER: $1,220,000,000,000"]
+{fact: F21}
+NARRATOR (low, unhurried): Twenty twenty-six. The number in the corner of your screen is the value of one company. One point two two trillion dollars.
+~ 0.35
+NARRATOR (low): It didn't invent a microchip. It didn't build a social network, or a smartphone, or a rocket ship.
+~ 0.3
+NARRATOR (warm, dry): And the ninety-five-year-old man who built it still lives in the modest stucco house he bought in nineteen fifty-eight for thirty-one thousand five hundred dollars. This year, he finally handed over the keys to the company.
+
+= cold_2 | buffett_grocery | WIDE | 5 | the rewind ninety years to a quarter
+@action: the street smears sideways like a rewinding tape; 2026 spins back to 1936; a six-year-old boy sets a silver quarter on a wooden grocery counter
+@cast: young Warren (6)
+@mood: warm, small
+@angle: [rewind] Wide: calendar pages whip backward from 2026 to 1936; the modern street dissolves into sepia Omaha
+@cut "rewind ninety years": [grocery_ext] Wide: Buffett & Son Grocery, 1936, warm afternoon sun
+@cut "six-year-old boy": [kid_counter] Medium: tiny six-year-old Warren reaches up on tiptoe to a tall wooden counter
+@cut "twenty-five cents": [quarter_drop] CloseUp: a single shiny silver quarter lands on the wood; the counter drops to $0.25
+@cut "Keep an eye": [six_pack] Medium: the boy hugs a cardboard six-pack of glass Coca-Cola bottles; the corner counter pulses
+{why: where it all starts}
+{persona: talks to the counter}
+[card "COUNTER: $0.25"]
+{fact: F01}
+NARRATOR (warm): To see how a normal guy from Nebraska turns pocket change into a trillion-dollar empire, rewind ninety years. Picture a six-year-old boy walking into his grandfather's grocery store in Omaha with twenty-five cents.
+~ 0.3
+NARRATOR (warm, dry): Keep an eye on the number in the corner. For the first thirty years, it barely moves. And then it breaks the scoreboard.
+
+# CHAPTER: Title
+= title | buffett_grocery | CLOSE | 3 | title card
+@action: the title card drops in over a spinning snowball rolling down a long hill
+@cast: none
+@mood: playful
+@angle: [title_wide] Wide: the title card drops over a clean animated hill with a tiny snowball at the top
+@cut "Every bet": [snowball_roll] Medium: the tiny snowball starts rolling, picking up crisp dollar bills and stock certificates
+@cut "I'll be keeping": [ledger_pen] CloseUp: a classic green ledger book; a fountain pen ticks the first entry
+{persona: the scorekeeper}
+[card "THE ENTIRE HISTORY OF WARREN BUFFETT"]
+NARRATOR (warm): This is the entire history of Warren Buffett. Every bet, every blunder, and the single number that proves patience beats speed. I'll be keeping score.
+
+# CHAPTER: ACT I · The Paperboy
+= a1_card | omaha_1940s_street | WIDE | 3 | act card
+@action: the act card drops over a quiet 1930s Nebraska neighborhood
+@cast: none
+@mood: calm
+@angle: [omaha_dawn] Wide: tree-lined 1930s Omaha street at dawn; act card drops in cleanly
+{why: Act I: where the obsession with numbers starts}
+[card "ACT I · THE PAPERBOY"]
+NARRATOR (warm, quiet): Before Wall Street ever hears his name, there is a kid in Nebraska who treats every nickel like a seed.
+
+= a1_coke | omaha_1940s_street | MED | 5 | the six-pack of Coca-Cola
+@action: six-year-old Warren pulls a little red wagon of six glass Coke bottles door to door; neighbors drop nickels into his palm
+@cast: young Warren (6)
+@mood: charming, clever
+@angle: [wagon_wide] Wide: tiny Warren pulls a red wagon down a sunny sidewalk carrying a six-pack of glass Coca-Cola bottles
+@cut "five cents a bottle": [door_trade] Medium: a neighbor hands him a shiny nickel and takes a cold bottle
+@cut "thirty cents": [coin_math] Insert: crisp diagram — Cost: 25¢ -> Revenue: 30¢ -> Profit: 5¢ (20% margin!)
+@cut "Buy wholesale": [kid_grin] CloseUp: six-year-old Warren counts six nickels on the porch step with a tiny satisfied grin
+{intro: Warren Buffett}
+{fact: F01}
+{setup: coca_cola}
+NARRATOR (warm): It is nineteen thirty-six. Warren Buffett is six years old. He walks into his grandfather's grocery store, buys a six-pack of Coca-Cola for twenty-five cents, and pulls it around the neighborhood selling the bottles one by one for five cents a bottle.
+~ 0.25
+NARRATOR (dry): Thirty cents in, twenty-five cents out. A five-cent profit. Buy wholesale, sell retail, repeat. Most six-year-olds are eating dirt. Warren is calculating gross margins.
+
+= a1_first_stock | omaha_1940s_street | MED | 6 | age eleven: Cities Service Preferred
+@action: eleven-year-old Warren stands in front of a brokerage chalkboard with his sister Doris; a chalk price climbs, crashes, rebounds, and rockets
+@cast: young Warren (11), Doris Buffett
+@mood: tense, instructive
+@angle: [chalk_wide] Wide: a 1942 brokerage office; eleven-year-old Warren looks up at a giant green chalkboard of stock prices
+@cut "Cities Service": [stock_ticket] CloseUp: a paper stock certificate stamped CITIES SERVICE PREFERRED — 3 SHARES @ $38.25
+@cut "drops to twenty-seven": [chalk_drop] Insert: a chalk line plunges from $38.25 down to $27; Doris glares at him over his shoulder
+@cut "bounces back to forty": [chalk_sell] Medium: Warren wipes sweat off his forehead and holds up a SELL slip at $40
+@cut "two hundred and two": [chalk_rocket] Wide: the chalk line blasts straight up through the ceiling to $202 while young Warren stares frozen
+{fact: F02}
+{setup: patience_motif}
+[card "COUNTER: $114.75"]
+NARRATOR (warm): By eleven, he is ready for the stock market. In nineteen forty-two, he pools his savings with his older sister Doris and buys three shares of an oil and gas company called Cities Service Preferred at thirty-eight dollars and twenty-five cents a share. One hundred and fourteen dollars and seventy-five cents of his own money.
+~ 0.3
+NARRATOR (dry): Almost immediately, the stock drops to twenty-seven dollars. Every single day on the walk to school, Doris reminds him that her stock is going down.
+~ 0.25
+NARRATOR (warm): So the moment it bounces back to forty dollars, Warren sells in relief and pockets five whole dollars of profit.
+~ 0.35
+NARRATOR (low, dry): A few months later, Cities Service hits two hundred and two dollars a share.
+~ 0.3
+NARRATOR (warm): It is the most expensive lesson he will ever learn for five dollars. Never panic-sell a good business just because the price wiggles. Patience is the whole game.
+
+= a1_hustle | omaha_1940s_street | WIDE | 6 | the paperboy and the forty-acre farm
+@action: fourteen-year-old Warren flings Washington Post newspapers from his bike at dawn, drops quarters out of a barbershop pinball machine, and stands on a wide green Nebraska farm
+@cast: teen Warren (14)
+@mood: energetic, scrappy
+@angle: [bike_dawn] Wide: dawn light, teen Warren pedaling fast on a bicycle, tossing rolled newspapers onto porches
+@cut "five hundred copies": [paper_stack] Medium: a towering stack of Washington Post bundles taller than he is
+@cut "pinball machines": [barber_pinball] Medium: a vintage barbershop; Warren opens the coin box of a glowing pinball machine as coins cascade into a jar
+@cut "twelve hundred dollars": [farm_deed] CloseUp: a crisp land deed stamped 40 ACRES — NEBRASKA — $1,200
+@cut "splits the profits": [farm_wide] Wide: teen Warren stands on a green Nebraska field with a farmer shaking his hand; counter jumps to $1,200
+{fact: F03}
+{setup: washington_post}
+[card "COUNTER: $1,200"]
+NARRATOR (warm): At fourteen, his father is elected to Congress, and the family moves to Washington, D.C. Warren wakes up before sunrise to deliver five hundred copies of the Washington Post every morning.
+~ 0.25
+NARRATOR (dry): Notice the name of that newspaper. It's coming back later.
+~ 0.25
+NARRATOR (warm): On the side, he buys broken pinball machines for twenty-five dollars, fixes them with a friend, and convinces local barbershops to put them in the waiting area. By fifteen, he has saved twelve hundred dollars.
+~ 0.25
+NARRATOR (warm, dry): He doesn't buy a car. He buys a forty-acre farm back in Nebraska and rents it to a local farmer who splits the profits with him. A high school sophomore with a real estate portfolio.
+
+= a1_graham | columbia_hall | MED | 5 | Harvard says no, Columbia says yes
+@action: a Harvard rejection letter lands on a desk; Warren opens a thick blue book, The Intelligent Investor, and sits in the front row of Benjamin Graham's lecture hall
+@cast: Warren (20), Benjamin Graham
+@mood: focused, reverent
+@angle: [harvard_no] CloseUp: an envelope stamped HARVARD BUSINESS SCHOOL flips open to a crisp red REJECTED stamp
+@cut "The Intelligent Investor": [book_open] Medium: a glowing copy of The Intelligent Investor by Benjamin Graham opens on a library desk
+@cut "Columbia University": [columbia_wide] Wide: a classic wood-paneled Columbia lecture hall; Benjamin Graham writes on the blackboard
+@cut "fifty cents on the dollar": [value_diagram] Insert: plain diagram — a $1.00 bill with a 50¢ price tag taped onto it, labeled MARGIN OF SAFETY
+@cut "only A plus": [grade_card] CloseUp: a report card with a single bold red A+ circled on it
+{intro: Benjamin Graham}
+{fact: F04}
+NARRATOR (warm): At nineteen, Warren applies to Harvard Business School. They interview him for ten minutes and reject him.
+~ 0.25
+NARRATOR (dry): Possibly the greatest favor Harvard has ever done for anyone.
+~ 0.25
+NARRATOR (warm): Because right around then, Warren picks up a book called The Intelligent Investor, written by a Columbia professor named Benjamin Graham. Graham's idea is simple enough to fit on a napkin: every stock is a piece of a real business. Figure out what the business is actually worth, and only buy it when the market is panic-selling it for fifty cents on the dollar.
+~ 0.3
+NARRATOR (warm): Warren applies to Columbia University, gets in, and earns the only A plus Benjamin Graham ever gives in his class.
+
+= a1_geico_knock | geico_dc_office | WIDE | 6 | the Saturday knock at GEICO
+@action: twenty-year-old Warren steps off a train in Washington, D.C. on a snowy Saturday, bangs on a locked glass office door until a janitor opens it, and sits across from Lorimer Davidson for four hours
+@cast: Warren (20), Lorimer Davidson
+@mood: curious, determined
+@angle: [train_dc] Wide: a vintage train pulls into Washington, D.C. on a grey winter Saturday; young Warren steps out in an overcoat
+@cut "locked front door": [door_knock] Medium: Warren bangs on the heavy glass doors of GEICO headquarters; a sign reads CLOSED SATURDAY
+@cut "janitor opens": [janitor_peek] Medium: a surprised janitor cracks the door open and points up the stairs
+@cut "Lorimer Davidson": [davidson_desk] Wide: a warm office; executive Lorimer Davidson leans across a desk covered in insurance charts while Warren scribbles notes furiously
+@cut "four straight hours": [clock_spin] CloseUp: the wall clock hands sweep from 11:00 to 3:00; the notebook pages fill up
+@cut "nine thousand eight hundred": [counter_columbia] Medium: Warren walks back out into the dusk grinning; counter ticks to $9,800
+{intro: Lorimer Davidson}
+{setup: geico}
+{fact: F04}
+{fact: F05}
+[card "COUNTER: $9,800"]
+NARRATOR (warm): One day at Columbia, Warren notices that his professor Benjamin Graham is the chairman of a small insurance company in Washington, D.C. called GEICO. So on a freezing Saturday morning in January nineteen fifty-one, twenty-year-old Warren hops on a train to Washington and walks straight up to GEICO's locked front door.
+~ 0.25
+NARRATOR (dry): He bangs on the glass until a janitor opens it. Warren asks if anyone is inside. There is one guy working on the sixth floor.
+~ 0.25
+NARRATOR (warm): His name is Lorimer Davidson, an executive who will later run the company. Davidson plans to give this random college kid five minutes. Instead, he spends four straight hours explaining how GEICO skips expensive insurance agents and sells directly to safe drivers at rock-bottom prices.
+~ 0.3
+NARRATOR (warm): Warren walks out obsessed. He puts more than half of his entire net worth—about nine thousand eight hundred dollars—into GEICO stock. Remember that Saturday knock. It is going to pay off forty-five years later.
+
+= a1_omaha_return | omaha_bedroom_office | MED | 6 | back to Omaha and the $31,500 house
+@action: Warren returns to Omaha with $174,000, signs partnership papers with seven family members around a dining table, and carries boxes into a modest stucco house
+@cast: Warren (25)
+@mood: cozy, confident
+@angle: [omaha_train] Wide: a train arrives back in Omaha, Nebraska, 1956; tag OMAHA, NEBRASKA
+@cut "one hundred and seventy-four": [savings_ledger] CloseUp: a neat ledger column totaling $174,000; counter jumps up
+@cut "seven family members": [dining_table] Wide: seven relatives and friends sit around a dining table sliding checks across to twenty-five-year-old Warren
+@cut "one hundred dollars": [hundred_bill] CloseUp: Warren slides a single crisp $100 bill onto the pile next to $105,000 in checks
+@cut "thirty-one thousand": [house_movein] Wide: 1958, Warren stands proudly in front of his new grey stucco house in Omaha; tag $31,500
+{fact: F06}
+{fact: F07}
+[card "COUNTER: $174,000"]
+NARRATOR (warm): After working for Graham in New York for two years, Graham retires. Twenty-five-year-old Warren packs his bags and moves back home to Omaha with one hundred and seventy-four thousand dollars of his own savings.
+~ 0.25
+NARRATOR (warm): In May nineteen fifty-six, he invites seven family members and friends to dinner and starts an investment firm called Buffett Partnership Limited. They put in one hundred and five thousand dollars. Warren puts in one hundred dollars as the general partner, and promises them a deal Wall Street would laugh at: he takes zero management fee, and only gets paid if he beats a six percent return.
+~ 0.3
+NARRATOR (warm, dry): Two years later, he buys that modest stucco house in Omaha for thirty-one thousand five hundred dollars. He works out of a spare bedroom, reads company reports for six hours a day, and ignores Wall Street completely.
+
+# CHAPTER: ACT II · The Spite Buy
+= a2_card | berkshire_textile_mill | WIDE | 3 | act card
+@action: the act card drops over a red-brick Massachusetts textile mill with dark smokestacks
+@cast: none
+@mood: gritty, ironic
+@angle: [mill_ext] Wide: an old red-brick New England textile mill under grey clouds; act card drops in
+{why: Act II: the angry mistake that becomes a trillion-dollar company}
+[card "ACT II · THE SPITE BUY"]
+NARRATOR (dry): Now comes the funniest twist in business history. The trillion-dollar empire is born out of pure pettiness.
+
+= a2_million | omaha_bedroom_office | MED | 4 | age thirty: the first million
+@action: thirty-year-old Warren sits in his spare-bedroom office surrounded by neat stacks of annual reports; the counter rolls over to $1,000,000
+@cast: Warren (30)
+@mood: steady, triumphant
+@angle: [bedroom_stacks] Wide: Warren at a plain desk surrounded by towering stacks of Moody's manuals and annual reports
+@cut "beats the stock market": [chart_outperform] Insert: a clean green line climbs steadily above a jagged grey S&P line
+@cut "one million dollars": [counter_mil] CloseUp: the corner counter flips cleanly to $1,000,000
+@cut "salad oil": [oil_tank] CloseUp: a giant silver storage tank with a thin yellow layer floating over blue seawater
+{fact: F08}
+[card "COUNTER: $1,000,000"]
+NARRATOR (warm): By nineteen sixty, Warren turns thirty. His partnership beats the stock market every single year, and his personal net worth crosses one million dollars.
+~ 0.25
+NARRATOR (dry): And in nineteen sixty-three, he proves how differently he thinks from Wall Street—using a scam involving giant tanks of fake salad oil.
+
+= a2_salad_oil | omaha_1940s_street | WIDE | 6 | 1963: the American Express Salad Oil Scandal
+@action: a cutaway shows giant storage tanks filled with seawater under a thin film of salad oil; AmEx stock plunges 50%; Warren sits behind the cash register at Ross's Steakhouse in Omaha watching diners still pull out American Express cards, then bets 40% of his partnership
+@cast: Warren (33)
+@mood: detective, playful
+@angle: [salad_tank] Wide: a massive industrial storage tank sliced open in diagram view — 95% blue seawater, 5% yellow salad oil floating on top
+@cut "American Express": [amex_drop] Insert: American Express stock plunges -50% in bright red; Wall Street traders throw papers in the air
+@cut "Ross's Steakhouse": [steakhouse_watch] Medium: Warren sits quietly beside the cash register at Ross's Steakhouse in Omaha, taking notes as customer after customer hands over a green American Express card
+@cut "forty percent": [amex_bet] CloseUp: a crisp pie chart slices out 40% labeled AMERICAN EXPRESS — ALL IN
+{fact: F08b}
+NARRATOR (warm): A crooked commodities trader fills massive storage tanks with seawater, pours a thin layer of salad oil on top to fool inspectors, and borrows millions against the fake oil. An American Express subsidiary had signed off on the warehouse receipts, leaving American Express facing huge losses.
+~ 0.25
+NARRATOR (warm): Wall Street panics and cuts American Express stock in half. Warren doesn't call Wall Street analysts. He walks into Ross's Steakhouse in Omaha and stands near the cash register to watch how people pay for dinner.
+~ 0.25
+NARRATOR (dry): Nobody cares about salad oil. Every single customer is still pulling out their American Express card. The brand isn't broken—it's just on sale.
+~ 0.25
+NARRATOR (warm): Warren puts forty percent of his entire partnership into American Express and makes a fortune. He is calm, disciplined, and completely unemotional about money. Right up until one CEO tries to cheat him out of twelve and a half cents.
+
+= a2_spite_buy | berkshire_textile_mill | WIDE | 7 | Seabury Stanton and the 12.5-cent insult
+@action: Warren walks through a noisy, dying textile mill; CEO Seabury Stanton shakes his hand on $11.50; an envelope arrives reading $11.375; Warren's jaw tightens as he buys every share and fires Stanton
+@cast: Warren (34), Seabury Stanton
+@mood: sharp, dramatic
+@angle: [loom_floor] Wide: a dusty Massachusetts textile factory; old weaving looms clatter half-empty
+@cut "cigar butt": [cigar_diagram] Insert: a stubby cigar on the pavement with one puff of smoke labeled ONE LAST FREE PUFF
+@cut "Seabury Stanton": [stanton_shake] Medium: stiff New England CEO Seabury Stanton shakes Warren's hand; a floating tag reads $11.50
+@cut "written offer arrives": [letter_open] CloseUp: a crisp envelope tears open; a magnifying glass zooms onto the printed number: $11.375
+@cut "twelve and a half cents": [warren_glare] CloseUp: Warren's eyebrows drop in quiet fury; a red minus sign flashes: -12.5¢
+@cut "buys enough stock": [takeover_stamp] Wide: stacks of stock certificates slam onto a boardroom table; Stanton packs a cardboard box and walks out the door
+@cut "eighteen million dollars": [counter_berkshire] CloseUp: the corner counter label flips from WARREN'S CAPITAL to BERKSHIRE HATHAWAY: $18,000,000
+{intro: Seabury Stanton}
+{fact: F09}
+{fact: F10}
+[card "COUNTER: $18,000,000"]
+NARRATOR (warm): In nineteen sixty-two, Warren starts buying shares in a struggling Massachusetts textile mill called Berkshire Hathaway. The American textile industry is dying. Warren knows it's dying. Under Benjamin Graham's playbook, this is what he calls a cigar butt: a soggy stub lying on the sidewalk with one last free puff left in it.
+~ 0.25
+NARRATOR (warm): Every time Berkshire closes a mill, it uses the cash to buy back its own stock. Warren plans to sell his shares back to the company for a quick profit and walk away.
+~ 0.25
+NARRATOR (warm): In nineteen sixty-four, Berkshire's CEO, Seabury Stanton, asks Warren what price he wants. Warren says eleven dollars and fifty cents a share. Stanton agrees.
+~ 0.3
+NARRATOR (low, dry): A few weeks later, the official written offer arrives in the mail. Eleven dollars and thirty-seven and a half cents. Stanton has shaved off twelve and a half cents.
+~ 0.35
+NARRATOR (dry): Warren loses his temper. Instead of selling, he buys enough stock to take total control of the company in May nineteen sixty-five—and immediately fires Seabury Stanton.
+~ 0.3
+NARRATOR (warm, dry): Congratulations, Warren. You just won a dying textile mill worth eighteen million dollars. He will later call it a monumentally stupid decision—a two-hundred-billion-dollar mistake. Yet from this moment on, Berkshire Hathaway is the score we are tracking.
+
+= a2_float | national_indemnity_office | WIDE | 7 | 1967: National Indemnity and the secret engine of float
+@action: Warren buys National Indemnity for $8.6M; an animated diagram shows premiums flowing into a giant glass tank labeled FLOAT while claims drip out slowly and Warren invests the pool
+@cast: Warren (37)
+@mood: illuminating, clever
+@angle: [ni_sign] Wide: National Indemnity headquarters in Omaha, 1967; tag $8.6 MILLION
+@cut "insurance float": [float_tank] Wide: clean animated diagram — a huge clear tank labeled FLOAT
+@cut "pay your premium": [float_in] Medium: a big green pipe pours customer premiums into the top of the tank: MONEY IN TODAY
+@cut "actually crashes": [float_out] Medium: a tiny slow valve at the bottom lets out a trickle labeled CLAIMS PAID YEARS LATER
+@cut "sitting in the tank": [float_invest] Wide: a golden side-pipe channels the massive middle pool straight into stocks and companies
+@cut "zero-interest loan": [float_grin] CloseUp: Warren leans back in his chair as the tank fills higher and higher
+{fact: F11}
+NARRATOR (warm): Trapped inside a dying textile company, Warren needs a way to turn Berkshire into a cash machine. In nineteen sixty-seven, he finds it right in his own backyard in Omaha. He buys an insurance company called National Indemnity for eight point six million dollars.
+~ 0.3
+NARRATOR (warm): And this is where the real secret of Warren Buffett's fortune begins. Two words: insurance float.
+~ 0.25
+NARRATOR (warm): Here is how float works. When you buy car or home insurance, you pay your premium today. The insurance company doesn't pay out a claim until something actually crashes or burns—months, or even years later.
+~ 0.25
+NARRATOR (warm): All the money sitting in the tank in between is called float. It technically belongs to the policyholders, so you have to pay it back eventually. But as long as your insurance business breaks even, you get to invest that entire mountain of cash in the meantime—basically as a giant, permanent, zero-interest loan.
+~ 0.3
+NARRATOR (dry): Wall Street borrows money at high interest and gets wiped out in crashes. Warren builds a machine where customers literally pay him to hold their cash while he invests it.
+
+= a2_close_partner | omaha_bedroom_office | MED | 4 | 1969: closing the partnership
+@action: Warren writes a calm letter to his partners as Wall Street tickers go crazy in the late 1960s; he closes the $104M partnership and hands partners Berkshire shares
+@cast: Warren (39)
+@mood: disciplined, resolute
+@angle: [ticker_crazy] Wide: late-1960s Wall Street ticker tape flying wildly across the frame, neon numbers flashing
+@cut "walks away": [letter_type] Medium: Warren calmly types a farewell letter to his partners in quiet Omaha
+@cut "one hundred and four": [partner_total] Insert: ledger showing $105,000 (1956) -> $104,000,000 (1969)
+@cut "permanent home": [berkshire_key] CloseUp: Warren locks a brass plaque reading BERKSHIRE HATHAWAY onto his office desk
+{fact: F12}
+NARRATOR (warm): By nineteen sixty-nine, the stock market is drunk on speculative hype. Good bargains vanish. Most fund managers keep charging fees and gambling anyway. Warren does the unthinkable: he walks away.
+~ 0.25
+NARRATOR (warm): He shuts down Buffett Partnership Limited—which has grown from one hundred and five thousand dollars to roughly one hundred and four million—returns his investors' money, and makes Berkshire Hathaway his one permanent home.
+
+# CHAPTER: ACT III · Charlie and the Pivot
+= a3_card | sees_candies_shop | WIDE | 3 | act card
+@action: the act card drops over a bright black-and-white checkered California candy shop
+@cast: none
+@mood: warm, pivotal
+@angle: [sees_ext] Wide: classic black-and-white See's Candies storefront in sunny California; act card drops in
+{why: Act III: Charlie Munger transforms Buffett's entire investing philosophy}
+[card "ACT III · CHARLIE AND THE PIVOT"]
+NARRATOR (warm): Buying cheap junk can make you rich. It cannot make you a trillionaire. To figure that out, Warren needs a partner who isn't afraid to tell him he's wrong.
+
+= a3_charlie | sees_candies_shop | MED | 5 | enter Charlie Munger
+@action: Charlie Munger, wearing thick glasses and a wry scowl, sits across from Warren at a diner table and crosses out "CHEAP JUNK" on a yellow legal pad
+@cast: Warren (41), Charlie Munger
+@mood: witty, sharp
+@angle: [charlie_intro] Medium: Charlie Munger in thick glasses leans across a table, pointing sharply at a legal pad
+@cut "sharp-tongued lawyer": [omaha_map] Insert: two pins drop on Omaha, Nebraska — Warren & Charlie, both worked at Buffett's grandfather's grocery store years apart
+@cut "tells Warren": [pad_cross] CloseUp: a pen crosses out "CHEAP MEDIOCRE COMPANIES" and writes "GREAT BUSINESSES"
+@cut "greatest partnership": [two_chairs] Wide: two armchairs side by side under warm lamplight; the start of a fifty-year friendship
+{intro: Charlie Munger}
+NARRATOR (warm): Enter Charlie Munger. A sharp-tongued lawyer who also grew up in Omaha—and had even worked at Warren's grandfather's grocery store as a teenager, years before they ever met.
+~ 0.25
+NARRATOR (dry): Charlie doesn't flatter Warren. He tells Warren that hunting for cheap, broken cigar-butt companies is a dead end. You can't scale a trillion-dollar fortune by digging through the discount bin.
+~ 0.25
+NARRATOR (warm): Together, they form the greatest partnership in investing history. And their very first big test comes in a box of chocolates.
+
+= a3_sees | sees_candies_shop | WIDE | 7 | 1972: See's Candies ($25M) and the moat diagram
+@action: Warren hesitates over a $25M price tag for See's Candies; Charlie nudges him; a diagram contrasts a sputtering cigar butt with a shining castle surrounded by a wide moat
+@cast: Warren (41), Charlie Munger
+@mood: bright, eureka
+@angle: [sees_counter] Wide: inside See's Candies; rows of boxed chocolates, happy customers lining up
+@cut "twenty-five million": [price_tag] CloseUp: a wooden price tag swings in: $25,000,000; Warren winces and pulls his hand back
+@cut "Charlie talks him": [charlie_nudge] Medium: Charlie leans over and taps the ledger firmly; Warren signs the check
+@cut "economic moat": [moat_diagram] Wide: clean diagram — a shining castle labeled SEE'S CANDIES surrounded by a wide blue moat labeled BRAND & PRICING POWER, keeping competitors out
+@cut "raise the price": [price_up] Insert: a box of chocolates goes from $2 to $3 to $4 while the line of customers stays just as long
+@cut "two billion dollars": [sees_cash] Wide: a steady river of cash flows from the little candy shop into Berkshire's vault — $25M in -> $2B+ out over the decades
+{fact: F11}
+NARRATOR (warm): In nineteen seventy-two, a California chocolate maker called See's Candies goes up for sale. The owners want twenty-five million dollars. That is three times the company's net assets—way more than Benjamin Graham's rulebook would ever allow.
+~ 0.25
+NARRATOR (dry): Warren almost walks away over five million dollars. Charlie talks him into paying up.
+~ 0.25
+NARRATOR (warm): And See's Candies rewires Warren's brain forever. Because See's doesn't need giant factories to grow. Customers love the brand so much that every single year, See's can raise the price of a box of chocolates by a few percent, and nobody leaves.
+~ 0.3
+NARRATOR (warm): That is what Warren calls an economic moat: a castle surrounded by a wide river that keeps competitors from stealing your customers. That twenty-five-million-dollar candy shop eventually sends more than two billion dollars in pre-tax cash back to Berkshire Hathaway. From this day on, the rule changes: it is far better to buy a wonderful company at a fair price than a fair company at a wonderful price.
+
+= a3_washpost | washington_post_newsroom | WIDE | 6 | 1973-74: the Watergate crash and The Washington Post
+@action: stock tickers plunge in red as Watergate headlines flash; Berkshire's stock gets cut in half; Warren calmly walks into The Washington Post newsroom and hands Katharine Graham a check for $10.6M
+@cast: Warren (43), Katharine Graham
+@mood: bold, contrarian
+@angle: [crash_73] Wide: 1973 Wall Street tickers pouring red; newspaper headlines read OIL CRISIS and WATERGATE
+@cut "cut in half": [berk_dip] Insert: Berkshire's share price drops 50% on a red chart; investors flee in panic
+@cut "Washington Post": [post_ext] Wide: The Washington Post newsroom; printing presses rolling fast
+@cut "eighty million": [post_scale] Insert: a balance scale — Market Price: $80M on one side vs. Real Value: $400M+ on the other
+@cut "ten point six million": [post_check] Medium: Warren shakes hands with publisher Katharine Graham; tag $10.6 MILLION
+@cut "more than a billion": [post_grow] CloseUp: the $10.6M stake bar rockets upward past $1,000,000,000
+{intro: Katharine Graham}
+{fact: F12}
+NARRATOR (warm): A year later, the market gives Warren the ultimate stress test. Nineteen seventy-three. Oil shock, inflation, and the Watergate scandal crush the stock market. Even Berkshire Hathaway's own stock gets cut in half.
+~ 0.25
+NARRATOR (dry): Wall Street is terrified. Warren feels like a kid locked inside a candy store.
+~ 0.25
+NARRATOR (warm): Remember that newspaper he delivered at fourteen? The Washington Post is now public, and the crash has knocked the entire company's price down to eighty million dollars—even though its newspapers and TV stations are easily worth four hundred million.
+~ 0.25
+NARRATOR (warm): Warren quietly invests ten point six million dollars. The stock keeps falling for two straight years. He doesn't blink. Over the next few decades, that ten-million-dollar bet grows into more than a billion dollars.
+
+= a3_billionaire | berkshire_textile_mill | WIDE | 6 | 1985: shutting the looms and crossing $1 billion
+@action: the old textile looms finally power down and go dark; the counter jumps to $2.8 billion; a birthday cake with "55" appears beside a compounding curve showing 99% of Buffett's wealth still ahead
+@cast: Warren (55)
+@mood: reflective, awe-inspiring
+@angle: [looms_off] Wide: the old Massachusetts textile mill; one by one, the looms stop and the factory lights switch off for good
+@cut "twenty stubborn years": [mill_lock] CloseUp: a heavy padlock clicks shut on the mill gate; tag 1985
+@cut "two point eight billion": [counter_28b] CloseUp: the corner counter rolls past $2,800,000,000
+@cut "becomes a billionaire": [cake_55] Medium: Warren at age 55 calmly sipping a cherry soda; tag PERSONAL NET WORTH: $1 BILLION
+@cut "ninety-nine percent": [compound_curve] Wide: clean compounding graph — age 11 to 55 is a tiny flat line ($0 to $1B), then age 55 to 95 shoots straight into the stratosphere
+{fact: F13}
+[card "COUNTER: $2,800,000,000"]
+NARRATOR (warm): In nineteen eighty-five, after twenty stubborn years of trying to save the original textile mills, Warren finally surrenders and shuts the looms down forever. Berkshire Hathaway is now an insurance and investing fortress worth two point eight billion dollars.
+~ 0.3
+NARRATOR (warm): Around the same time, at age fifty-five, Warren personally becomes a billionaire.
+~ 0.3
+NARRATOR (low, dry): Stop and look at that chart for one second. Almost ninety-nine percent of Warren Buffett's lifetime fortune is made after his fiftieth birthday. That is what compounding actually looks like. It looks boring for thirty years, and then it looks like magic.
+
+= a3_coke_bet | wall_street_floor | WIDE | 6 | 1988: the $1.3 billion Coca-Cola full circle
+@action: after the 1987 Black Monday crash, Warren opens a Cherry Coke at his desk, checks global Coke bottles spreading across a world map, and buys $1.3B of Coca-Cola stock
+@cast: Warren (58)
+@mood: triumphant, full-circle
+@angle: [black_monday] Wide: October 1987 Wall Street floor in chaos; a red ticker plunges -22% in a single day
+@cut "Black Monday": [coke_can] CloseUp: amidst the panic, a calm hand pops open a cold Coca-Cola on an Omaha desk
+@cut "one point three billion": [coke_buy] Wide: a world map lights up with red Coca-Cola bottles across every continent; tag $1.3 BILLION STAKE
+@cut "seven hundred and seventy-six": [coke_div] Insert: a green dividend counter ticking up every single year — $776,000,000+ PER YEAR IN CASH
+@cut "every single year": [counter_54b] CloseUp: the corner counter climbs to $5,400,000,000
+{fact: F14}
+[card "COUNTER: $5,400,000,000"]
+NARRATOR (warm): In October nineteen eighty-seven, Black Monday hits—the stock market drops twenty-two percent in a single day. Good companies get dragged down with the bad.
+~ 0.25
+NARRATOR (warm): Warren looks at a company he has known since he was six years old, pulling a red wagon down an Omaha sidewalk. The Coca-Cola Company. The world is drinking more of it every year, and nobody on Earth can copy the brand.
+~ 0.25
+NARRATOR (warm): Starting in nineteen eighty-eight, Berkshire pours one point three billion dollars into Coca-Cola stock—a quarter of Berkshire's entire value at the time. Today, Berkshire still hasn't sold a single share. And that one purchase pays Berkshire more than seven hundred and seventy-six million dollars in dividends every single year.
+
+# CHAPTER: ACT IV · The Guardian of Wall Street
+= a4_card | congress_hearing_room | WIDE | 3 | act card
+@action: the act card drops over the marble columns of Washington and Wall Street
+@cast: none
+@mood: serious, authoritative
+@angle: [capitol_wide] Wide: the marble steps of Congress under dramatic clouds; act card drops in
+{why: Act IV: when Wall Street loses its mind, everyone calls Omaha}
+[card "ACT IV · THE GUARDIAN OF WALL STREET"]
+NARRATOR (low): By the nineteen nineties, Warren Buffett is no longer just a quiet investor in Nebraska. He is the adult Wall Street calls when the house catches fire.
+
+= a4_salomon | congress_hearing_room | WIDE | 6 | 1991: the Salomon Brothers scandal
+@action: traders at Salomon Brothers submit illegal Treasury bids; headlines explode; Warren flies to New York, takes the helm as interim CEO, and testifies before Congress with his famous quote on screen
+@cast: Warren (60)
+@mood: stern, gripping
+@angle: [salomon_desk] Wide: 1991 Wall Street bond trading floor; red warning stamps flash ILLEGAL TREASURY BIDS
+@cut "rogue trader": [salomon_fire] Medium: newspapers spin in — SALOMON SCANDAL — BANK FACES COLLAPSE
+@cut "interim chairman": [warren_ny] Medium: Warren steps into a tense Manhattan boardroom and takes the head chair
+@cut "before Congress": [congress_seat] Wide: Warren sits alone at a microphone before a U.S. Congressional subcommittee, camera flashes popping
+@cut "shred of reputation": [quote_card] CloseUp: clean on-screen text quote — "Lose money for the firm, and I will be understanding. Lose a shred of reputation for the firm, and I will be ruthless." — Warren Buffett, 1991
+@cut "ten billion dollars": [counter_10b] CloseUp: the corner counter hits $10,000,000,000
+{fact: F15}
+[card "COUNTER: $10,000,000,000"]
+NARRATOR (warm): In nineteen ninety-one, a scandal nearly blows up Wall Street. A rogue trader at Salomon Brothers—a massive investment bank where Berkshire is the biggest shareholder—gets caught submitting illegal bids in U.S. Treasury auctions, and top executives try to cover it up.
+~ 0.25
+NARRATOR (low): The federal government threatens to ban Salomon from trading Treasuries. That would bankrupt the bank overnight and trigger a financial panic.
+~ 0.25
+NARRATOR (warm): Warren flies to New York, takes over as interim chairman for a salary of one dollar a year, fires the executives, and testifies before Congress. He puts one rule on the record for every employee at the firm: lose money for the firm, and I will be understanding. Lose a shred of reputation for the firm, and I will be ruthless.
+~ 0.25
+NARRATOR (warm): The government spares the bank. Salomon survives. And Berkshire's value crosses ten billion dollars.
+
+= a4_geico_buy | geico_dc_office | MED | 5 | 1996: paying off the Saturday knock ($2.3B)
+@action: flash back briefly to the 1951 locked glass door, then cut to 1996 as Berkshire buys the remaining 49% of GEICO for $2.3B; green float tanks double in size
+@cast: Warren (65)
+@mood: satisfying, full-circle
+@angle: [door_flash] Medium: brief flash of twenty-year-old Warren knocking on GEICO's locked door in 1951
+@cut "forty-five years later": [geico_1996] Wide: 1996 GEICO headquarters; a golden ribbon wraps the building — 100% BERKSHIRE OWNED
+@cut "two point three billion": [geico_check] CloseUp: check for $2,300,000,000 stamped PAID
+@cut "forty billion dollars": [counter_40b] Wide: Berkshire's insurance float tank doubles in size as the corner counter leaps to $40,000,000,000
+{fact: F16}
+[card "COUNTER: $40,000,000,000"]
+NARRATOR (warm): Remember that freezing Saturday in nineteen fifty-one, when a twenty-year-old kid banged on GEICO's locked glass door?
+~ 0.25
+NARRATOR (warm): Forty-five years later, in January nineteen ninety-six, Warren finishes what he started. Berkshire already owns half of GEICO. Now he pays two point three billion dollars to buy the rest of the company outright.
+~ 0.25
+NARRATOR (warm, dry): GEICO pours billions more in insurance float straight into Berkshire's engine. The counter rockets past forty billion dollars.
+
+= a4_dotcom | wall_street_floor | WIDE | 7 | 1999-2000: "What's Wrong, Warren?" and the dot-com bust
+@action: dot-com logos rocket upward in neon green while Berkshire's line dips; a magazine cover flashes "WHAT'S WRONG, WARREN?"; then the neon bubble pops in a massive red crash while Berkshire climbs steadily
+@cast: Warren (69)
+@mood: vindicated, wry
+@angle: [dotcom_mania] Wide: 1999 trading screens glowing neon green with .COM logos doubling every week
+@cut "I'm not buying": [warren_shrug] Medium: Warren calmly reading a paper newspaper in Omaha, ignoring a ringing phone labeled HOT TECH IPO
+@cut "What's Wrong, Warren": [barrons_cover] CloseUp: a stylized magazine cover slams onto the frame — BARRON'S · DEC 27, 1999: "WHAT'S WRONG, WARREN?"
+@cut "ninety billion": [counter_90b] CloseUp: the corner counter dips to $90,000,000,000 as critics point and laugh
+@cut "bubble pops": [bubble_pop] Wide: a giant glowing .COM bubble bursts; the Nasdaq chart plunges -78% in a shower of red sparks
+@cut "one hundred and fifteen": [counter_115b] CloseUp: Berkshire's steady green line climbs right past the wreckage; counter hits $115,000,000,000
+{fact: F17}
+[card "COUNTER: $90,000,000,000"]
+NARRATOR (warm): Then comes nineteen ninety-nine, and the internet bubble. Companies with zero profits and a dot-com at the end of their name are tripling overnight.
+~ 0.25
+NARRATOR (warm): Warren looks at them and says: I don't understand which ones will win in ten years, so I'm not buying.
+~ 0.25
+NARRATOR (dry): Wall Street laughs him out of the room. Berkshire's stock drops roughly twenty percent, pulling the company back toward ninety billion dollars. In December nineteen ninety-nine, Barron's puts him on the cover with the headline: What's Wrong, Warren? The experts declare that the sixty-nine-year-old dinosaur has lost his touch.
+~ 0.3
+[card "COUNTER: $115,000,000,000"]
+NARRATOR (low, dry): Three months later, the dot-com bubble pops. The Nasdaq crashes seventy-eight percent. Trillions of dollars evaporate. And Berkshire Hathaway climbs straight past one hundred and fifteen billion. Turns out, nothing was wrong with Warren.
+
+= a4_2008 | wall_street_floor | WIDE | 7 | 2008: Lender of Last Resort
+@action: Lehman Brothers' sign comes down; panic grips Wall Street; a red emergency phone rings on Warren's quiet Omaha desk; he sends $5B to Goldman Sachs, $3B to GE, and publishes "Buy American. I Am."
+@cast: Warren (78)
+@mood: cinematic, commanding
+@angle: [lehman_fall] Wide: September 2008 Wall Street in pouring rain; bankers carry cardboard boxes out of Lehman Brothers
+@cut "Banks stop lending": [panic_screens] Medium: global stock screens flashing solid red; banks tipping like dominoes
+@cut "Goldman Sachs": [goldman_deal] Medium: Warren calmly slides a $5,000,000,000 check across to Goldman Sachs, stamping 10% DIVIDEND + WARRANTS in bold gold
+@cut "General Electric": [ge_deal] Medium: a second check slides out: $3,000,000,000 to General Electric
+@cut "Buy American": [nyt_oped] CloseUp: a New York Times newspaper page folds open — headline: "BUY AMERICAN. I AM." — Oct 16, 2008
+@cut "one hundred and fifty": [counter_150b] Wide: the storm clouds clear over Omaha; the corner counter stands at $150,000,000,000
+{fact: F18}
+[card "COUNTER: $150,000,000,000"]
+NARRATOR (low): September two thousand eight. The worst financial crisis since the Great Depression. Lehman Brothers collapses. Banks stop lending to each other. The entire global economy is days from locking up.
+~ 0.25
+NARRATOR (warm): Everyone on Wall Street is out of cash and begging for a lifeline. Everyone except one man in Omaha who has been sitting on tens of billions of dollars in dry powder.
+~ 0.25
+NARRATOR (warm): Warren becomes Wall Street's lender of last resort. He hands Goldman Sachs five billion dollars—on Berkshire's terms: a ten percent annual dividend, plus warrants to buy billions more in stock at a discount. Days later, he hands General Electric three billion dollars on the same terms.
+~ 0.3
+NARRATOR (warm): Then, at the peak of the panic in October two thousand eight, he writes an op-ed in the New York Times titled: Buy American. I Am. His famous rule comes alive in real time: be fearful when others are greedy, and greedy only when others are fearful. Even through the crash, Berkshire holds around one hundred and fifty billion—and those crisis deals net billions in pure profit.
+
+= a4_million_bet | wall_street_floor | WIDE | 6 | 2008-2017: the million-dollar hedge fund bet
+@action: Warren places a crisp $1,000,000 bet slip on the table challenging all of Wall Street; Ted Seides steps up with five fancy hedge funds; a ten-year race chart shows the boring S&P 500 index fund lapping the hedge funds 125.8% to 36.3%; $2.2M goes to Girls Inc. of Omaha
+@cast: Warren (78)
+@mood: cheeky, empowering
+@angle: [bet_table] Wide: a clean bet slip lands on a mahogany table — $1,000,000 WAGER · 10 YEARS
+@cut "Wall Street hedge funds": [bet_sides] Wide: split screen — Left: a plain grey box labeled S&P 500 INDEX FUND; Right: five shiny gold briefcases labeled ELITE HEDGE FUNDS
+@cut "ten years later": [race_chart] Wide: a 2008–2017 race chart — the plain S&P 500 line rockets to +125.8% while the hedge fund average limps to +36.3%
+@cut "two point two million": [charity_check] CloseUp: a check for $2,200,000 stamped GIRLS INC. OF OMAHA
+{fact: F18b}
+NARRATOR (warm): Right as two thousand eight begins, Warren also makes the funniest public wager in financial history. He bets one million dollars that a boring, dirt-cheap S&P five hundred index fund will beat any hand-picked basket of elite Wall Street hedge funds over ten years—after their giant fees.
+~ 0.25
+NARRATOR (dry): Out of thousands of Wall Street geniuses, only one manager dares to take the bet.
+~ 0.25
+NARRATOR (warm): Ten years later, the scoreboard isn't even close. The five hedge funds average thirty-six point three percent. The boring index fund returns one hundred and twenty-five point eight percent. Warren wins in a landslide—and because the prize money was parked in Berkshire stock, he hands two point two million dollars straight to Girls Inc. of Omaha. The lesson for everyone watching at home: you don't have to be Warren Buffett to beat Wall Street. You just have to stop paying them to lose.
+
+# CHAPTER: ACT V · The Trillion-Dollar Snowball
+= a5_card | berkshire_annual_meeting | WIDE | 3 | act card
+@action: the act card drops over a packed arena in Omaha filled with forty thousand shareholders
+@cast: none
+@mood: grand, warm
+@angle: [arena_wide] Wide: a massive Omaha arena packed with cheering shareholders — "Woodstock for Capitalists"; act card drops in
+{why: Act V: the final decade where compounding goes vertical}
+[card "ACT V · THE TRILLION-DOLLAR SNOWBALL"]
+NARRATOR (warm): Warren is now in his eighties. Most people are retired. For the snowball, the steep part of the hill is only just beginning.
+
+= a5_apple | omaha_bedroom_office | WIDE | 7 | 2016: the Apple plot twist ($36B -> $170B+)
+@action: Warren holds a glowing iPhone beside a glass Coca-Cola bottle; the two icons morph into one "CONSUMER HABIT" badge; a $36B investment bar towers past $170B; counter climbs to $750B
+@cast: Warren (85)
+@mood: clever, electrifying
+@angle: [iphone_look] Medium: eighty-five-year-old Warren squinting thoughtfully at an iPhone in his hand
+@cut "never buy a technology": [tech_no] Insert: a dusty 1999 memo stamped NO TECH STOCKS gets gently set aside
+@cut "looked at Coca-Cola": [coke_iphone] Wide: clean split diagram — Left: a Coca-Cola bottle; Right: an iPhone — both linked by one label: DAILY HABIT + LOYALTY
+@cut "thirty-six billion": [apple_stack] Medium: Berkshire's $36B Apple investment bar starts rising—$50B, $100B, $150B, past $170B
+@cut "seven hundred and fifty": [counter_750b] CloseUp: the corner counter surges all the way to $750,000,000,000
+{fact: F19}
+[card "COUNTER: $750,000,000,000"]
+NARRATOR (warm): For fifty years, Warren Buffett swore he would never buy a technology company. Then, in two thousand sixteen, at eighty-five years old, he pulls off the biggest plot twist of his career. He starts buying Apple.
+~ 0.25
+NARRATOR (warm): Why? Because he stops looking at Apple as a tech company and starts looking at it the same way he looked at Coca-Cola and See's Candies. He watches his friends and grandchildren. If someone offered them ten thousand dollars to give up their iPhone forever, they wouldn't take it. That isn't a gadget. That is the widest moat on planet Earth.
+~ 0.3
+NARRATOR (warm): Berkshire puts roughly thirty-six billion dollars into Apple stock. Over the next seven years, that stake balloons past one hundred and seventy billion dollars—the single greatest stock trade in Berkshire Hathaway's history. By two thousand twenty-three, Berkshire is pushing seven hundred and fifty billion dollars.
+
+= a5_charlie_farewell | berkshire_annual_meeting | MED | 5 | Nov 28, 2023: losing Charlie Munger
+@action: two classic chairs on the Omaha arena stage; two boxes of See's Candies and two cans of soda on the table; the light softly fades on Charlie's empty chair
+@cast: Warren (93)
+@mood: quiet, deeply moving
+@angle: [stage_two] Wide: the Berkshire annual meeting table with two chairs, two microphones, and a box of See's Candies
+@cut "November twenty-eighth": [chair_empty] Medium: the spotlight gently dims on Charlie Munger's chair; tag 1924 – 2023
+@cut "architect of Berkshire": [quote_charlie] CloseUp: clean on-screen text — "Berkshire Hathaway could not have been built to its present status without Charlie's inspiration, wisdom and participation." — Warren Buffett
+{fact: F19}
+NARRATOR (quiet, gentle): On November twenty-eighth, two thousand twenty-three, Charlie Munger passes away at ninety-nine years old—just five weeks shy of his hundredth birthday.
+~ 0.35
+NARRATOR (quiet): For half a century, they sat side by side on that Omaha stage, finishing each other's sentences. In his annual letter, Warren gives Charlie the simplest possible tribute: I was the general contractor, he writes. Charlie was the architect of Berkshire Hathaway.
+
+= a5_trillion | wall_street_floor | WIDE | 5 | Aug 28, 2024: $1,000,000,000,000
+@action: the giant corner counter rolls past every nine and clicks cleanly into thirteen digits — $1,000,000,000,000 — beside the tech giants Apple, Microsoft, NVIDIA, Amazon, and Alphabet
+@cast: none
+@mood: monumental
+@angle: [trillion_club] Wide: a sleek row of tech titans — Apple, Microsoft, NVIDIA, Amazon, Alphabet — and then a plain brick-and-gold Berkshire Hathaway badge steps right in beside them
+@cut "August twenty-eighth": [date_stamp] Medium: calendar card flips to AUGUST 28, 2024
+@cut "one trillion dollars": [counter_1t] CloseUp: the corner counter clicks every digit into $1,000,000,000,000 with a crisp golden flash
+{fact: F20}
+[card "COUNTER: $1,000,000,000,000"]
+NARRATOR (warm): Nine months later, on August twenty-eighth, two thousand twenty-four—two days before Warren's ninety-fourth birthday—history happens.
+~ 0.3
+NARRATOR (warm): Berkshire Hathaway crosses one trillion dollars in market value. The first non-technology company in American history to enter the trillion-dollar club. No AI chips, no social media algorithms—just insurance, railroads, energy, candy, Coca-Cola, and sixty years of not doing anything stupid.
+
+= a5_handover | berkshire_annual_meeting | WIDE | 6 | 2025-2026: handing over the keys to Greg Abel
+@action: ninety-five-year-old Warren stands at the Omaha podium to a standing ovation, shakes Greg Abel's hand, and steps back as Howard Buffett takes the board chair; counter settles at $1.22 trillion
+@cast: Warren (95), Greg Abel, Howard Buffett
+@mood: dignified, historic
+@angle: [ovation_wide] Wide: forty thousand shareholders on their feet applauding Warren at the Omaha arena
+@cut "Greg Abel": [abel_shake] Medium: Warren shakes hands warmly with successor Greg Abel; tag CEO · JAN 1, 2026
+@cut "chairman emeritus": [howard_board] Medium: Warren steps back with a calm smile as son Howard Buffett takes the non-executive board chair
+@cut "one point two two trillion": [counter_122t] CloseUp: the corner counter climbs and settles at $1,220,000,000,000
+@cut "sixty billion dollars": [charity_stack] Insert: a giant stack of shares marked $60B+ GIVEN TO CHARITY floating out of Warren's personal column
+{intro: Greg Abel}
+{intro: Howard Buffett}
+{fact: F21}
+[card "COUNTER: $1,220,000,000,000"]
+NARRATOR (warm): Then comes the final chapter. At ninety-four, Warren announces he is stepping down as CEO. On January first, two thousand twenty-six, his longtime lieutenant Greg Abel officially takes the reins of Berkshire Hathaway, with Warren moving to chairman emeritus and his son Howard stepping into the board chair.
+~ 0.3
+NARRATOR (warm): Today, Berkshire Hathaway sits around one point two two trillion dollars. Warren's own personal fortune is roughly one hundred and forty-five billion—and that is after he has already given away more than sixty billion dollars to charity, with nearly all the rest pledged to go after him.
+
+# CHAPTER: Ending
+= end_1 | omaha_stucco_house | WIDE | 6 | back to the $31,500 house and the quarter
+@action: quiet golden-hour light on the modest $31,500 Omaha stucco house; a single glass bottle of Coca-Cola sits on the porch railing; the counter rewinds gently from $1.22T back to $0.25 and holds
+@cast: older Warren (95)
+@mood: peaceful, timeless
+@angle: [porch_wide] Wide: golden hour over the modest $31,500 stucco house in Omaha, Nebraska
+@cut "six-pack of Coke": [coke_porch] CloseUp: a single glass Coca-Cola bottle resting on the wooden porch railing beside a shiny silver quarter
+@cut "single silver quarter": [counter_rewind] CloseUp: the corner counter rolls gently backward from $1,220,000,000,000 all the way down to $0.25 and holds
+@cut "never left the table": [street_sunset] Wide: slow pull-out down the quiet tree-lined Omaha street in warm sunset light
+{why: ending pays off the cold open, the $31,500 house, the quarter, and the patience motif}
+[card "COUNTER: $0.25"]
+NARRATOR (warm, quiet): And after ninety years of compounding, Warren Buffett still wakes up in that same thirty-one-thousand-five-hundred-dollar house in Omaha.
+~ 0.35
+NARRATOR (warm): Watch the number roll all the way back to the beginning. From one point two two trillion dollars, back down to a single silver quarter and a six-pack of Coke.
+~ 0.35
+NARRATOR (warm, unhurried): Warren Buffett was never the fastest trader on Wall Street. He didn't invent the internet, or the microchip, or the smartphone. He just started at eleven, bought businesses he could explain on a napkin, and never left the table.

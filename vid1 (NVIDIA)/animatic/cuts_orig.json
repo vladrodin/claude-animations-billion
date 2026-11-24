@@ -1,0 +1,10945 @@
+{
+"duration": 653.99,
+"shots": [
+{
+"id": "cold_1",
+"start": 0.6,
+"end": 13.5,
+"plate": "keynote_stage",
+"ch": "Cold open"
+},
+{
+"id": "cold_2",
+"start": 13.5,
+"end": 25.66,
+"plate": "dennys_booth",
+"ch": "Cold open"
+},
+{
+"id": "title",
+"start": 25.66,
+"end": 32.7,
+"plate": "dennys_booth",
+"ch": "Title"
+},
+{
+"id": "a1_card",
+"start": 32.7,
+"end": 35.81,
+"plate": "boarding_school",
+"ch": "ACT I · Thirty days"
+},
+{
+"id": "a1_kid",
+"start": 35.81,
+"end": 46.06,
+"plate": "boarding_school",
+"ch": "ACT I · Thirty days"
+},
+{
+"id": "a1_toilets",
+"start": 46.06,
+"end": 52.78,
+"plate": "boarding_school",
+"ch": "ACT I · Thirty days"
+},
+{
+"id": "a1_teen",
+"start": 52.78,
+"end": 63.04,
+"plate": "dennys_booth",
+"ch": "ACT I · Thirty days"
+},
+{
+"id": "a1_meet",
+"start": 63.04,
+"end": 79.11,
+"plate": "dennys_booth",
+"ch": "ACT I · Thirty days"
+},
+{
+"id": "a1_found",
+"start": 79.11,
+"end": 86.45,
+"plate": "dennys_booth",
+"ch": "ACT I · Thirty days"
+},
+{
+"id": "a1_name",
+"start": 86.45,
+"end": 94.79,
+"plate": "nvidia_lab",
+"ch": "ACT I · Thirty days"
+},
+{
+"id": "a1_nv1",
+"start": 94.79,
+"end": 114.62,
+"plate": "nvidia_lab",
+"ch": "ACT I · Thirty days"
+},
+{
+"id": "a1_flop",
+"start": 114.62,
+"end": 120.58,
+"plate": "nvidia_lab",
+"ch": "ACT I · Thirty days"
+},
+{
+"id": "a1_sega1",
+"start": 120.58,
+"end": 132.82,
+"plate": "nvidia_lab",
+"ch": "ACT I · Thirty days"
+},
+{
+"id": "a1_sega2",
+"start": 132.82,
+"end": 146.13,
+"plate": "sega_office",
+"ch": "ACT I · Thirty days"
+},
+{
+"id": "a1_sega3",
+"start": 146.13,
+"end": 157.76,
+"plate": "sega_office",
+"ch": "ACT I · Thirty days"
+},
+{
+"id": "a1_thirty",
+"start": 157.76,
+"end": 169.5,
+"plate": "nvidia_lab",
+"ch": "ACT I · Thirty days"
+},
+{
+"id": "a1_riva",
+"start": 169.5,
+"end": 182.35,
+"plate": "nvidia_lab",
+"ch": "ACT I · Thirty days"
+},
+{
+"id": "a2_card",
+"start": 182.35,
+"end": 184.18,
+"plate": "wall_street",
+"ch": "ACT II · The graphics war"
+},
+{
+"id": "a2_ipo",
+"start": 184.18,
+"end": 194.32,
+"plate": "wall_street",
+"ch": "ACT II · The graphics war"
+},
+{
+"id": "a2_gpu",
+"start": 194.32,
+"end": 208.92,
+"plate": "nvidia_lab",
+"ch": "ACT II · The graphics war"
+},
+{
+"id": "a2_3dfx",
+"start": 208.92,
+"end": 226.49,
+"plate": "nvidia_lab",
+"ch": "ACT II · The graphics war"
+},
+{
+"id": "a2_peak01",
+"start": 226.49,
+"end": 229.82,
+"plate": "wall_street",
+"ch": "ACT II · The graphics war"
+},
+{
+"id": "a2_crash02",
+"start": 229.82,
+"end": 239.7,
+"plate": "wall_street",
+"ch": "ACT II · The graphics war"
+},
+{
+"id": "a2_cuda1",
+"start": 239.7,
+"end": 255.07,
+"plate": "nvidia_lab",
+"ch": "ACT II · The graphics war"
+},
+{
+"id": "a2_cuda2",
+"start": 255.07,
+"end": 268.09,
+"plate": "nvidia_lab",
+"ch": "ACT II · The graphics war"
+},
+{
+"id": "a2_cuda3",
+"start": 268.09,
+"end": 277.83,
+"plate": "wall_street",
+"ch": "ACT II · The graphics war"
+},
+{
+"id": "a2_2008",
+"start": 277.83,
+"end": 297.84,
+"plate": "wall_street",
+"ch": "ACT II · The graphics war"
+},
+{
+"id": "a3_card",
+"start": 297.84,
+"end": 301.82,
+"plate": "bedroom_toronto",
+"ch": "ACT III · The accidental AI company"
+},
+{
+"id": "a3_imagenet",
+"start": 301.82,
+"end": 313.06,
+"plate": "bedroom_toronto",
+"ch": "ACT III · The accidental AI company"
+},
+{
+"id": "a3_alex",
+"start": 313.06,
+"end": 326.56,
+"plate": "bedroom_toronto",
+"ch": "ACT III · The accidental AI company"
+},
+{
+"id": "a3_win",
+"start": 326.56,
+"end": 345.28,
+"plate": "bedroom_toronto",
+"ch": "ACT III · The accidental AI company"
+},
+{
+"id": "a3_dgx",
+"start": 345.28,
+"end": 362.48,
+"plate": "openai_office",
+"ch": "ACT III · The accidental AI company"
+},
+{
+"id": "a3_crypto",
+"start": 362.48,
+"end": 381.63,
+"plate": "nvidia_lab",
+"ch": "ACT III · The accidental AI company"
+},
+{
+"id": "a3_mellanox",
+"start": 381.63,
+"end": 395.88,
+"plate": "nvidia_lab",
+"ch": "ACT III · The accidental AI company"
+},
+{
+"id": "a3_arm",
+"start": 395.88,
+"end": 413.61,
+"plate": "wall_street",
+"ch": "ACT III · The accidental AI company"
+},
+{
+"id": "a3_2022",
+"start": 413.61,
+"end": 421.74,
+"plate": "wall_street",
+"ch": "ACT III · The accidental AI company"
+},
+{
+"id": "a4_card",
+"start": 421.74,
+"end": 424.39,
+"plate": "openai_office",
+"ch": "ACT IV · The rocket"
+},
+{
+"id": "a4_chatgpt",
+"start": 424.39,
+"end": 442.19,
+"plate": "openai_office",
+"ch": "ACT IV · The rocket"
+},
+{
+"id": "a4_h100",
+"start": 442.19,
+"end": 453.47,
+"plate": "keynote_stage",
+"ch": "ACT IV · The rocket"
+},
+{
+"id": "a4_tsmc",
+"start": 453.47,
+"end": 466.6,
+"plate": "tsmc_fab",
+"ch": "ACT IV · The rocket"
+},
+{
+"id": "a4_china",
+"start": 466.6,
+"end": 481.56,
+"plate": "wall_street",
+"ch": "ACT IV · The rocket"
+},
+{
+"id": "a4_trillions",
+"start": 481.56,
+"end": 504.96,
+"plate": "keynote_stage",
+"ch": "ACT IV · The rocket"
+},
+{
+"id": "a4_deepseek",
+"start": 504.96,
+"end": 522.58,
+"plate": "keynote_stage",
+"ch": "ACT IV · The rocket"
+},
+{
+"id": "a4_top",
+"start": 522.58,
+"end": 537.92,
+"plate": "keynote_stage",
+"ch": "ACT IV · The rocket"
+},
+{
+"id": "a5_card",
+"start": 537.92,
+"end": 544.52,
+"plate": "news_desk",
+"ch": "ACT V · The fall"
+},
+{
+"id": "a5_report",
+"start": 544.52,
+"end": 564.41,
+"plate": "news_desk",
+"ch": "ACT V · The fall"
+},
+{
+"id": "a5_email",
+"start": 564.41,
+"end": 576.29,
+"plate": "news_desk",
+"ch": "ACT V · The fall"
+},
+{
+"id": "a5_resign",
+"start": 576.29,
+"end": 591.42,
+"plate": "news_desk",
+"ch": "ACT V · The fall"
+},
+{
+"id": "a5_number",
+"start": 591.42,
+"end": 604.18,
+"plate": "wall_street",
+"ch": "ACT V · The fall"
+},
+{
+"id": "a5_thirty",
+"start": 604.18,
+"end": 612.36,
+"plate": "nvidia_lab",
+"ch": "ACT V · The fall"
+},
+{
+"id": "end_recap",
+"start": 612.36,
+"end": 628.37,
+"plate": "keynote_stage",
+"ch": "End"
+},
+{
+"id": "end_booth",
+"start": 628.37,
+"end": 647.49,
+"plate": "dennys_booth",
+"ch": "End"
+},
+{
+"id": "end_question",
+"start": 647.49,
+"end": 652.49,
+"plate": "dennys_booth",
+"ch": "End"
+}
+],
+"cuts": [
+{
+"t": 0.6,
+"shot": "cold_1",
+"angle": "stage_wide",
+"desc": "LowAngle, Wide: the empty keynote stage, the giant NVIDIA logo glowing, spotlights sweeping; PushIn"
+},
+{
+"t": 3.77,
+"shot": "cold_1",
+"angle": "stage_screen",
+"desc": "Medium on the giant stage screen: a big arrow on it swings up toward the counter in the corner"
+},
+{
+"t": 5.59,
+"shot": "cold_1",
+"angle": "stage_logo",
+"desc": "CloseUp on the logo at full light; the counter rolls up and stops"
+},
+{
+"t": 8.636,
+"shot": "cold_1",
+"angle": "stage_lights",
+"desc": "Wide: the spotlights switch off, row by row"
+},
+{
+"t": 11.416,
+"shot": "cold_1",
+"angle": "stage_mic",
+"desc": "CloseUp: an empty mic stand at centre stage in one last light, which goes out"
+},
+{
+"t": 13.5,
+"shot": "cold_2",
+"angle": "rewind",
+"desc": "Wide: the dark stage smears sideways like a rewinding tape; calendar pages fly backward, 2026 to 1993"
+},
+{
+"t": 16.39,
+"shot": "cold_2",
+"angle": "dennys_ext",
+"desc": "Wide: the Denny's sign glowing at night, a car's lights passing"
+},
+{
+"t": 17.9,
+"shot": "cold_2",
+"angle": "booth_wide",
+"desc": "Wide: the empty booth, three coffee cups steaming; PushIn"
+},
+{
+"t": 19.33,
+"shot": "cold_2",
+"angle": "booth_cups",
+"desc": "CloseUp: the three cups and a few crumpled dollar bills on the table"
+},
+{
+"t": 22.629,
+"shot": "cold_2",
+"angle": "booth_window",
+"desc": "Medium: the booth window at night; the counter in the corner pulses"
+},
+{
+"t": 25.66,
+"shot": "title",
+"angle": "booth_wide",
+"desc": "Wide: the title card drops over the booth"
+},
+{
+"t": 27.577,
+"shot": "title",
+"angle": "title_strip",
+"desc": "Medium: a strip of little charts slides past: one shoots up, one crashes"
+},
+{
+"t": 31.167,
+"shot": "title",
+"angle": "booth_pad",
+"desc": "CloseUp: a waitress's order pad on the table; a pen ticks a score mark"
+},
+{
+"t": 32.7,
+"shot": "a1_card",
+"angle": "school_gate",
+"desc": "Wide: the act card over green Kentucky hills; a small boy with a suitcase walks up to a plain brick school, seen from behind"
+},
+{
+"t": 35.81,
+"shot": "a1_kid",
+"angle": "bus_stop",
+"desc": "Wide: a bus pulls away; the boy (9) and his older brother stand with suitcases in green hills"
+},
+{
+"t": 37.96,
+"shot": "a1_kid",
+"angle": "kid_close",
+"desc": "CloseUp: young Jensen looking up; an age tag pops: 9"
+},
+{
+"t": 39.14,
+"shot": "a1_kid",
+"angle": "plane_map",
+"desc": "Wide: a little plane flies a dotted line across a map to America"
+},
+{
+"t": 41.62,
+"shot": "a1_kid",
+"angle": "brothers",
+"desc": "Medium: the brothers side by side; the older one takes his hand"
+},
+{
+"t": 43.026,
+"shot": "a1_kid",
+"angle": "school_low",
+"desc": "LowAngle: the strict brick school looms over the two boys; a bell swings"
+},
+{
+"t": 44.716,
+"shot": "a1_kid",
+"angle": "school_hills",
+"desc": "Wide: the school alone in the hills; tag KENTUCKY"
+},
+{
+"t": 46.06,
+"shot": "a1_toilets",
+"angle": "bath_wide",
+"desc": "Wide: a row of stalls; Jensen scrubs one, sleeves rolled up"
+},
+{
+"t": 48.06,
+"shot": "a1_toilets",
+"angle": "bath_days",
+"desc": "Medium: same toilet, same brush; a day tag flips MON, TUE, WED, THU fast"
+},
+{
+"t": 49.25,
+"shot": "a1_toilets",
+"angle": "bath_low",
+"desc": "LowAngle hero shot: the boy holds the brush up like a sword"
+},
+{
+"t": 51.31,
+"shot": "a1_toilets",
+"angle": "bath_brush",
+"desc": "CloseUp: the brush; one drip falls"
+},
+{
+"t": 52.78,
+"shot": "a1_teen",
+"angle": "dennys_day",
+"desc": "Wide: a Denny's in daylight, tag PORTLAND, OREGON; teenage Jensen in an apron walks in"
+},
+{
+"t": 55.747,
+"shot": "a1_teen",
+"angle": "sink",
+"desc": "Medium: teen Jensen at the sink, a tower of plates"
+},
+{
+"t": 57.567,
+"shot": "a1_teen",
+"angle": "pour",
+"desc": "CloseUp: he pours coffee for a customer"
+},
+{
+"t": 58.641,
+"shot": "a1_teen",
+"angle": "lecture",
+"desc": "Wide: a lecture hall; he sits in the front row, a circuit diagram on the board"
+},
+{
+"t": 61.331,
+"shot": "a1_teen",
+"angle": "chip_desk",
+"desc": "Medium: a young engineer at a desk drawing a chip layout"
+},
+{
+"t": 63.04,
+"shot": "a1_meet",
+"angle": "booth_wide",
+"desc": "Wide: Jensen slides into the booth"
+},
+{
+"t": 64.467,
+"shot": "a1_meet",
+"angle": "friends_in",
+"desc": "Medium: Chris and then Curtis slide in, each name tag popping on his name"
+},
+{
+"t": 66.557,
+"shot": "a1_meet",
+"angle": "pc_game",
+"desc": "Insert: a beige PC with a 3D game stuttering frame by frame"
+},
+{
+"t": 70.257,
+"shot": "a1_meet",
+"angle": "cpu_sweat",
+"desc": "CloseUp: a little CPU chip sweating, drawing one triangle at a time"
+},
+{
+"t": 71.837,
+"shot": "a1_meet",
+"angle": "napkin",
+"desc": "TopDown: the napkin; Jensen's pen draws a chip labelled DRAW"
+},
+{
+"t": 74.297,
+"shot": "a1_meet",
+"angle": "dennys_ext",
+"desc": "Wide: the Denny's at night; tag SAN JOSE"
+},
+{
+"t": 77.427,
+"shot": "a1_meet",
+"angle": "booth_clock",
+"desc": "Wide: the waitress pours three coffees; the three talk; the wall clock spins forward hours, cups refilled"
+},
+{
+"t": 79.11,
+"shot": "a1_found",
+"angle": "booth_shake",
+"desc": "Medium: three hands meet over the table; tag APRIL 1993"
+},
+{
+"t": 81.609,
+"shot": "a1_found",
+"angle": "booth_cash",
+"desc": "TopDown: three piles of savings slide into the middle of the table"
+},
+{
+"t": 84.12,
+"shot": "a1_found",
+"angle": "booth_wide",
+"desc": "Wide: the three look at the small pile; tag $40,000"
+},
+{
+"t": 85.27,
+"shot": "a1_found",
+"angle": "calc",
+"desc": "CloseUp: a calculator: 40,000 rounds to 0"
+},
+{
+"t": 86.45,
+"shot": "a1_name",
+"angle": "office_wide",
+"desc": "Wide: a tiny rented office, three desks, cardboard boxes"
+},
+{
+"t": 87.777,
+"shot": "a1_name",
+"angle": "screen_files",
+"desc": "Insert: a monitor listing files NV1, NV2, NV3"
+},
+{
+"t": 89.807,
+"shot": "a1_name",
+"angle": "name_board",
+"desc": "Medium: Jensen at the whiteboard, names crossed out"
+},
+{
+"t": 92.077,
+"shot": "a1_name",
+"angle": "latin_book",
+"desc": "CloseUp: a fat Latin dictionary flips open to INVIDIA"
+},
+{
+"t": 93.527,
+"shot": "a1_name",
+"angle": "name_envy",
+"desc": "Medium: the board says INVIDIA, the first I wipes off to NVIDIA; the three friends' eyes turn green for a beat"
+},
+{
+"t": 94.79,
+"shot": "a1_nv1",
+"angle": "lab_wide",
+"desc": "Wide: the lab; Curtis unboxes the NV1 card; tag 1995"
+},
+{
+"t": 97.132,
+"shot": "a1_nv1",
+"angle": "nv1_card",
+"desc": "CloseUp: the NV1 card on a cloth; a die rolls beside it"
+},
+{
+"t": 101.482,
+"shot": "a1_nv1",
+"angle": "tri_screens",
+"desc": "Medium: the other screens: worlds made of flat triangles"
+},
+{
+"t": 105.112,
+"shot": "a1_nv1",
+"angle": "teapot",
+"desc": "CloseUp: Curtis's screen: a smooth curved teapot; Jensen leans in, proud"
+},
+{
+"t": 107.75,
+"shot": "a1_nv1",
+"angle": "ms_letter",
+"desc": "Insert: a letter slides onto the desk: ONE STANDARD FOR EVERY WINDOWS GAME"
+},
+{
+"t": 111.47,
+"shot": "a1_nv1",
+"angle": "dx_sign",
+"desc": "Medium: a sign DIRECTX on a tower of triangles"
+},
+{
+"t": 113.02,
+"shot": "a1_nv1",
+"angle": "j_uneasy",
+"desc": "CloseUp: Jensen's smile drops"
+},
+{
+"t": 114.62,
+"shot": "a1_flop",
+"angle": "nv1_talk",
+"desc": "Medium: an NV1 box gives off a bubble of curly squiggles; nobody answers"
+},
+{
+"t": 117.848,
+"shot": "a1_flop",
+"angle": "shop_shelf",
+"desc": "Wide: a shop; a customer walks past the NV1 shelf without looking"
+},
+{
+"t": 119.268,
+"shot": "a1_flop",
+"angle": "boxes_stack",
+"desc": "Wide: NV1 boxes stacked to the ceiling in the office; Jensen slumps"
+},
+{
+"t": 120.58,
+"shot": "a1_sega1",
+"angle": "contract",
+"desc": "CloseUp: a Sega contract pinned to the wall"
+},
+{
+"t": 122.482,
+"shot": "a1_sega1",
+"angle": "console",
+"desc": "Insert: a console box with a question mark: NEXT MACHINE"
+},
+{
+"t": 123.962,
+"shot": "a1_sega1",
+"angle": "lab_cheer",
+"desc": "Wide: the team cheers around the contract"
+},
+{
+"t": 127.11,
+"shot": "a1_sega1",
+"angle": "diagram",
+"desc": "Medium: engineers stare at a diagram of curved surfaces"
+},
+{
+"t": 130.02,
+"shot": "a1_sega1",
+"angle": "dead_end",
+"desc": "CloseUp: a DEAD END road sign pinned over the diagram; the engineers turn to Jensen"
+},
+{
+"t": 132.82,
+"shot": "a1_sega2",
+"angle": "sega_tower",
+"desc": "Wide: a tall Tokyo office tower; tag TOKYO"
+},
+{
+"t": 134.991,
+"shot": "a1_sega2",
+"angle": "sega_wide",
+"desc": "Wide: the long office; Irimajiri behind a long desk, name tag; Jensen walks in, small"
+},
+{
+"t": 136.681,
+"shot": "a1_sega2",
+"angle": "bow",
+"desc": "Medium: Jensen bows deeply"
+},
+{
+"t": 138.361,
+"shot": "a1_sega2",
+"angle": "iri_cu",
+"desc": "CloseUp: Irimajiri's eyebrows rise"
+},
+{
+"t": 141.261,
+"shot": "a1_sega2",
+"angle": "sega_ots",
+"desc": "OverShoulder from behind Irimajiri: Jensen straightens up"
+},
+{
+"t": 143.001,
+"shot": "a1_sega2",
+"angle": "j_hand",
+"desc": "CloseUp: Jensen holds out an open hand, a sweat drop"
+},
+{
+"t": 144.431,
+"shot": "a1_sega2",
+"angle": "sinking",
+"desc": "Insert: a tiny NVIDIA logo sinking in water"
+},
+{
+"t": 146.13,
+"shot": "a1_sega3",
+"angle": "sega_wide",
+"desc": "Wide: a long silence; the wall clock ticks; both stay still"
+},
+{
+"t": 148.595,
+"shot": "a1_sega3",
+"angle": "iri_nod",
+"desc": "CloseUp: Irimajiri nods"
+},
+{
+"t": 149.705,
+"shot": "a1_sega3",
+"angle": "cheque",
+"desc": "TopDown: a cheque for $5,000,000 slides across the desk"
+},
+{
+"t": 152.589,
+"shot": "a1_sega3",
+"angle": "hourglass",
+"desc": "CloseUp: an hourglass labelled 6 MONTHS starts running"
+},
+{
+"t": 155.679,
+"shot": "a1_sega3",
+"angle": "cheque_fly",
+"desc": "Medium: the cheque flutters up toward the counter in the corner and bounces off"
+},
+{
+"t": 157.76,
+"shot": "a1_thirty",
+"angle": "lab_desks",
+"desc": "Wide: rows of desks; staff stand and carry boxes out, chairs pushed in"
+},
+{
+"t": 158.78,
+"shot": "a1_thirty",
+"angle": "empty_desks",
+"desc": "Wide: half the desks empty, one plant left"
+},
+{
+"t": 161.9,
+"shot": "a1_thirty",
+"angle": "calendar",
+"desc": "CloseUp: the calendar with thirty days circled; a pen crosses them off"
+},
+{
+"t": 163.413,
+"shot": "a1_thirty",
+"angle": "board_30",
+"desc": "Medium: Jensen writes a big 30 on the whiteboard"
+},
+{
+"t": 165.863,
+"shot": "a1_thirty",
+"angle": "years",
+"desc": "Wide: the same board; the calendar flips 1997, 1998, 1999 as the team changes"
+},
+{
+"t": 167.173,
+"shot": "a1_thirty",
+"angle": "team_cu",
+"desc": "CloseUp: the team's faces looking at the 30"
+},
+{
+"t": 169.5,
+"shot": "a1_riva",
+"angle": "lab_clock",
+"desc": "CloseUp: the wall clock ticking fast"
+},
+{
+"t": 170.458,
+"shot": "a1_riva",
+"angle": "lab_night",
+"desc": "Wide: the team works through the night, pizza boxes, screens full of triangles"
+},
+{
+"t": 172.578,
+"shot": "a1_riva",
+"angle": "want_icons",
+"desc": "Insert: three icons pop in time: a triangle, DIRECTX, a speed arrow"
+},
+{
+"t": 175.085,
+"shot": "a1_riva",
+"angle": "riva_box",
+"desc": "CloseUp: a RIVA 128 box lands; tag 1997"
+},
+{
+"t": 178.825,
+"shot": "a1_riva",
+"angle": "shop_empty",
+"desc": "Wide: the shop shelf empties of RIVA boxes in fast jumps; a tally counts to 1,000,000"
+},
+{
+"t": 181.125,
+"shot": "a1_riva",
+"angle": "lab_breath",
+"desc": "Medium: Jensen sits down and breathes out; the team slumps in relief"
+},
+{
+"t": 182.35,
+"shot": "a2_card",
+"angle": "j_hungry",
+"desc": "Wide: the act card over Wall Street; Jensen cracks his knuckles, eyes on the exchange"
+},
+{
+"t": 184.18,
+"shot": "a2_ipo",
+"angle": "exchange_wide",
+"desc": "Wide: the exchange floor; Jensen on the balcony rings the bell"
+},
+{
+"t": 187.513,
+"shot": "a2_ipo",
+"angle": "pie",
+"desc": "Insert: an NVIDIA pie; one slice lifts off with a price tag"
+},
+{
+"t": 189.303,
+"shot": "a2_ipo",
+"angle": "ticker",
+"desc": "CloseUp: the ticker: NVDA $12.00 up"
+},
+{
+"t": 190.798,
+"shot": "a2_ipo",
+"angle": "floor_cheer",
+"desc": "Wide: traders' arms go up; confetti"
+},
+{
+"t": 191.808,
+"shot": "a2_ipo",
+"angle": "j_glance",
+"desc": "Medium: Jensen glances up toward the counter in the corner"
+},
+{
+"t": 194.32,
+"shot": "a2_gpu",
+"angle": "gf_box",
+"desc": "CloseUp: the GeForce 256 box spins in"
+},
+{
+"t": 198.469,
+"shot": "a2_gpu",
+"angle": "gpu_letters",
+"desc": "Insert: the letters G, P, U stamp onto the box one by one"
+},
+{
+"t": 200.659,
+"shot": "a2_gpu",
+"angle": "gpu_spell",
+"desc": "Medium: the letters unfold into GRAPHICS PROCESSING UNIT"
+},
+{
+"t": 202.791,
+"shot": "a2_gpu",
+"angle": "old_chips",
+"desc": "Wide: a museum shelf of older chips, each doodling a picture"
+},
+{
+"t": 206.051,
+"shot": "a2_gpu",
+"angle": "gpu_stamp",
+"desc": "CloseUp: a stamp prints GPU on a box"
+},
+{
+"t": 207.621,
+"shot": "a2_gpu",
+"angle": "shop_gpu",
+"desc": "Wide: a shop where every box now says GPU"
+},
+{
+"t": 208.92,
+"shot": "a2_3dfx",
+"angle": "stands",
+"desc": "Medium: gamers in the stands wave Voodoo flags"
+},
+{
+"t": 212.278,
+"shot": "a2_3dfx",
+"angle": "track_wide",
+"desc": "Wide: a race track with two lanes: NVIDIA green and VOODOO; the Voodoo runner waves to the crowd"
+},
+{
+"t": 214.558,
+"shot": "a2_3dfx",
+"angle": "relay",
+"desc": "Medium: NVIDIA runners hand off a new chip baton every lap; tag EVERY 6 MONTHS"
+},
+{
+"t": 217.148,
+"shot": "a2_3dfx",
+"angle": "voodoo_tired",
+"desc": "CloseUp: the Voodoo runner panting, falling behind"
+},
+{
+"t": 219.229,
+"shot": "a2_3dfx",
+"angle": "xbox",
+"desc": "Wide: an Xbox drops from the sky onto NVIDIA's lane"
+},
+{
+"t": 222.129,
+"shot": "a2_3dfx",
+"angle": "finish",
+"desc": "Wide: Jensen at the finish line; the Voodoo runner sits down"
+},
+{
+"t": 224.909,
+"shot": "a2_3dfx",
+"angle": "flag_fold",
+"desc": "CloseUp: Jensen picks up the Voodoo flag and folds it into his pocket"
+},
+{
+"t": 226.49,
+"shot": "a2_peak01",
+"angle": "street_crowd",
+"desc": "Wide: Jensen in a suit waves to a crowd on Wall Street"
+},
+{
+"t": 227.781,
+"shot": "a2_peak01",
+"angle": "j_wave",
+"desc": "CloseUp: Jensen waving, confetti falling"
+},
+{
+"t": 229.82,
+"shot": "a2_crash02",
+"angle": "bubble",
+"desc": "Wide: a giant soap bubble holds tech logos above the street"
+},
+{
+"t": 232.92,
+"shot": "a2_crash02",
+"angle": "pop",
+"desc": "Medium: the bubble pops; the logos fall like loose tiles"
+},
+{
+"t": 235.16,
+"shot": "a2_crash02",
+"angle": "logo_bounce",
+"desc": "CloseUp: the NVIDIA logo hits the pavement and bounces"
+},
+{
+"t": 236.43,
+"shot": "a2_crash02",
+"angle": "j_watch",
+"desc": "Medium: Jensen on the pavement, hands in pockets, watching"
+},
+{
+"t": 238.593,
+"shot": "a2_crash02",
+"angle": "j_shrug",
+"desc": "CloseUp: Jensen shrugs"
+},
+{
+"t": 239.7,
+"shot": "a2_cuda1",
+"angle": "chip_zoom",
+"desc": "CloseUp: the camera dives into a graphics chip"
+},
+{
+"t": 241.15,
+"shot": "a2_cuda1",
+"angle": "workers",
+"desc": "Wide: inside the chip, thousands of tiny workers each do one sum at once; one big worker beside them does sums one at a time"
+},
+{
+"t": 244.06,
+"shot": "a2_cuda1",
+"angle": "pixels",
+"desc": "Medium: each tiny worker colours one pixel of a game frame"
+},
+{
+"t": 247.513,
+"shot": "a2_cuda1",
+"angle": "j_diagram",
+"desc": "Medium: Jensen at the diagram; a lightbulb pops"
+},
+{
+"t": 249.313,
+"shot": "a2_cuda1",
+"angle": "icons",
+"desc": "Insert: icons pop in time: a cloud, a pill, an atom"
+},
+{
+"t": 250.983,
+"shot": "a2_cuda1",
+"angle": "scientist",
+"desc": "Medium: a scientist in a lab coat at the chip, stuck"
+},
+{
+"t": 252.933,
+"shot": "a2_cuda1",
+"angle": "disguise",
+"desc": "CloseUp: an equation in a fake moustache, framed like a picture"
+},
+{
+"t": 255.07,
+"shot": "a2_cuda2",
+"angle": "banner",
+"desc": "Wide: Jensen pulls a cloth off a banner: CUDA; tag 2006"
+},
+{
+"t": 258.93,
+"shot": "a2_cuda2",
+"angle": "keyboard",
+"desc": "CloseUp: a keyboard; code flows in and the chip lights up"
+},
+{
+"t": 261.349,
+"shot": "a2_cuda2",
+"angle": "conveyor",
+"desc": "Wide: a conveyor of chips; a CUDA part clicks into each one"
+},
+{
+"t": 264.879,
+"shot": "a2_cuda2",
+"angle": "cheap_chip",
+"desc": "CloseUp: a cheap gaming card with a small price tag; CUDA clicks in too"
+},
+{
+"t": 266.519,
+"shot": "a2_cuda2",
+"angle": "cash_bin",
+"desc": "Medium: cash falls off the end of the conveyor into a bin"
+},
+{
+"t": 268.09,
+"shot": "a2_cuda3",
+"angle": "lab_hug",
+"desc": "Medium: two scientists hug a CUDA card"
+},
+{
+"t": 269.661,
+"shot": "a2_cuda3",
+"angle": "gamer_meh",
+"desc": "CloseUp: a gamer shrugs and keeps playing"
+},
+{
+"t": 270.821,
+"shot": "a2_cuda3",
+"angle": "boardroom",
+"desc": "Wide: investors fold their arms round a table; a chart CUDA REVENUE is blank"
+},
+{
+"t": 272.585,
+"shot": "a2_cuda3",
+"angle": "shop_line",
+"desc": "Wide: gamers queue at a shop and buy cards; the counter climbs"
+},
+{
+"t": 274.745,
+"shot": "a2_cuda3",
+"angle": "j_smile",
+"desc": "CloseUp: Jensen in the boardroom, a small smile"
+},
+{
+"t": 277.83,
+"shot": "a2_2008",
+"angle": "laptop",
+"desc": "CloseUp: a laptop smoking on a desk; tag JULY 2008"
+},
+{
+"t": 281.421,
+"shot": "a2_2008",
+"angle": "laptops",
+"desc": "Wide: rows of laptops flicker off"
+},
+{
+"t": 283.531,
+"shot": "a2_2008",
+"angle": "money_bag",
+"desc": "Medium: a money bag $200M goes on a shelf labelled REPAIRS"
+},
+{
+"t": 285.591,
+"shot": "a2_2008",
+"angle": "repair",
+"desc": "CloseUp: a screwdriver opens a dead laptop; a new chip goes in"
+},
+{
+"t": 286.844,
+"shot": "a2_2008",
+"angle": "ticker_drop",
+"desc": "CloseUp: the ticker drops a third"
+},
+{
+"t": 289.304,
+"shot": "a2_2008",
+"angle": "skyline",
+"desc": "Wide: the whole skyline turns grey; tag FINANCIAL CRISIS"
+},
+{
+"t": 291.984,
+"shot": "a2_2008",
+"angle": "pie_lost",
+"desc": "Insert: the NVIDIA pie; three quarters vanish"
+},
+{
+"t": 295.527,
+"shot": "a2_2008",
+"angle": "cuda_jar",
+"desc": "Medium: Jensen at a window slides a coin into a jar labelled CUDA"
+},
+{
+"t": 297.84,
+"shot": "a3_card",
+"angle": "street_dark",
+"desc": "Wide: the act card over the dark exchange"
+},
+{
+"t": 299.791,
+"shot": "a3_card",
+"angle": "bedroom_wide",
+"desc": "Wide: a dark bedroom in Toronto lit by a screen, snow outside; tag TORONTO"
+},
+{
+"t": 301.82,
+"shot": "a3_imagenet",
+"angle": "photowall",
+"desc": "Wide: a wall of photos; tag IMAGENET 2012"
+},
+{
+"t": 304.71,
+"shot": "a3_imagenet",
+"angle": "guess_screen",
+"desc": "Medium: a computer screen guesses labels under the photos"
+},
+{
+"t": 306.15,
+"shot": "a3_imagenet",
+"angle": "photos_more",
+"desc": "Medium: the wall pulls back into endless photos"
+},
+{
+"t": 307.62,
+"shot": "a3_imagenet",
+"angle": "labels",
+"desc": "CloseUp: photos get labels on the words: CAT, CAR, MUSHROOM"
+},
+{
+"t": 310.0,
+"shot": "a3_imagenet",
+"angle": "crosses",
+"desc": "Medium: red crosses land on one photo in four"
+},
+{
+"t": 313.06,
+"shot": "a3_alex",
+"angle": "uoft",
+"desc": "Wide: the University of Toronto in snow"
+},
+{
+"t": 314.48,
+"shot": "a3_alex",
+"angle": "alex_desk",
+"desc": "Medium: Alex in a hoodie at his desk; name tag"
+},
+{
+"t": 317.6,
+"shot": "a3_alex",
+"angle": "learn",
+"desc": "Insert: a little network looks at cat photos and learns, tick by tick"
+},
+{
+"t": 320.49,
+"shot": "a3_alex",
+"angle": "hinton",
+"desc": "Medium: Hinton leans in over Alex's shoulder; name tag"
+},
+{
+"t": 323.282,
+"shot": "a3_alex",
+"angle": "cards_in",
+"desc": "CloseUp: two GeForce cards slot into the PC"
+},
+{
+"t": 325.422,
+"shot": "a3_alex",
+"angle": "fans",
+"desc": "CloseUp: the fans whirr; the CUDA logo glows on the card"
+},
+{
+"t": 326.56,
+"shot": "a3_win",
+"angle": "score",
+"desc": "Wide: a scoreboard flips; ALEXNET goes to the top"
+},
+{
+"t": 329.873,
+"shot": "a3_win",
+"angle": "score_cu",
+"desc": "CloseUp: 15% wrong against 26%"
+},
+{
+"t": 333.406,
+"shot": "a3_win",
+"angle": "conf",
+"desc": "Wide: a conference room; researchers turn round in their chairs"
+},
+{
+"t": 335.286,
+"shot": "a3_win",
+"angle": "puzzle",
+"desc": "Insert: two puzzle pieces, NEURAL NETWORKS and GPU, click together"
+},
+{
+"t": 339.069,
+"shot": "a3_win",
+"angle": "gamer_night",
+"desc": "Medium: a gamer playing at night, the card glowing"
+},
+{
+"t": 341.019,
+"shot": "a3_win",
+"angle": "card_brain",
+"desc": "CloseUp: the card under the desk, a tiny AI brain glowing inside it"
+},
+{
+"t": 343.619,
+"shot": "a3_win",
+"angle": "gamer_bow",
+"desc": "CloseUp: the gamer takes a little bow"
+},
+{
+"t": 345.28,
+"shot": "a3_dgx",
+"angle": "jacket_on",
+"desc": "Medium: Jensen, now grey, shrugs on the black leather jacket"
+},
+{
+"t": 348.472,
+"shot": "a3_dgx",
+"angle": "lab_turn",
+"desc": "Wide: the lab; every desk swivels toward a sign: AI"
+},
+{
+"t": 350.482,
+"shot": "a3_dgx",
+"angle": "dgx",
+"desc": "CloseUp: the gold-and-black DGX-1 box"
+},
+{
+"t": 354.691,
+"shot": "a3_dgx",
+"angle": "openai_door",
+"desc": "Wide: Jensen wheels the box into a small office; tag OPENAI, 2016"
+},
+{
+"t": 357.631,
+"shot": "a3_dgx",
+"angle": "researchers",
+"desc": "Medium: a handful of researchers clap"
+},
+{
+"t": 359.907,
+"shot": "a3_dgx",
+"angle": "sign_lid",
+"desc": "TopDown: his pen signs the lid; a bow pops on top"
+},
+{
+"t": 362.48,
+"shot": "a3_crypto",
+"angle": "miners_in",
+"desc": "Wide: miners with pickaxes and headlamps march into a shop"
+},
+{
+"t": 364.878,
+"shot": "a3_crypto",
+"angle": "rigs",
+"desc": "Medium: rows of cards in rigs; coins pop out"
+},
+{
+"t": 368.518,
+"shot": "a3_crypto",
+"angle": "armfuls",
+"desc": "Wide: miners carry cards out in armfuls"
+},
+{
+"t": 370.468,
+"shot": "a3_crypto",
+"angle": "gamer_shelf",
+"desc": "CloseUp: a gamer staring at an empty shelf; a tumbleweed rolls"
+},
+{
+"t": 372.638,
+"shot": "a3_crypto",
+"angle": "miner_cheer",
+"desc": "Medium: miners cheer under a coin chart going up"
+},
+{
+"t": 375.534,
+"shot": "a3_crypto",
+"angle": "coin_crack",
+"desc": "CloseUp: a big coin cracks and falls"
+},
+{
+"t": 376.714,
+"shot": "a3_crypto",
+"angle": "miners_out",
+"desc": "Wide: the miners drop their pickaxes and walk out"
+},
+{
+"t": 378.954,
+"shot": "a3_crypto",
+"angle": "warehouse",
+"desc": "Wide: Jensen alone in a warehouse of unsold boxes"
+},
+{
+"t": 381.63,
+"shot": "a3_mellanox",
+"angle": "j_idea",
+"desc": "Medium: Jensen at a whiteboard in the lab"
+},
+{
+"t": 383.769,
+"shot": "a3_mellanox",
+"angle": "one_chip",
+"desc": "CloseUp: one chip on a table"
+},
+{
+"t": 385.889,
+"shot": "a3_mellanox",
+"angle": "many_chips",
+"desc": "Wide: two chips and a cable, then a hundred, then a hall of thousands wired as one"
+},
+{
+"t": 388.221,
+"shot": "a3_mellanox",
+"angle": "mellanox",
+"desc": "Medium: a cable spool with the MELLANOX name; tag ISRAEL"
+},
+{
+"t": 391.871,
+"shot": "a3_mellanox",
+"angle": "wires",
+"desc": "Medium: cables snake out and connect a row of computers"
+},
+{
+"t": 393.521,
+"shot": "a3_mellanox",
+"angle": "price",
+"desc": "CloseUp: a price tag $6.9B flips onto the spool"
+},
+{
+"t": 395.88,
+"shot": "a3_arm",
+"angle": "j_look_up",
+"desc": "Medium: Jensen looks up and up, past the top of the frame"
+},
+{
+"t": 397.934,
+"shot": "a3_arm",
+"angle": "arm_bldg",
+"desc": "LowAngle, Wide: a huge phone-shaped building labelled ARM, a small Union flag on top"
+},
+{
+"t": 399.934,
+"shot": "a3_arm",
+"angle": "phones",
+"desc": "Medium: rows of phones, each with a tiny ARM chip glowing"
+},
+{
+"t": 401.984,
+"shot": "a3_arm",
+"angle": "offer",
+"desc": "Medium: Jensen holds up a giant cheque: $40B"
+},
+{
+"t": 404.138,
+"shot": "a3_arm",
+"angle": "chain",
+"desc": "Wide: rival logos link arms in front of the building"
+},
+{
+"t": 406.748,
+"shot": "a3_arm",
+"angle": "flags",
+"desc": "Medium: three flags (USA, EU, UK); a calendar flips through eighteen months"
+},
+{
+"t": 410.188,
+"shot": "a3_arm",
+"angle": "denied",
+"desc": "CloseUp: a regulator's stamp lands DENIED on the cheque"
+},
+{
+"t": 411.504,
+"shot": "a3_arm",
+"angle": "j_walk",
+"desc": "Wide: Jensen walks away with the crumpled cheque"
+},
+{
+"t": 413.61,
+"shot": "a3_2022",
+"angle": "street_grey",
+"desc": "Wide: a grey street; red arrows down on every screen"
+},
+{
+"t": 415.865,
+"shot": "a3_2022",
+"angle": "half",
+"desc": "Insert: the NVIDIA logo splits; one half falls away"
+},
+{
+"t": 417.365,
+"shot": "a3_2022",
+"angle": "j_jacket",
+"desc": "Medium: Jensen straightens his leather jacket"
+},
+{
+"t": 420.015,
+"shot": "a3_2022",
+"angle": "game_box",
+"desc": "CloseUp: a gaming card box in his hands"
+},
+{
+"t": 421.74,
+"shot": "a4_card",
+"angle": "typing",
+"desc": "Wide: the act card over a dark screen with one chat box; fingers type into it, the cursor blinks"
+},
+{
+"t": 424.39,
+"shot": "a4_chatgpt",
+"angle": "chat_box",
+"desc": "Medium: the chat box answers, words spilling out"
+},
+{
+"t": 428.361,
+"shot": "a4_chatgpt",
+"angle": "signed_dgx",
+"desc": "CloseUp: the signed DGX-1 in a corner; the signature glints"
+},
+{
+"t": 431.021,
+"shot": "a4_chatgpt",
+"angle": "users",
+"desc": "Wide: a world map fills with people dots; tag 100 MILLION"
+},
+{
+"t": 431.981,
+"shot": "a4_chatgpt",
+"angle": "crowd_phones",
+"desc": "Wide: crowds of people typing on their phones"
+},
+{
+"t": 433.959,
+"shot": "a4_chatgpt",
+"angle": "answer_cu",
+"desc": "CloseUp: one answer appearing in the chat box"
+},
+{
+"t": 435.439,
+"shot": "a4_chatgpt",
+"angle": "hall",
+"desc": "Wide: pull back from the chat box: the answer comes from a hall of humming chips"
+},
+{
+"t": 438.099,
+"shot": "a4_chatgpt",
+"angle": "racks",
+"desc": "Medium: rows of racks wired together, green lights"
+},
+{
+"t": 440.429,
+"shot": "a4_chatgpt",
+"angle": "rack_logos",
+"desc": "CloseUp: NVIDIA logos on most of the racks"
+},
+{
+"t": 442.19,
+"shot": "a4_h100",
+"angle": "shop_queue",
+"desc": "Wide: a queue of tech bosses (silhouettes) out of a shop door and round the block; sign H100"
+},
+{
+"t": 445.804,
+"shot": "a4_h100",
+"angle": "list",
+"desc": "CloseUp: a very long waiting list unrolls off a clipboard"
+},
+{
+"t": 446.914,
+"shot": "a4_h100",
+"angle": "bank_counter",
+"desc": "Medium: a founder slides a chip across a bank counter"
+},
+{
+"t": 450.017,
+"shot": "a4_h100",
+"angle": "vault_card",
+"desc": "CloseUp: a bank vault with a graphics card on a velvet cushion; a little house is turned away at the door"
+},
+{
+"t": 453.47,
+"shot": "a4_tsmc",
+"angle": "blueprint",
+"desc": "Medium: Jensen draws a chip blueprint"
+},
+{
+"t": 455.136,
+"shot": "a4_tsmc",
+"angle": "no_factory",
+"desc": "Wide: NVIDIA's building with no chimneys; a question mark"
+},
+{
+"t": 458.136,
+"shot": "a4_tsmc",
+"angle": "fab_wide",
+"desc": "Wide: a giant clean-room factory; workers in white suits; blueprints go in, chips come out"
+},
+{
+"t": 460.776,
+"shot": "a4_tsmc",
+"angle": "island",
+"desc": "Wide: an island on a map; tag TAIWAN"
+},
+{
+"t": 462.483,
+"shot": "a4_tsmc",
+"angle": "boy_shore",
+"desc": "Medium: a faint picture of the boy with his suitcase on the island's shore"
+},
+{
+"t": 464.453,
+"shot": "a4_tsmc",
+"angle": "chip_glow",
+"desc": "CloseUp: a chip held up in a white glove, glowing"
+},
+{
+"t": 466.6,
+"shot": "a4_china",
+"angle": "map",
+"desc": "Wide: the map; chips flow from America toward China"
+},
+{
+"t": 469.113,
+"shot": "a4_china",
+"angle": "wall",
+"desc": "Medium: a wall rises in the middle of the map; stamp BANNED"
+},
+{
+"t": 471.673,
+"shot": "a4_china",
+"angle": "shadow",
+"desc": "CloseUp: a shadow on the China side; a question mark"
+},
+{
+"t": 474.202,
+"shot": "a4_china",
+"angle": "small_chip",
+"desc": "Medium: a smaller chip slips through a gap in the wall"
+},
+{
+"t": 477.552,
+"shot": "a4_china",
+"angle": "wall_taller",
+"desc": "Wide: the wall grows taller and the gap closes"
+},
+{
+"t": 479.002,
+"shot": "a4_china",
+"angle": "reach",
+"desc": "CloseUp: Jensen's hand reaches over the wall, short of a bag of money"
+},
+{
+"t": 481.56,
+"shot": "a4_trillions",
+"angle": "stamp_1",
+"desc": "CloseUp: a stamp slams $1 TRILLION; tag MAY 2023"
+},
+{
+"t": 485.435,
+"shot": "a4_trillions",
+"angle": "podium",
+"desc": "Medium: the NVIDIA logo alone on a winners' podium"
+},
+{
+"t": 487.476,
+"shot": "a4_trillions",
+"angle": "stamp_2",
+"desc": "CloseUp: stamp $2 TRILLION"
+},
+{
+"t": 489.641,
+"shot": "a4_trillions",
+"angle": "stamp_3",
+"desc": "CloseUp: stamp $3 TRILLION"
+},
+{
+"t": 491.871,
+"shot": "a4_trillions",
+"angle": "overtake",
+"desc": "Wide: two logos race; NVIDIA overtakes MICROSOFT"
+},
+{
+"t": 495.121,
+"shot": "a4_trillions",
+"angle": "counter_toy",
+"desc": "Insert: a little desk counter spins so fast it smokes"
+},
+{
+"t": 496.891,
+"shot": "a4_trillions",
+"angle": "arena",
+"desc": "Wide: a stadium fills; Jensen walks out in the leather jacket under the lights"
+},
+{
+"t": 500.021,
+"shot": "a4_trillions",
+"angle": "rock",
+"desc": "CloseUp: Jensen raises a fist; the crowd's phones go up"
+},
+{
+"t": 501.18,
+"shot": "a4_trillions",
+"angle": "blackwell",
+"desc": "Medium: a BLACKWELL box on a shelf; stamp SOLD OUT"
+},
+{
+"t": 504.96,
+"shot": "a4_deepseek",
+"angle": "whale",
+"desc": "Medium: a small whale logo pops up on a big screen; tag JAN 2025"
+},
+{
+"t": 509.814,
+"shot": "a4_deepseek",
+"angle": "ai_brain",
+"desc": "Insert: a small bright AI brain spins up"
+},
+{
+"t": 511.044,
+"shot": "a4_deepseek",
+"angle": "stacks",
+"desc": "Insert: a short stack of chips next to a tall stack"
+},
+{
+"t": 513.524,
+"shot": "a4_deepseek",
+"angle": "crash",
+"desc": "Wide: the stage screen turns red; the counter crashes"
+},
+{
+"t": 515.294,
+"shot": "a4_deepseek",
+"angle": "minus600",
+"desc": "CloseUp: a tag -$600 BILLION slams down"
+},
+{
+"t": 518.204,
+"shot": "a4_deepseek",
+"angle": "record_book",
+"desc": "CloseUp: a record book; NVIDIA's name written in red"
+},
+{
+"t": 520.367,
+"shot": "a4_deepseek",
+"angle": "queue_back",
+"desc": "Wide: the queue of buyers comes back round the block"
+},
+{
+"t": 522.58,
+"shot": "a4_top",
+"angle": "stamp_4",
+"desc": "CloseUp: stamp $4 TRILLION; tag JULY 2025"
+},
+{
+"t": 525.086,
+"shot": "a4_top",
+"angle": "podium4",
+"desc": "Medium: the NVIDIA logo climbs onto a taller podium"
+},
+{
+"t": 527.636,
+"shot": "a4_top",
+"angle": "stamp_5",
+"desc": "CloseUp: stamp $5 TRILLION"
+},
+{
+"t": 530.086,
+"shot": "a4_top",
+"angle": "lights_on",
+"desc": "Wide: the stage lights come on, row by row"
+},
+{
+"t": 532.257,
+"shot": "a4_top",
+"angle": "stage_full",
+"desc": "Wide: the stage from the cold open, now full of light; Jensen with his arms wide"
+},
+{
+"t": 535.574,
+"shot": "a4_top",
+"angle": "stage_logo",
+"desc": "CloseUp: the logo at full light, the same view as the opening"
+},
+{
+"t": 537.92,
+"shot": "a5_card",
+"angle": "lights_off",
+"desc": "Wide: the act card; the stage lights go off one by one"
+},
+{
+"t": 540.255,
+"shot": "a5_card",
+"angle": "newsroom",
+"desc": "Wide: a newsroom at night, screens on"
+},
+{
+"t": 542.915,
+"shot": "a5_card",
+"angle": "two_stamps",
+"desc": "CloseUp: two stamps on a desk: REPORTED and PROVEN"
+},
+{
+"t": 544.52,
+"shot": "a5_report",
+"angle": "paper_land",
+"desc": "TopDown: a newspaper lands on the desk; tag OCT 2026"
+},
+{
+"t": 547.022,
+"shot": "a5_report",
+"angle": "silhouette",
+"desc": "Medium: a woman's silhouette, no face; name tag ALICE HUANG"
+},
+{
+"t": 548.712,
+"shot": "a5_report",
+"angle": "megaspeed",
+"desc": "Medium: the silhouette beside a company building; a box of NVIDIA chips goes in"
+},
+{
+"t": 552.382,
+"shot": "a5_report",
+"angle": "no_relation",
+"desc": "CloseUp: tag NO RELATION TO JENSEN"
+},
+{
+"t": 553.844,
+"shot": "a5_report",
+"angle": "paper_cu",
+"desc": "CloseUp: the paper's front page; tag REPORTED"
+},
+{
+"t": 555.174,
+"shot": "a5_report",
+"angle": "intel",
+"desc": "Medium: a closed door marked US INTELLIGENCE with a question mark; tag SUSPICION"
+},
+{
+"t": 558.594,
+"shot": "a5_report",
+"angle": "statement",
+"desc": "Medium: a screen with NVIDIA's statement: NVIDIA REJECTS IT"
+},
+{
+"t": 560.394,
+"shot": "a5_report",
+"angle": "not_proven",
+"desc": "CloseUp: a stamp: NOT PROVEN"
+},
+{
+"t": 561.687,
+"shot": "a5_report",
+"angle": "two_sil",
+"desc": "Wide: her silhouette and Jensen's, far apart; tag REPORTED"
+},
+{
+"t": 564.41,
+"shot": "a5_email",
+"angle": "send",
+"desc": "CloseUp: a SEND button pressed; tag NOV 8"
+},
+{
+"t": 566.614,
+"shot": "a5_email",
+"angle": "laptops_email",
+"desc": "Wide: an envelope lands on rows of laptops at once; staff read in silence"
+},
+{
+"t": 567.954,
+"shot": "a5_email",
+"angle": "reader",
+"desc": "CloseUp: one employee reading, very still"
+},
+{
+"t": 570.644,
+"shot": "a5_email",
+"angle": "reporters",
+"desc": "Medium: reporters typing at desks"
+},
+{
+"t": 573.084,
+"shot": "a5_email",
+"angle": "board_folder",
+"desc": "Wide: a boardroom; a folder INVESTIGATION slides onto the table"
+},
+{
+"t": 576.29,
+"shot": "a5_resign",
+"angle": "paper2",
+"desc": "TopDown: a second newspaper lands on the first; tag NOV 11; REPORTED"
+},
+{
+"t": 579.228,
+"shot": "a5_resign",
+"angle": "vp_sil",
+"desc": "Medium: a second silhouette, no face; tag REPORTED"
+},
+{
+"t": 581.638,
+"shot": "a5_resign",
+"angle": "boardroom_night",
+"desc": "Wide: the boardroom at night; board members silent; one empty chair at the head"
+},
+{
+"t": 582.698,
+"shot": "a5_resign",
+"angle": "chair",
+"desc": "CloseUp: the empty chair"
+},
+{
+"t": 584.29,
+"shot": "a5_resign",
+"angle": "release",
+"desc": "Medium: a press release on a screen: CEO TRANSITION"
+},
+{
+"t": 586.1,
+"shot": "a5_resign",
+"angle": "no_reason",
+"desc": "CloseUp: the release; a blank line where a reason would be"
+},
+{
+"t": 588.52,
+"shot": "a5_resign",
+"angle": "kress",
+"desc": "Medium: Kress walks into the boardroom with a folder; name tag COLETTE KRESS, INTERIM CEO"
+},
+{
+"t": 591.42,
+"shot": "a5_number",
+"angle": "results",
+"desc": "CloseUp: a results sheet with green ticks: BEAT; tag NOV 17"
+},
+{
+"t": 593.683,
+"shot": "a5_number",
+"angle": "forecast",
+"desc": "Medium: the results bar shoots past the forecast bar"
+},
+{
+"t": 596.063,
+"shot": "a5_number",
+"angle": "ticker_red",
+"desc": "Wide: the exchange screens turn red"
+},
+{
+"t": 598.349,
+"shot": "a5_number",
+"angle": "chart",
+"desc": "Medium: the chart from the thumbnail on its own board; the line breaks downward"
+},
+{
+"t": 601.089,
+"shot": "a5_number",
+"angle": "gap",
+"desc": "CloseUp: a bracket on the chart: -$2 TRILLION"
+},
+{
+"t": 604.18,
+"shot": "a5_thirty",
+"angle": "board_dusty",
+"desc": "Medium: the old whiteboard with the faded 30, dusty"
+},
+{
+"t": 606.706,
+"shot": "a5_thirty",
+"angle": "calendar_old",
+"desc": "CloseUp: the old calendar with thirty days circled"
+},
+{
+"t": 609.29,
+"shot": "a5_thirty",
+"angle": "lab_empty",
+"desc": "Wide: the empty lab at night; a leather jacket over a chair"
+},
+{
+"t": 611.02,
+"shot": "a5_thirty",
+"angle": "clock_stop",
+"desc": "CloseUp: the wall clock stops"
+},
+{
+"t": 612.36,
+"shot": "end_recap",
+"angle": "r_line",
+"desc": "Wide: the stage; a big screen shows the counter's whole history as one line, and each rescue lights up"
+},
+{
+"t": 616.853,
+"shot": "end_recap",
+"angle": "r_nv1",
+"desc": "CloseUp: the NV1 boxes; a bin lid closes on them"
+},
+{
+"t": 619.203,
+"shot": "end_recap",
+"angle": "r_cuda",
+"desc": "CloseUp: the blank CUDA chart; a line starts to climb"
+},
+{
+"t": 622.153,
+"shot": "end_recap",
+"angle": "r_cards",
+"desc": "CloseUp: the two gaming cards, then the signed DGX-1 beside them"
+},
+{
+"t": 624.451,
+"shot": "end_recap",
+"angle": "r_ages",
+"desc": "Wide: Jensen at each age in a row: boy, teenager, young engineer, today"
+},
+{
+"t": 626.461,
+"shot": "end_recap",
+"angle": "r_now",
+"desc": "CloseUp: today's Jensen; the quote card shows"
+},
+{
+"t": 628.37,
+"shot": "end_booth",
+"angle": "booth_today",
+"desc": "Wide: the booth today; tag 2023"
+},
+{
+"t": 630.041,
+"shot": "end_booth",
+"angle": "plaque",
+"desc": "CloseUp: the plaque on the wall"
+},
+{
+"t": 631.601,
+"shot": "end_booth",
+"angle": "plaque_words",
+"desc": "ExtremeCloseUp: the plaque's words, one at a time"
+},
+{
+"t": 633.967,
+"shot": "end_booth",
+"angle": "plaque_off",
+"desc": "Medium: hands unscrew the plaque; a bare patch on the wall"
+},
+{
+"t": 636.626,
+"shot": "end_booth",
+"angle": "plaque_note",
+"desc": "CloseUp: a note on the bare patch: BACK SOON"
+},
+{
+"t": 639.086,
+"shot": "end_booth",
+"angle": "booth_ghost",
+"desc": "Wide: the three from 1993, faint, at the booth with their coffee"
+},
+{
+"t": 641.586,
+"shot": "end_booth",
+"angle": "booth_cups",
+"desc": "CloseUp: the three cups and the bills from the opening"
+},
+{
+"t": 643.096,
+"shot": "end_booth",
+"angle": "envy_eyes",
+"desc": "Medium: diners at other tables glance at the booth, eyes green"
+},
+{
+"t": 645.696,
+"shot": "end_booth",
+"angle": "pullback",
+"desc": "Wide: pull back: the diner, the street, the city lights"
+},
+{
+"t": 647.49,
+"shot": "end_question",
+"angle": "booth_push",
+"desc": "Wide: a slow push on the empty booth, three cups"
+},
+{
+"t": 648.676,
+"shot": "end_question",
+"angle": "jacket_hook",
+"desc": "CloseUp: a leather jacket on the coat hook by the booth"
+},
+{
+"t": 650.516,
+"shot": "end_question",
+"angle": "booth_end",
+"desc": "Wide: the booth; the counter rolls down to $40,000 and holds"
+}
+],
+"words": [
+[
+"October",
+0.66
+],
+[
+"2026.",
+1.49
+],
+[
+"The",
+2.32
+],
+[
+"number",
+2.42
+],
+[
+"in",
+2.7
+],
+[
+"the",
+2.76
+],
+[
+"corner",
+2.82
+],
+[
+"of",
+3.17
+],
+[
+"your",
+3.26
+],
+[
+"screen",
+3.46
+],
+[
+"is",
+3.85
+],
+[
+"the",
+3.96
+],
+[
+"value",
+4.05
+],
+[
+"of",
+4.45
+],
+[
+"one",
+4.59
+],
+[
+"company.",
+4.84
+],
+[
+"Five",
+5.67
+],
+[
+"point",
+6.09
+],
+[
+"seven",
+6.38
+],
+[
+"six",
+6.72
+],
+[
+"trillion",
+7.06
+],
+[
+"dollars.",
+7.49
+],
+[
+"Six",
+8.716
+],
+[
+"weeks",
+9.106
+],
+[
+"later,",
+9.346
+],
+[
+"two",
+9.906
+],
+[
+"trillion",
+10.116
+],
+[
+"of",
+10.486
+],
+[
+"it",
+10.616
+],
+[
+"is",
+10.676
+],
+[
+"gone.",
+10.786
+],
+[
+"And",
+11.496
+],
+[
+"the",
+11.626
+],
+[
+"man",
+11.686
+],
+[
+"who",
+11.906
+],
+[
+"built",
+11.976
+],
+[
+"it",
+12.276
+],
+[
+"is",
+12.366
+],
+[
+"gone",
+12.466
+],
+[
+"too.",
+12.736
+],
+[
+"To",
+13.47
+],
+[
+"see",
+13.62
+],
+[
+"how",
+13.82
+],
+[
+"that",
+13.94
+],
+[
+"happens,",
+14.11
+],
+[
+"rewind",
+14.71
+],
+[
+"thirty-three",
+15.21
+],
+[
+"years.",
+15.75
+],
+[
+"Picture",
+16.47
+],
+[
+"a",
+16.79
+],
+[
+"booth",
+16.85
+],
+[
+"in",
+17.2
+],
+[
+"a",
+17.28
+],
+[
+"Denny's,",
+17.34
+],
+[
+"the",
+17.98
+],
+[
+"cheap",
+18.09
+],
+[
+"all-night",
+18.43
+],
+[
+"diner,",
+18.79
+],
+[
+"where",
+19.41
+],
+[
+"the",
+19.61
+],
+[
+"whole",
+19.69
+],
+[
+"company",
+19.89
+],
+[
+"starts",
+20.26
+],
+[
+"with",
+20.66
+],
+[
+"about",
+20.75
+],
+[
+"forty",
+20.94
+],
+[
+"thousand",
+21.26
+],
+[
+"dollars.",
+21.65
+],
+[
+"Keep",
+22.709
+],
+[
+"an",
+22.929
+],
+[
+"eye",
+23.009
+],
+[
+"on",
+23.189
+],
+[
+"the",
+23.249
+],
+[
+"number.",
+23.309
+],
+[
+"It's",
+23.949
+],
+[
+"in",
+24.209
+],
+[
+"for",
+24.359
+],
+[
+"a",
+24.569
+],
+[
+"rough",
+24.599
+],
+[
+"ride.",
+24.819
+],
+[
+"This",
+25.647
+],
+[
+"is",
+25.857
+],
+[
+"the",
+25.957
+],
+[
+"entire",
+26.067
+],
+[
+"history",
+26.467
+],
+[
+"of",
+26.867
+],
+[
+"NVIDIA.",
+26.937
+],
+[
+"Every",
+27.657
+],
+[
+"rise,",
+27.947
+],
+[
+"every",
+28.587
+],
+[
+"crash,",
+28.837
+],
+[
+"and",
+29.447
+],
+[
+"the",
+29.577
+],
+[
+"number",
+29.637
+],
+[
+"that",
+29.907
+],
+[
+"tracks",
+30.017
+],
+[
+"them",
+30.377
+],
+[
+"all.",
+30.537
+],
+[
+"I'll",
+31.247
+],
+[
+"be",
+31.397
+],
+[
+"keeping",
+31.497
+],
+[
+"score.",
+31.797
+],
+[
+"Before",
+32.701
+],
+[
+"the",
+33.031
+],
+[
+"booth,",
+33.101
+],
+[
+"there's",
+33.611
+],
+[
+"a",
+33.831
+],
+[
+"boy",
+33.861
+],
+[
+"who",
+34.181
+],
+[
+"has",
+34.271
+],
+[
+"to",
+34.451
+],
+[
+"learn",
+34.541
+],
+[
+"to",
+34.731
+],
+[
+"survive.",
+34.801
+],
+[
+"Jensen",
+35.81
+],
+[
+"Huang,",
+36.22
+],
+[
+"the",
+36.62
+],
+[
+"man",
+36.72
+],
+[
+"who",
+36.96
+],
+[
+"will",
+37.05
+],
+[
+"build",
+37.14
+],
+[
+"NVIDIA,",
+37.46
+],
+[
+"is",
+38.04
+],
+[
+"nine",
+38.22
+],
+[
+"years",
+38.48
+],
+[
+"old.",
+38.74
+],
+[
+"His",
+39.22
+],
+[
+"parents",
+39.4
+],
+[
+"have",
+39.73
+],
+[
+"sent",
+39.82
+],
+[
+"him",
+40.1
+],
+[
+"and",
+40.19
+],
+[
+"his",
+40.28
+],
+[
+"older",
+40.47
+],
+[
+"brother",
+40.67
+],
+[
+"to",
+40.99
+],
+[
+"America,",
+41.14
+],
+[
+"for",
+41.7
+],
+[
+"a",
+41.89
+],
+[
+"better",
+41.92
+],
+[
+"education.",
+42.21
+],
+[
+"They",
+43.106
+],
+[
+"end",
+43.266
+],
+[
+"up",
+43.456
+],
+[
+"at",
+43.576
+],
+[
+"a",
+43.646
+],
+[
+"strict",
+43.696
+],
+[
+"boarding",
+44.066
+],
+[
+"school",
+44.366
+],
+[
+"in",
+44.726
+],
+[
+"rural",
+44.796
+],
+[
+"Kentucky.",
+45.076
+],
+[
+"His",
+45.9
+],
+[
+"chore",
+46.28
+],
+[
+"there",
+46.56
+],
+[
+"is",
+46.8
+],
+[
+"cleaning",
+46.9
+],
+[
+"the",
+47.24
+],
+[
+"bathrooms.",
+47.31
+],
+[
+"Every",
+48.14
+],
+[
+"single",
+48.44
+],
+[
+"day.",
+48.76
+],
+[
+"A",
+49.33
+],
+[
+"future",
+49.43
+],
+[
+"billionaire,",
+49.79
+],
+[
+"nine",
+50.44
+],
+[
+"years",
+50.73
+],
+[
+"old,",
+51.01
+],
+[
+"with",
+51.39
+],
+[
+"a",
+51.53
+],
+[
+"toilet",
+51.58
+],
+[
+"brush.",
+51.94
+],
+[
+"At",
+52.867
+],
+[
+"fifteen,",
+52.947
+],
+[
+"he",
+53.507
+],
+[
+"gets",
+53.627
+],
+[
+"a",
+53.857
+],
+[
+"job",
+53.897
+],
+[
+"at",
+54.237
+],
+[
+"a",
+54.297
+],
+[
+"Denny's",
+54.337
+],
+[
+"in",
+54.737
+],
+[
+"Portland,",
+54.847
+],
+[
+"Oregon.",
+55.227
+],
+[
+"He",
+55.827
+],
+[
+"washes",
+55.967
+],
+[
+"dishes,",
+56.377
+],
+[
+"clears",
+56.857
+],
+[
+"tables,",
+57.187
+],
+[
+"and",
+57.647
+],
+[
+"waits",
+57.747
+],
+[
+"on",
+58.007
+],
+[
+"them.",
+58.127
+],
+[
+"After",
+58.721
+],
+[
+"that,",
+59.051
+],
+[
+"he",
+59.341
+],
+[
+"studies",
+59.441
+],
+[
+"electrical",
+59.831
+],
+[
+"engineering",
+60.301
+],
+[
+"and",
+60.851
+],
+[
+"goes",
+60.951
+],
+[
+"on",
+61.191
+],
+[
+"to",
+61.341
+],
+[
+"design",
+61.411
+],
+[
+"chips",
+61.781
+],
+[
+"for",
+62.081
+],
+[
+"a",
+62.231
+],
+[
+"living.",
+62.281
+],
+[
+"He",
+63.027
+],
+[
+"has",
+63.177
+],
+[
+"two",
+63.317
+],
+[
+"friends",
+63.487
+],
+[
+"with",
+63.807
+],
+[
+"a",
+63.897
+],
+[
+"plan:",
+63.937
+],
+[
+"Chris",
+64.547
+],
+[
+"Malachowsky",
+64.827
+],
+[
+"and",
+65.507
+],
+[
+"Curtis",
+65.627
+],
+[
+"Priem.",
+65.947
+],
+[
+"PCs",
+66.637
+],
+[
+"are",
+67.167
+],
+[
+"about",
+67.227
+],
+[
+"to",
+67.467
+],
+[
+"run",
+67.547
+],
+[
+"3D",
+67.842
+],
+[
+"games,",
+68.137
+],
+[
+"and",
+68.797
+],
+[
+"a",
+68.967
+],
+[
+"computer's",
+69.007
+],
+[
+"main",
+69.507
+],
+[
+"processor",
+69.737
+],
+[
+"can't",
+70.337
+],
+[
+"draw",
+70.587
+],
+[
+"them",
+70.827
+],
+[
+"fast",
+70.967
+],
+[
+"enough.",
+71.307
+],
+[
+"They",
+71.917
+],
+[
+"want",
+72.047
+],
+[
+"to",
+72.187
+],
+[
+"build",
+72.247
+],
+[
+"a",
+72.477
+],
+[
+"chip",
+72.517
+],
+[
+"that",
+72.807
+],
+[
+"does",
+72.907
+],
+[
+"nothing",
+73.137
+],
+[
+"but",
+73.447
+],
+[
+"draw.",
+73.557
+],
+[
+"The",
+74.377
+],
+[
+"three",
+74.517
+],
+[
+"of",
+74.747
+],
+[
+"them",
+74.817
+],
+[
+"meet",
+74.947
+],
+[
+"at",
+75.147
+],
+[
+"a",
+75.227
+],
+[
+"Denny's",
+75.277
+],
+[
+"in",
+75.657
+],
+[
+"San",
+75.747
+],
+[
+"Jose,",
+75.977
+],
+[
+"order",
+76.737
+],
+[
+"coffee,",
+77.007
+],
+[
+"and",
+77.407
+],
+[
+"keep",
+77.507
+],
+[
+"talking",
+77.707
+],
+[
+"for",
+78.057
+],
+[
+"hours.",
+78.247
+],
+[
+"In",
+79.119
+],
+[
+"April",
+79.259
+],
+[
+"1993,",
+79.899
+],
+[
+"they",
+80.539
+],
+[
+"make",
+80.669
+],
+[
+"it",
+80.859
+],
+[
+"official.",
+80.919
+],
+[
+"Together",
+81.689
+],
+[
+"they",
+82.129
+],
+[
+"put",
+82.249
+],
+[
+"in",
+82.439
+],
+[
+"about",
+82.519
+],
+[
+"forty",
+82.729
+],
+[
+"thousand",
+83.049
+],
+[
+"dollars.",
+83.459
+],
+[
+"In",
+84.2
+],
+[
+"the",
+84.37
+],
+[
+"chip",
+84.44
+],
+[
+"business,",
+84.7
+],
+[
+"that's",
+85.09
+],
+[
+"a",
+85.31
+],
+[
+"rounding",
+85.35
+],
+[
+"error.",
+85.76
+],
+[
+"Every",
+86.447
+],
+[
+"file",
+86.757
+],
+[
+"on",
+87.097
+],
+[
+"their",
+87.207
+],
+[
+"computers",
+87.357
+],
+[
+"starts",
+87.857
+],
+[
+"with",
+88.187
+],
+[
+"NV,",
+88.472
+],
+[
+"for",
+88.757
+],
+[
+"next",
+88.937
+],
+[
+"version.",
+89.217
+],
+[
+"They",
+89.887
+],
+[
+"want",
+90.037
+],
+[
+"a",
+90.237
+],
+[
+"name",
+90.267
+],
+[
+"with",
+90.557
+],
+[
+"those",
+90.647
+],
+[
+"letters",
+90.827
+],
+[
+"in",
+91.187
+],
+[
+"it,",
+91.267
+],
+[
+"and",
+91.517
+],
+[
+"they",
+91.637
+],
+[
+"find",
+91.727
+],
+[
+"one",
+92.037
+],
+[
+"in",
+92.157
+],
+[
+"Latin.",
+92.217
+],
+[
+"Invidia.",
+92.847
+],
+[
+"It",
+93.607
+],
+[
+"means",
+93.737
+],
+[
+"envy.",
+94.037
+],
+[
+"Two",
+94.832
+],
+[
+"years",
+94.972
+],
+[
+"later,",
+95.232
+],
+[
+"in",
+95.672
+],
+[
+"1995,",
+96.442
+],
+[
+"their",
+97.212
+],
+[
+"first",
+97.302
+],
+[
+"product",
+97.612
+],
+[
+"comes",
+97.922
+],
+[
+"out:",
+98.232
+],
+[
+"the",
+98.712
+],
+[
+"NV1.",
+99.347
+],
+[
+"It's",
+99.982
+],
+[
+"a",
+100.152
+],
+[
+"bet.",
+100.202
+],
+[
+"Every",
+101.562
+],
+[
+"other",
+101.852
+],
+[
+"company",
+102.002
+],
+[
+"builds",
+102.392
+],
+[
+"3D",
+102.787
+],
+[
+"worlds",
+103.182
+],
+[
+"out",
+103.642
+],
+[
+"of",
+103.732
+],
+[
+"flat",
+103.802
+],
+[
+"triangles.",
+104.112
+],
+[
+"The",
+105.192
+],
+[
+"NV1",
+105.512
+],
+[
+"builds",
+105.832
+],
+[
+"them",
+106.132
+],
+[
+"out",
+106.262
+],
+[
+"of",
+106.372
+],
+[
+"curved",
+106.482
+],
+[
+"surfaces.",
+106.812
+],
+[
+"Then",
+107.83
+],
+[
+"Microsoft",
+108.21
+],
+[
+"picks",
+108.87
+],
+[
+"one",
+109.11
+],
+[
+"standard",
+109.34
+],
+[
+"for",
+109.83
+],
+[
+"every",
+110.03
+],
+[
+"Windows",
+110.34
+],
+[
+"game.",
+110.75
+],
+[
+"It's",
+111.55
+],
+[
+"called",
+111.65
+],
+[
+"DirectX,",
+111.9
+],
+[
+"and",
+112.84
+],
+[
+"it's",
+112.99
+],
+[
+"built",
+113.1
+],
+[
+"on",
+113.37
+],
+[
+"triangles.",
+113.51
+],
+[
+"The",
+114.668
+],
+[
+"NV1",
+114.998
+],
+[
+"is",
+115.328
+],
+[
+"a",
+115.458
+],
+[
+"brilliant",
+115.498
+],
+[
+"piece",
+116.078
+],
+[
+"of",
+116.338
+],
+[
+"silicon",
+116.398
+],
+[
+"that",
+116.958
+],
+[
+"speaks",
+117.088
+],
+[
+"a",
+117.398
+],
+[
+"language",
+117.478
+],
+[
+"nobody",
+117.928
+],
+[
+"else",
+118.368
+],
+[
+"uses.",
+118.608
+],
+[
+"It",
+119.348
+],
+[
+"doesn't",
+119.438
+],
+[
+"sell.",
+119.768
+],
+[
+"One",
+120.662
+],
+[
+"customer",
+120.862
+],
+[
+"is",
+121.362
+],
+[
+"still",
+121.452
+],
+[
+"paying",
+121.692
+],
+[
+"them.",
+122.012
+],
+[
+"Sega,",
+122.562
+],
+[
+"the",
+122.972
+],
+[
+"console",
+123.092
+],
+[
+"maker,",
+123.602
+],
+[
+"has",
+124.042
+],
+[
+"hired",
+124.232
+],
+[
+"NVIDIA",
+124.532
+],
+[
+"to",
+124.972
+],
+[
+"build",
+125.042
+],
+[
+"the",
+125.272
+],
+[
+"graphics",
+125.332
+],
+[
+"for",
+125.852
+],
+[
+"its",
+125.972
+],
+[
+"next",
+126.132
+],
+[
+"machine.",
+126.412
+],
+[
+"The",
+127.19
+],
+[
+"engineers",
+127.31
+],
+[
+"can",
+127.78
+],
+[
+"see",
+127.92
+],
+[
+"the",
+128.11
+],
+[
+"problem.",
+128.18
+],
+[
+"The",
+128.99
+],
+[
+"Sega",
+129.05
+],
+[
+"chip",
+129.36
+],
+[
+"rests",
+129.67
+],
+[
+"on",
+130.0
+],
+[
+"the",
+130.1
+],
+[
+"same",
+130.16
+],
+[
+"dead-end",
+130.54
+],
+[
+"idea",
+131.04
+],
+[
+"as",
+131.48
+],
+[
+"the",
+131.59
+],
+[
+"NV1.",
+132.03
+],
+[
+"Jensen",
+132.881
+],
+[
+"goes",
+133.311
+],
+[
+"to",
+133.531
+],
+[
+"see",
+133.621
+],
+[
+"the",
+133.781
+],
+[
+"company's",
+133.881
+],
+[
+"president,",
+134.301
+],
+[
+"Shoichiro",
+135.071
+],
+[
+"Irimajiri,",
+135.771
+],
+[
+"and",
+136.611
+],
+[
+"tells",
+136.761
+],
+[
+"him",
+137.021
+],
+[
+"the",
+137.121
+],
+[
+"truth.",
+137.201
+],
+[
+"NVIDIA's",
+137.961
+],
+[
+"design",
+138.441
+],
+[
+"is",
+138.871
+],
+[
+"wrong.",
+139.021
+],
+[
+"They",
+139.761
+],
+[
+"should",
+139.851
+],
+[
+"find",
+140.031
+],
+[
+"someone",
+140.311
+],
+[
+"else.",
+140.651
+],
+[
+"Then",
+141.341
+],
+[
+"he",
+141.511
+],
+[
+"does",
+141.641
+],
+[
+"something",
+141.881
+],
+[
+"strange.",
+142.201
+],
+[
+"He",
+143.081
+],
+[
+"asks",
+143.191
+],
+[
+"to",
+143.471
+],
+[
+"be",
+143.551
+],
+[
+"paid",
+143.661
+],
+[
+"anyway,",
+143.931
+],
+[
+"or",
+144.511
+],
+[
+"NVIDIA",
+144.681
+],
+[
+"goes",
+145.121
+],
+[
+"under.",
+145.391
+],
+[
+"Irimajiri",
+146.195
+],
+[
+"has",
+146.795
+],
+[
+"every",
+147.085
+],
+[
+"reason",
+147.395
+],
+[
+"to",
+147.735
+],
+[
+"say",
+147.815
+],
+[
+"no.",
+148.055
+],
+[
+"Instead,",
+148.675
+],
+[
+"Sega",
+149.225
+],
+[
+"puts",
+149.545
+],
+[
+"five",
+149.785
+],
+[
+"million",
+150.155
+],
+[
+"dollars",
+150.455
+],
+[
+"into",
+150.875
+],
+[
+"NVIDIA",
+151.115
+],
+[
+"as",
+151.545
+],
+[
+"an",
+151.665
+],
+[
+"investment.",
+151.725
+],
+[
+"Years",
+152.669
+],
+[
+"later,",
+152.959
+],
+[
+"Jensen",
+153.279
+],
+[
+"says",
+153.699
+],
+[
+"it",
+153.959
+],
+[
+"gave",
+154.049
+],
+[
+"them",
+154.259
+],
+[
+"six",
+154.419
+],
+[
+"months",
+154.779
+],
+[
+"to",
+155.009
+],
+[
+"live.",
+155.199
+],
+[
+"I'd",
+155.759
+],
+[
+"put",
+155.899
+],
+[
+"that",
+156.069
+],
+[
+"on",
+156.239
+],
+[
+"the",
+156.329
+],
+[
+"counter",
+156.409
+],
+[
+"if",
+156.779
+],
+[
+"I",
+156.919
+],
+[
+"could.",
+157.019
+],
+[
+"Even",
+157.83
+],
+[
+"with",
+158.03
+],
+[
+"that",
+158.16
+],
+[
+"cheque,",
+158.36
+],
+[
+"more",
+158.86
+],
+[
+"than",
+159.1
+],
+[
+"half",
+159.22
+],
+[
+"the",
+159.48
+],
+[
+"staff",
+159.58
+],
+[
+"have",
+159.97
+],
+[
+"to",
+160.15
+],
+[
+"go.",
+160.25
+],
+[
+"The",
+160.81
+],
+[
+"company",
+160.88
+],
+[
+"is",
+161.25
+],
+[
+"down",
+161.39
+],
+[
+"to",
+161.61
+],
+[
+"about",
+161.7
+],
+[
+"one",
+161.98
+],
+[
+"month",
+162.25
+],
+[
+"of",
+162.54
+],
+[
+"payroll.",
+162.65
+],
+[
+"From",
+163.493
+],
+[
+"then",
+163.623
+],
+[
+"on,",
+163.783
+],
+[
+"Jensen",
+163.993
+],
+[
+"tells",
+164.413
+],
+[
+"his",
+164.693
+],
+[
+"team",
+164.843
+],
+[
+"the",
+165.073
+],
+[
+"same",
+165.153
+],
+[
+"thing,",
+165.503
+],
+[
+"year",
+165.943
+],
+[
+"after",
+166.303
+],
+[
+"year:",
+166.563
+],
+[
+"we're",
+167.143
+],
+[
+"thirty",
+167.253
+],
+[
+"days",
+167.593
+],
+[
+"from",
+167.933
+],
+[
+"going",
+168.093
+],
+[
+"out",
+168.383
+],
+[
+"of",
+168.483
+],
+[
+"business.",
+168.573
+],
+[
+"With",
+169.568
+],
+[
+"the",
+169.678
+],
+[
+"clock",
+169.778
+],
+[
+"running,",
+170.148
+],
+[
+"they",
+170.538
+],
+[
+"build",
+170.718
+],
+[
+"what",
+171.008
+],
+[
+"everyone",
+171.168
+],
+[
+"actually",
+171.488
+],
+[
+"wants.",
+171.878
+],
+[
+"Triangles,",
+172.658
+],
+[
+"DirectX,",
+173.368
+],
+[
+"and",
+174.268
+],
+[
+"speed.",
+174.398
+],
+[
+"The",
+175.165
+],
+[
+"RIVA",
+175.225
+],
+[
+"128",
+175.745
+],
+[
+"comes",
+176.265
+],
+[
+"out",
+176.585
+],
+[
+"in",
+176.735
+],
+[
+"1997,",
+177.47
+],
+[
+"and",
+178.205
+],
+[
+"it",
+178.295
+],
+[
+"sells",
+178.375
+],
+[
+"about",
+178.695
+],
+[
+"a",
+178.905
+],
+[
+"million",
+178.945
+],
+[
+"cards",
+179.365
+],
+[
+"in",
+179.755
+],
+[
+"four",
+179.875
+],
+[
+"months.",
+180.115
+],
+[
+"They",
+181.205
+],
+[
+"survive.",
+181.335
+],
+[
+"Surviving",
+182.429
+],
+[
+"makes",
+182.969
+],
+[
+"them",
+183.209
+],
+[
+"hungry.",
+183.349
+],
+[
+"In",
+184.253
+],
+[
+"January",
+184.343
+],
+[
+"1999,",
+185.243
+],
+[
+"NVIDIA",
+186.143
+],
+[
+"goes",
+186.643
+],
+[
+"public.",
+186.873
+],
+[
+"Anyone",
+187.593
+],
+[
+"can",
+187.923
+],
+[
+"now",
+188.063
+],
+[
+"buy",
+188.253
+],
+[
+"a",
+188.523
+],
+[
+"piece",
+188.573
+],
+[
+"of",
+188.873
+],
+[
+"it,",
+188.983
+],
+[
+"at",
+189.233
+],
+[
+"twelve",
+189.383
+],
+[
+"dollars",
+189.723
+],
+[
+"a",
+190.103
+],
+[
+"share.",
+190.153
+],
+[
+"By",
+190.878
+],
+[
+"the",
+190.968
+],
+[
+"end",
+191.118
+],
+[
+"of",
+191.228
+],
+[
+"that",
+191.298
+],
+[
+"year,",
+191.488
+],
+[
+"my",
+191.888
+],
+[
+"counter",
+192.098
+],
+[
+"reads",
+192.398
+],
+[
+"just",
+192.778
+],
+[
+"under",
+193.118
+],
+[
+"a",
+193.338
+],
+[
+"billion.",
+193.378
+],
+[
+"Later",
+194.419
+],
+[
+"in",
+194.659
+],
+[
+"1999,",
+195.269
+],
+[
+"NVIDIA",
+195.879
+],
+[
+"launches",
+196.379
+],
+[
+"the",
+196.759
+],
+[
+"GeForce",
+196.839
+],
+[
+"256",
+197.694
+],
+[
+"and",
+198.549
+],
+[
+"calls",
+198.719
+],
+[
+"it",
+199.019
+],
+[
+"the",
+199.099
+],
+[
+"world's",
+199.169
+],
+[
+"first",
+199.529
+],
+[
+"GPU,",
+199.839
+],
+[
+"short",
+200.739
+],
+[
+"for",
+200.959
+],
+[
+"graphics",
+201.108
+],
+[
+"processing",
+201.608
+],
+[
+"unit.",
+202.179
+],
+[
+"Plenty",
+202.871
+],
+[
+"of",
+203.091
+],
+[
+"chips",
+203.151
+],
+[
+"drew",
+203.481
+],
+[
+"pictures",
+203.661
+],
+[
+"before",
+204.071
+],
+[
+"it.",
+204.451
+],
+[
+"But",
+204.951
+],
+[
+"NVIDIA",
+205.061
+],
+[
+"is",
+205.551
+],
+[
+"the",
+205.691
+],
+[
+"first",
+205.761
+],
+[
+"to",
+206.071
+],
+[
+"print",
+206.131
+],
+[
+"the",
+206.361
+],
+[
+"word",
+206.451
+],
+[
+"on",
+206.691
+],
+[
+"the",
+206.771
+],
+[
+"box,",
+206.831
+],
+[
+"and",
+207.611
+],
+[
+"the",
+207.701
+],
+[
+"word",
+207.761
+],
+[
+"sticks.",
+208.001
+],
+[
+"Back",
+208.988
+],
+[
+"then,",
+209.208
+],
+[
+"gamers",
+209.558
+],
+[
+"love",
+209.988
+],
+[
+"a",
+210.348
+],
+[
+"rival",
+210.378
+],
+[
+"company,",
+210.708
+],
+[
+"3dfx,",
+211.533
+],
+[
+"and",
+212.358
+],
+[
+"its",
+212.508
+],
+[
+"Voodoo",
+212.638
+],
+[
+"cards.",
+212.888
+],
+[
+"NVIDIA",
+213.658
+],
+[
+"answers",
+214.068
+],
+[
+"with",
+214.528
+],
+[
+"a",
+214.638
+],
+[
+"new",
+214.688
+],
+[
+"chip",
+214.908
+],
+[
+"every",
+215.218
+],
+[
+"six",
+215.428
+],
+[
+"months,",
+215.728
+],
+[
+"and",
+216.288
+],
+[
+"3dfx",
+216.758
+],
+[
+"can't",
+217.228
+],
+[
+"keep",
+217.448
+],
+[
+"up.",
+217.688
+],
+[
+"In",
+218.299
+],
+[
+"2000,",
+218.804
+],
+[
+"Microsoft",
+219.309
+],
+[
+"picks",
+219.859
+],
+[
+"NVIDIA",
+220.109
+],
+[
+"to",
+220.449
+],
+[
+"power",
+220.519
+],
+[
+"its",
+220.859
+],
+[
+"first",
+220.969
+],
+[
+"Xbox.",
+221.279
+],
+[
+"By",
+222.209
+],
+[
+"December,",
+222.359
+],
+[
+"the",
+222.979
+],
+[
+"old",
+223.199
+],
+[
+"rival",
+223.379
+],
+[
+"is",
+223.739
+],
+[
+"finished,",
+223.849
+],
+[
+"and",
+224.529
+],
+[
+"NVIDIA",
+224.619
+],
+[
+"buys",
+224.989
+],
+[
+"what's",
+225.349
+],
+[
+"left",
+225.539
+],
+[
+"of",
+225.809
+],
+[
+"it.",
+225.909
+],
+[
+"By",
+226.561
+],
+[
+"the",
+226.711
+],
+[
+"end",
+226.861
+],
+[
+"of",
+226.971
+],
+[
+"2001,",
+227.416
+],
+[
+"the",
+227.861
+],
+[
+"counter",
+227.961
+],
+[
+"passes",
+228.291
+],
+[
+"six",
+228.681
+],
+[
+"billion.",
+228.971
+],
+[
+"But",
+229.9
+],
+[
+"the",
+230.02
+],
+[
+"dot-com",
+230.1
+],
+[
+"boom",
+230.72
+],
+[
+"that",
+230.98
+],
+[
+"lifts",
+231.13
+],
+[
+"every",
+231.4
+],
+[
+"tech",
+231.66
+],
+[
+"stock",
+231.89
+],
+[
+"is",
+232.2
+],
+[
+"a",
+232.31
+],
+[
+"bubble,",
+232.35
+],
+[
+"and",
+233.0
+],
+[
+"it",
+233.09
+],
+[
+"pops.",
+233.17
+],
+[
+"NVIDIA",
+233.91
+],
+[
+"stumbles",
+234.31
+],
+[
+"with",
+234.78
+],
+[
+"it,",
+234.94
+],
+[
+"and",
+235.24
+],
+[
+"a",
+235.4
+],
+[
+"year",
+235.43
+],
+[
+"later",
+235.69
+],
+[
+"the",
+235.98
+],
+[
+"counter",
+236.1
+],
+[
+"is",
+236.41
+],
+[
+"back",
+236.51
+],
+[
+"down",
+236.8
+],
+[
+"to",
+237.02
+],
+[
+"one",
+237.11
+],
+[
+"point",
+237.37
+],
+[
+"two",
+237.65
+],
+[
+"billion.",
+237.83
+],
+[
+"Easy",
+238.673
+],
+[
+"come.",
+238.893
+],
+[
+"Inside",
+239.78
+],
+[
+"a",
+240.16
+],
+[
+"graphics",
+240.2
+],
+[
+"chip,",
+240.68
+],
+[
+"thousands",
+241.23
+],
+[
+"of",
+241.71
+],
+[
+"tiny",
+241.81
+],
+[
+"calculators",
+242.12
+],
+[
+"work",
+242.78
+],
+[
+"at",
+242.97
+],
+[
+"the",
+243.03
+],
+[
+"same",
+243.11
+],
+[
+"time.",
+243.39
+],
+[
+"That's",
+244.14
+],
+[
+"perfect",
+244.34
+],
+[
+"for",
+244.7
+],
+[
+"drawing",
+244.84
+],
+[
+"a",
+245.15
+],
+[
+"game,",
+245.21
+],
+[
+"with",
+245.88
+],
+[
+"each",
+246.01
+],
+[
+"one",
+246.19
+],
+[
+"handling",
+246.36
+],
+[
+"a",
+246.71
+],
+[
+"pixel.",
+246.77
+],
+[
+"Jensen",
+247.593
+],
+[
+"sees",
+247.973
+],
+[
+"that",
+248.293
+],
+[
+"it's",
+248.393
+],
+[
+"just",
+248.543
+],
+[
+"as",
+248.763
+],
+[
+"useful",
+248.913
+],
+[
+"for",
+249.223
+],
+[
+"weather,",
+249.393
+],
+[
+"medicine",
+249.753
+],
+[
+"and",
+250.153
+],
+[
+"physics.",
+250.263
+],
+[
+"The",
+251.063
+],
+[
+"catch",
+251.143
+],
+[
+"is",
+251.453
+],
+[
+"that",
+251.563
+],
+[
+"scientists",
+251.693
+],
+[
+"can",
+252.203
+],
+[
+"only",
+252.323
+],
+[
+"use",
+252.553
+],
+[
+"it",
+252.783
+],
+[
+"by",
+252.853
+],
+[
+"disguising",
+253.013
+],
+[
+"their",
+253.543
+],
+[
+"math",
+253.653
+],
+[
+"as",
+253.983
+],
+[
+"pictures.",
+254.103
+],
+[
+"In",
+255.14
+],
+[
+"2006,",
+255.64
+],
+[
+"NVIDIA",
+256.14
+],
+[
+"comes",
+256.54
+],
+[
+"up",
+256.81
+],
+[
+"with",
+256.94
+],
+[
+"the",
+257.03
+],
+[
+"fix.",
+257.11
+],
+[
+"It's",
+257.87
+],
+[
+"called",
+257.99
+],
+[
+"CUDA,",
+258.24
+],
+[
+"and",
+258.85
+],
+[
+"it",
+258.94
+],
+[
+"lets",
+259.01
+],
+[
+"anyone",
+259.27
+],
+[
+"program",
+259.66
+],
+[
+"the",
+260.14
+],
+[
+"chip",
+260.21
+],
+[
+"for",
+260.48
+],
+[
+"anything.",
+260.66
+],
+[
+"To",
+261.429
+],
+[
+"make",
+261.489
+],
+[
+"it",
+261.679
+],
+[
+"work",
+261.749
+],
+[
+"everywhere,",
+262.029
+],
+[
+"NVIDIA",
+262.619
+],
+[
+"builds",
+263.059
+],
+[
+"it",
+263.389
+],
+[
+"into",
+263.459
+],
+[
+"every",
+263.699
+],
+[
+"chip",
+263.969
+],
+[
+"it",
+264.219
+],
+[
+"sells,",
+264.309
+],
+[
+"even",
+264.959
+],
+[
+"the",
+265.219
+],
+[
+"cheap",
+265.299
+],
+[
+"gaming",
+265.579
+],
+[
+"ones.",
+265.919
+],
+[
+"That",
+266.599
+],
+[
+"costs",
+266.819
+],
+[
+"a",
+267.119
+],
+[
+"fortune.",
+267.149
+],
+[
+"A",
+268.161
+],
+[
+"few",
+268.191
+],
+[
+"science",
+268.401
+],
+[
+"labs",
+268.811
+],
+[
+"love",
+269.111
+],
+[
+"it.",
+269.331
+],
+[
+"Gamers",
+269.741
+],
+[
+"don't",
+270.081
+],
+[
+"care.",
+270.281
+],
+[
+"Shareholders",
+270.901
+],
+[
+"don't",
+271.501
+],
+[
+"see",
+271.711
+],
+[
+"the",
+271.861
+],
+[
+"point.",
+271.941
+],
+[
+"Gaming",
+272.665
+],
+[
+"money",
+273.015
+],
+[
+"still",
+273.255
+],
+[
+"pushes",
+273.525
+],
+[
+"the",
+273.875
+],
+[
+"counter",
+273.955
+],
+[
+"up,",
+274.335
+],
+[
+"to",
+274.765
+],
+[
+"almost",
+274.825
+],
+[
+"nineteen",
+275.185
+],
+[
+"billion",
+275.655
+],
+[
+"by",
+276.005
+],
+[
+"the",
+276.155
+],
+[
+"end",
+276.305
+],
+[
+"of",
+276.425
+],
+[
+"2007.",
+276.952
+],
+[
+"In",
+277.901
+],
+[
+"July",
+277.981
+],
+[
+"2008,",
+278.651
+],
+[
+"NVIDIA",
+279.321
+],
+[
+"admits",
+279.761
+],
+[
+"that",
+280.111
+],
+[
+"some",
+280.241
+],
+[
+"of",
+280.421
+],
+[
+"its",
+280.521
+],
+[
+"laptop",
+280.651
+],
+[
+"chips",
+281.131
+],
+[
+"are",
+281.431
+],
+[
+"failing",
+281.501
+],
+[
+"inside",
+281.911
+],
+[
+"customers'",
+282.311
+],
+[
+"computers.",
+282.741
+],
+[
+"It",
+283.611
+],
+[
+"sets",
+283.701
+],
+[
+"aside",
+283.951
+],
+[
+"about",
+284.281
+],
+[
+"two",
+284.501
+],
+[
+"hundred",
+284.681
+],
+[
+"million",
+284.961
+],
+[
+"dollars",
+285.291
+],
+[
+"to",
+285.671
+],
+[
+"cover",
+285.771
+],
+[
+"the",
+286.021
+],
+[
+"damage.",
+286.091
+],
+[
+"The",
+286.924
+],
+[
+"stock",
+287.004
+],
+[
+"drops",
+287.334
+],
+[
+"by",
+287.644
+],
+[
+"about",
+287.824
+],
+[
+"a",
+288.024
+],
+[
+"third",
+288.074
+],
+[
+"in",
+288.444
+],
+[
+"one",
+288.584
+],
+[
+"day.",
+288.794
+],
+[
+"Two",
+289.384
+],
+[
+"months",
+289.504
+],
+[
+"later,",
+289.784
+],
+[
+"the",
+290.354
+],
+[
+"financial",
+290.424
+],
+[
+"crisis",
+290.884
+],
+[
+"hits,",
+291.344
+],
+[
+"and",
+291.974
+],
+[
+"by",
+292.064
+],
+[
+"the",
+292.214
+],
+[
+"end",
+292.354
+],
+[
+"of",
+292.464
+],
+[
+"the",
+292.524
+],
+[
+"year",
+292.644
+],
+[
+"the",
+292.864
+],
+[
+"counter",
+292.984
+],
+[
+"has",
+293.284
+],
+[
+"lost",
+293.464
+],
+[
+"three-quarters",
+293.764
+],
+[
+"of",
+294.324
+],
+[
+"its",
+294.414
+],
+[
+"value.",
+294.544
+],
+[
+"Jensen",
+295.607
+],
+[
+"keeps",
+295.997
+],
+[
+"paying",
+296.267
+],
+[
+"for",
+296.537
+],
+[
+"CUDA",
+296.677
+],
+[
+"anyway.",
+296.937
+],
+[
+"The",
+297.901
+],
+[
+"payoff",
+297.971
+],
+[
+"doesn't",
+298.331
+],
+[
+"come",
+298.631
+],
+[
+"from",
+298.851
+],
+[
+"Wall",
+299.041
+],
+[
+"Street.",
+299.221
+],
+[
+"It",
+299.871
+],
+[
+"comes",
+299.981
+],
+[
+"from",
+300.221
+],
+[
+"a",
+300.341
+],
+[
+"bedroom",
+300.391
+],
+[
+"in",
+300.791
+],
+[
+"Toronto.",
+300.871
+],
+[
+"In",
+301.86
+],
+[
+"2012,",
+302.42
+],
+[
+"a",
+302.98
+],
+[
+"contest",
+303.02
+],
+[
+"called",
+303.55
+],
+[
+"ImageNet",
+303.94
+],
+[
+"asks",
+304.79
+],
+[
+"computers",
+305.11
+],
+[
+"to",
+305.62
+],
+[
+"name",
+305.72
+],
+[
+"what's",
+305.95
+],
+[
+"in",
+306.15
+],
+[
+"over",
+306.23
+],
+[
+"a",
+306.42
+],
+[
+"million",
+306.48
+],
+[
+"photos.",
+306.89
+],
+[
+"A",
+307.7
+],
+[
+"cat,",
+307.74
+],
+[
+"a",
+308.44
+],
+[
+"car,",
+308.48
+],
+[
+"a",
+309.19
+],
+[
+"mushroom.",
+309.23
+],
+[
+"The",
+310.08
+],
+[
+"best",
+310.14
+],
+[
+"programs",
+310.36
+],
+[
+"still",
+310.88
+],
+[
+"get",
+311.06
+],
+[
+"about",
+311.19
+],
+[
+"one",
+311.5
+],
+[
+"in",
+311.75
+],
+[
+"four",
+311.86
+],
+[
+"wrong.",
+312.23
+],
+[
+"At",
+313.14
+],
+[
+"the",
+313.2
+],
+[
+"University",
+313.28
+],
+[
+"of",
+313.76
+],
+[
+"Toronto,",
+313.82
+],
+[
+"a",
+314.56
+],
+[
+"student",
+314.59
+],
+[
+"named",
+314.94
+],
+[
+"Alex",
+315.18
+],
+[
+"Krizhevsky",
+315.6
+],
+[
+"builds",
+316.23
+],
+[
+"a",
+316.52
+],
+[
+"neural",
+316.56
+],
+[
+"network,",
+316.94
+],
+[
+"a",
+317.68
+],
+[
+"program",
+317.71
+],
+[
+"that",
+318.17
+],
+[
+"learns",
+318.31
+],
+[
+"from",
+318.62
+],
+[
+"examples",
+318.77
+],
+[
+"instead",
+319.38
+],
+[
+"of",
+319.67
+],
+[
+"rules.",
+319.79
+],
+[
+"His",
+320.57
+],
+[
+"professor,",
+320.69
+],
+[
+"Geoffrey",
+321.2
+],
+[
+"Hinton,",
+321.65
+],
+[
+"works",
+322.08
+],
+[
+"on",
+322.47
+],
+[
+"it",
+322.59
+],
+[
+"with",
+322.67
+],
+[
+"him.",
+322.85
+],
+[
+"He",
+323.362
+],
+[
+"trains",
+323.432
+],
+[
+"it",
+323.782
+],
+[
+"on",
+323.842
+],
+[
+"two",
+324.002
+],
+[
+"NVIDIA",
+324.292
+],
+[
+"gaming",
+324.682
+],
+[
+"cards,",
+325.032
+],
+[
+"using",
+325.502
+],
+[
+"CUDA.",
+325.762
+],
+[
+"Their",
+326.643
+],
+[
+"network,",
+326.773
+],
+[
+"AlexNet,",
+327.383
+],
+[
+"wins",
+328.143
+],
+[
+"by",
+328.523
+],
+[
+"a",
+328.713
+],
+[
+"mile.",
+328.773
+],
+[
+"It",
+329.473
+],
+[
+"gets",
+329.533
+],
+[
+"about",
+329.723
+],
+[
+"fifteen",
+329.953
+],
+[
+"percent",
+330.383
+],
+[
+"wrong,",
+330.713
+],
+[
+"against",
+331.213
+],
+[
+"twenty-six",
+331.593
+],
+[
+"percent",
+332.113
+],
+[
+"for",
+332.453
+],
+[
+"the",
+332.573
+],
+[
+"runner-up.",
+332.633
+],
+[
+"The",
+333.486
+],
+[
+"whole",
+333.586
+],
+[
+"field",
+333.846
+],
+[
+"sees",
+334.226
+],
+[
+"it",
+334.496
+],
+[
+"at",
+334.566
+],
+[
+"once.",
+334.626
+],
+[
+"Neural",
+335.366
+],
+[
+"networks",
+335.676
+],
+[
+"need",
+336.116
+],
+[
+"exactly",
+336.286
+],
+[
+"the",
+336.826
+],
+[
+"kind",
+336.916
+],
+[
+"of",
+337.156
+],
+[
+"maths",
+337.266
+],
+[
+"that",
+337.646
+],
+[
+"graphics",
+337.786
+],
+[
+"chips",
+338.266
+],
+[
+"do.",
+338.566
+],
+[
+"For",
+339.149
+],
+[
+"years,",
+339.339
+],
+[
+"gamers",
+339.989
+],
+[
+"have",
+340.439
+],
+[
+"been",
+340.529
+],
+[
+"paying",
+340.669
+],
+[
+"for",
+340.989
+],
+[
+"the",
+341.099
+],
+[
+"hardware",
+341.189
+],
+[
+"AI",
+341.899
+],
+[
+"would",
+341.989
+],
+[
+"need,",
+342.169
+],
+[
+"without",
+342.749
+],
+[
+"knowing",
+342.999
+],
+[
+"it.",
+343.279
+],
+[
+"You're",
+343.699
+],
+[
+"welcome,",
+343.859
+],
+[
+"science.",
+344.279
+],
+[
+"Jensen,",
+345.352
+],
+[
+"by",
+345.862
+],
+[
+"now",
+346.032
+],
+[
+"never",
+346.242
+],
+[
+"seen",
+346.512
+],
+[
+"without",
+346.842
+],
+[
+"his",
+347.102
+],
+[
+"black",
+347.232
+],
+[
+"leather",
+347.622
+],
+[
+"jacket,",
+347.872
+],
+[
+"turns",
+348.552
+],
+[
+"the",
+348.782
+],
+[
+"whole",
+348.872
+],
+[
+"company",
+349.192
+],
+[
+"toward",
+349.592
+],
+[
+"AI.",
+350.062
+],
+[
+"Its",
+350.562
+],
+[
+"new",
+350.722
+],
+[
+"DGX-1",
+351.392
+],
+[
+"is",
+352.062
+],
+[
+"an",
+352.242
+],
+[
+"AI",
+352.532
+],
+[
+"supercomputer",
+352.672
+],
+[
+"in",
+353.482
+],
+[
+"a",
+353.552
+],
+[
+"single",
+353.602
+],
+[
+"box.",
+353.932
+],
+[
+"In",
+354.771
+],
+[
+"2016,",
+355.261
+],
+[
+"he",
+355.751
+],
+[
+"delivers",
+355.901
+],
+[
+"the",
+356.311
+],
+[
+"first",
+356.381
+],
+[
+"one",
+356.721
+],
+[
+"himself,",
+356.841
+],
+[
+"to",
+357.591
+],
+[
+"a",
+357.671
+],
+[
+"small",
+357.711
+],
+[
+"new",
+358.161
+],
+[
+"lab",
+358.301
+],
+[
+"called",
+358.611
+],
+[
+"OpenAI.",
+358.921
+],
+[
+"He",
+359.987
+],
+[
+"signs",
+360.077
+],
+[
+"the",
+360.467
+],
+[
+"lid,",
+360.587
+],
+[
+"like",
+360.977
+],
+[
+"a",
+361.167
+],
+[
+"birthday",
+361.207
+],
+[
+"card.",
+361.657
+],
+[
+"Then",
+362.558
+],
+[
+"crypto",
+362.728
+],
+[
+"miners",
+363.088
+],
+[
+"discover",
+363.458
+],
+[
+"the",
+363.848
+],
+[
+"same",
+363.918
+],
+[
+"chips.",
+364.198
+],
+[
+"They",
+364.958
+],
+[
+"earn",
+365.098
+],
+[
+"digital",
+365.358
+],
+[
+"coins",
+365.708
+],
+[
+"by",
+366.108
+],
+[
+"running",
+366.278
+],
+[
+"the",
+366.558
+],
+[
+"same",
+366.628
+],
+[
+"kind",
+366.938
+],
+[
+"of",
+367.208
+],
+[
+"math,",
+367.348
+],
+[
+"nonstop.",
+367.708
+],
+[
+"They",
+368.598
+],
+[
+"buy",
+368.718
+],
+[
+"every",
+369.008
+],
+[
+"card",
+369.318
+],
+[
+"in",
+369.568
+],
+[
+"the",
+369.638
+],
+[
+"stores,",
+369.708
+],
+[
+"and",
+370.358
+],
+[
+"gamers",
+370.548
+],
+[
+"can't",
+370.968
+],
+[
+"find",
+371.198
+],
+[
+"one",
+371.498
+],
+[
+"at",
+371.718
+],
+[
+"any",
+371.818
+],
+[
+"price.",
+371.958
+],
+[
+"The",
+372.718
+],
+[
+"counter",
+372.808
+],
+[
+"passes",
+373.138
+],
+[
+"a",
+373.538
+],
+[
+"hundred",
+373.588
+],
+[
+"billion.",
+373.958
+],
+[
+"In",
+374.814
+],
+[
+"2018,",
+375.214
+],
+[
+"crypto",
+375.614
+],
+[
+"crashes.",
+376.004
+],
+[
+"The",
+376.794
+],
+[
+"miners",
+376.864
+],
+[
+"stop",
+377.214
+],
+[
+"buying,",
+377.454
+],
+[
+"and",
+378.094
+],
+[
+"NVIDIA",
+378.184
+],
+[
+"is",
+378.574
+],
+[
+"left",
+378.694
+],
+[
+"with",
+378.944
+],
+[
+"a",
+379.034
+],
+[
+"warehouse",
+379.064
+],
+[
+"full",
+379.594
+],
+[
+"of",
+379.744
+],
+[
+"cards",
+379.844
+],
+[
+"nobody",
+380.284
+],
+[
+"wants.",
+380.724
+],
+[
+"Jensen",
+381.699
+],
+[
+"has",
+382.159
+],
+[
+"a",
+382.379
+],
+[
+"bigger",
+382.429
+],
+[
+"idea",
+382.819
+],
+[
+"anyway.",
+383.139
+],
+[
+"One",
+383.849
+],
+[
+"chip",
+384.009
+],
+[
+"is",
+384.269
+],
+[
+"fast,",
+384.399
+],
+[
+"but",
+385.149
+],
+[
+"the",
+385.239
+],
+[
+"future",
+385.319
+],
+[
+"needs",
+385.679
+],
+[
+"thousands",
+385.969
+],
+[
+"of",
+386.439
+],
+[
+"them",
+386.529
+],
+[
+"working",
+386.809
+],
+[
+"as",
+387.079
+],
+[
+"one",
+387.209
+],
+[
+"machine.",
+387.389
+],
+[
+"In",
+388.301
+],
+[
+"2019,",
+388.816
+],
+[
+"NVIDIA",
+389.331
+],
+[
+"agrees",
+389.821
+],
+[
+"to",
+390.171
+],
+[
+"buy",
+390.261
+],
+[
+"Mellanox,",
+390.461
+],
+[
+"an",
+391.071
+],
+[
+"Israeli",
+391.141
+],
+[
+"company",
+391.591
+],
+[
+"that",
+391.951
+],
+[
+"wires",
+392.061
+],
+[
+"computers",
+392.441
+],
+[
+"together.",
+392.911
+],
+[
+"The",
+393.601
+],
+[
+"price",
+393.671
+],
+[
+"is",
+394.061
+],
+[
+"six",
+394.171
+],
+[
+"point",
+394.431
+],
+[
+"nine",
+394.701
+],
+[
+"billion.",
+395.001
+],
+[
+"In",
+395.954
+],
+[
+"2020,",
+396.444
+],
+[
+"he",
+396.934
+],
+[
+"aims",
+397.004
+],
+[
+"higher.",
+397.364
+],
+[
+"Arm",
+398.014
+],
+[
+"is",
+398.254
+],
+[
+"the",
+398.374
+],
+[
+"British",
+398.444
+],
+[
+"company",
+398.784
+],
+[
+"whose",
+399.144
+],
+[
+"designs",
+399.384
+],
+[
+"are",
+399.884
+],
+[
+"inside",
+400.014
+],
+[
+"almost",
+400.454
+],
+[
+"every",
+400.814
+],
+[
+"phone",
+401.084
+],
+[
+"on",
+401.334
+],
+[
+"Earth.",
+401.464
+],
+[
+"NVIDIA",
+402.064
+],
+[
+"offers",
+402.504
+],
+[
+"forty",
+402.854
+],
+[
+"billion",
+403.154
+],
+[
+"for",
+403.534
+],
+[
+"it.",
+403.764
+],
+[
+"Rivals",
+404.218
+],
+[
+"and",
+404.648
+],
+[
+"regulators",
+404.748
+],
+[
+"in",
+405.318
+],
+[
+"America,",
+405.388
+],
+[
+"Europe",
+406.018
+],
+[
+"and",
+406.378
+],
+[
+"Britain",
+406.508
+],
+[
+"fight",
+406.828
+],
+[
+"it",
+407.098
+],
+[
+"for",
+407.188
+],
+[
+"a",
+407.348
+],
+[
+"year",
+407.428
+],
+[
+"and",
+407.628
+],
+[
+"a",
+407.718
+],
+[
+"half.",
+407.778
+],
+[
+"In",
+408.498
+],
+[
+"February",
+408.588
+],
+[
+"2022,",
+409.428
+],
+[
+"NVIDIA",
+410.268
+],
+[
+"gives",
+410.698
+],
+[
+"up.",
+411.028
+],
+[
+"That's",
+411.584
+],
+[
+"a",
+411.794
+],
+[
+"lot",
+411.864
+],
+[
+"of",
+412.104
+],
+[
+"money",
+412.184
+],
+[
+"to",
+412.434
+],
+[
+"be",
+412.514
+],
+[
+"told",
+412.604
+],
+[
+"no.",
+412.884
+],
+[
+"That",
+413.675
+],
+[
+"year,",
+413.925
+],
+[
+"chip",
+414.225
+],
+[
+"stocks",
+414.515
+],
+[
+"slump,",
+414.885
+],
+[
+"and",
+415.445
+],
+[
+"the",
+415.595
+],
+[
+"counter",
+415.675
+],
+[
+"loses",
+415.945
+],
+[
+"half",
+416.345
+],
+[
+"its",
+416.665
+],
+[
+"value.",
+416.795
+],
+[
+"NVIDIA",
+417.445
+],
+[
+"is",
+417.895
+],
+[
+"big",
+417.995
+],
+[
+"and",
+418.245
+],
+[
+"rich,",
+418.345
+],
+[
+"but",
+418.695
+],
+[
+"it's",
+418.825
+],
+[
+"still",
+418.935
+],
+[
+"mostly",
+419.205
+],
+[
+"a",
+419.585
+],
+[
+"company",
+419.635
+],
+[
+"that",
+419.975
+],
+[
+"makes",
+420.095
+],
+[
+"gaming",
+420.385
+],
+[
+"cards.",
+420.815
+],
+[
+"Then",
+421.779
+],
+[
+"someone",
+421.999
+],
+[
+"types",
+422.289
+],
+[
+"a",
+422.559
+],
+[
+"question",
+422.599
+],
+[
+"into",
+423.039
+],
+[
+"a",
+423.229
+],
+[
+"chat",
+423.259
+],
+[
+"box.",
+423.569
+],
+[
+"In",
+424.441
+],
+[
+"November",
+424.531
+],
+[
+"2022,",
+425.276
+],
+[
+"OpenAI",
+426.021
+],
+[
+"releases",
+426.551
+],
+[
+"ChatGPT.",
+427.051
+],
+[
+"Yes,",
+428.441
+],
+[
+"the",
+428.971
+],
+[
+"lab",
+429.131
+],
+[
+"with",
+429.421
+],
+[
+"the",
+429.511
+],
+[
+"signed",
+429.591
+],
+[
+"DGX-1.",
+430.346
+],
+[
+"Within",
+431.101
+],
+[
+"two",
+431.401
+],
+[
+"months,",
+431.611
+],
+[
+"a",
+432.061
+],
+[
+"hundred",
+432.151
+],
+[
+"million",
+432.511
+],
+[
+"people",
+432.831
+],
+[
+"are",
+433.131
+],
+[
+"using",
+433.241
+],
+[
+"it.",
+433.571
+],
+[
+"Every",
+434.039
+],
+[
+"answer",
+434.359
+],
+[
+"it",
+434.649
+],
+[
+"gives",
+434.729
+],
+[
+"runs",
+435.079
+],
+[
+"on",
+435.379
+],
+[
+"thousands",
+435.519
+],
+[
+"of",
+436.069
+],
+[
+"graphics",
+436.149
+],
+[
+"processors",
+436.599
+],
+[
+"wired",
+437.269
+],
+[
+"together,",
+437.559
+],
+[
+"exactly",
+438.179
+],
+[
+"the",
+438.729
+],
+[
+"machine",
+438.809
+],
+[
+"Jensen",
+439.169
+],
+[
+"has",
+439.539
+],
+[
+"been",
+439.689
+],
+[
+"building.",
+439.829
+],
+[
+"Most",
+440.509
+],
+[
+"of",
+440.789
+],
+[
+"them",
+440.869
+],
+[
+"are",
+441.049
+],
+[
+"NVIDIA's.",
+441.159
+],
+[
+"Every",
+442.254
+],
+[
+"tech",
+442.504
+],
+[
+"company",
+442.734
+],
+[
+"wants",
+443.054
+],
+[
+"NVIDIA's",
+443.354
+],
+[
+"newest",
+443.844
+],
+[
+"chip,",
+444.164
+],
+[
+"the",
+444.604
+],
+[
+"H100.",
+445.244
+],
+[
+"There's",
+445.884
+],
+[
+"a",
+446.044
+],
+[
+"waiting",
+446.084
+],
+[
+"list.",
+446.424
+],
+[
+"Some",
+446.994
+],
+[
+"startups",
+447.194
+],
+[
+"even",
+447.644
+],
+[
+"use",
+447.814
+],
+[
+"their",
+448.024
+],
+[
+"chips",
+448.154
+],
+[
+"as",
+448.484
+],
+[
+"collateral",
+448.594
+],
+[
+"for",
+449.124
+],
+[
+"loans.",
+449.254
+],
+[
+"Imagine",
+450.097
+],
+[
+"a",
+450.467
+],
+[
+"bank",
+450.517
+],
+[
+"taking",
+450.907
+],
+[
+"your",
+451.217
+],
+[
+"graphics",
+451.317
+],
+[
+"card",
+451.827
+],
+[
+"instead",
+452.107
+],
+[
+"of",
+452.417
+],
+[
+"your",
+452.487
+],
+[
+"house.",
+452.617
+],
+[
+"Here's",
+453.526
+],
+[
+"the",
+453.736
+],
+[
+"strange",
+453.816
+],
+[
+"part.",
+454.206
+],
+[
+"NVIDIA",
+454.806
+],
+[
+"doesn't",
+455.216
+],
+[
+"manufacture",
+455.486
+],
+[
+"anything.",
+456.176
+],
+[
+"It",
+456.836
+],
+[
+"draws",
+456.916
+],
+[
+"the",
+457.246
+],
+[
+"designs,",
+457.326
+],
+[
+"and",
+458.116
+],
+[
+"a",
+458.216
+],
+[
+"company",
+458.256
+],
+[
+"called",
+458.606
+],
+[
+"TSMC",
+458.876
+],
+[
+"makes",
+459.686
+],
+[
+"most",
+459.946
+],
+[
+"of",
+460.216
+],
+[
+"the",
+460.276
+],
+[
+"chips,",
+460.346
+],
+[
+"in",
+460.856
+],
+[
+"factories",
+460.996
+],
+[
+"in",
+461.556
+],
+[
+"Taiwan.",
+461.656
+],
+[
+"The",
+462.563
+],
+[
+"island",
+462.653
+],
+[
+"Jensen",
+462.953
+],
+[
+"left",
+463.333
+],
+[
+"as",
+463.653
+],
+[
+"a",
+463.773
+],
+[
+"boy",
+463.803
+],
+[
+"now",
+464.123
+],
+[
+"makes",
+464.303
+],
+[
+"the",
+464.533
+],
+[
+"most",
+464.623
+],
+[
+"sought-after",
+464.893
+],
+[
+"product",
+465.383
+],
+[
+"on",
+465.783
+],
+[
+"Earth.",
+465.933
+],
+[
+"The",
+466.653
+],
+[
+"bigger",
+466.713
+],
+[
+"NVIDIA",
+467.043
+],
+[
+"gets,",
+467.433
+],
+[
+"the",
+467.973
+],
+[
+"more",
+468.073
+],
+[
+"governments",
+468.283
+],
+[
+"care.",
+468.723
+],
+[
+"Washington",
+469.193
+],
+[
+"bans",
+469.783
+],
+[
+"its",
+470.143
+],
+[
+"best",
+470.283
+],
+[
+"chips",
+470.613
+],
+[
+"from",
+470.923
+],
+[
+"China.",
+471.083
+],
+[
+"The",
+471.753
+],
+[
+"fear",
+471.833
+],
+[
+"is",
+472.173
+],
+[
+"what",
+472.293
+],
+[
+"China's",
+472.423
+],
+[
+"military",
+472.833
+],
+[
+"could",
+473.303
+],
+[
+"do",
+473.433
+],
+[
+"with",
+473.613
+],
+[
+"them.",
+473.723
+],
+[
+"NVIDIA",
+474.282
+],
+[
+"designs",
+474.672
+],
+[
+"weaker",
+475.182
+],
+[
+"models",
+475.472
+],
+[
+"that",
+475.912
+],
+[
+"fit",
+476.032
+],
+[
+"the",
+476.192
+],
+[
+"rules,",
+476.272
+],
+[
+"and",
+476.922
+],
+[
+"Washington",
+477.132
+],
+[
+"tightens",
+477.632
+],
+[
+"the",
+478.032
+],
+[
+"rules",
+478.112
+],
+[
+"again.",
+478.412
+],
+[
+"A",
+479.082
+],
+[
+"huge",
+479.132
+],
+[
+"market",
+479.522
+],
+[
+"keeps",
+479.862
+],
+[
+"slipping",
+480.152
+],
+[
+"out",
+480.552
+],
+[
+"of",
+480.662
+],
+[
+"reach.",
+480.772
+],
+[
+"On",
+481.615
+],
+[
+"May",
+481.725
+],
+[
+"30th,",
+481.905
+],
+[
+"2023,",
+482.685
+],
+[
+"NVIDIA",
+483.465
+],
+[
+"touches",
+483.935
+],
+[
+"a",
+484.305
+],
+[
+"trillion",
+484.345
+],
+[
+"dollars,",
+484.785
+],
+[
+"the",
+485.515
+],
+[
+"first",
+485.575
+],
+[
+"chipmaker",
+485.885
+],
+[
+"ever",
+486.455
+],
+[
+"to",
+486.665
+],
+[
+"get",
+486.735
+],
+[
+"there.",
+486.955
+],
+[
+"It",
+487.556
+],
+[
+"doubles",
+487.656
+],
+[
+"by",
+488.016
+],
+[
+"March",
+488.196
+],
+[
+"2024.",
+488.823
+],
+[
+"In",
+489.721
+],
+[
+"June",
+489.811
+],
+[
+"it",
+490.131
+],
+[
+"hits",
+490.211
+],
+[
+"three,",
+490.451
+],
+[
+"and",
+491.021
+],
+[
+"two",
+491.131
+],
+[
+"weeks",
+491.331
+],
+[
+"later",
+491.561
+],
+[
+"it",
+491.881
+],
+[
+"passes",
+491.951
+],
+[
+"Microsoft",
+492.361
+],
+[
+"as",
+493.021
+],
+[
+"the",
+493.121
+],
+[
+"most",
+493.201
+],
+[
+"valuable",
+493.481
+],
+[
+"company",
+493.931
+],
+[
+"in",
+494.311
+],
+[
+"the",
+494.391
+],
+[
+"world.",
+494.451
+],
+[
+"My",
+495.201
+],
+[
+"counter",
+495.351
+],
+[
+"can",
+495.681
+],
+[
+"barely",
+495.811
+],
+[
+"keep",
+496.151
+],
+[
+"up.",
+496.431
+],
+[
+"Jensen,",
+496.971
+],
+[
+"still",
+497.541
+],
+[
+"in",
+497.891
+],
+[
+"his",
+497.951
+],
+[
+"black",
+498.111
+],
+[
+"leather",
+498.461
+],
+[
+"jacket,",
+498.661
+],
+[
+"now",
+499.121
+],
+[
+"fills",
+499.371
+],
+[
+"arenas",
+499.691
+],
+[
+"like",
+500.101
+],
+[
+"a",
+500.261
+],
+[
+"rock",
+500.311
+],
+[
+"star.",
+500.591
+],
+[
+"His",
+501.26
+],
+[
+"next",
+501.43
+],
+[
+"design,",
+501.71
+],
+[
+"Blackwell,",
+502.4
+],
+[
+"is",
+503.01
+],
+[
+"sold",
+503.18
+],
+[
+"out",
+503.53
+],
+[
+"before",
+503.68
+],
+[
+"it",
+503.99
+],
+[
+"ships.",
+504.06
+],
+[
+"In",
+504.994
+],
+[
+"January",
+505.124
+],
+[
+"2025,",
+506.094
+],
+[
+"a",
+507.064
+],
+[
+"Chinese",
+507.094
+],
+[
+"lab",
+507.584
+],
+[
+"called",
+507.924
+],
+[
+"DeepSeek",
+508.174
+],
+[
+"says",
+509.044
+],
+[
+"it",
+509.354
+],
+[
+"has",
+509.414
+],
+[
+"trained",
+509.544
+],
+[
+"a",
+509.894
+],
+[
+"powerful",
+509.954
+],
+[
+"AI",
+510.714
+],
+[
+"with",
+510.954
+],
+[
+"far",
+511.124
+],
+[
+"fewer",
+511.494
+],
+[
+"chips",
+511.814
+],
+[
+"than",
+512.174
+],
+[
+"its",
+512.273
+],
+[
+"rivals",
+512.414
+],
+[
+"use.",
+512.854
+],
+[
+"In",
+513.604
+],
+[
+"one",
+513.714
+],
+[
+"day,",
+513.984
+],
+[
+"NVIDIA",
+514.454
+],
+[
+"loses",
+514.984
+],
+[
+"nearly",
+515.374
+],
+[
+"six",
+515.674
+],
+[
+"hundred",
+516.014
+],
+[
+"billion",
+516.294
+],
+[
+"dollars",
+516.834
+],
+[
+"in",
+517.244
+],
+[
+"market",
+517.334
+],
+[
+"value,",
+517.644
+],
+[
+"more",
+518.284
+],
+[
+"than",
+518.544
+],
+[
+"any",
+518.674
+],
+[
+"company",
+518.944
+],
+[
+"had",
+519.354
+],
+[
+"ever",
+519.484
+],
+[
+"lost.",
+519.634
+],
+[
+"Within",
+520.447
+],
+[
+"months,",
+520.647
+],
+[
+"the",
+521.187
+],
+[
+"buyers",
+521.297
+],
+[
+"are",
+521.737
+],
+[
+"back.",
+521.797
+],
+[
+"In",
+522.666
+],
+[
+"July",
+522.736
+],
+[
+"2025,",
+523.511
+],
+[
+"NVIDIA",
+524.286
+],
+[
+"becomes",
+524.796
+],
+[
+"the",
+525.166
+],
+[
+"first",
+525.245
+],
+[
+"company",
+525.625
+],
+[
+"ever",
+526.046
+],
+[
+"worth",
+526.276
+],
+[
+"four",
+526.486
+],
+[
+"trillion.",
+526.796
+],
+[
+"That",
+527.716
+],
+[
+"October,",
+527.916
+],
+[
+"it's",
+528.515
+],
+[
+"the",
+528.696
+],
+[
+"first",
+528.776
+],
+[
+"worth",
+529.125
+],
+[
+"five.",
+529.286
+],
+[
+"On",
+530.166
+],
+[
+"October",
+530.267
+],
+[
+"5th,",
+530.676
+],
+[
+"2026,",
+531.506
+],
+[
+"it",
+532.337
+],
+[
+"closes",
+532.416
+],
+[
+"at",
+532.906
+],
+[
+"about",
+532.977
+],
+[
+"five",
+533.197
+],
+[
+"point",
+533.587
+],
+[
+"seven",
+533.877
+],
+[
+"six",
+534.217
+],
+[
+"trillion.",
+534.536
+],
+[
+"That's",
+535.654
+],
+[
+"the",
+535.875
+],
+[
+"number",
+535.945
+],
+[
+"from",
+536.245
+],
+[
+"the",
+536.395
+],
+[
+"start",
+536.475
+],
+[
+"of",
+536.815
+],
+[
+"this",
+536.885
+],
+[
+"video.",
+537.085
+],
+[
+"The",
+537.975
+],
+[
+"last",
+538.035
+],
+[
+"part",
+538.345
+],
+[
+"of",
+538.525
+],
+[
+"the",
+538.585
+],
+[
+"story",
+538.655
+],
+[
+"is",
+539.015
+],
+[
+"still",
+539.115
+],
+[
+"unfolding,",
+539.385
+],
+[
+"and",
+540.205
+],
+[
+"some",
+540.335
+],
+[
+"of",
+540.575
+],
+[
+"it",
+540.685
+],
+[
+"has",
+540.775
+],
+[
+"only",
+540.965
+],
+[
+"been",
+541.215
+],
+[
+"reported,",
+541.375
+],
+[
+"not",
+542.025
+],
+[
+"proven.",
+542.275
+],
+[
+"I'll",
+542.995
+],
+[
+"say",
+543.115
+],
+[
+"which",
+543.375
+],
+[
+"is",
+543.575
+],
+[
+"which.",
+543.715
+],
+[
+"Three",
+544.582
+],
+[
+"weeks",
+544.852
+],
+[
+"after",
+545.152
+],
+[
+"the",
+545.422
+],
+[
+"record,",
+545.492
+],
+[
+"the",
+546.181
+],
+[
+"trouble",
+546.252
+],
+[
+"starts",
+546.602
+],
+[
+"with",
+547.012
+],
+[
+"a",
+547.102
+],
+[
+"woman",
+547.132
+],
+[
+"named",
+547.431
+],
+[
+"Alice",
+547.672
+],
+[
+"Huang.",
+548.042
+],
+[
+"She",
+548.792
+],
+[
+"used",
+548.931
+],
+[
+"to",
+549.142
+],
+[
+"be",
+549.202
+],
+[
+"an",
+549.332
+],
+[
+"executive",
+549.392
+],
+[
+"at",
+549.972
+],
+[
+"a",
+550.042
+],
+[
+"company",
+550.092
+],
+[
+"that",
+550.492
+],
+[
+"buys",
+550.642
+],
+[
+"NVIDIA",
+551.032
+],
+[
+"chips,",
+551.422
+],
+[
+"and",
+552.172
+],
+[
+"she",
+552.262
+],
+[
+"isn't",
+552.462
+],
+[
+"related",
+552.662
+],
+[
+"to",
+553.012
+],
+[
+"Jensen.",
+553.082
+],
+[
+"The",
+553.924
+],
+[
+"New",
+553.984
+],
+[
+"York",
+554.104
+],
+[
+"Times",
+554.354
+],
+[
+"reports",
+554.744
+],
+[
+"that",
+555.144
+],
+[
+"American",
+555.254
+],
+[
+"intelligence",
+555.674
+],
+[
+"suspects",
+556.274
+],
+[
+"her",
+556.784
+],
+[
+"of",
+556.894
+],
+[
+"passing",
+556.974
+],
+[
+"information",
+557.384
+],
+[
+"to",
+557.884
+],
+[
+"China.",
+557.944
+],
+[
+"NVIDIA",
+558.674
+],
+[
+"rejects",
+559.084
+],
+[
+"the",
+559.534
+],
+[
+"report,",
+559.604
+],
+[
+"and",
+560.314
+],
+[
+"nothing",
+560.474
+],
+[
+"has",
+560.754
+],
+[
+"been",
+560.874
+],
+[
+"proven.",
+561.024
+],
+[
+"The",
+561.767
+],
+[
+"same",
+561.837
+],
+[
+"report",
+562.117
+],
+[
+"says",
+562.457
+],
+[
+"she",
+562.727
+],
+[
+"grew",
+562.867
+],
+[
+"close",
+563.097
+],
+[
+"to",
+563.387
+],
+[
+"Jensen.",
+563.477
+],
+[
+"On",
+564.483
+],
+[
+"November",
+564.573
+],
+[
+"8th,",
+565.044
+],
+[
+"Jensen",
+565.544
+],
+[
+"sends",
+565.963
+],
+[
+"an",
+566.274
+],
+[
+"email",
+566.353
+],
+[
+"to",
+566.694
+],
+[
+"his",
+566.804
+],
+[
+"staff.",
+566.924
+],
+[
+"In",
+567.664
+],
+[
+"it,",
+567.764
+],
+[
+"he",
+568.034
+],
+[
+"admits",
+568.213
+],
+[
+"to",
+568.504
+],
+[
+"an",
+568.642
+],
+[
+"affair,",
+568.703
+],
+[
+"without",
+569.323
+],
+[
+"naming",
+569.634
+],
+[
+"the",
+569.914
+],
+[
+"woman.",
+569.983
+],
+[
+"Reporters",
+570.724
+],
+[
+"identify",
+571.184
+],
+[
+"her",
+571.734
+],
+[
+"as",
+571.944
+],
+[
+"Alice",
+572.134
+],
+[
+"Huang.",
+572.423
+],
+[
+"NVIDIA's",
+573.164
+],
+[
+"board",
+573.624
+],
+[
+"orders",
+574.034
+],
+[
+"an",
+574.404
+],
+[
+"independent",
+574.474
+],
+[
+"investigation.",
+575.034
+],
+[
+"Three",
+576.348
+],
+[
+"days",
+576.588
+],
+[
+"later,",
+576.838
+],
+[
+"the",
+577.428
+],
+[
+"Times",
+577.488
+],
+[
+"reports",
+577.848
+],
+[
+"a",
+578.208
+],
+[
+"second",
+578.248
+],
+[
+"affair,",
+578.608
+],
+[
+"with",
+579.308
+],
+[
+"an",
+579.408
+],
+[
+"NVIDIA",
+579.488
+],
+[
+"vice",
+579.908
+],
+[
+"president",
+580.158
+],
+[
+"who",
+580.618
+],
+[
+"worked",
+580.718
+],
+[
+"under",
+580.988
+],
+[
+"him.",
+581.248
+],
+[
+"That",
+581.718
+],
+[
+"same",
+581.868
+],
+[
+"day,",
+582.178
+],
+[
+"the",
+582.408
+],
+[
+"board",
+582.498
+],
+[
+"accepts",
+582.778
+],
+[
+"his",
+583.178
+],
+[
+"resignation.",
+583.338
+],
+[
+"The",
+584.37
+],
+[
+"company",
+584.44
+],
+[
+"announces",
+584.8
+],
+[
+"it",
+585.28
+],
+[
+"the",
+585.36
+],
+[
+"next",
+585.44
+],
+[
+"morning",
+585.76
+],
+[
+"and",
+586.18
+],
+[
+"gives",
+586.32
+],
+[
+"no",
+586.57
+],
+[
+"reason.",
+586.79
+],
+[
+"Its",
+587.5
+],
+[
+"finance",
+587.62
+],
+[
+"chief,",
+588.08
+],
+[
+"Colette",
+588.6
+],
+[
+"Kress,",
+588.93
+],
+[
+"becomes",
+589.61
+],
+[
+"the",
+589.94
+],
+[
+"interim",
+590.089
+],
+[
+"CEO.",
+590.42
+],
+[
+"On",
+591.493
+],
+[
+"November",
+591.573
+],
+[
+"17th,",
+591.972
+],
+[
+"NVIDIA",
+592.903
+],
+[
+"reports",
+593.303
+],
+[
+"results",
+593.763
+],
+[
+"that",
+594.203
+],
+[
+"beat",
+594.323
+],
+[
+"Wall",
+594.543
+],
+[
+"Street's",
+594.763
+],
+[
+"forecasts.",
+595.093
+],
+[
+"The",
+596.143
+],
+[
+"next",
+596.213
+],
+[
+"day,",
+596.523
+],
+[
+"the",
+596.923
+],
+[
+"stock",
+597.033
+],
+[
+"falls",
+597.383
+],
+[
+"anyway.",
+597.713
+],
+[
+"The",
+598.429
+],
+[
+"counter",
+598.519
+],
+[
+"reads",
+598.809
+],
+[
+"about",
+599.159
+],
+[
+"three",
+599.359
+],
+[
+"point",
+599.609
+],
+[
+"six",
+599.879
+],
+[
+"five",
+600.169
+],
+[
+"trillion.",
+600.409
+],
+[
+"Two",
+601.169
+],
+[
+"trillion",
+601.279
+],
+[
+"dollars",
+601.659
+],
+[
+"below",
+601.998
+],
+[
+"the",
+602.259
+],
+[
+"top,",
+602.329
+],
+[
+"in",
+602.799
+],
+[
+"six",
+603.019
+],
+[
+"weeks.",
+603.359
+],
+[
+"For",
+604.246
+],
+[
+"thirty",
+604.336
+],
+[
+"years,",
+604.716
+],
+[
+"Jensen",
+605.266
+],
+[
+"warned",
+605.806
+],
+[
+"his",
+606.026
+],
+[
+"staff",
+606.166
+],
+[
+"they",
+606.546
+],
+[
+"were",
+606.646
+],
+[
+"thirty",
+606.786
+],
+[
+"days",
+607.136
+],
+[
+"from",
+607.456
+],
+[
+"going",
+607.646
+],
+[
+"out",
+607.926
+],
+[
+"of",
+608.026
+],
+[
+"business.",
+608.096
+],
+[
+"In",
+609.37
+],
+[
+"the",
+609.43
+],
+[
+"end,",
+609.64
+],
+[
+"it",
+610.0
+],
+[
+"wasn't",
+610.15
+],
+[
+"NVIDIA",
+610.56
+],
+[
+"that",
+611.0
+],
+[
+"ran",
+611.1
+],
+[
+"out",
+611.35
+],
+[
+"of",
+611.47
+],
+[
+"time.",
+611.56
+],
+[
+"Look",
+612.453
+],
+[
+"back",
+612.573
+],
+[
+"at",
+612.793
+],
+[
+"the",
+612.853
+],
+[
+"counter,",
+612.933
+],
+[
+"and",
+613.263
+],
+[
+"you'll",
+613.623
+],
+[
+"see",
+613.793
+],
+[
+"the",
+613.963
+],
+[
+"same",
+614.043
+],
+[
+"habit",
+614.383
+],
+[
+"saving",
+614.763
+],
+[
+"NVIDIA",
+615.113
+],
+[
+"again",
+615.583
+],
+[
+"and",
+616.013
+],
+[
+"again.",
+616.123
+],
+[
+"Jensen",
+616.933
+],
+[
+"kills",
+617.303
+],
+[
+"the",
+617.603
+],
+[
+"wrong",
+617.683
+],
+[
+"chip",
+617.973
+],
+[
+"before",
+618.273
+],
+[
+"it",
+618.533
+],
+[
+"kills",
+618.593
+],
+[
+"the",
+618.893
+],
+[
+"company.",
+618.963
+],
+[
+"He",
+619.283
+],
+[
+"pays",
+619.853
+],
+[
+"for",
+620.113
+],
+[
+"CUDA",
+620.233
+],
+[
+"through",
+620.593
+],
+[
+"six",
+620.803
+],
+[
+"lean",
+621.213
+],
+[
+"years.",
+621.453
+],
+[
+"He",
+622.233
+],
+[
+"bets",
+622.323
+],
+[
+"on",
+622.613
+],
+[
+"AI",
+622.753
+],
+[
+"before",
+623.113
+],
+[
+"almost",
+623.423
+],
+[
+"anyone.",
+623.783
+],
+[
+"The",
+624.531
+],
+[
+"luck",
+624.641
+],
+[
+"shows",
+624.841
+],
+[
+"up",
+625.171
+],
+[
+"late",
+625.301
+],
+[
+"every",
+625.541
+],
+[
+"time,",
+625.731
+],
+[
+"and",
+626.151
+],
+[
+"they're",
+626.331
+],
+[
+"still",
+626.541
+],
+[
+"standing",
+626.801
+],
+[
+"when",
+627.271
+],
+[
+"it",
+627.371
+],
+[
+"does.",
+627.461
+],
+[
+"In",
+628.441
+],
+[
+"2023,",
+629.081
+],
+[
+"Denny's",
+629.721
+],
+[
+"put",
+629.981
+],
+[
+"a",
+630.121
+],
+[
+"plaque",
+630.161
+],
+[
+"above",
+630.571
+],
+[
+"that",
+630.811
+],
+[
+"booth:",
+631.011
+],
+[
+"the",
+631.681
+],
+[
+"booth",
+631.751
+],
+[
+"that",
+632.001
+],
+[
+"launched",
+632.161
+],
+[
+"a",
+632.471
+],
+[
+"trillion-dollar",
+632.521
+],
+[
+"company.",
+633.291
+],
+[
+"The",
+634.047
+],
+[
+"day",
+634.116
+],
+[
+"his",
+634.326
+],
+[
+"exit",
+634.536
+],
+[
+"was",
+634.776
+],
+[
+"announced,",
+634.966
+],
+[
+"they",
+635.536
+],
+[
+"took",
+635.716
+],
+[
+"it",
+635.906
+],
+[
+"down.",
+635.996
+],
+[
+"Two",
+636.706
+],
+[
+"days",
+636.826
+],
+[
+"later,",
+637.106
+],
+[
+"they",
+637.586
+],
+[
+"promised",
+637.696
+],
+[
+"to",
+638.136
+],
+[
+"put",
+638.206
+],
+[
+"it",
+638.376
+],
+[
+"back.",
+638.466
+],
+[
+"Three",
+639.166
+],
+[
+"engineers,",
+639.386
+],
+[
+"bottomless",
+640.226
+],
+[
+"cups",
+640.716
+],
+[
+"of",
+640.986
+],
+[
+"coffee",
+641.096
+],
+[
+"and",
+641.546
+],
+[
+"forty",
+641.666
+],
+[
+"thousand",
+641.996
+],
+[
+"dollars.",
+642.396
+],
+[
+"They",
+643.176
+],
+[
+"named",
+643.276
+],
+[
+"the",
+643.496
+],
+[
+"company",
+643.566
+],
+[
+"after",
+643.966
+],
+[
+"envy,",
+644.256
+],
+[
+"and",
+644.896
+],
+[
+"for",
+644.986
+],
+[
+"a",
+645.106
+],
+[
+"while,",
+645.136
+],
+[
+"the",
+645.776
+],
+[
+"whole",
+645.836
+],
+[
+"world",
+646.116
+],
+[
+"was",
+646.396
+],
+[
+"envious.",
+646.556
+],
+[
+"Can",
+647.576
+],
+[
+"NVIDIA",
+647.666
+],
+[
+"stay",
+648.026
+],
+[
+"on",
+648.276
+],
+[
+"top",
+648.416
+],
+[
+"without",
+648.756
+],
+[
+"the",
+649.006
+],
+[
+"man",
+649.096
+],
+[
+"in",
+649.376
+],
+[
+"the",
+649.446
+],
+[
+"leather",
+649.536
+],
+[
+"jacket?",
+649.766
+],
+[
+"Tell",
+650.596
+],
+[
+"me",
+650.696
+],
+[
+"what",
+650.796
+],
+[
+"you",
+650.986
+],
+[
+"think",
+651.046
+],
+[
+"in",
+651.316
+],
+[
+"the",
+651.396
+],
+[
+"comments.",
+651.456
+]
+],
+"lines": [
+{
+"text": "October 2026. The number in the corner of your screen is the value of one company. Five point seven six trillion dollars.",
+"start": 0.6,
+"end": 8.13,
+"shot": "cold_1"
+},
+{
+"text": "Six weeks later, two trillion of it is gone. And the man who built it is gone too.",
+"start": 8.73,
+"end": 13.15,
+"shot": "cold_1"
+},
+{
+"text": "To see how that happens, rewind thirty-three years. Picture a booth in a Denny's, the cheap all-night diner, where the whole company starts with about forty thousand dollars.",
+"start": 13.5,
+"end": 22.21,
+"shot": "cold_2"
+},
+{
+"text": "Keep an eye on the number. It's in for a rough ride.",
+"start": 22.71,
+"end": 25.31,
+"shot": "cold_2"
+},
+{
+"text": "This is the entire history of NVIDIA. Every rise, every crash, and the number that tracks them all. I'll be keeping score.",
+"start": 25.66,
+"end": 32.35,
+"shot": "title"
+},
+{
+"text": "Before the booth, there's a boy who has to learn to survive.",
+"start": 32.7,
+"end": 35.46,
+"shot": "a1_card"
+},
+{
+"text": "Jensen Huang, the man who will build NVIDIA, is nine years old. His parents have sent him and his older brother to America, for a better education.",
+"start": 35.81,
+"end": 42.9,
+"shot": "a1_kid"
+},
+{
+"text": "They end up at a strict boarding school in rural Kentucky.",
+"start": 43.1,
+"end": 45.71,
+"shot": "a1_kid"
+},
+{
+"text": "His chore there is cleaning the bathrooms. Every single day.",
+"start": 46.06,
+"end": 49.13,
+"shot": "a1_toilets"
+},
+{
+"text": "A future billionaire, nine years old, with a toilet brush.",
+"start": 49.33,
+"end": 52.43,
+"shot": "a1_toilets"
+},
+{
+"text": "At fifteen, he gets a job at a Denny's in Portland, Oregon. He washes dishes, clears tables, and waits on them.",
+"start": 52.78,
+"end": 58.41,
+"shot": "a1_teen"
+},
+{
+"text": "After that, he studies electrical engineering and goes on to design chips for a living.",
+"start": 58.61,
+"end": 62.69,
+"shot": "a1_teen"
+},
+{
+"text": "He has two friends with a plan: Chris Malachowsky and Curtis Priem. PCs are about to run 3D games, and a computer's main processor can't draw them fast enough.",
+"start": 63.04,
+"end": 71.71,
+"shot": "a1_meet"
+},
+{
+"text": "They want to build a chip that does nothing but draw. The three of them meet at a Denny's in San Jose, order coffee, and keep talking for hours.",
+"start": 71.91,
+"end": 78.76,
+"shot": "a1_meet"
+},
+{
+"text": "In April 1993, they make it official. Together they put in about forty thousand dollars.",
+"start": 79.11,
+"end": 84.02,
+"shot": "a1_found"
+},
+{
+"text": "In the chip business, that's a rounding error.",
+"start": 84.22,
+"end": 86.1,
+"shot": "a1_found"
+},
+{
+"text": "Every file on their computers starts with NV, for next version. They want a name with those letters in it, and they find one in Latin. Invidia. It means envy.",
+"start": 86.45,
+"end": 94.44,
+"shot": "a1_name"
+},
+{
+"text": "Two years later, in 1995, their first product comes out: the NV1. It's a bet. Every other company builds 3D worlds out of flat triangles. The NV1 builds them out of curved surfaces.",
+"start": 94.79,
+"end": 107.59,
+"shot": "a1_nv1"
+},
+{
+"text": "Then Microsoft picks one standard for every Windows game. It's called DirectX, and it's built on triangles.",
+"start": 107.79,
+"end": 114.27,
+"shot": "a1_nv1"
+},
+{
+"text": "The NV1 is a brilliant piece of silicon that speaks a language nobody else uses. It doesn't sell.",
+"start": 114.62,
+"end": 120.23,
+"shot": "a1_flop"
+},
+{
+"text": "One customer is still paying them. Sega, the console maker, has hired NVIDIA to build the graphics for its next machine.",
+"start": 120.58,
+"end": 126.94,
+"shot": "a1_sega1"
+},
+{
+"text": "The engineers can see the problem. The Sega chip rests on the same dead-end idea as the NV1.",
+"start": 127.14,
+"end": 132.47,
+"shot": "a1_sega1"
+},
+{
+"text": "Jensen goes to see the company's president, Shoichiro Irimajiri, and tells him the truth. NVIDIA's design is wrong. They should find someone else.",
+"start": 132.82,
+"end": 141.06,
+"shot": "a1_sega2"
+},
+{
+"text": "Then he does something strange. He asks to be paid anyway, or NVIDIA goes under.",
+"start": 141.26,
+"end": 145.78,
+"shot": "a1_sega2"
+},
+{
+"text": "Irimajiri has every reason to say no. Instead, Sega puts five million dollars into NVIDIA as an investment.",
+"start": 146.13,
+"end": 152.4,
+"shot": "a1_sega3"
+},
+{
+"text": "Years later, Jensen says it gave them six months to live. I'd put that on the counter if I could.",
+"start": 152.6,
+"end": 157.41,
+"shot": "a1_sega3"
+},
+{
+"text": "Even with that cheque, more than half the staff have to go. The company is down to about one month of payroll.",
+"start": 157.76,
+"end": 163.22,
+"shot": "a1_thirty"
+},
+{
+"text": "From then on, Jensen tells his team the same thing, year after year: we're thirty days from going out of business.",
+"start": 163.42,
+"end": 169.15,
+"shot": "a1_thirty"
+},
+{
+"text": "With the clock running, they build what everyone actually wants. Triangles, DirectX, and speed.",
+"start": 169.5,
+"end": 174.92,
+"shot": "a1_riva"
+},
+{
+"text": "The RIVA 128 comes out in 1997, and it sells about a million cards in four months.",
+"start": 175.12,
+"end": 180.65,
+"shot": "a1_riva"
+},
+{
+"text": "They survive.",
+"start": 181.15,
+"end": 182.0,
+"shot": "a1_riva"
+},
+{
+"text": "Surviving makes them hungry.",
+"start": 182.35,
+"end": 183.83,
+"shot": "a2_card"
+},
+{
+"text": "In January 1999, NVIDIA goes public. Anyone can now buy a piece of it, at twelve dollars a share.",
+"start": 184.18,
+"end": 190.6,
+"shot": "a2_ipo"
+},
+{
+"text": "By the end of that year, my counter reads just under a billion.",
+"start": 190.8,
+"end": 193.97,
+"shot": "a2_ipo"
+},
+{
+"text": "Later in 1999, NVIDIA launches the GeForce 256 and calls it the world's first GPU, short for graphics processing unit.",
+"start": 194.32,
+"end": 202.58,
+"shot": "a2_gpu"
+},
+{
+"text": "Plenty of chips drew pictures before it. But NVIDIA is the first to print the word on the box, and the word sticks.",
+"start": 202.78,
+"end": 208.57,
+"shot": "a2_gpu"
+},
+{
+"text": "Back then, gamers love a rival company, 3dfx, and its Voodoo cards. NVIDIA answers with a new chip every six months, and 3dfx can't keep up.",
+"start": 208.92,
+"end": 218.03,
+"shot": "a2_3dfx"
+},
+{
+"text": "In 2000, Microsoft picks NVIDIA to power its first Xbox. By December, the old rival is finished, and NVIDIA buys what's left of it.",
+"start": 218.23,
+"end": 226.14,
+"shot": "a2_3dfx"
+},
+{
+"text": "By the end of 2001, the counter passes six billion.",
+"start": 226.49,
+"end": 229.47,
+"shot": "a2_peak01"
+},
+{
+"text": "But the dot-com boom that lifts every tech stock is a bubble, and it pops. NVIDIA stumbles with it, and a year later the counter is back down to one point two billion.",
+"start": 229.82,
+"end": 238.4,
+"shot": "a2_crash02"
+},
+{
+"text": "Easy come.",
+"start": 238.6,
+"end": 239.35,
+"shot": "a2_crash02"
+},
+{
+"text": "Inside a graphics chip, thousands of tiny calculators work at the same time. That's perfect for drawing a game, with each one handling a pixel.",
+"start": 239.7,
+"end": 247.31,
+"shot": "a2_cuda1"
+},
+{
+"text": "Jensen sees that it's just as useful for weather, medicine and physics. The catch is that scientists can only use it by disguising their math as pictures.",
+"start": 247.51,
+"end": 254.72,
+"shot": "a2_cuda1"
+},
+{
+"text": "In 2006, NVIDIA comes up with the fix. It's called CUDA, and it lets anyone program the chip for anything.",
+"start": 255.07,
+"end": 261.14,
+"shot": "a2_cuda2"
+},
+{
+"text": "To make it work everywhere, NVIDIA builds it into every chip it sells, even the cheap gaming ones. That costs a fortune.",
+"start": 261.34,
+"end": 267.74,
+"shot": "a2_cuda2"
+},
+{
+"text": "A few science labs love it. Gamers don't care. Shareholders don't see the point.",
+"start": 268.09,
+"end": 272.4,
+"shot": "a2_cuda3"
+},
+{
+"text": "Gaming money still pushes the counter up, to almost nineteen billion by the end of 2007.",
+"start": 272.6,
+"end": 277.48,
+"shot": "a2_cuda3"
+},
+{
+"text": "In July 2008, NVIDIA admits that some of its laptop chips are failing inside customers' computers. It sets aside about two hundred million dollars to cover the damage.",
+"start": 277.83,
+"end": 286.68,
+"shot": "a2_2008"
+},
+{
+"text": "The stock drops by about a third in one day. Two months later, the financial crisis hits, and by the end of the year the counter has lost three-quarters of its value.",
+"start": 286.88,
+"end": 295.04,
+"shot": "a2_2008"
+},
+{
+"text": "Jensen keeps paying for CUDA anyway.",
+"start": 295.54,
+"end": 297.49,
+"shot": "a2_2008"
+},
+{
+"text": "The payoff doesn't come from Wall Street. It comes from a bedroom in Toronto.",
+"start": 297.84,
+"end": 301.47,
+"shot": "a3_card"
+},
+{
+"text": "In 2012, a contest called ImageNet asks computers to name what's in over a million photos. A cat, a car, a mushroom. The best programs still get about one in four wrong.",
+"start": 301.82,
+"end": 312.71,
+"shot": "a3_imagenet"
+},
+{
+"text": "At the University of Toronto, a student named Alex Krizhevsky builds a neural network, a program that learns from examples instead of rules. His professor, Geoffrey Hinton, works on it with him.",
+"start": 313.06,
+"end": 323.1,
+"shot": "a3_alex"
+},
+{
+"text": "He trains it on two NVIDIA gaming cards, using CUDA.",
+"start": 323.3,
+"end": 326.21,
+"shot": "a3_alex"
+},
+{
+"text": "Their network, AlexNet, wins by a mile. It gets about fifteen percent wrong, against twenty-six percent for the runner-up.",
+"start": 326.56,
+"end": 333.24,
+"shot": "a3_win"
+},
+{
+"text": "The whole field sees it at once. Neural networks need exactly the kind of maths that graphics chips do.",
+"start": 333.44,
+"end": 338.96,
+"shot": "a3_win"
+},
+{
+"text": "For years, gamers have been paying for the hardware AI would need, without knowing it. You're welcome, science.",
+"start": 339.16,
+"end": 344.93,
+"shot": "a3_win"
+},
+{
+"text": "Jensen, by now never seen without his black leather jacket, turns the whole company toward AI. Its new DGX-1 is an AI supercomputer in a single box.",
+"start": 345.28,
+"end": 354.49,
+"shot": "a3_dgx"
+},
+{
+"text": "In 2016, he delivers the first one himself, to a small new lab called OpenAI.",
+"start": 354.69,
+"end": 359.73,
+"shot": "a3_dgx"
+},
+{
+"text": "He signs the lid, like a birthday card.",
+"start": 359.93,
+"end": 362.13,
+"shot": "a3_dgx"
+},
+{
+"text": "Then crypto miners discover the same chips. They earn digital coins by running the same kind of math, nonstop. They buy every card in the stores, and gamers can't find one at any price. The counter passes a hundred billion.",
+"start": 362.48,
+"end": 374.54,
+"shot": "a3_crypto"
+},
+{
+"text": "In 2018, crypto crashes. The miners stop buying, and NVIDIA is left with a warehouse full of cards nobody wants.",
+"start": 374.74,
+"end": 381.28,
+"shot": "a3_crypto"
+},
+{
+"text": "Jensen has a bigger idea anyway. One chip is fast, but the future needs thousands of them working as one machine.",
+"start": 381.63,
+"end": 388.02,
+"shot": "a3_mellanox"
+},
+{
+"text": "In 2019, NVIDIA agrees to buy Mellanox, an Israeli company that wires computers together. The price is six point nine billion.",
+"start": 388.22,
+"end": 395.53,
+"shot": "a3_mellanox"
+},
+{
+"text": "In 2020, he aims higher. Arm is the British company whose designs are inside almost every phone on Earth. NVIDIA offers forty billion for it.",
+"start": 395.88,
+"end": 403.94,
+"shot": "a3_arm"
+},
+{
+"text": "Rivals and regulators in America, Europe and Britain fight it for a year and a half. In February 2022, NVIDIA gives up.",
+"start": 404.14,
+"end": 411.34,
+"shot": "a3_arm"
+},
+{
+"text": "That's a lot of money to be told no.",
+"start": 411.54,
+"end": 413.26,
+"shot": "a3_arm"
+},
+{
+"text": "That year, chip stocks slump, and the counter loses half its value. NVIDIA is big and rich, but it's still mostly a company that makes gaming cards.",
+"start": 413.61,
+"end": 421.39,
+"shot": "a3_2022"
+},
+{
+"text": "Then someone types a question into a chat box.",
+"start": 421.74,
+"end": 424.04,
+"shot": "a4_card"
+},
+{
+"text": "In November 2022, OpenAI releases ChatGPT. Yes, the lab with the signed DGX-1. Within two months, a hundred million people are using it.",
+"start": 424.39,
+"end": 433.78,
+"shot": "a4_chatgpt"
+},
+{
+"text": "Every answer it gives runs on thousands of graphics processors wired together, exactly the machine Jensen has been building. Most of them are NVIDIA's.",
+"start": 433.98,
+"end": 441.84,
+"shot": "a4_chatgpt"
+},
+{
+"text": "Every tech company wants NVIDIA's newest chip, the H100. There's a waiting list. Some startups even use their chips as collateral for loans.",
+"start": 442.19,
+"end": 449.83,
+"shot": "a4_h100"
+},
+{
+"text": "Imagine a bank taking your graphics card instead of your house.",
+"start": 450.03,
+"end": 453.12,
+"shot": "a4_h100"
+},
+{
+"text": "Here's the strange part. NVIDIA doesn't manufacture anything. It draws the designs, and a company called TSMC makes most of the chips, in factories in Taiwan.",
+"start": 453.47,
+"end": 462.3,
+"shot": "a4_tsmc"
+},
+{
+"text": "The island Jensen left as a boy now makes the most sought-after product on Earth.",
+"start": 462.5,
+"end": 466.25,
+"shot": "a4_tsmc"
+},
+{
+"text": "The bigger NVIDIA gets, the more governments care. Washington bans its best chips from China. The fear is what China's military could do with them.",
+"start": 466.6,
+"end": 474.0,
+"shot": "a4_china"
+},
+{
+"text": "NVIDIA designs weaker models that fit the rules, and Washington tightens the rules again. A huge market keeps slipping out of reach.",
+"start": 474.2,
+"end": 481.21,
+"shot": "a4_china"
+},
+{
+"text": "On May 30th, 2023, NVIDIA touches a trillion dollars, the first chipmaker ever to get there.",
+"start": 481.56,
+"end": 487.3,
+"shot": "a4_trillions"
+},
+{
+"text": "It doubles by March 2024.",
+"start": 487.5,
+"end": 489.45,
+"shot": "a4_trillions"
+},
+{
+"text": "In June it hits three, and two weeks later it passes Microsoft as the most valuable company in the world.",
+"start": 489.65,
+"end": 494.93,
+"shot": "a4_trillions"
+},
+{
+"text": "My counter can barely keep up. Jensen, still in his black leather jacket, now fills arenas like a rock star.",
+"start": 495.13,
+"end": 501.0,
+"shot": "a4_trillions"
+},
+{
+"text": "His next design, Blackwell, is sold out before it ships.",
+"start": 501.2,
+"end": 504.61,
+"shot": "a4_trillions"
+},
+{
+"text": "In January 2025, a Chinese lab called DeepSeek says it has trained a powerful AI with far fewer chips than its rivals use. In one day, NVIDIA loses nearly six hundred billion dollars in market value, more than any company had ever lost.",
+"start": 504.96,
+"end": 520.18,
+"shot": "a4_deepseek"
+},
+{
+"text": "Within months, the buyers are back.",
+"start": 520.38,
+"end": 522.23,
+"shot": "a4_deepseek"
+},
+{
+"text": "In July 2025, NVIDIA becomes the first company ever worth four trillion. That October, it's the first worth five.",
+"start": 522.58,
+"end": 529.9,
+"shot": "a4_top"
+},
+{
+"text": "On October 5th, 2026, it closes at about five point seven six trillion.",
+"start": 530.1,
+"end": 535.11,
+"shot": "a4_top"
+},
+{
+"text": "That's the number from the start of this video.",
+"start": 535.61,
+"end": 537.57,
+"shot": "a4_top"
+},
+{
+"text": "The last part of the story is still unfolding, and some of it has only been reported, not proven. I'll say which is which.",
+"start": 537.92,
+"end": 544.17,
+"shot": "a5_card"
+},
+{
+"text": "Three weeks after the record, the trouble starts with a woman named Alice Huang. She used to be an executive at a company that buys NVIDIA chips, and she isn't related to Jensen.",
+"start": 544.52,
+"end": 553.67,
+"shot": "a5_report"
+},
+{
+"text": "The New York Times reports that American intelligence suspects her of passing information to China. NVIDIA rejects the report, and nothing has been proven.",
+"start": 553.87,
+"end": 561.53,
+"shot": "a5_report"
+},
+{
+"text": "The same report says she grew close to Jensen.",
+"start": 561.73,
+"end": 564.06,
+"shot": "a5_report"
+},
+{
+"text": "On November 8th, Jensen sends an email to his staff. In it, he admits to an affair, without naming the woman.",
+"start": 564.41,
+"end": 570.44,
+"shot": "a5_email"
+},
+{
+"text": "Reporters identify her as Alice Huang. NVIDIA's board orders an independent investigation.",
+"start": 570.64,
+"end": 575.94,
+"shot": "a5_email"
+},
+{
+"text": "Three days later, the Times reports a second affair, with an NVIDIA vice president who worked under him. That same day, the board accepts his resignation.",
+"start": 576.29,
+"end": 584.12,
+"shot": "a5_resign"
+},
+{
+"text": "The company announces it the next morning and gives no reason. Its finance chief, Colette Kress, becomes the interim CEO.",
+"start": 584.32,
+"end": 591.07,
+"shot": "a5_resign"
+},
+{
+"text": "On November 17th, NVIDIA reports results that beat Wall Street's forecasts. The next day, the stock falls anyway.",
+"start": 591.42,
+"end": 598.19,
+"shot": "a5_number"
+},
+{
+"text": "The counter reads about three point six five trillion. Two trillion dollars below the top, in six weeks.",
+"start": 598.39,
+"end": 603.83,
+"shot": "a5_number"
+},
+{
+"text": "For thirty years, Jensen warned his staff they were thirty days from going out of business.",
+"start": 604.18,
+"end": 608.69,
+"shot": "a5_thirty"
+},
+{
+"text": "In the end, it wasn't NVIDIA that ran out of time.",
+"start": 609.29,
+"end": 612.01,
+"shot": "a5_thirty"
+},
+{
+"text": "Look back at the counter, and you'll see the same habit saving NVIDIA again and again. Jensen kills the wrong chip before it kills the company. He pays for CUDA through six lean years. He bets on AI before almost anyone.",
+"start": 612.36,
+"end": 624.28,
+"shot": "end_recap"
+},
+{
+"text": "The luck shows up late every time, and they're still standing when it does.",
+"start": 624.48,
+"end": 628.02,
+"shot": "end_recap"
+},
+{
+"text": "In 2023, Denny's put a plaque above that booth: the booth that launched a trillion-dollar company.",
+"start": 628.37,
+"end": 633.78,
+"shot": "end_booth"
+},
+{
+"text": "The day his exit was announced, they took it down. Two days later, they promised to put it back.",
+"start": 633.98,
+"end": 638.91,
+"shot": "end_booth"
+},
+{
+"text": "Three engineers, bottomless cups of coffee and forty thousand dollars. They named the company after envy, and for a while, the whole world was envious.",
+"start": 639.11,
+"end": 647.14,
+"shot": "end_booth"
+},
+{
+"text": "Can NVIDIA stay on top without the man in the leather jacket? Tell me what you think in the comments.",
+"start": 647.49,
+"end": 652.14,
+"shot": "end_question"
+}
+],
+"counter": [
+[
+0.6,
+5760000000000
+],
+[
+13.5,
+40000
+],
+[
+184.18,
+960000000
+],
+[
+226.49,
+6440000000
+],
+[
+229.82,
+1200000000
+],
+[
+272.6,
+18900000000
+],
+[
+277.83,
+4330000000
+],
+[
+326.56,
+7660000000
+],
+[
+345.28,
+57500000000
+],
+[
+362.48,
+117000000000
+],
+[
+374.74,
+81400000000
+],
+[
+413.61,
+364000000000
+],
+[
+481.56,
+1000000000000
+],
+[
+487.5,
+2000000000000
+],
+[
+489.65,
+3340000000000
+],
+[
+522.58,
+5000000000000
+],
+[
+530.1,
+5760000000000
+],
+[
+591.42,
+3650000000000
+],
+[
+628.37,
+40000
+]
+],
+"cards": [
+{
+"text": "THE ENTIRE HISTORY OF NVIDIA",
+"t": 25.66,
+"shot": "title"
+},
+{
+"text": "ACT I · THIRTY DAYS",
+"t": 32.7,
+"shot": "a1_card"
+},
+{
+"text": "ACT II · THE GRAPHICS WAR",
+"t": 182.35,
+"shot": "a2_card"
+},
+{
+"text": "ACT III · THE ACCIDENTAL AI COMPANY",
+"t": 297.84,
+"shot": "a3_card"
+},
+{
+"text": "ACT IV · THE ROCKET",
+"t": 421.74,
+"shot": "a4_card"
+},
+{
+"text": "ACT V · THE FALL",
+"t": 537.92,
+"shot": "a5_card"
+},
+{
+"text": "\"My will to survive exceeds almost everybody else's will to kill me.\" Jensen Huang, 2003",
+"t": 612.36,
+"shot": "end_recap"
+}
+]
+}

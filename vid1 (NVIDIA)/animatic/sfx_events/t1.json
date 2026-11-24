@@ -1,0 +1,929 @@
+[
+{
+"section": "Act I \u00b7 Kentucky"
+},
+{
+"bed": "birds-morning",
+"from": "shot:a1_card",
+"to": "end:a1_kid",
+"gain": -21,
+"see": "Green Kentucky hills around the school"
+},
+{
+"at": "cut:a1_card:school_gate+0.4",
+"sfx": "grass-step",
+"gain": -15,
+"see": "The boy's step on the path to the school (1)",
+"len": 0.5
+},
+{
+"at": "cut:a1_card:school_gate+1.2",
+"sfx": "grass-step",
+"gain": -15,
+"see": "The boy's step on the path to the school (2)",
+"len": 0.5
+},
+{
+"at": "cut:a1_card:school_gate+2.0",
+"sfx": "grass-step",
+"gain": -15,
+"see": "The boy's step on the path to the school (3)",
+"len": 0.5
+},
+{
+"at": "cut:a1_card:school_gate+2.8",
+"sfx": "grass-step",
+"gain": -15,
+"see": "The boy's step on the path to the school (4)",
+"len": 0.5
+},
+{
+"at": "cut:a1_kid:bus_stop+0.0",
+"sfx": "truck-accelerates",
+"gain": -8,
+"see": "The school bus pulls away from the two boys",
+"len": 2.8,
+"pan": [
+0.3,
+1.0
+]
+},
+{
+"at": "cut:a1_kid:plane_map+0.1",
+"sfx": "plane-low-flyover",
+"gain": -10,
+"see": "A little plane flies the dotted line to America",
+"len": 2.5,
+"pan": [
+-0.7,
+0.7
+]
+},
+{
+"at": "cut:a1_kid:brothers+0.6",
+"sfx": "sweep-small",
+"gain": -14,
+"see": "The older brother takes his hand",
+"len": 0.4
+},
+{
+"at": "cut:a1_kid:school_low+0.1",
+"sfx": "church-bell-hit",
+"gain": -8,
+"see": "The school bell swings over the two boys",
+"len": 1.8
+},
+{
+"section": "Act I \u00b7 The bathrooms"
+},
+{
+"at": "cut:a1_toilets:bath_wide+0.0",
+"sfx": "rattle-shaker",
+"gain": -12,
+"see": "Jensen scrubs the toilet with the brush",
+"len": 1.6
+},
+{
+"at": "cut:a1_toilets:bath_days+0.0",
+"sfx": "paper-flick",
+"gain": -11,
+"see": "The day card flips (MON)",
+"len": 0.3
+},
+{
+"at": "cut:a1_toilets:bath_days+0.3",
+"sfx": "paper-flick",
+"gain": -11,
+"see": "The day card flips (TUE)",
+"len": 0.3
+},
+{
+"at": "cut:a1_toilets:bath_days+0.6",
+"sfx": "paper-flick",
+"gain": -11,
+"see": "The day card flips (WED)",
+"len": 0.3
+},
+{
+"at": "cut:a1_toilets:bath_days+0.9",
+"sfx": "paper-flick",
+"gain": -11,
+"see": "The day card flips (THU)",
+"len": 0.3
+},
+{
+"at": "cut:a1_toilets:bath_days+1.2",
+"sfx": "paper-flick",
+"gain": -11,
+"see": "The day card flips (FRI)",
+"len": 0.3
+},
+{
+"at": "cut:a1_toilets:bath_days+1.5",
+"sfx": "paper-flick",
+"gain": -11,
+"see": "The day card flips (SAT)",
+"len": 0.3
+},
+{
+"at": "cut:a1_toilets:bath_days+1.8",
+"sfx": "paper-flick",
+"gain": -11,
+"see": "The day card flips (SUN)",
+"len": 0.3
+},
+{
+"at": "word:a1_toilets:billionaire+0.35",
+"sfx": "sparkle-magic",
+"gain": -9,
+"see": "He holds the brush up like a sword; it gleams",
+"len": 1.0
+},
+{
+"at": "word:a1_toilets:brush+0.55",
+"sfx": "splash-small",
+"gain": -12,
+"see": "The drip falls off the brush",
+"len": 0.6
+},
+{
+"section": "Act I \u00b7 Denny's and college"
+},
+{
+"at": "cut:a1_teen:dennys_day+2.9",
+"sfx": "shop-door-bell",
+"gain": -9,
+"see": "The teen opens the Denny's door",
+"len": 1.0
+},
+{
+"at": "cut:a1_teen:sink+0.1",
+"sfx": "splash-small",
+"gain": -12,
+"see": "Hands scrub a plate in the sink",
+"len": 1.4
+},
+{
+"at": "word:a1_teen:clears+0.1",
+"sfx": "lock-tap",
+"gain": -12,
+"see": "More plates land on the tower",
+"len": 0.3
+},
+{
+"at": "word:a1_teen:clears+0.35",
+"sfx": "lock-tap",
+"gain": -13,
+"see": "Another plate on the tower",
+"len": 0.3
+},
+{
+"at": "cut:a1_teen:pour+0.2",
+"sfx": "liquid-pour",
+"gain": -8,
+"see": "He pours coffee into the customer's cup",
+"len": 1.1
+},
+{
+"at": "cut:a1_teen:lecture+0.3",
+"sfx": "pen-writing",
+"gain": -13,
+"see": "Jensen takes notes in the front row",
+"len": 2.5
+},
+{
+"at": "cut:a1_teen:chip_desk+0.0",
+"sfx": "marker-line",
+"gain": -10,
+"see": "The pen draws the chip layout blocks",
+"len": 1.9
+},
+{
+"section": "Act I \u00b7 The booth"
+},
+{
+"bed": "tavern-crowd",
+"from": "shot:a1_meet",
+"to": "end:a1_found",
+"gain": -21,
+"see": "Quiet diner murmur around the booth"
+},
+{
+"at": "cut:a1_meet:booth_wide+0.1",
+"sfx": "short-wind-swoosh",
+"gain": -12,
+"see": "Jensen slides along the bench into the booth",
+"len": 0.8
+},
+{
+"at": "word:a1_meet:Chris+0.0",
+"sfx": "short-wind-swoosh",
+"gain": -13,
+"see": "Chris slides in",
+"len": 0.7
+},
+{
+"at": "word:a1_meet:Curtis+0.0",
+"sfx": "short-wind-swoosh",
+"gain": -13,
+"see": "Curtis slides in",
+"len": 0.6
+},
+{
+"at": "cut:a1_meet:pc_game+0.62",
+"sfx": "lock-tap",
+"gain": -14,
+"see": "The 3D game stutters to its next frame (1)",
+"len": 0.2
+},
+{
+"at": "cut:a1_meet:pc_game+1.25",
+"sfx": "lock-tap",
+"gain": -14,
+"see": "The 3D game stutters to its next frame (2)",
+"len": 0.2
+},
+{
+"at": "cut:a1_meet:pc_game+1.88",
+"sfx": "lock-tap",
+"gain": -14,
+"see": "The 3D game stutters to its next frame (3)",
+"len": 0.2
+},
+{
+"at": "cut:a1_meet:pc_game+2.50",
+"sfx": "lock-tap",
+"gain": -14,
+"see": "The 3D game stutters to its next frame (4)",
+"len": 0.2
+},
+{
+"at": "cut:a1_meet:pc_game+3.12",
+"sfx": "lock-tap",
+"gain": -14,
+"see": "The 3D game stutters to its next frame (5)",
+"len": 0.2
+},
+{
+"at": "cut:a1_meet:pc_game+3.75",
+"sfx": "lock-tap",
+"gain": -14,
+"see": "The 3D game stutters to its next frame (6)",
+"len": 0.2
+},
+{
+"at": "cut:a1_meet:cpu_sweat+0.0",
+"sfx": "pen-writing",
+"gain": -11,
+"see": "The sweating CPU draws one triangle at a time",
+"len": 2.0
+},
+{
+"at": "cut:a1_meet:napkin+0.1",
+"sfx": "pen-writing",
+"gain": -8,
+"see": "Jensen's pen draws a chip on the napkin",
+"len": 1.8
+},
+{
+"at": "word:a1_meet:draw#2+0.0",
+"sfx": "marker-line",
+"gain": -10,
+"see": "He writes DRAW in the middle",
+"len": 0.6
+},
+{
+"bed": "city-night",
+"from": "cut:a1_meet:dennys_ext",
+"to": "cut:a1_meet:booth_clock",
+"gain": -17,
+"see": "Night street outside the San Jose Denny's"
+},
+{
+"at": "cut:a1_meet:dennys_ext+0.0",
+"sfx": "road-traffic",
+"gain": -12,
+"see": "A car's lights pass the diner",
+"len": 3.0,
+"pan": [
+-0.8,
+0.8
+]
+},
+{
+"at": "cut:a1_meet:booth_clock+0.0",
+"sfx": "liquid-pour",
+"gain": -9,
+"see": "The waitress pours a refill",
+"len": 1.5
+},
+{
+"at": "word:a1_meet:hours+0.0",
+"sfx": "dial-knob-spin",
+"gain": -9,
+"see": "The wall clock spins forward three hours",
+"len": 1.0
+},
+{
+"at": "cut:a1_found:booth_shake+1.35",
+"sfx": "drum-impact-subtle",
+"gain": -8,
+"see": "Three hands meet over the table"
+},
+{
+"at": "word:a1_found:official+0.0",
+"sfx": "sparkle-whoosh",
+"gain": -10,
+"see": "They shake on it",
+"len": 1.2
+},
+{
+"at": "cut:a1_found:booth_cash+0.1",
+"sfx": "paper-slide",
+"gain": -8,
+"see": "Jensen's bills slide to the middle",
+"len": 0.8
+},
+{
+"at": "cut:a1_found:booth_cash+0.4",
+"sfx": "coin-slide",
+"gain": -9,
+"see": "Chris's coins slide to the middle",
+"len": 0.8
+},
+{
+"at": "cut:a1_found:booth_cash+0.7",
+"sfx": "paper-slide",
+"gain": -9,
+"see": "Curtis's savings book slides in",
+"len": 0.8
+},
+{
+"at": "cut:a1_found:calc+0.05",
+"sfx": "typewriter-click",
+"gain": -8,
+"see": "A finger presses the calculator key",
+"len": 0.3
+},
+{
+"at": "cut:a1_found:calc+0.3",
+"sfx": "sweep-small",
+"gain": -12,
+"see": "The digits drop away to 0",
+"len": 0.7
+},
+{
+"section": "Act I \u00b7 The name and the NV1"
+},
+{
+"at": "cut:a1_name:office_wide+0.0",
+"sfx": "keyboard-typing",
+"gain": -11,
+"see": "The three founders type at their desks",
+"len": 1.3
+},
+{
+"at": "cut:a1_name:screen_files+0.0",
+"sfx": "pop-explainer",
+"gain": -14,
+"see": "The file list appears",
+"len": 0.4
+},
+{
+"at": "cut:a1_name:screen_files+1.0",
+"sfx": "typewriter-click",
+"gain": -12,
+"see": "The cursor clicks the first file",
+"len": 0.3
+},
+{
+"at": "cut:a1_name:name_board+0.2",
+"sfx": "marker-line",
+"gain": -9,
+"see": "Jensen crosses out HUAPRIMAL",
+"len": 0.4
+},
+{
+"at": "word:a1_name:letters+0.0",
+"sfx": "marker-line",
+"gain": -9,
+"see": "He writes NV . . . ?",
+"len": 0.6
+},
+{
+"at": "cut:a1_name:latin_book+0.1",
+"sfx": "paper-page-big",
+"gain": -6,
+"see": "The fat Latin dictionary flips open"
+},
+{
+"at": "cut:a1_name:latin_book+0.6",
+"sfx": "paper-flick",
+"gain": -11,
+"see": "Pages flip",
+"len": 0.5
+},
+{
+"at": "word:a1_name:Invidia+0.0",
+"sfx": "sparkle-magic",
+"gain": -10,
+"see": "INVIDIA lights up on the page",
+"len": 1.0
+},
+{
+"at": "cut:a1_name:name_envy+0.0",
+"sfx": "sweep-small",
+"gain": -10,
+"see": "The eraser wipes off the first I",
+"len": 0.4
+},
+{
+"at": "word:a1_name:envy+0.0",
+"sfx": "magic-glitter",
+"gain": -10,
+"see": "The friends' eyes turn green",
+"len": 1.0
+},
+{
+"at": "cut:a1_nv1:lab_wide+0.3",
+"sfx": "papers-moving",
+"gain": -10,
+"see": "Curtis lifts the card out of the box",
+"len": 0.8
+},
+{
+"at": "cut:a1_nv1:lab_wide+0.9",
+"sfx": "choir-shine",
+"gain": -10,
+"see": "The NV1 card shines in his hand",
+"len": 1.2
+},
+{
+"at": "word:a1_nv1:first+0.6",
+"sfx": "drum-impact-subtle",
+"gain": -9,
+"see": "The NV1 card lands on the cloth"
+},
+{
+"at": "word:a1_nv1:NV1+0.0",
+"sfx": "sparkle-whoosh",
+"gain": -9,
+"see": "A shine sweeps across the card",
+"len": 1.0
+},
+{
+"at": "word:a1_nv1:bet-0.4",
+"sfx": "lock-tap",
+"gain": -10,
+"see": "The die bounces",
+"len": 0.2
+},
+{
+"at": "word:a1_nv1:bet+0.0",
+"sfx": "wood-hard-hit",
+"gain": -10,
+"see": "The die stops beside the card",
+"len": 0.4
+},
+{
+"at": "cut:a1_nv1:tri_screens+0.0",
+"sfx": "typewriter-soft",
+"gain": -14,
+"see": "Triangle worlds build up on the rival screens",
+"len": 2.5
+},
+{
+"at": "word:a1_nv1:curved+0.0",
+"sfx": "magic-glitter",
+"gain": -11,
+"see": "The smooth teapot shimmers on Curtis's screen",
+"len": 1.0
+},
+{
+"at": "cut:a1_nv1:ms_letter+0.1",
+"sfx": "paper-slide",
+"gain": -6,
+"see": "The Microsoft letter slides onto the desk",
+"len": 0.8
+},
+{
+"at": "cut:a1_nv1:dx_sign+0.0",
+"sfx": "wood-plank-pile",
+"gain": -10,
+"see": "The tower of triangles stacks up",
+"len": 0.9
+},
+{
+"at": "word:a1_nv1:DirectX+0.25",
+"sfx": "metal-plate-drop",
+"gain": -6,
+"see": "The DIRECTX sign lands on top",
+"peak": true
+},
+{
+"at": "word:a1_nv1:triangles#2+0.0",
+"sfx": "suspense-bass",
+"gain": -10,
+"see": "Jensen's smile drops",
+"len": 1.5
+},
+{
+"section": "Act I \u00b7 The flop"
+},
+{
+"at": "word:a1_flop:brilliant+0.0",
+"sfx": "sparkle-magic",
+"gain": -11,
+"see": "The NV1 box glints on the shelf",
+"len": 0.8
+},
+{
+"at": "word:a1_flop:speaks+0.0",
+"sfx": "pop-bubble",
+"gain": -10,
+"see": "A bubble of squiggles pops out of the box",
+"len": 0.5
+},
+{
+"at": "cut:a1_flop:shop_shelf+0.0",
+"sfx": "footsteps-tunnel",
+"gain": -14,
+"see": "A shopper walks past the NV1 shelf",
+"len": 2.0,
+"pan": [
+0.8,
+-0.8
+]
+},
+{
+"at": "word:a1_flop:sell+0.6",
+"sfx": "wood-hard-hit",
+"gain": -6,
+"see": "An NV1 box falls off the stack",
+"peak": true
+},
+{
+"section": "Act I \u00b7 Sega"
+},
+{
+"at": "cut:a1_sega1:contract+0.35",
+"sfx": "metal-tap-pin",
+"gain": -6,
+"see": "A hand pins the Sega contract to the wall"
+},
+{
+"at": "cut:a1_sega1:console+0.35",
+"sfx": "impact-blow",
+"gain": -8,
+"see": "The NEXT MACHINE box drops in"
+},
+{
+"at": "word:a1_sega1:hired+0.0",
+"sfx": "bonus-win",
+"gain": -10,
+"see": "The team cheers around the glowing contract",
+"len": 1.2
+},
+{
+"at": "word:a1_sega1:problem+0.0",
+"sfx": "marker-line",
+"gain": -8,
+"see": "A red circle goes round the problem",
+"len": 0.6
+},
+{
+"at": "word:a1_sega1:dead+0.2",
+"sfx": "stamp-thud",
+"gain": -4,
+"see": "The DEAD END sign slaps onto the diagram"
+},
+{
+"at": "word:a1_sega1:NV1-0.6",
+"sfx": "quick-swoosh-accent",
+"gain": -12,
+"see": "The engineers turn to Jensen",
+"len": 0.5
+},
+{
+"bed": "road-traffic",
+"from": "shot:a1_sega2",
+"to": "cut:a1_sega2:sega_wide",
+"gain": -19,
+"see": "Tokyo street below the Sega tower"
+},
+{
+"bed": "suspense-ambience",
+"from": "cut:a1_sega2:sega_wide",
+"to": "end:a1_sega3",
+"gain": -23,
+"see": "The quiet, tense president's office"
+},
+{
+"at": "cut:a1_sega2:sega_wide+0.0",
+"sfx": "footsteps-tunnel",
+"gain": -12,
+"see": "Jensen walks into the long office",
+"len": 1.8,
+"pan": [
+-0.8,
+-0.2
+]
+},
+{
+"at": "cut:a1_sega2:bow+0.1",
+"sfx": "sweep-small",
+"gain": -13,
+"see": "Jensen bows deeply",
+"len": 0.5
+},
+{
+"at": "word:a1_sega2:wrong+0.0",
+"sfx": "drum-impact-subtle",
+"gain": -10,
+"see": "Irimajiri's eyes go wide"
+},
+{
+"at": "cut:a1_sega2:sega_ots+0.1",
+"sfx": "sweep-small",
+"gain": -14,
+"see": "Jensen straightens up",
+"len": 0.5
+},
+{
+"at": "word:a1_sega2:paid-0.1",
+"sfx": "short-wind-swoosh",
+"gain": -12,
+"see": "Jensen holds out an open hand",
+"len": 0.6
+},
+{
+"at": "word:a1_sega2:NVIDIA#2+0.3",
+"sfx": "splash-small",
+"gain": -8,
+"see": "The NVIDIA sign starts to sink",
+"len": 0.8
+},
+{
+"at": "word:a1_sega2:under+0.0",
+"sfx": "pop-bubble",
+"gain": -12,
+"see": "Bubbles rise as it goes under",
+"len": 0.5
+},
+{
+"at": "cut:a1_sega3:sega_wide+0.0",
+"sfx": "wall-clock-tick",
+"gain": -10,
+"see": "The wall clock ticks in the silence (1)",
+"len": 0.4
+},
+{
+"at": "cut:a1_sega3:sega_wide+1.0",
+"sfx": "wall-clock-tick",
+"gain": -10,
+"see": "The wall clock ticks in the silence (2)",
+"len": 0.4
+},
+{
+"at": "cut:a1_sega3:sega_wide+2.0",
+"sfx": "wall-clock-tick",
+"gain": -10,
+"see": "The wall clock ticks in the silence (3)",
+"len": 0.4
+},
+{
+"at": "cut:a1_sega3:iri_nod+0.1",
+"sfx": "sweep-small",
+"gain": -14,
+"see": "Irimajiri nods",
+"len": 0.4
+},
+{
+"at": "cut:a1_sega3:cheque+0.05",
+"sfx": "paper-slide",
+"gain": -6,
+"see": "The $5,000,000 cheque slides across the desk",
+"len": 0.9
+},
+{
+"at": "cut:a1_sega3:hourglass+0.05",
+"sfx": "whoosh-air",
+"gain": -10,
+"see": "The hourglass flips over",
+"len": 0.6
+},
+{
+"at": "cut:a1_sega3:hourglass+0.6",
+"sfx": "rattle-shaker",
+"gain": -16,
+"see": "Sand starts running",
+"len": 2.5
+},
+{
+"at": "cut:a1_sega3:cheque_fly+0.0",
+"sfx": "paper-flick",
+"gain": -10,
+"see": "The cheque flutters up out of Jensen's hand",
+"len": 0.5
+},
+{
+"at": "word:a1_sega3:counter-0.1",
+"sfx": "boing",
+"gain": -8,
+"see": "The cheque bounces off the counter in the corner",
+"len": 0.8
+},
+{
+"section": "Act I \u00b7 Thirty days"
+},
+{
+"bed": "office-ambience",
+"from": "shot:a1_thirty",
+"to": "end:a1_riva",
+"gain": -23,
+"see": "The NVIDIA lab"
+},
+{
+"at": "cut:a1_thirty:lab_desks+0.0",
+"sfx": "footsteps-tunnel",
+"gain": -14,
+"see": "Staff carry boxes out toward the door",
+"len": 1.4,
+"pan": [
+0.2,
+0.9
+]
+},
+{
+"at": "word:a1_thirty:half+0.25",
+"sfx": "light-switch",
+"gain": -12,
+"see": "An empty desk's monitor goes dark"
+},
+{
+"at": "word:a1_thirty:half+0.75",
+"sfx": "light-switch",
+"gain": -13,
+"see": "Another monitor goes dark"
+},
+{
+"at": "cut:a1_thirty:calendar+0.0",
+"sfx": "marker-line",
+"gain": -8,
+"see": "The pen crosses off the days",
+"len": 1.7
+},
+{
+"at": "cut:a1_thirty:board_30+0.3",
+"sfx": "marker-line",
+"gain": -6,
+"see": "Jensen writes a big 30 on the whiteboard",
+"len": 1.4
+},
+{
+"at": "cut:a1_thirty:years+0.45",
+"sfx": "paper-flick",
+"gain": -10,
+"see": "The calendar flips to 1998",
+"len": 0.3
+},
+{
+"at": "cut:a1_thirty:years+0.9",
+"sfx": "paper-flick",
+"gain": -10,
+"see": "The calendar flips to 1999",
+"len": 0.3
+},
+{
+"at": "word:a1_thirty:thirty+0.0",
+"sfx": "suspense-bass",
+"gain": -10,
+"see": "The 30 glows red behind the team",
+"len": 2.0
+},
+{
+"section": "Act I \u00b7 RIVA 128"
+},
+{
+"at": "cut:a1_riva:lab_clock+0.0",
+"sfx": "wall-clock-tick",
+"gain": -6,
+"see": "The wall clock ticks fast",
+"len": 1.0
+},
+{
+"at": "cut:a1_riva:lab_night+0.0",
+"sfx": "keyboard-typing",
+"gain": -9,
+"see": "The team types through the night",
+"len": 3.0
+},
+{
+"at": "word:a1_riva:Triangles+0.0",
+"sfx": "pop-hard",
+"gain": -8,
+"see": "The triangle icon pops in"
+},
+{
+"at": "word:a1_riva:DirectX+0.0",
+"sfx": "pop-hard",
+"gain": -8,
+"see": "The DIRECTX icon pops in"
+},
+{
+"at": "word:a1_riva:speed+0.0",
+"sfx": "pop-hard",
+"gain": -8,
+"see": "The speed arrow pops in"
+},
+{
+"at": "word:a1_riva:RIVA+0.35",
+"sfx": "impact-blow",
+"gain": -4,
+"see": "The RIVA 128 box lands",
+"peak": true
+},
+{
+"at": "word:a1_riva:RIVA+0.45",
+"sfx": "choir-shine",
+"gain": -9,
+"see": "The box shines",
+"len": 1.5
+},
+{
+"at": "word:a1_riva:sells+0.0",
+"sfx": "quick-swoosh-accent",
+"gain": -10,
+"see": "Hands grab the box from both sides",
+"len": 0.5
+},
+{
+"at": "cut:a1_riva:shop_empty+0.225",
+"sfx": "sweep-small",
+"gain": -13,
+"see": "A row of RIVA boxes vanishes off the shelf (1)",
+"len": 0.25
+},
+{
+"at": "cut:a1_riva:shop_empty+0.450",
+"sfx": "sweep-small",
+"gain": -13,
+"see": "A row of RIVA boxes vanishes off the shelf (2)",
+"len": 0.25
+},
+{
+"at": "cut:a1_riva:shop_empty+0.675",
+"sfx": "sweep-small",
+"gain": -13,
+"see": "A row of RIVA boxes vanishes off the shelf (3)",
+"len": 0.25
+},
+{
+"at": "cut:a1_riva:shop_empty+0.900",
+"sfx": "sweep-small",
+"gain": -13,
+"see": "A row of RIVA boxes vanishes off the shelf (4)",
+"len": 0.25
+},
+{
+"at": "cut:a1_riva:shop_empty+1.125",
+"sfx": "sweep-small",
+"gain": -13,
+"see": "A row of RIVA boxes vanishes off the shelf (5)",
+"len": 0.25
+},
+{
+"at": "cut:a1_riva:shop_empty+1.350",
+"sfx": "sweep-small",
+"gain": -13,
+"see": "A row of RIVA boxes vanishes off the shelf (6)",
+"len": 0.25
+},
+{
+"at": "cut:a1_riva:shop_empty+1.575",
+"sfx": "sweep-small",
+"gain": -13,
+"see": "A row of RIVA boxes vanishes off the shelf (7)",
+"len": 0.25
+},
+{
+"at": "cut:a1_riva:shop_empty+0.0",
+"sfx": "slot-machine-wheel",
+"gain": -13,
+"see": "The SOLD tally rolls up to 1,000,000",
+"len": 1.75
+},
+{
+"at": "word:a1_riva:survive+0.15",
+"sfx": "breathing-strong",
+"gain": -8,
+"see": "Jensen breathes out, a puff of breath",
+"len": 1.0
+},
+{
+"at": "word:a1_riva:survive+0.45",
+"sfx": "drum-impact-subtle",
+"gain": -11,
+"see": "He drops into his chair"
+}
+]

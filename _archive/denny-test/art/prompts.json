@@ -1,0 +1,54 @@
+{
+ "dn_ext": {
+  "batch": 1,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [],
+  "prompt": "Background art for a 2D cartoon business-history YouTube video. Hand-drawn comic illustration: clean confident black ink outlines, light ink hatching in the shadows, warm saturated colours with soft cel shading, rich detail and lots of lived-in props, like a graphic-novel webcomic background. Absolutely NO people, NO characters, NO animals anywhere. NO readable text, NO letters, NO numbers, NO logos. SCENE: an American roadside Denny's-style 24-hour diner in East San Jose, California, at dusk in 1993. Straight-on, eye-level wide view across the parking lot: the low diner building with big warm-lit windows, red-and-cream walls, a tall yellow roadside pole sign on the right with a BLANK sign face, a few early-1990s sedans parked at the edges, palm trees and orange-purple evening sky, street lamps just switching on. The empty parking lot fills the bottom third and is clear in the middle (characters will be added later)."
+ },
+ "dn_booth": {
+  "batch": 1,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "img/dn_ext.jpg"
+  ],
+  "prompt": "Background art for a 2D cartoon business-history YouTube video. Hand-drawn comic illustration: clean confident black ink outlines, light ink hatching in the shadows, warm saturated colours with soft cel shading, rich detail and lots of lived-in props, like a graphic-novel webcomic background. Absolutely NO people, NO characters, NO animals anywhere. NO readable text, NO letters, NO numbers, NO logos. Same diner as the reference image, now INSIDE at night in 1993, same drawing style and colours. Straight-on, eye-level view of ONE diner booth like a theatre stage: a long red vinyl bench seat against the back wall across the middle of the image, a big window above it showing the dark parking lot and the glowing pole sign, a hanging pendant lamp casting a warm pool of light, framed small pictures on the wall, a coffee counter with stools and a coffee machine visible far right. There is NO table: the bottom third is the empty dark-red tiled floor in front of the bench (a table and characters will be added later). The bench seat is empty."
+ },
+ "st_flat": {
+  "batch": 2,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "img/dn_booth.jpg"
+  ],
+  "prompt": "Redraw the reference image: the SAME diner booth, same camera, same layout (long bench across the middle, big window above with the parking lot and glowing pole sign, pendant lamp, framed pictures left, coffee counter and stools right, empty floor in the bottom third, NO table). Absolutely NO people, NO characters, NO readable text, NO logos. Change ONLY the art style to: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for lamp light, like a polished explainer-video background."
+ },
+ "st_engr": {
+  "batch": 2,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "img/dn_booth.jpg"
+  ],
+  "prompt": "Redraw the reference image: the SAME diner booth, same camera, same layout (long bench across the middle, big window above with the parking lot and glowing pole sign, pendant lamp, framed pictures left, coffee counter and stools right, empty floor in the bottom third, NO table). Absolutely NO people, NO characters, NO readable text, NO logos. Change ONLY the art style to: vintage newspaper ENGRAVING / pen-and-ink etching with fine cross-hatching and stippling, sepia ink on aged cream paper, a few muted hand-tinted colour washes (faded red on the bench, warm yellow lamp glow), like a 19th-century illustrated magazine plate."
+ },
+ "st_dior": {
+  "batch": 2,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "img/dn_booth.jpg"
+  ],
+  "prompt": "Redraw the reference image: the SAME diner booth, same camera, same layout (long bench across the middle, big window above with the parking lot and glowing pole sign, pendant lamp, framed pictures left, coffee counter and stools right, empty floor in the bottom third, NO table). Absolutely NO people, NO characters, NO readable text, NO logos. Change ONLY the art style to: a MINIATURE DIORAMA: the booth built as a small cut-away room-box model seen from slightly above at three-quarter angle, soft 3D clay-and-wood model look, tilt-shift shallow depth of field, soft warm studio light, the room-box edges visible against a plain dark backdrop, cosy toy-like detail."
+ },
+ "st_flat_ext": {
+  "batch": 3,
+  "arch": "gpt_image_2",
+  "model": "gpt-image-2.5-sunburst",
+  "refs": [
+   "img/dn_ext.jpg"
+  ],
+  "prompt": "Redraw the reference image: the SAME roadside diner at dusk, same camera and layout (the low building with lit windows and door on the right side, tall pole sign on the right with a BLANK yellow sign face, palm trees, two parked cars at the edges, the empty parking lot filling the bottom third). Absolutely NO people, NO characters, NO readable text, NO logos. Change ONLY the art style to: modern FLAT VECTOR illustration, simple geometric flat-colour shapes, clean thin dark outlines, one flat shadow tone per object, no texture, no hatching, smooth simple gradients only for lamp light, like a polished explainer-video background."
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "claims": [
+  {
+   "id": "F01",
+   "claim": "Born in Taiwan 1963; at ~9 sent with older brother to US, Oneida Baptist Institute, Kentucky; cleaned bathrooms. FACTCHECK #1"
+  },
+  {
+   "id": "F02",
+   "claim": "Age 15, Denny's in Portland, Oregon: dishwasher, busboy, waiter. blogs.nvidia.com/blog/nvidia-dennys-trillion/ (FACTCHECK #2)"
+  },
+  {
+   "id": "F03",
+   "claim": "Founded 5 Apr 1993 (IPO prospectus); Denny's 2484 Berryessa Rd, San Jose; ~$40,000 (Wikipedia only). FACTCHECK #3"
+  },
+  {
+   "id": "F04",
+   "claim": "NV = next version; invidia = envy. Wikipedia Nvidia; Acquired. FACTCHECK #4"
+  },
+  {
+   "id": "F05",
+   "claim": "NV1 1995 quadratic surfaces; DirectX triangles. FACTCHECK #5"
+  },
+  {
+   "id": "F06",
+   "claim": "Sega: Jensen told CEO the approach was wrong; asked to be paid or go out of business; $5M as investment; 'gave us six months to live' (NTU 2023). FACTCHECK #6"
+  },
+  {
+   "id": "F07",
+   "claim": "'30 days from going out of business' motto; 1996 layoffs >half, ~100 to ~40. FACTCHECK #7"
+  },
+  {
+   "id": "F08",
+   "claim": "RIVA 128 Aug 1997, ~1M units in 4 months. FACTCHECK #8"
+  },
+  {
+   "id": "F09",
+   "claim": "IPO 22 Jan 1999 at $12; end-1999 cap $0.96B (companiesmarketcap); GeForce 256 'world's first GPU' Aug/Oct 1999. FACTCHECK #9; SOURCES.md"
+  },
+  {
+   "id": "F10",
+   "claim": "Xbox deal Mar 2000 ($200M advance); 3dfx assets agreement 15 Dec 2000, ~$70M. FACTCHECK #10"
+  },
+  {
+   "id": "F11",
+   "claim": "End-2001 $6.44B, end-2002 $1.20B (companiesmarketcap). SOURCES.md"
+  },
+  {
+   "id": "F12",
+   "claim": "CUDA announced Nov 2006; >$1B invested (Wikipedia); 'shareholders were skeptical'; end-2007 $18.9B. FACTCHECK #11; SOURCES.md"
+  },
+  {
+   "id": "F13",
+   "claim": "8-K 2 Jul 2008 $150-200M charge; shares -31% (Fortune); end-2008 $4.33B. FACTCHECK #13"
+  },
+  {
+   "id": "F14",
+   "claim": "ImageNet 2012; AlexNet on two GTX 580 in Krizhevsky's bedroom; 15.3% vs 26.2% top-5 error; end-2012 $7.66B. FACTCHECK #14"
+  },
+  {
+   "id": "F15",
+   "claim": "First DGX-1 hand-delivered to OpenAI Aug 2016, signed 'To Elon and the OpenAI Team!'; end-2016 $57.5B. FACTCHECK #15"
+  },
+  {
+   "id": "F16",
+   "claim": "Crypto: end-2017 $117B, end-2018 $81.4B. SOURCES.md (crash narrative: re-check)"
+  },
+  {
+   "id": "F17",
+   "claim": "Arm $40B announced Sep 2020, terminated Feb 2022. SOURCES.md (mem: re-check)"
+  },
+  {
+   "id": "F18",
+   "claim": "End-2022 $364B (companiesmarketcap). SOURCES.md"
+  },
+  {
+   "id": "F19",
+   "claim": "ChatGPT Nov 2022, 100M users in ~2 months; H100 demand, chips as loan collateral. sourced in build/review/lore_checker.json (lore check 19 Nov)"
+  },
+  {
+   "id": "F20",
+   "claim": "$1T touched 30 May 2023; $2T close 1 Mar 2024; $3T 5 Jun 2024; passed Microsoft 18 Jun 2024 ($3.34T). FACTCHECK #17"
+  },
+  {
+   "id": "F21",
+   "claim": "DeepSeek 27 Jan 2025: ~$593B (Reuters) / $589B (Forbes), record one-day loss. FACTCHECK #17"
+  },
+  {
+   "id": "F22",
+   "claim": "$4T Jul 2025; $5T 29 Oct 2025; ~$5.76T close 5 Oct 2026. FACTCHECK #17; SOURCES.md"
+  },
+  {
+   "id": "F23",
+   "claim": "NYT 29 Oct 2026: US intelligence suspects Alice Huang (ex-Megaspeed); NVIDIA rejects. SOURCES.md (tweaktown)"
+  },
+  {
+   "id": "F24",
+   "claim": "8 Nov 2026 email admitting affair; reporting names Alice Huang; board investigation. SOURCES.md (DCD, Al Jazeera)"
+  },
+  {
+   "id": "F25",
+   "claim": "11 Nov NYT second affair (VP); board accepts resignation (8-K); 12 Nov announced, no reason; Kress interim CEO. SOURCES.md; FACTCHECK header"
+  },
+  {
+   "id": "F26",
+   "claim": "Earnings 17 Nov 2026 beat forecasts; 18 Nov close $150.96 (-2.89%), ~$3.65T. SOURCES.md; lore_checker.json"
+  },
+  {
+   "id": "F27",
+   "claim": "Plaque unveiled 26 Sep 2023 'The booth that launched a $1 trillion company'; removed 12 Nov 2026, Denny's said 14 Nov it will be reinstalled. FACTCHECK #16"
+  },
+  {
+   "id": "F28",
+   "claim": "Mellanox $6.9B announced Mar 2019. SOURCES.md (mem: re-check)"
+  },
+  {
+   "id": "F29",
+   "claim": "TSMC manufactures NVIDIA's chips in Taiwan. sourced in build/review/lore_checker.json (lore check 19 Nov) (common knowledge)"
+  },
+  {
+   "id": "F30",
+   "claim": "US export bans to China Oct 2022 / Oct 2023; weaker models (A800/H800/H20). sourced in build/review/lore_checker.json (lore check 19 Nov)"
+  },
+  {
+   "id": "F31",
+   "claim": "~$5.76T close 5 Oct 2026 ($238.90/share). SOURCES.md (investinglive)"
+  }
+ ]
+}
