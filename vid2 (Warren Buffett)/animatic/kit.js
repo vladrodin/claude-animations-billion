@@ -15,7 +15,7 @@ const GREEN = '#76b900', LIME = '#a6e35a', GOLD = '#ffd84a', RED = '#e74c3c';
 const REUSE = ['wall_street', 'exchange_floor', 'keynote_arena', 'keynote_stage', 'lecture_hall', 'boardroom', 'bank_hall', 'bank_vault', 'newsroom', 'desk_topdown', 'conference_hall', 'uoft_snow', 'dennys_day'];
 const BUFFETT_NEW = ['omaha_house', 'buffett_grocery', 'omaha_street', 'nebraska_farm', 'omaha_bedroom_office', 'berkshire_mill', 'sees_shop', 'geico_hq'];
 const IMG = {}; let loaded = 0; const want = REUSE.length + BUFFETT_NEW.length;
-for (const k of REUSE) { const im = new Image(); im.onload = im.onerror = () => loaded++; im.src = `../../nvidia/art/img/${k}.jpg`; IMG[k] = im; }
+for (const k of REUSE) { const im = new Image(); im.onload = im.onerror = () => loaded++; im.src = `../../vid1 (NVIDIA)/art/img/${k}.jpg`; IMG[k] = im; }
 for (const k of BUFFETT_NEW) { const im = new Image(); im.onload = im.onerror = () => loaded++; im.src = `../art/img/${k}.jpg`; IMG[k] = im; }
 window.platesReady = new Promise(r => { const iv = setInterval(() => { if (loaded === want) { clearInterval(iv); r(1); } }, 30); });
 
