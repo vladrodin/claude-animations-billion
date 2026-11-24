@@ -1,6 +1,6 @@
 # NVIDIA: upload copy (Billion Counter, episode 1)
 
-Video: `nvidia_video.mp4` (12:00, full colour pass v6, Carter Stealth 2.0 voice, Style D subtitles).
+Video: `nvidia_video.mp4` (11:58, full colour pass v6, Carter Stealth 2.0 voice, Style D subtitles).
 Thumbnail: `nvidia_thumbnail.png` (`1993 → 2026` · `$0 → $5.76 TRILLION`).
 NOTHING has been uploaded. Every number on the value counter is sourced (`facts.json`, `SOURCES.md`); all Act V claims strictly distinguish reported facts from unproven allegations.
 

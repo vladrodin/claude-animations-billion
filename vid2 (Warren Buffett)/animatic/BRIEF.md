@@ -1,6 +1,6 @@
 # Brief: animate your act for the Warren Buffett animatic (Billion Counter source of truth)
 
-Folder: `2D/Billion Counter/vid2 (Warren Buffett)/animatic/` (repo root = `2d-animation-research/`). Python = `.venv/bin/python` at repo root.
+Folder: `2D/Billion Counter/vid2 (Warren Buffett)/animatic/` (repo root = `ClaudeFiles/Animation/`). Python = `.venv/bin/python` at repo root.
 This follows the exact **NVIDIA / Heists source of truth** (`2D/Billion Counter/vid1 (NVIDIA)/animatic/BRIEF.md`, `2D/Billion Counter/kit/fig.js`, `2D/Heists/kit/flat.js`): flat vector, round cream heads, motion on twos (`twos(c.t)`), grounded feet with shadows, 2-bone IK arms reaching for props, word-timed actions (`c.since('word')`), and real life in every single cut.
 
 ## Non-negotiable Quality Bar (same as NVIDIA `BRIEF.md`)

@@ -26,7 +26,7 @@ Transcripts were pulled through Algrow; the top 40 comments on each were read.
 ## Our formula
 1. **Length:** 14–16 min at ~150 wpm, about 2,100–2,400 words, no ad read inside the story.
 2. **Hook (≤40 s):** the counter at its peak → the fall → a rewind to the booth. Open on the moment the rivals missed.
-3. **The counter is the spine.** Every act ends on a counter move (up or down), and every jump is sourced (nvidia/SOURCES.md).
+3. **The counter is the spine.** Every act ends on a counter move (up or down), and every jump is sourced (each video's own SOURCES.md, e.g. vid1 (NVIDIA)/SOURCES.md).
 4. **One plain picture per term**, drawn on screen: GPU, CUDA, market cap, export ban.
 5. **Narrator only (owner, 19 Nov). Real people never speak.** The turning points (Sega, CUDA vs investors, AlexNet results, the Arm regulators) are still played as scenes: the people act them out in silence while the narrator tells them. A real quote can appear as on-screen text only if it's sourced.
 6. **A running motif:** "30 days from going out of business" is planted in Act I and returns at the 2008 crash and at the fall.

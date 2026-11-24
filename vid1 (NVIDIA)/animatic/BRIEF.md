@@ -1,6 +1,6 @@
 # Brief: draw your views for the NVIDIA animatic (code-drawn, free)
 
-Folder: `2D/Billion Counter/vid1 (NVIDIA)/animatic/` (repo root = `2d-animation-research/`). Python = `.venv/bin/python` at the repo root (from this folder: `../../../../.venv/bin/python`).
+Folder: `2D/Billion Counter/vid1 (NVIDIA)/animatic/` (repo root = `ClaudeFiles/Animation/`). Python = `.venv/bin/python` at the repo root (from this folder: `../../../../.venv/bin/python`).
 This is the Heists animatic method (2D/Heists/vid1 (Brinks-Mat)/animatic/BRIEF_ANGLES.md) applied to the channel "The ENTIRE History of X", look: flat vector, round cream heads, motion on twos (2D/Billion Counter/kit/fig.js).
 
 ## What you are making

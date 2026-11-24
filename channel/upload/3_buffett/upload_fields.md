@@ -1,6 +1,6 @@
 # Warren Buffett / Berkshire Hathaway: upload copy (Billion Counter, episode 2)
 
-Video: `buffett_video.mp4` (18:40, full colour pass v6, Carter Stealth 2.0 voice, Style D numeral subtitles, -16 LUFS mastered mix).
+Video: `buffett_video.mp4` (18:40, full colour pass v6, Carter Stealth 2.0 voice, Style D numeral subtitles, -14 LUFS mastered mix).
 Thumbnail: `buffett_thumbnail.png` (`1942 → 2026` · `$0.25 → $1.22 TRILLION`).
 Every figure on the value counter is sourced (`2D/Billion Counter/vid2 (Warren Buffett)/SOURCES.md`, `facts.json`).
 

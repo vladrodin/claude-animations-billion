@@ -13,7 +13,7 @@ Entries:
   {"at": ANCHOR, "sfx": NAME, "gain": dB, "len": s, "peak": true (loudest point on the anchor),
    "src": s (start this far into the file), "fin": s (fade-in), "pan": [start, end] (-1 left .. 1 right), "rate": 0.85 (lower/slower)}
   {"bed": NAME, "from": ANCHOR, "to": ANCHOR, "gain": dB}     a looping ambience, faded in/out over 0.6 s
-Under the narration effects dip 6 dB and beds 8 dB. The finished mix is raised to -16 LUFS with a -1 dBTP limiter (master step). Prints any sound that ends up buried: an effect > 17 dB or a bed > 22 dB under normal speech (dip included).
+Under the narration effects dip 6 dB and beds 8 dB. The finished mix is raised to -14 LUFS with a -1.5 dBTP true-peak ceiling (master step; the extra 0.5 dB covers AAC overshoot so the mp4 stays under -1 dBTP). Prints any sound that ends up buried: an effect > 17 dB or a bed > 22 dB under normal speech (dip included).
 usage: mix_animatic.py"""
 import json, re, pathlib, subprocess, numpy as np, wave
 H = pathlib.Path(__file__).resolve().parent; ROOT = H.parents[3]; SFX = ROOT / "_shared" / "sound-pack" / "sfx"; PACK = ROOT / "_shared" / "sound-pack"
@@ -112,9 +112,9 @@ for t, name, kind, a, s0 in placed:
     lv = (avg_level(np.stack([seg, seg], 1)) if kind == "bed" else rms_windows(seg).max())
     rel = db(lv) - db(VREF); rep.append((rel, t, name, kind))
 quiet = [r for r in rep if r[0] < (-22 if r[3] == "bed" else -17)]   # allows for the dip under speech
-# master: two-pass loudnorm to -16 LUFS integrated, true peak -1.5 dBTP
+# master: two-pass loudnorm to -14 LUFS integrated, true peak -1.5 dBTP in the wav (AAC adds ~0.5 dB, so the mp4 lands under -1 dBTP)
 raw = H / "mix_raw.wav"; (H / "mix.wav").rename(raw)
-LN = "loudnorm=I=-14:TP=-1.0:LRA=11"
+LN = "loudnorm=I=-14:TP=-1.5:LRA=11"
 m = subprocess.run(["ffmpeg", "-i", str(raw), "-af", LN + ":print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr
 j = json.loads(m[m.rindex("{"):m.rindex("}") + 1]); I = float(j["input_i"]); lift = -14 - I
 af = LN + f":measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true"
