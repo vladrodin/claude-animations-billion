@@ -12,7 +12,10 @@ effect density only. Detail and history: `FORMAT.md` (format, counter, thumbnail
 - **Host-led explainer** (owner, 25 Nov): the guy from the channel avatar presents every video in a human, chatty voice ("Hey guys!"). He may say "I" and "we". Pace and asides like Hey Historically's China video (`channel/look_v2/HOST_PROPOSAL.md` §2–4).
 - **The host comes and goes** (owner, 25 Nov): story shots can fill the frame without him; he returns for hellos, asides, reactions and chapter breaks.
 - **Real people never speak:** only the host talks. Story people: no worded bubbles, mouths never talk (smile, flat, or "o" for surprise only). Turning points are acted out in silence. (19 Nov; host exception 25 Nov)
-- **Still open** (owner to decide): may the word "today" be used (meaning "in this video")? May the host click or react to the counter? Until answered: no "today", and the host never points at or touches the counter.
+- **"Today" is allowed** in the host's own talk ("Today we'll go through…"), owner 25 Nov. Story events are still told with their dates, never "five days ago", because the upload date is unknown.
+- **The host may react to the counter** (owner, 25 Nov): look up at it, do a double-take, write the new value in, wince when it drops. Narration still never explains it with metaphors (24 Nov rule); it moves only at sourced points.
+- **Final host voice: decided later** (owner, 25 Nov); production stays on Kokoro.
+- **Script format + pipeline: `PIPELINE_HOST.md`** (owner decisions 26 Nov): places drawn in code like the look test, AI images only if Claude asks first with prompt + gem cost; length stays 14–16 min; the host's sign-off is said only at the very end; vid4 (Anthropic) is redone in the host format as shape 6, The puzzle. Every episode picks one of the 10 measured story shapes (PIPELINE_HOST.md §11) and differs from the last 3 in shape, opening and ending.
 - A running motif planted in Act I returns at the crash and the fall; the fall is told straight, with no gags. (19 Nov)
 
 ## Look

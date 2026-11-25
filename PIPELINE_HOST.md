@@ -1,0 +1,153 @@
+# Billion Counter, host-led: script format + pipeline (draft 25 Nov; owner decisions 26 Nov in §9)
+
+**Base:** Finn's 10-minute story prompt (`_shared/finn-prompts-2026-11-09/10min-story.txt`) and the 2D rulebook
+(`_shared/rules-2d/`). Their pace, camera, motion numbers, text-in-the-world, sound gate and render checks stay as they are.
+**Changed:** the look (approved style B, `CHANNEL.md`) and everything the host brings. **Our twists:** §2.
+Reference shot: `channel/look_test_b/out/look_test_b.mp4` (approved 25 Nov).
+
+## 1. Finn → Billion Counter, side by side
+| Finn | Billion Counter host-led |
+|---|---|
+| Unseen documentary narrator | **The host narrates everything**, in his own chatty voice: on screen on his page, or off screen over the story |
+| Flat vector, no outlines, AI plates + cut-out sheet characters | **Marker Sketchbook**: fine-liner that boils, offset marker fills, paper and spiral. **Every person is code-drawn** on the host's rig (`hostParts`), so there are no character sheets or cut-outs |
+| ~10 places a minute | Same: about 10 places a minute, a new angle every 3–4 s, something new every 2 s, nothing still over 1 s |
+| Cards, tags, boards, stamps, banners | The same kit **hand-drawn in marker** (§5): it writes itself on, circles, underlines, scribbles out |
+| Push between places, splat at chapters | **Hard cut** inside a place; a **page slide** between places; a **page turn** at chapters (§6) |
+| Music beds | **No music** (2D base rule, owner 24 Nov): marker squeaks, page flips, pops, ambience |
+| ElevenLabs narrator at 170–180 wpm | Kokoro `am_puck` while making it; **final voice decided later** (owner 25 Nov). About 160 wpm |
+| Burned-in subtitles banned | Style D subtitles burned in (channel opt-in) |
+
+## 2. Our twists (what makes it ours)
+1. **The host lives on the page.** He presents from his sketchbook page and leaves it whenever the story should fill the frame. He comes back in four ways: his own **set**, a **pop-in** from a frame edge, **tour guide** standing in the scene, or a **margin note** (a small sticky-note window of him reacting in a page corner). Target: on screen for about 25–35% of the runtime.
+2. **The counter is a ledger.** It's written in marker in the corner; each new value goes under the old one, which is struck through, so the page keeps the money history. **The host reacts to it** (owner 25 Nov): he looks up, does a double-take, writes the value in himself on big beats, or winces when it drops. The narration never explains it with metaphors.
+3. **Everything is drawn while you watch.** Tags, numbers, arrows and circles write on as they are named, at Finn's typing speeds. A new key place sketches itself in (lines in 0.3 s, marker fill in 0.15 s) the first time we see it.
+4. **One cast, one build.** Everyone is built like the host (round head, dot eyes), told apart by skin, hair, clothes and build. They use his 12 expressions. People under allegations get a scribbled, faceless head.
+5. **A running gag per episode**, planted in the first minute and paid off 3–4 times (the reference's best-liked trick). A **cold-open bank** of 6 types, never the same twice in a row. The **ending loops** to the opening, then a comment question and the host's sign-off (end of the video only).
+6. **Margin doodles as asides.** A one-line joke can live as a tiny doodle or note in the page margin instead of a cut, so asides never stop the story.
+7. **Sound signature:** a marker squeak on every write-on, a paper flip on page turns, a pen-cap click on the counter.
+
+## 3. The script format (extends the current `script.txt` format; `scriptfmt.py` + `check_script.py` keep working)
+Shots stay `= id | place | SIZE | secs | title`, with `@action`, `@cast`, `@angle`, `@cut "phrase"` and the story tags as now. New:
+- **Only `HOST` speaks.** `HOST (emotion, pose): text`. Emotion is one of the 12; pose is from the pose set.
+- `@host: set | off | popin-right | popin-left | guide <x> | note` says where he is during the shot. `@host "phrase": off` makes him leave on that word.
+- `@act "phrase": <who> <emotion> <pose>` lands an acting change on a word (the host or a story person).
+- `@mark "phrase": <what>` is a write-on: `write "$40,000"`, `circle <thing>`, `count heads`, `loop desks`, `scribble-out <thing>`, `tag "YEAR 1" at <thing>`.
+- `@counter "phrase": <old> -> <new> | host: <reaction>` moves the ledger (sourced in `facts.json`). Reactions: `look`, `double-take`, `writes-it`, `wince`, `none`.
+- `@gag <name>: plant | pay` marks the running gag.
+- `@turn "phrase": <chapter title>` is a page turn.
+
+Example: the approved look test, written in this format.
+```
+= hello | host_page | WIDE | 4 | hello
+@host: set
+@angle: [page_wide] Wide: the host's page, the host centre-left; PushIn
+@cut "forty thousand": [page_close] Medium: the host from the thighs up and the empty half of the page; PushIn
+@act "Hey": HOST excited wave
+@act "forty thousand": HOST grin point
+@mark "forty thousand": write "$40,000" right of the host
+@counter "forty thousand": $0 -> $40,000 | host: none
+@mark "became": circle "$40,000"
+@act "company": HOST smirk hips
+@mark "company": doodle a building, tag "A COMPANY"
+{hook}
+HOST (excited, wave): Hey guys! Today we're finding out how forty thousand dollars became a company.
+
+= year1 | first_office | WIDE | 4 | year one
+@turn "Year one": Year 1
+@host: off
+@cast: founder (whiteboard), reporter (walks in with a box), engineer + intern (typing)
+@angle: [office_wide] Wide: the whole office; Pan right
+@mark "Year one": tag "YEAR 1" on the wall
+@mark "Four people": count heads
+@mark "two desks": loop desks
+@cut "and one very busy": [board_close] Medium: the whiteboard and the founder; PushIn
+@mark "busy": the board fills with marks
+@act "whiteboard": founder excited pointup
+HOST: Year one. Four people, two desks, and one very busy whiteboard.
+@cut "And zero chairs": [office_wide2] Wide: the office again, wider
+@host "And zero chairs": popin-right
+@act "chairs": HOST deadpan crossed; intern cringe cringe
+@mark "chairs": tag "CHAIRS: 0" on the floor
+@gag chairs: plant
+HOST (deadpan, crossed): And zero chairs.
+```
+
+## 4. Host rules (checked by a new `check_host.py`, H1–H6)
+- **H1 share:** the host is on screen for 25–35% of the runtime, and never more than 40 s in a row unless it's his set at a chapter break.
+- **H2 emotion runs:** no emotion runs longer than ~20 s; each chapter uses at least 4 of the 12.
+- **H3 acting on the word:** every `@act` and `@mark` phrase is found in the spoken text (and so lands on its word).
+- **H4 the running gag** is planted in the first 60 s and paid off at least 3 times; no other gag repeats more than twice.
+- **H5 serious beats:** shots tagged `{serious}` (a fall, allegations, deaths) use only `sympathetic`, `deadpan` or `thinking`, with no pop-in gags and no margin jokes.
+- **H6 counter:** every `@counter` has a `{fact}`; the host's reaction is a visible action, never a narrated metaphor.
+- Plus the existing checks: `check_script.py` S0–S11, `check_voice.py`, `check_repeats.py`, `check_thread.py`, the lore checker and the line editor. The channel's narration rules still apply: outlets named by what they are, story events keep their dates, real people never get invented words.
+
+## 5. Finn's graphics kit, redrawn in marker
+| Finn | Ours |
+|---|---|
+| Date / place card | A hand-lettered page header ("NOV 2021 · SAN FRANCISCO") written on with a marker underline |
+| Tag: line + pill | A marker arrow (drawn in 0.2 s) + hand-lettered caps, on a highlighter swipe |
+| Number card that rolls up | The number writes on, then gets circled; big jumps go to the ledger |
+| Red X | A coral scribble-out (3 fast strokes) |
+| Stamp | A coral rubber stamp, slammed with Finn's kick |
+| Banner | A full-width highlighter swipe with hand lettering |
+| Speech bubble / thought cloud | Hand-drawn bubble; words only for the host and unnamed people |
+| "?", "!", sweat, puffs, speed lines | Same, in marker (already in the host rig) |
+Text still lives on the world: on the scene's own boards, screens and pages whenever it has them.
+
+## 6. Camera, motion, transitions
+- **Kept from Finn:** every shot moves (a 2–4% push or slow pan, ease-in-out); breathing, nods, blinks; walks with |sin| bob and ±0.035 rad rock; pops, springs, kicks and shakes with his exact numbers; 30 fps; 4 motion-blur subframes.
+- **Ours:** characters and line boil on twos (15 fps); talking nods fade in and out with the line; IK poses blend over 0.35 s.
+- **Transitions:** hard cut inside a place, on the word. **Page slide** between places (the page slides out left while the next slides in, 0.24 s, with a paper whoosh). **Page turn** at chapter breaks (0.6 s, with a paper flip), the chapter title hand-lettered on the new page.
+
+## 7. Stages (pipeline v4 order, owner-approved gates)
+1. **Topic + research:** `facts.json` + `SOURCES.md`, beat sheet (`BEATS.md`), running gag and cold-open type picked.
+2. **Script** in the format above → all checks (§4) → **script gate** on the notes page (`notes_view.py`).
+3. **Voice:** Kokoro `am_puck`, word times with faster-whisper, diffed against the script. Pauses follow Finn's rules.
+4. **Places:** see decision 1 below.
+5. **Shots, chapter by chapter:** one shot file per chapter, built from the script's `@` lines, then a contact sheet per chapter (one frame every 2 s). Each chapter goes to a fresh helper with a brief and the chapter's `CONTINUITY.md` (project rules).
+6. **Sound:** effects from the events list, ambience beds, Finn's gate (voice 15 dB over the rest), −14 LUFS.
+7. **Gate 1:** the full cut at full craft, waiting for the owner.
+8. **Paid voice** (decided later, price shown first) → re-time → final render → upload pack.
+
+## 8. Code to build (shared, never copied per episode)
+- Move the look-test code into a channel kit `2D/Billion Counter/kit_b/`: page and paper, host + cast rig, marker painter, the marker graphics kit (§5), the ledger counter, page slide/turn, camera, motion blur, events list and render/mix scripts.
+- `check_host.py` (H1–H6), and teach `scriptfmt.py` the new `@host / @act / @mark / @counter / @gag / @turn` lines.
+- A place kit (only if decision 1 is "code"): reusable marker places such as office, street, stage, bank, lab, courtroom and newsroom, plus props.
+
+## 9. Owner decisions (26 Nov 2026)
+1. **Places are drawn in code, like the look test** ($0). If an AI image would really help a place, Claude asks first with the prompt and the gem cost.
+2. **Length stays 14–16 min** for now (about 160 wpm, 2,200–2,500 words).
+3. **The sign-off is said only at the very end** of the video, after the comment question; never in the intro or mid-video. Wording still to pick.
+4. **Episode 4 (Anthropic) is redone** in the host format from the approved v1.2 facts and beats, using **shape 6, The puzzle** (owner, 26 Nov): a company started to make AI safer became one of the fastest-growing AI companies — how? Each chapter is one clue; the answer comes back to the opening image. It must not copy Crayon Capital's Anthropic video (Oct 2026: childhood scenes, a future-valuation opening, an open-question ending).
+
+## 10. Where the structure comes from (and what isn't measured yet)
+- **Story order, hook and ending:** `SCRIPT_FORMULA.md`, measured 19 Nov on CEOzoned and Crayon Capital's NVIDIA videos (transcripts + top 40 comments): hook in ≤40 s, the counter as the spine, the ending pays off the opening.
+- **Host voice, cold open and running gag:** Hey Historically, "The ENTIRE History of CHINA" (fXuWQg7uJKg); transcript and comments read, frames not analysed (`channel/look_v2/HOST_PROPOSAL.md` §2).
+- **Pace, camera, motion and graphics:** Finn's prompt; general story rules: `_shared/rules-2d/STORY.md`.
+- **Not measured, Claude's estimates:** the host's 25–35% screen share, the 20 s face limit, the bank of 6 cold-open types, and the running joke paid off 3–4 times (one reference only).
+
+## 11. Story shapes (measured 26 Nov 2026; 38 videos from 12 channels, see `_research/story_shapes_A/B/C_*.md`)
+**What the measurements say.** The channels that stay fresh (Hey Historically, OverSimplified, Crayon Capital, Johnny Harris) keep the brand fixed (host, look, title style, running gags) and change three things from video to video: **the opening, the engine that drives the chapters, and the ending**. Hey Historically: 5 videos read, 5 different openings. The rigid channels (Company Man, Magnates, ColdFusion, Sam O'Nella) change only the topic. Every successful video states its question within 20–90 s.
+
+**Our set: 10 shapes.** Each sets the counter's path, the opening and the chapter engine. Pick the one that fits the true story.
+| # | Shape | Opening → chapters → ending | Counter path | Proven by (views) |
+|---|---|---|---|---|
+| 1 | **Peak, then rewind** | biggest number now → the humble start → time order → back at the peak | top → 0 → climbs | Louis Vuitton 5.4M, J.P. Morgan 4.4M, Coca-Cola 1.6M, NVIDIA 1.4M |
+| 2 | **What happened?** | the brand you remember → how it worked → the causes, one by one → the one big cause + host's verdict | high → falls | Chuck E. Cheese 6.4M, Kmart 5.4M |
+| 3 | **Fall and comeback** | the peak → the collapse → "one person broke it, another saved it" → the repair | V shape | Little Caesars 4.1M, Nokia 2.7M |
+| 4 | **The mask** (fraud, told straight) | money gone, "nobody could explain how" → the dream sold → the hiding → the cracks → the fall → where are they now | claimed value in ink vs real value in pencil, then crashes | Theranos 12.9M, Enron 8.8M, FTX 8.8M, Ponzi 4.6M |
+| 5 | **Myth vs truth** | the famous version, then the host scribbles it out → what really happened → the myth returns at the end, corrected | follows the real story | Wolf of Wall Street 4.9M, Nietzsche (HH), Buffett 457K |
+| 6 | **The puzzle** | an odd fact that shouldn't be true → each chapter one clue → the answer, back to the opening image | moves with each clue | McDonald's ice cream 13.6M, McRecession 2.7M, Dollar Tree 1.2M |
+| 7 | **Nearly died N times** | "this company almost died __ times" → one numbered near-death per chapter, each faster than the last → the count pays off | dips to almost 0 at every chapter | China (HH, numbered cycle), "Disappeared 8 times" (HH), Pirate Bay 6.3M ("they thought it was over") |
+| 8 | **The end first** | the last scene + a question → a chain of decisions, each causing the next problem → the same question, answered | ends where it began | Henry VIII 51M (OverSimplified) |
+| 9 | **The ladder** | two numbers side by side → each chapter is one rung ($1M, $1B, $100B…) and what changed at that size | crosses one threshold per chapter | $25K vs $25M 7.1M (Harris), Rome (HH, one ruler per rung) |
+| 10 | **The rivalry** | two companies, one prize → their roads side by side → the roads meet → who won and the cost | two counters racing | Rockefeller 1.8M (rival thread), How WW2 Began (HH, parallel roads) |
+
+**Mixed separately from the shape (so two videos never match):**
+- **Opening types:** stakes number · paradox · cold-open gag · end first · myth scribbled out · an everyday object · two numbers side by side.
+- **Ending types:** back to the opening image · host's verdict + comment question · open question · where are they now · a joke "lesson" (OverSimplified style) · lessons list. The sign-off always comes last, at the very end.
+- **Chapter titles** in two-word tags (Crayon style), always our own words.
+
+**Rule (new check, H7):** a script must differ from each of the last 3 episodes in shape, opening type and ending type; the running gag is new every episode.
+**Limits of this research:** the transcripts had no timestamps, so timings are estimates. Shapes 7–10 rest on 1–2 videos or chapter lists. None of the references uses a value counter, so the counter paths are our own design.
+**Already used:** vid1 NVIDIA = shape 1. **Note:** Crayon Capital posted an Anthropic video in Oct 2026 (1.3M): childhood scenes, a future-valuation opening, an open-question ending. Our redo must take a different shape.
