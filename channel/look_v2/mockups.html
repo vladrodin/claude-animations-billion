@@ -1,0 +1,12 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:"EB Garamond";src:url("../../../../_shared/toolkit/fonts/EBGaramond.ttf");font-weight:400 800}
+@font-face{font-family:"Anton";src:url("../../../../_shared/toolkit/fonts/Anton-Regular.ttf")}
+html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script src="common.js"></script><script src="rig.js"></script><script src="d1_tender.js"></script><script src="d2_overprint.js"></script><script src="d3_golden.js"></script>
+<script>
+const X=document.getElementById('c').getContext('2d');
+const DRAW={1:m=>drawTender(0,{model:m}),2:m=>drawOverprint(0,{model:m}),3:m=>drawGolden(0,{model:m})};
+window.show=(n,m)=>{X.setTransform(1,0,0,1,0,0);X.globalCompositeOperation='source-over';X.globalAlpha=1;X.clearRect(0,0,W,H);DRAW[n](m||'normal');};
+Promise.all([document.fonts.load('700 56px "EB Garamond"'),document.fonts.load('600 20px "EB Garamond"'),document.fonts.load('40px Anton'),document.fonts.load('800 54px "Avenir Next"')]).then(()=>{const q=new URLSearchParams(location.search);show(+(q.get('d')||1),q.get('m'));window.READY=true;});
+</script></body></html>

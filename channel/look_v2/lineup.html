@@ -1,0 +1,10 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0}canvas{display:block}</style></head><body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script src="common.js"></script><script src="rig.js"></script>
+<script>
+const X=document.getElementById('c').getContext('2d');
+const PAL={skin:'#F2C29B',hair:'#3B2418',top:'#B5462F',shirt:'#F6E7C8',bottom:'#3E4A6B',shoes:'#2A1D17',eye:'#2A1D17',white:'#FFF8EC',blush:'#EE8E7A',nose:'#E4A57D',line:'#4A2A1E',shadow:'#7A3E5A',rim:'#FFD28A'};
+X.fillStyle='#F6E3C4';X.fillRect(0,0,W,H);
+[['chibi',360,430],['cartoon',960,620],['normal',1560,800]].forEach(([m,x,hh])=>{const F=figParts({model:m,x,y:960,H:hh,f:1,P:[x+400,960-hh*0.8]});renderLit(X,F,PAL);});
+window.READY=true;
+</script></body></html>
