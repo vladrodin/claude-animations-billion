@@ -3,7 +3,7 @@ page's events()) + out/voice.json (the page's VO line starts and END, for mix.py
 usage (from Animation/):  .venv/bin/python "2D/Billion Counter/kit_b/render.py" <page.html> [--stills t1 t2 ...] [--out DIR] [--pages N]
 stills go to out/still_<t>.png; --out writes somewhere else than <page folder>/out (a test render). The page must define draw(t), events(), END, VO and call kitBoot().
 27 Nov 2026: the frames are drawn in parallel blocks, each in its own browser (_shared/toolkit/blocks.py; --pages N, default half
-the cores, --pages 1 = one page). Frames stay PNG: JPEG is faster but turns the page's see-through pixels (stamp ink, soft
+the cores, fewer when another render is running; --pages 1 = one page). Frames stay PNG: JPEG is faster but turns the page's see-through pixels (stamp ink, soft
 edges) into grey specks, because JPEG has no transparency (tested on demo.html frame 82, 27 Nov)."""
 import sys, json, pathlib, asyncio
 HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parents[2]
