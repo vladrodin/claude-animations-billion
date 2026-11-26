@@ -1,6 +1,6 @@
 // Billion Counter kit B TEST 3 (26 Nov 2026): the owner's pick "mix all except D": layouts A corner, B pop-up, C side tap and
 // E walk-on used together in one stretch, the way an episode would cut them, with a plain shot (no host) in between.
-// Stand-in lines are shown as subtitles and the host's mouth moves on them (no voice). Helpers: host_kit.js (proposal).
+// Stand-in lines are shown as subtitles and the host's mouth moves on them (no voice). Helpers: kit_b/host_outside.js (moved into the kit 26 Nov).
 //   1 E walk-on  street      he walks in, points at the founder, walks out
 //   2 A corner   office      bottom-left corner over the office, points at the desk
 //   3 (no host)  office      close-up of the engineer typing (a normal camera-kit shot: the host is not in every shot)

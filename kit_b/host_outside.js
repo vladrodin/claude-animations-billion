@@ -1,13 +1,23 @@
-// PROPOSAL for kit_b (26 Nov 2026): the host presenting from OUTSIDE the scene. Owner picked layouts A corner, B pop-up,
-// C side tap, E walk-on, used mixed ("mix all except D"). The scene stays its full wide view; the host is a big paper cut-out
-// over it with a soft shadow. Load after places.js. Not yet in the kit: the kit's owner session decides where it goes.
-//   hostOver(c, o, t, wins)        paint the host (hostFig options o, stand-in talk windows) over the scene, screen coordinates
+// Billion Counter kit B · host_outside.js: the host presenting from OUTSIDE the scene (owner approved 26 Nov 2026; tests in
+// tests/host_over (the five options) and tests/host_mix (A, B, C, E mixed, the worked example); PIPELINE_HOST.md §6b).
+// The scene stays its own full wide view (zoom ~1.0); the host is a big paper cut-out over it with a soft shadow and the calm boil.
+// Layouts: A corner (bottom corner over the wide scene), B pop-up (springs up from the bottom edge, sinks out, aside <= 4 s),
+// C side tap (on one side, reaches in, taps one person, who jumps), E walk-on (walks in from the side, explains, walks out).
+// D table (the scene as a table he leans on) was dropped. Load after places.js (it uses shotCam from stage.js).
+//   hostOver(c, o, t, wins)        paint the host (hostFig options o, talk windows [[t0, t1], ...]) over the scene, screen coordinates
+//   drawBig(c, F, H)               draw a figure bigger than scene size with the boil of a scene person (BOIL_AMP x min(1, 440 / H))
+//   talkAt / talkWt(t, wins)       mouth opening / talk weight from talk windows (until the real voice drives the mouth)
+//   atT(t0, keys)                  shift act() keys written from 0 to page time (not "at": places.js has at())
 //   toScreen(mv, shot, t, px, py)  a point of the scene (page coordinates) -> the screen, for drawShot's camera
-//   aimPose(name, o, side, [x, y], shape, reach)   a pose whose arm reaches toward a screen point (rebuilt each frame)
+//   shoulderOf(o, side), aimAt(o, side, x, y, reach)   the shoulder point, and an arm target reaching toward a screen point
+//   aimPose(name, o, side, [x, y], shape, reach)       a pose whose arm reaches toward a screen point (rebuilt each frame)
 //   popUp(d, tIn, tOut)            B: 0..1 how far up (springs up at tIn, sinks out over 0.5 s at tOut)
 //   walkOn(d, o)                   E: { x, f, hop, rot, moving } walking in from the side, standing, walking back out
 //   tapBurst(c, t, t0, x, y)       C: six short ink strokes where a finger lands
-// New poses: bigshow (one hand up beside the head, the other presenting), ledge, summon.
+// New poses: ledge, bigshow (one hand up beside the head, the other presenting), summon.
+// Placement follows the focus (owner, 26 Nov): he comes in on the side with the most empty room, away from the focus, at a
+// height where his head misses signs and people; his arm reaches toward the focus. Gate: coverCheck() (below) = 0 rows for
+// every host shot before anything is shown.
 // calm boil (kit session, 26 Nov): a figure drawn bigger than scene size boils no more than a scene person (H 440)
 function drawBig(c, F, Hh) { const a0 = BOIL_AMP; BOIL_AMP = a0 * Math.min(1, 440 / Hh); drawFig(c, F, PB, 5); BOIL_AMP = a0; }
 function talkAt(t, wins) { for (const [a, b] of wins) if (t >= a && t < b) { const tt = twos(t); return 0.2 + 0.55 * Math.abs(Math.sin(tt * 13.1) * Math.sin(tt * 4.7 + 1.3)); } return 0; }
@@ -31,7 +41,7 @@ POSE.ledge = { l: [-0.22, 0.0, 'open'], r: [0.22, 0.0, 'open'] };
 POSE.bigshow = { l: [-0.1, -0.24, 'open'], r: [0.26, -0.1, 'open'] };
 POSE.summon = { l: [-0.03, 0.28, 'fist'], r: [0.27, -0.06, 'open'] };
 
-// ---------- PROPOSAL: "the host covers something" check (owner, 26 Nov: he appears where it makes sense for the shot's focus and
+// ---------- the cover check: "the host covers something" (owner, 26 Nov: he appears where it makes sense for the shot's focus and
 // never hides important elements). Pixel-exact: for each sampled moment it renders the shot several times with parts switched
 // on and off, and measures how much of each important thing sits under the host's outline (his shadow does not count):
 //   story people (each one alone): any of the head, or more than 12% of the body (a tap target may be touched on the body)

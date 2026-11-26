@@ -1,0 +1,33 @@
+# The approved look test written in the host format: PIPELINE_HOST.md §3's example, copied verbatim (fixture for scriptfmt + check_host).
+= hello | host_page | WIDE | 4 | hello
+@host: set
+@angle: [page_wide] Wide: the host's page, the host centre-left; PushIn
+@cut "forty thousand": [page_close] Medium: the host from the thighs up and the empty half of the page; PushIn
+@act "Hey": HOST excited wave
+@act "forty thousand": HOST grin point
+@mark "forty thousand": write "$40,000" right of the host
+@counter "forty thousand": $0 -> $40,000 | host: none
+@mark "became": circle "$40,000"
+@act "company": HOST smirk hips
+@mark "company": doodle a building, tag "A COMPANY"
+{hook}
+HOST (excited, wave): Hey guys! Today we're finding out how forty thousand dollars became a company.
+
+= year1 | first_office | WIDE | 4 | year one
+@turn "Year one": Year 1
+@host: off
+@cast: founder (whiteboard), reporter (walks in with a box), engineer + intern (typing)
+@angle: [office_wide] Wide: the whole office; Pan right
+@mark "Year one": tag "YEAR 1" on the wall
+@mark "Four people": count heads
+@mark "two desks": loop desks
+@cut "and one very busy": [board_close] Medium: the whiteboard and the founder; PushIn
+@mark "busy": the board fills with marks
+@act "whiteboard": founder excited pointup
+HOST: Year one. Four people, two desks, and one very busy whiteboard.
+@cut "And zero chairs": [office_wide2] Wide: the office again, wider
+@host "And zero chairs": popin-right
+@act "chairs": HOST deadpan crossed; intern cringe cringe
+@mark "chairs": tag "CHAIRS: 0" on the floor
+@gag chairs: plant
+HOST (deadpan, crossed): And zero chairs.

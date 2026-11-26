@@ -33,7 +33,7 @@ Shots stay `= id | place | SIZE | secs | title`, with `@action`, `@cast`, `@angl
 - `@act "phrase": <who> <emotion> <pose>` lands an acting change on a word (the host or a story person).
 - `@mark "phrase": <what>` is a write-on: `write "$40,000"`, `circle <thing>`, `count heads`, `loop desks`, `scribble-out <thing>`, `tag "YEAR 1" at <thing>`.
 - `@counter "phrase": <old> -> <new> | host: <reaction>` moves the ledger (sourced in `facts.json`). Reactions: `look`, `double-take`, `writes-it`, `wince`, `none`.
-- `@gag <name>: plant | pay` marks the running gag.
+- `@gag <name>: plant | pay` marks the running gag; `@gag "phrase": <name> plant | pay` lands it on a word (vid4's form). `scriptfmt.py` reads both (26 Nov).
 - `@turn "phrase": <chapter title>` is a page turn.
 
 Example: the approved look test, written in this format.
@@ -72,13 +72,14 @@ HOST: Year one. Four people, two desks, and one very busy whiteboard.
 HOST (deadpan, crossed): And zero chairs.
 ```
 
-## 4. Host rules (checked by a new `check_host.py`, H1–H6)
+## 4. Host rules (checked by `kit_b/check_host.py`, H0–H8)
 - **H1 share:** the host is on screen for 25–35% of the runtime, and never more than 40 s in a row unless it's his set at a chapter break.
 - **H2 emotion runs:** no emotion runs longer than ~20 s; each chapter uses at least 4 of the 12.
 - **H3 acting on the word:** every `@act` and `@mark` phrase is found in the spoken text (and so lands on its word).
 - **H4 the running gag** is planted in the first 60 s and paid off at least 3 times; no other gag repeats more than twice.
 - **H5 serious beats:** shots tagged `{serious}` (a fall, allegations, deaths) use only `sympathetic`, `deadpan` or `thinking`, with no pop-in gags and no margin jokes.
 - **H6 counter:** every `@counter` has a `{fact}`; the host's reaction is a visible action, never a narrated metaphor.
+- **H8 feel and cause** (owner, 26 Nov): every shot carries `{aim: <feeling>}`, one of intrigue, tension, dread, relief, laugh, awe, sting or sympathy. No 3 fact-only lines in a row (lines with no stake, link or reaction). Every new beat opens on a link: *but*, *because*, *which means*, *meanwhile*, *then* or a stake. A cause is said only if `facts.json` gives it. The same `{aim}` may run at most 3 shots in a row. Checked by `kit_b/check_host.py` (aims, aim runs, so / and then fail; the fact-only test is a warning), plus the `thread_reader` and `story_listener` agents, who judge the feel.
 - Plus the existing checks: `check_script.py` S0–S11, `check_voice.py`, `check_repeats.py`, `check_thread.py`, the lore checker and the line editor. The channel's narration rules still apply: outlets named by what they are, story events keep their dates, real people never get invented words.
 
 ## 5. Finn's graphics kit, redrawn in marker
@@ -99,6 +100,19 @@ Text still lives on the world: on the scene's own boards, screens and pages when
 - **Ours:** characters and line boil on twos (15 fps); talking nods fade in and out with the line; IK poses blend over 0.35 s.
 - **Transitions:** hard cut inside a place, on the word. **Page slide** between places (the page slides out left while the next slides in, 0.24 s, with a paper whoosh). **Page turn** at chapter breaks (0.6 s, with a paper flip), the chapter title hand-lettered on the new page.
 
+### 6b. The host outside the scene (owner approved 26 Nov; code `kit_b/host_outside.js`, worked example `kit_b/tests/host_mix/`)
+The scene stays its own full wide view (zoom ~1.0, its life playing); the host is a big paper cut-out over it with a soft shadow and the calm boil. Four layouts, each with a job:
+- **E walk-on:** arriving in a new place or starting a chapter. He walks in from the side, explains, walks out, and the place is then seen whole.
+- **A corner:** explaining a place while it plays (the longest hold). Big, in a bottom corner, opposite the action.
+- **B pop-up:** a quick aside or reaction, 4 s at most. Springs up from the bottom edge, sinks out.
+- **C side tap:** singling out one person. On one side, he reaches in and taps that person, who jumps.
+- (D, the scene as a table he leans on, was dropped.)
+
+He is **not in every shot**: H1 still holds (on screen 25–35% of the runtime, at most 40 s in a row), so roughly one shot in 3–4, wides only, mixed with the camera kit's shots.
+**Placement follows the focus** (owner: "appear in a logical manner depending on what is the focus of the scene to not hide important elements"): he comes in on the side with the most empty room, away from the focus, at a height where his head misses signs and people; his arm reaches toward the focus.
+**Check before rendering (26 Nov):** run `kit_b/precheck.py` on the page: `CHECK_COVER()`, `CHECK_CONTACT()` (no two story people touching, no background person in front of a story person or behind their head) and `CHECK_LINES()` (a host line never before the thing it talks about, inside its shot, readable at ≤ 17 characters a second) all at 0 rows, and its stills sheets looked at, before any full render. Beds use `bedGain` (`kit_b/sound_lufs.js`).
+**Check before showing:** `CHECK_COVER()` in the page (`coverCheck`, every 0.2 s of each host shot) must return 0 rows for every host shot. It fails on any story person's head, more than 12% of a story person's body (except a tap target during the tap), any background person, any words (signs, seals, notices), and more than 3% of a keep box (the shot's focus prop).
+
 ## 7. Stages (pipeline v4 order, owner-approved gates)
 1. **Topic + research:** `facts.json` + `SOURCES.md`, beat sheet (`BEATS.md`), running gag and cold-open type picked.
 2. **Script** in the format above → all checks (§4) → **script gate** on the notes page (`notes_view.py`).
@@ -110,8 +124,9 @@ Text still lives on the world: on the scene's own boards, screens and pages when
 8. **Paid voice** (decided later, price shown first) → re-time → final render → upload pack.
 
 ## 8. Code to build (shared, never copied per episode)
+**Done 26 Nov (kit session):** the first two items below are `kit_b/` (README there); `scriptfmt.py` reads the new lines. **The place kit is done too (26 Nov):** `kit_b/places.js` (17 places, 81 props, place life + extras, framings per place; camera kit with Finn's active moves in `stage.js`; uncommitted).
 - Move the look-test code into a channel kit `2D/Billion Counter/kit_b/`: page and paper, host + cast rig, marker painter, the marker graphics kit (§5), the ledger counter, page slide/turn, camera, motion blur, events list and render/mix scripts.
-- `check_host.py` (H1–H6), and teach `scriptfmt.py` the new `@host / @act / @mark / @counter / @gag / @turn` lines.
+- `check_host.py` (H1–H7), and teach `scriptfmt.py` the new `@host / @act / @mark / @counter / @gag / @turn` lines.
 - A place kit (only if decision 1 is "code"): reusable marker places such as office, street, stage, bank, lab, courtroom and newsroom, plus props.
 
 ## 9. Owner decisions (26 Nov 2026)
