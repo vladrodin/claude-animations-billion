@@ -2,7 +2,7 @@
 
 Title (owner's pick): **The Entire History of Anthropic, Told by Its Price Tag**. Upload pack folder: `../channel/upload/5_anthropic/` (not started).
 One row per stage. "Waiting for you" means built and checked, not approved. Only the owner moves a row to "approved".
-Last updated: 24 Nov 2026.
+Last updated: 26 Nov 2026 (host-format script v2.1 approved at the script gate).
 
 | Stage | State | Date | File | Notes |
 |---|---|---|---|---|
@@ -10,6 +10,8 @@ Last updated: 24 Nov 2026.
 | Sources + facts | done | 24 Nov | `SOURCES.md`, `facts.json` (F01–F40), `FACTCHECK.md` | Every claim read on an opened page; 18 claims cut (list in FACTCHECK); blind fact-check round: 27/37 confirmed, 10 flags all resolved, 2 missing setbacks added (`build/review/factcheck_blind.json`) |
 | Beats | done | 24 Nov | `BEATS.md` v1 | Motifs: the $83 sticker, the brake, FTX's $500M; neutrality ledger of wins vs setbacks |
 | Script v1.2 (your notes + Crayon Capital extract) | **approved** (owner, 24 Nov) | 24 Nov | `script.txt`, notes page https://claude.ai/artifact/MUfFWfEQgK1KMsAMagQzm9 | 58 shots, 2,431 words (~16.2 min at 150 wpm). check_script 99/99. Reviews: blind fact-check, thread reader, story listener, line editor, lore checker. See "Script checks" |
+| **Script v2.1, host format, shape 6 "The puzzle"** | **approved** (owner, 26 Nov) | 26 Nov | `script.txt` (v2.0 kept as `build/script_v2.0_final.txt`, v1.2 as `script_v1.2_narrator.txt`), notes page https://claude.ai/artifact/UEsSXMSVepfCJBL6gFC7ug | Rewritten for your note ("facts after facts… it should be this happened, but it caused this, therefore this"): every shot carries one `{aim}` feeling, beats link by but / because / which means, the host reacts after big numbers, and the puzzle answer now says how the brake fits. 64 shots, 2,557 words (~16 min at 160 wpm). See "Script v2.1 checks" below |
+| **Script v2.0, host format, shape 6 "The puzzle"** | superseded by v2.1 | 26 Nov | `script.txt` (v1.2 kept as `script_v1.2_narrator.txt`), notes page https://claude.ai/artifact/UEsSXMSVepfCJBL6gFC7ug | 64 shots, 2,511 words (~15.7 min at 160 wpm). Only HOST speaks. New running joke: Doug the snail (planted 0:29, paid off 4×). See "Script v2.0 checks" below. The v1.2 animatic below is now superseded by the host format |
 | Free sketch animatic (Kokoro, 1080p30) | next | | `animatic/` | Script approved 24 Nov |
 | Paid art (Mage plates) | not started | | | Needs the owner's OK with an exact cost; reuse NVIDIA/Apple plates where places recur |
 | Paid voice (Algrow Carter) | not started | | | Last step, owner's OK only |
@@ -58,3 +60,51 @@ Reviews (blind agents, prompts in `build/review/`, answers in `build/review/*.js
 
 ## Cost so far
 0 gems, $0. Research, fact-checks and reviews by subagents only (no paid tools). No voice, no images. Nothing committed.
+
+## Script v2.1 checks (26 Nov, feel and cause)
+New rule H8 (in `PIPELINE_HOST.md` §4 and `CHANNEL.md`): every shot aims at one feeling, and beats link by cause, never "and then" or "so". Checks now run straight on `script.txt` (the kit session taught the checkers to read HOST lines).
+
+| Check | Result | Flags left, and why |
+|---|---|---|
+| `kit_b/check_host.py` H0–H7 | 21/21 | host on screen 30%, longest stretch 36 s, longest single-emotion run 16 s, every phrase spoken in its shot, Doug paid off 4×, 10 serious shots played straight, 11 sourced counter moves, H7 shape/opening/ending differ from vid1–3. No pose warnings |
+| `check_script` | 107/107 | length 14:53 by the checker's clock |
+| `check_voice` | 8/8 | |
+| `check_repeats` | R1/R2 only | every flag left is a spoken number ("billion", "dollars", "five", "three billion") |
+| `check_thread` | T3, T4 only | as v2.0: two quote cards open on a capital; the "Dario Amodei / Dario / Amodei" alias quirk |
+| H8 (by hand) | pass | 64/64 shots carry an `{aim}`; no feeling runs more than 3 shots; no "so" or "and then" |
+| story listener (Opus) | 25 weak lines, applied | numbers with no reaction, a puzzle answer that shrugged, "Claude goes public" sounding like the IPO, résumé-style intros. Kept its 5 best lines |
+| thread reader (Opus) | 7 list stretches, linked | hack report, Microsoft/Nvidia, Pentagon deadline, Coxon tied back to the race the brake avoided; answer now says the brake may have cost billions, but the investors kept coming |
+| line editor (Opus) | 55 lines, applied or merged | plain spoken English, US spelling ("math"), clear "it"s |
+| lore checker (Sonnet) + re-check of the 75 changed lines | 2 wrong + 3 invented in the first pass, all fixed; re-check found 12 more wording slips, all fixed | lyrics now "almost identical"; the Microsoft line no longer says it caused his worry; sales are a "sales pace"; Claude Code "runs at over half a billion"; Palantir line gives Anthropic's own reply; one named broker, not "analysts"; the founders' 50.1% is "through a company of their own" |
+
+**Still open after approval (decide before the voice stage):**
+- facts.json F38 dates the TechCrunch pitch deck to 23 May 2023; the lore checker found the story ran 6 April 2023. The script now says "that spring", which is true either way. F38 should be corrected.
+- The answer's verdict ("All five, working together… the brake may have cost them billions, but the investors kept coming") is the host's opinion of the puzzle. OK?
+- Still open from v2.0: sign-off wording, title, the 28 Aug 2026 retaliation ruling (not in facts.json; the script still leaves Judge Lin's "round one" open), final voice.
+
+## Script v2.0 checks (26 Nov, host format)
+Checks run on `build/script_checkcopy.txt`, a copy with HOST read as NARRATOR, because the checkers only read NARRATOR lines. Outputs are in `build/*_check.txt`; reviews are in `build/review/v2/`.
+
+| Check | Result | Flags left, and why |
+|---|---|---|
+| `check_script` | 107/107 | S9 warns that the title shot mentions 2020; it is tagged F02 |
+| `check_voice` | 8/8 | the host's "I" lines are tagged `{i_ok}` (the owner allowed I/we on 25 Nov) |
+| `check_repeats` | R1/R2 only | every flag left is a spoken number or date ("billion", "dollars", "five", "February th"), as in v1.2 |
+| `check_thread` | T3, T4 only | T3: two quote cards open on a capital ("These…", "Statement…"). T4: the alias quirk ("Dario Amodei", "Dario", "Amodei"). Months and multi-word names are now declared in `# NAMES` |
+| H1–H7 (by hand, scratch helper) | pass | H1: host on screen 28.9%, longest run 33 s. H2: longest run of one emotion 18.9 s; every chapter uses 4 or more emotions. H3: every @act/@mark/@counter/@gag/@host phrase is spoken in its shot. H4: Doug is planted at 0:29 and paid off at 2:40, 6:52, 10:11 and 14:10. H5: 10 serious shots, all sympathetic, deadpan or thinking, with no host on screen. H6: all 11 counter moves carry a fact and a visible reaction. H7: see below |
+| lore checker (Sonnet, ~118 claims) | 0 wrong; 8 overstated or slanted lines, all fixed | "The reason is…" causal link, "programmers pay", "nothing but a worry", clue 2 "not the investors", "biggest backer", "first big lawsuit", "most analysts", and "too dangerous" changed to Anthropic's own "too powerful to release" |
+| line editor (read aloud) | 29 lines flagged, all applied | two adjusted: "just before noon" (not "ten to twelve") and "the two uses Anthropic rules out" |
+| Crayon 6-word overlap | 0 shared 6-word runs with all 8 transcripts | |
+
+**H7 (differ from vid1–3):**
+- **Shape:** vid1–3 are all shape 1; this is shape 6.
+- **Opening:** vid1–3 all open on a stakes number ("The number in the corner…"); this opens on a paradox (the brake, then the record).
+- **Ending:** vid1–3 all end back at the opening image plus a comment question. The puzzle's answer returns to the brake image by definition, so the ending type here is the host's verdict on the puzzle plus a comment question. That verdict is about the clues, never about the company. **Owner to confirm that this counts as different.**
+- **Running gag:** Doug the snail is new.
+- **Crayon Capital:** no childhood scenes; no future valuation in the opening (the IPO figures come only in Act VI); the comment question is closed ("which clue mattered most?"), not open.
+
+**Open for the owner:**
+- the sign-off wording (placeholder line);
+- the title (the card still says "The Entire History of Anthropic"; "Told by Its Price Tag" may no longer fit the puzzle);
+- "fastest-growing" is not in facts.json, so the paradox uses the sourced IPO record instead;
+- the lore checker found a 28 Aug 2026 ruling that the administration illegally retaliated against Anthropic, which is not in facts.json. Should it be sourced and added?
