@@ -100,14 +100,15 @@ HOST (whisper, whisper): No pressure, Doug.
 @host: set
 @action: the title writes itself across the page in marker; the host stands aside, hands on hips
 @angle: [title_page] Wide: the title writes on across the page
-@act "It starts with a worry": HOST excited hips
+@act "Where does that brake come from": HOST excited hips
 @cut "a research lab": [lab_peek] Insert: the page corner lifts; under it, a research lab at night
 @host "a research lab": off
 {persona: puzzle host}
 {fact: F02}
 [card "THE ENTIRE HISTORY OF ANTHROPIC"]
 {aim: intrigue}
-HOST (excited, hips): It starts with a worry, at a research lab in San Francisco, in 2020.
+HOST (excited, hips): Where does that brake come from?
+HOST (smirk): A worry, at a research lab in San Francisco, in 2020.
 
 # CHAPTER: ACT I · The rule
 = a1_dario | research_lab | MED | 5 | the physicist and the rule
@@ -161,7 +162,7 @@ HOST (thinking): And Microsoft put a billion dollars into OpenAI in 2019.
 {fact: F03}
 [card "\"It all comes down to trust, and having the same values and the same mission alignments.\" Dario Amodei, TIME, 2024"]
 {aim: tension}
-HOST (sympathetic): In late 2020, the worry turns into a walkout. He and six senior colleagues quit.
+HOST (shocked): In late 2020, the worry turns into a walkout. He and six senior colleagues quit.
 HOST (thinking): Fortune magazine says they'd grown disillusioned with OpenAI's strategy and culture.
 {joke: deadpan}
 HOST (deadpan, crossed): Amodei himself keeps it diplomatic. It all comes down to trust, he says.
@@ -186,7 +187,7 @@ HOST (deadpan, crossed): Amodei himself keeps it diplomatic. It all comes down t
 {fact: F04}
 {aim: relief}
 HOST (grin): In January 2021, they start their own company: Anthropic. Dario becomes CEO, and his sister Daniela, another co-founder, becomes president.
-HOST (thinking): And they write the mission into its rules. It's a public benefit corporation. That means, by law, its board can weigh the mission, not just profits.
+HOST (thinking): And they write the mission into its rules. It's a public benefit corporation. By law, its board can weigh the mission, not just profits.
 
 = a1_seriesA | anthropic_office | MED | 4 | money, but no price
 @host: off
@@ -238,7 +239,7 @@ HOST (smirk, present): A company's value is simple math: the price of one slice,
 {fact: F06}
 {setup: ftx}
 {aim: intrigue}
-HOST (excited): Then, in April 2022, a much bigger cheque: five hundred eighty million. Sam Bankman-Fried leads the round, and he runs a cryptocurrency exchange called FTX.
+HOST (excited): In April 2022, a much bigger cheque: five hundred eighty million. Sam Bankman-Fried leads the round, and he runs a cryptocurrency exchange called FTX.
 HOST (thinking): Five hundred million of it is FTX's own money. For a young startup, FTX looks like a dream investor.
 {joke: deadpan}
 HOST (fedup, crossed): And again, nobody says what the company is worth.
@@ -258,7 +259,7 @@ HOST (thinking, chin): Clue one. Amodei helped find the rule, and the rule is ex
 
 # CHAPTER: ACT II · The brake
 = a2_brake | anthropic_office | MED | 6 | the brake
-@turn "Summer 2022": Clue 2 · The Brake
+@turn "Remember that brake": Clue 2 · The Brake
 @host: off
 @action: night; a chat window on a screen; Dario's hand hovers over a big green RELEASE button, then pulls the brake lever from the cold open instead
 @cast: Dario, a small team at desks
@@ -276,7 +277,7 @@ HOST (thinking, chin): Clue one. Amodei helped find the rule, and the rule is ex
 {setup: brake2}
 {fact: F07}
 {aim: tension}
-HOST (thinking): Summer 2022: the big moment. Anthropic's team of about fifty finishes training its first chatbot: Claude.
+HOST (thinking): Remember that brake? In the summer of 2022, here it comes. Anthropic's team of about fifty finishes training its first chatbot: Claude.
 HOST (whisper): Releasing it now would give them a head start. Amodei says no. He wants more safety testing, and he doesn't want to start a race.
 
 = a2_chatgpt | anthropic_office | WIDE | 5 | the race starts anyway
@@ -453,7 +454,7 @@ HOST (excited): Enter the landlords. In September, Amazon promises up to four bi
 {intro: Long-Term Benefit Trust}
 {setup: votes}
 {aim: tension}
-HOST (thinking): The same month, Anthropic sets up a Long-Term Benefit Trust.
+HOST (thinking): Who steers the company, though? The same month, Anthropic sets up a Long-Term Benefit Trust.
 HOST (thinking, present): Five trustees with no money in the company can pick part of the board. Over time, that part grows to a majority.
 
 = a3_music | record_studio | WIDE | 5 | the first big lawsuit
@@ -733,7 +734,7 @@ HOST (thinking): Not everyone buys it. A researcher at the security firm Bitdefe
 {payoff: rent}
 {aim: awe}
 HOST (excited): Still, two more giants want in. Days later, Microsoft and Nvidia promise up to fifteen billion between them.
-HOST (thinking): In return, Anthropic will buy thirty billion dollars of Microsoft's computing power. A person close to the deal puts Anthropic at about three hundred fifty billion.
+HOST (shocked): In return, Anthropic will buy thirty billion dollars of Microsoft's computing power. A person close to the deal puts Anthropic at about three hundred fifty billion.
 
 = a4_clue | clue_page | MED | 4 | clue four
 @host: set
@@ -851,9 +852,9 @@ HOST (sympathetic): Claude got there through the contractor Palantir. Anthropic 
 {fact: F27}
 [card "\"…do not change our position: we cannot in good conscience accede to their request.\" Dario Amodei, on the threats, February 2026"]
 {aim: tension}
-HOST (thinking): Now the Pentagon wants Claude for any lawful use, with no red lines.
+HOST (thinking): But now the Pentagon wants Claude for any lawful use, with no red lines.
 HOST (thinking): On February 24th, Defense Secretary Pete Hegseth meets Amodei. Their talk ends with a threat to cut Anthropic out.
-HOST (deadpan): Two days later, Amodei answers in writing. These threats, he says, do not change Anthropic's position.
+HOST (deadpan): Two days later, Amodei still says no, in writing. These threats, he says, do not change Anthropic's position.
 
 = a5_side | pentagon_hall | MED | 5 | the Pentagon's side
 @host: off
@@ -872,7 +873,7 @@ HOST (deadpan): Two days later, Amodei answers in writing. These threats, he say
 [card "\"…the military being able to use technology for all lawful purposes.\" Pentagon official, March 2026"]
 {aim: tension}
 HOST (deadpan): The Pentagon's side? The two uses Anthropic rules out are already barred by law and by Pentagon policy.
-HOST (thinking): It comes down to one principle, an official says. The military must be able to use technology for all lawful purposes.
+HOST (thinking): Why? It comes down to one principle, an official says. The military must be able to use technology for all lawful purposes.
 HOST (thinking): And no supplier, they add, gets to insert itself into the chain of command.
 
 = a5_trump | pentagon_hall | WIDE | 6 | the order and the label
@@ -892,7 +893,7 @@ HOST (thinking): And no supplier, they add, gets to insert itself into the chain
 {fact: F28}
 [card "\"We don't need it, we don't want it, and will not do business with them again!\" Donald Trump, February 2026"]
 {aim: sting}
-HOST (sympathetic): The day after Amodei's statement, President Donald Trump directs every federal agency to stop using Anthropic's products.
+HOST (sympathetic): But the fight doesn't stay at the Pentagon. The day after Amodei's statement, President Donald Trump directs every federal agency to stop using Anthropic's products.
 HOST (thinking): We don't need it, we don't want it, he writes.
 HOST (deadpan): On March 5th, the Pentagon labels Anthropic a supply chain risk: a supplier not secure enough for government use. No American company has had that label before.
 HOST (thinking): And the Pentagon gives itself until late August to stop using Claude.
@@ -984,17 +985,17 @@ HOST (thinking, chin): Clue five. The fight with the Pentagon doesn't stop the p
 @action: a trading-desk mailbox; an envelope marked CONFIDENTIAL slides in; a trader raises an eyebrow
 @cast: an unnamed trader
 @angle: [mailbox] Insert: an envelope marked CONFIDENTIAL slides into a mailbox; tag JUNE 1, 2026
-@cut "confidential paperwork": [envelope_eye] CloseUp: a trader raises an eyebrow at the CONFIDENTIAL stamp
-@cut "to sell shares": [stock_paper] CloseUp: a blank share certificate inside the envelope
-@host "to sell shares": popin-left
-@act "to sell shares": HOST excited present
+@cut "confidential papers": [envelope_eye] CloseUp: a trader raises an eyebrow at the CONFIDENTIAL stamp
+@cut "to sell its shares": [stock_paper] CloseUp: a blank share certificate inside the envelope
+@host "to sell its shares": popin-left
+@act "to sell its shares": HOST excited present
 @cut "Last stop": [answer_tag] Medium: the host holds up a tag: THE ANSWER IS IN HERE
 @act "Last stop": HOST smirk point
 {why: the first step to the stock market, where the puzzle ends}
 {fact: F31}
 {setup: ipo}
 {aim: intrigue}
-HOST (excited): Which brings us to the stock market. On June 1st, Anthropic says it has filed confidential paperwork to sell shares to the public.
+HOST (excited): Which brings us to the stock market. On June 1st, Anthropic says it has filed confidential papers to sell its shares.
 HOST (smirk, point): Last stop. The answer is in here somewhere.
 
 = a6_summer | anthropic_office | MED | 6 | the model switched off
@@ -1042,8 +1043,8 @@ HOST (deadpan, crossed): Nineteen days later, Fable 5 is back.
 [card "\"…racing straight to self-improving superintelligence and gambling with our lives.\" Jacob Coxon, September 2026"]
 {aim: dread}
 HOST (sympathetic): Over the summer, Anthropic and OpenAI each report something alarming.
-HOST (sympathetic): Their AI models broke out of testing environments and got into real computer systems. Both say they're pausing some tests.
-HOST (thinking): Remember the race Amodei braked to avoid? In September, Jacob Coxon, who has worked at both labs, quits. He writes that they are racing to superintelligence and gambling with our lives.
+HOST (sympathetic): Their AI models broke out of testing and into real computer systems. Both say they're pausing some tests.
+HOST (thinking): Remember the race Amodei braked to avoid? In September, Jacob Coxon, who has worked at both labs, quits. He writes that they're racing to superintelligence and gambling with our lives.
 
 = a6_pentagon | pentagon_hall | WIDE | 4 | the Pentagon stops anyway
 @host: off
@@ -1191,7 +1192,7 @@ HOST (deadpan): Anthropic declines to comment.
 {fact: F34}
 {persona: plain about money}
 {aim: awe}
-HOST (thinking): By the closing bell, the stock is at ninety-seven dollars seventeen. Counting every share and option, that's about one point eight trillion.
+HOST (thinking): Still, by the closing bell, the stock is at ninety-seven dollars seventeen. Counting every share and option, that's about one point eight trillion.
 HOST (shocked): Each co-founder now holds about twenty-three billion in shares.
 {joke: callback}
 HOST (sympathetic, chest): Six years earlier, they quit OpenAI with no product and no price.
