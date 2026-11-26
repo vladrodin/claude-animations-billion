@@ -10,7 +10,7 @@ Last updated: 26 Nov 2026 (host-format script v2.1 approved at the script gate).
 | Sources + facts | done | 24 Nov | `SOURCES.md`, `facts.json` (F01–F40), `FACTCHECK.md` | Every claim read on an opened page; 18 claims cut (list in FACTCHECK); blind fact-check round: 27/37 confirmed, 10 flags all resolved, 2 missing setbacks added (`build/review/factcheck_blind.json`) |
 | Beats | done | 24 Nov | `BEATS.md` v1 | Motifs: the $83 sticker, the brake, FTX's $500M; neutrality ledger of wins vs setbacks |
 | Script v1.2 (your notes + Crayon Capital extract) | **approved** (owner, 24 Nov) | 24 Nov | `script.txt`, notes page https://claude.ai/artifact/MUfFWfEQgK1KMsAMagQzm9 | 58 shots, 2,431 words (~16.2 min at 150 wpm). check_script 99/99. Reviews: blind fact-check, thread reader, story listener, line editor, lore checker. See "Script checks" |
-| **Script v2.1, host format, shape 6 "The puzzle"** | **approved** (owner, 26 Nov) | 26 Nov | `script.txt` (v2.0 kept as `build/script_v2.0_final.txt`, v1.2 as `script_v1.2_narrator.txt`), notes page https://claude.ai/artifact/UEsSXMSVepfCJBL6gFC7ug | Rewritten for your note ("facts after facts… it should be this happened, but it caused this, therefore this"): every shot carries one `{aim}` feeling, beats link by but / because / which means, the host reacts after big numbers, and the puzzle answer now says how the brake fits. 64 shots, 2,557 words (~16 min at 160 wpm). See "Script v2.1 checks" below |
+| **Script v2.1, host format, shape 6 "The puzzle"** | **approved** (owner, 26 Nov) | 26 Nov | `script.txt` (v2.0 kept as `build/script_v2.0_final.txt`, v1.2 as `script_v1.2_narrator.txt`), notes page https://claude.ai/artifact/UEsSXMSVepfCJBL6gFC7ug | Rewritten for your note ("facts after facts… it should be this happened, but it caused this, therefore this"): every shot carries one `{aim}` feeling, beats link by but / because / which means, the host reacts after big numbers, and the puzzle answer now says how the brake fits. 64 shots, 2,541 words (~16 min at 160 wpm). See "Script v2.1 checks" below |
 | **Script v2.0, host format, shape 6 "The puzzle"** | superseded by v2.1 | 26 Nov | `script.txt` (v1.2 kept as `script_v1.2_narrator.txt`), notes page https://claude.ai/artifact/UEsSXMSVepfCJBL6gFC7ug | 64 shots, 2,511 words (~15.7 min at 160 wpm). Only HOST speaks. New running joke: Doug the snail (planted 0:29, paid off 4×). See "Script v2.0 checks" below. The v1.2 animatic below is now superseded by the host format |
 | Free sketch animatic (Kokoro, 1080p30) | next | | `animatic/` | Script approved 24 Nov |
 | Paid art (Mage plates) | not started | | | Needs the owner's OK with an exact cost; reuse NVIDIA/Apple plates where places recur |
@@ -62,15 +62,17 @@ Reviews (blind agents, prompts in `build/review/`, answers in `build/review/*.js
 0 gems, $0. Research, fact-checks and reviews by subagents only (no paid tools). No voice, no images. Nothing committed.
 
 ## Script v2.1 checks (26 Nov, feel and cause)
+**After approval (26 Nov):** another session flagged that check_repeats and check_thread still printed 22 FAIL lines, which I had waved through as v2.0's "accepted" kinds. They are now fixed in the script, not waved: every checker shows 0 failed. Spoken changes: "it sells the stake for more than two and a half times what FTX paid" (was one point three billion dollars), "In May, a giant new round values Anthropic at nine hundred sixty-five billion", clue five "By May, it has more than doubled", "nearly a billion shares… over eighty-one billion", "On November 24th, the stock dips under its debut price", "And FTX's five hundred million? Sold in 2024.", and "dollars" dropped after four amounts. All are still true to facts.json (F08, F30, F32, F36).
+
 New rule H8 (in `PIPELINE_HOST.md` §4 and `CHANNEL.md`): every shot aims at one feeling, and beats link by cause, never "and then" or "so". Checks now run straight on `script.txt` (the kit session taught the checkers to read HOST lines).
 
 | Check | Result | Flags left, and why |
 |---|---|---|
 | `kit_b/check_host.py` H0–H7 | 21/21 | host on screen 30%, longest stretch 36 s, longest single-emotion run 16 s, every phrase spoken in its shot, Doug paid off 4×, 10 serious shots played straight, 11 sourced counter moves, H7 shape/opening/ending differ from vid1–3. No pose warnings |
-| `check_script` | 107/107 | length 14:53 by the checker's clock |
+| `check_script` | 107/107 | |
 | `check_voice` | 8/8 | |
-| `check_repeats` | R1/R2 only | every flag left is a spoken number ("billion", "dollars", "five", "three billion") |
-| `check_thread` | T3, T4 only | as v2.0: two quote cards open on a capital; the "Dario Amodei / Dario / Amodei" alias quirk |
+| `check_repeats` | 3/3, 0 failed | (fixed after approval, 26 Nov: number echoes reworded) |
+| `check_thread` | 49/49, 0 failed | (fixed after approval: name aliases moved from # CAST to # NAMES, two quote-card attributions reworded) |
 | H8 (by hand) | pass | 64/64 shots carry an `{aim}`; no feeling runs more than 3 shots; no "so" or "and then" |
 | story listener (Opus) | 25 weak lines, applied | numbers with no reaction, a puzzle answer that shrugged, "Claude goes public" sounding like the IPO, résumé-style intros. Kept its 5 best lines |
 | thread reader (Opus) | 7 list stretches, linked | hack report, Microsoft/Nvidia, Pentagon deadline, Coxon tied back to the race the brake avoided; answer now says the brake may have cost billions, but the investors kept coming |

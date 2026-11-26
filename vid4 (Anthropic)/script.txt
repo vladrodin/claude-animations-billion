@@ -16,8 +16,8 @@
 # DEVICES: host_page clue_page
 # NARRATOR: Billion Counter = the channel's host, the guy from the channel avatar, who presents every video from his sketchbook page
 # PERSONA: chatty, curious puzzle-solver; quick asides; plain about money; strictly even-handed | lens: the puzzle, one clue a chapter | moves: margin doodles, the clue page, reacting to the ledger with his face | never: takes a side in a lawsuit or in the Pentagon fight; jokes about the raid, the fraud's victims or the protesters; praises or blames the company
-# CAST: Dario Amodei=a physicist, OpenAI's vice president of research, then Anthropic's co-founder and CEO | Dario=Dario Amodei | Amodei=Dario Amodei | Daniela Amodei=his sister, co-founder and president | Daniela=Daniela Amodei | Jaan Tallinn=co-founder of Skype, the first lead investor | Sam Bankman-Fried=runs FTX, a crypto exchange | Bankman-Fried=Sam Bankman-Fried | William Alsup=judge in the authors' case | Jared Kaplan=co-founder | Pete Hegseth=Defense Secretary | Donald Trump=President | Trump=Donald Trump | Rita Lin=judge | Nicolas Maduro=Venezuela's president | Jacob Coxon=a researcher who has worked at both labs | Doug=a snail, the host's margin doodle
-# NAMES: Canaccord Genuity, Canaccord, Genuity, Founder LLC, Billion Counter, Anthropic, OpenAI, Claude, Claude 3, Claude Code, Mythos, Fable 5, ChatGPT, GPT-3, FTX, Skype, Google, Amazon, Microsoft, Nvidia, Spark Capital, Universal, Reddit, Palantir, Pentagon, Nasdaq, Wall Street Journal, TIME, Fortune, BBC, TechCrunch, Bitdefender, Long-Term Benefit Trust, San Francisco, New York, Venezuela, Iran, America, Americans, Chinese, Katy Perry, Roar, Orwellian, ANT, US, January, February, March, April, May, June, July, August, September, October, November, December, Billion, Counter, San, Francisco, New, York, Times, Wall, Street, Journal, Jaan, Tallinn, Sam, Bankman, Fried, Spark, Capital, Long, Term, Benefit, Trust, Katy, Perry, William, Alsup, Jared, Kaplan, Pete, Hegseth, Donald, Rita, Lin, Nicolás, Maduro, Jacob, Coxon, Daniela, Dario, Code, Fable, Judge, Defense, Secretary, President, American, China
+# CAST: Dario Amodei=a physicist, OpenAI's vice president of research, then Anthropic's co-founder and CEO | Daniela=his sister, co-founder and president | Jaan Tallinn=co-founder of Skype, the first lead investor | Sam Bankman-Fried=runs FTX, a crypto exchange | William Alsup=judge in the authors' case | Jared Kaplan=co-founder | Pete Hegseth=Defense Secretary | Donald Trump=President | Rita Lin=judge | Nicolas Maduro=Venezuela's president | Jacob Coxon=a researcher who has worked at both labs | Doug=a snail, the host's margin doodle
+# NAMES: Amodei, Bankman-Fried, Trump, Canaccord Genuity, Canaccord, Genuity, Founder LLC, Billion Counter, Anthropic, OpenAI, Claude, Claude 3, Claude Code, Mythos, Fable 5, ChatGPT, GPT-3, FTX, Skype, Google, Amazon, Microsoft, Nvidia, Spark Capital, Universal, Reddit, Palantir, Pentagon, Nasdaq, Wall Street Journal, TIME, Fortune, BBC, TechCrunch, Bitdefender, Long-Term Benefit Trust, San Francisco, New York, Venezuela, Iran, America, Americans, Chinese, Katy Perry, Roar, Orwellian, ANT, US, January, February, March, April, May, June, July, August, September, October, November, December, Billion, Counter, San, Francisco, New, York, Times, Wall, Street, Journal, Jaan, Tallinn, Sam, Bankman, Fried, Spark, Capital, Long, Term, Benefit, Trust, Katy, Perry, William, Alsup, Jared, Kaplan, Pete, Hegseth, Donald, Rita, Lin, Nicolás, Maduro, Jacob, Coxon, Daniela, Dario, Code, Fable, Judge, Defense, Secretary, President, American, China
 # TARGET: 780-900
 
 # CHAPTER: Cold open
@@ -348,7 +348,7 @@ HOST (sympathetic): Anthropic's biggest cheque yet came from an exchange that ju
 {fact: F09}
 {persona: plain about money}
 {aim: relief}
-HOST (excited): In February 2023, help arrives. Google puts in three hundred million dollars for about a tenth of the company.
+HOST (excited): In February 2023, help arrives. Google puts in three hundred million for about a tenth of the company.
 HOST (thinking): And that finally gives us a number. The New York Times says it makes Anthropic worth about five billion.
 {joke: understatement}
 HOST (excited, cheer): Phew. It's only a newspaper's estimate, but it's a number!
@@ -396,7 +396,7 @@ HOST (excited): In March 2023, Claude is finally released to the public.
 {fact: F11}
 {i_ok: the host talks as himself (owner, 25 Nov)}
 {aim: laugh}
-HOST (thinking): Two months later, Spark Capital leads another round: four hundred fifty million dollars. And Anthropic still won't say what it's worth.
+HOST (thinking): Two months later, Spark Capital leads another four hundred fifty million. And Anthropic still won't say what it's worth.
 {joke: personification}
 HOST (fedup, hips): Third time. I'm starting a collection.
 
@@ -433,7 +433,7 @@ HOST (thinking): Why do they keep raising money? The rule again. That spring, th
 HOST (shocked, whoa): It says the next model needs tens of thousands of chips. The bill: about a billion dollars over eighteen months.
 {joke: dry}
 HOST (deadpan, present): In AI, computing power is the rent. And the rent keeps going up.
-HOST (excited): Enter the landlords. In September, Amazon promises up to four billion dollars for a minority stake. And Amazon's cloud becomes Anthropic's main supplier.
+HOST (excited): Enter the landlords. In September, Amazon promises up to four billion for a minority stake. And Amazon's cloud becomes Anthropic's main supplier.
 
 = a3_trust | anthropic_office | MED | 5 | a lock on the boardroom
 @host: off
@@ -489,7 +489,7 @@ HOST (thinking): Ask Claude for Katy Perry's "Roar", they say, and it gives back
 {fact: F15}
 {aim: intrigue}
 HOST (sympathetic): In November 2023, a jury convicts Sam Bankman-Fried on seven criminal counts tied to FTX's collapse.
-HOST (thinking): But here's the twist. The slice his exchange bought keeps gaining value. By December, reports value Anthropic at about eighteen billion dollars.
+HOST (thinking): But here's the twist. The slice his exchange bought keeps gaining value. By December, reports value Anthropic at about eighteen billion.
 
 = a3_clue | clue_page | MED | 4 | clue three
 @host: set
@@ -516,7 +516,7 @@ HOST (smirk, point): Clue three. The companies that sell Anthropic its computing
 @cut "about eight percent": [eight] CloseUp: a small wedge of a company-shaped pie: ~8%
 @cut "pay customers back": [crowd_rope] Wide: FTX customers wait behind a rope
 @cut "sells the stake": [two_boxes] Medium: the orange slice goes out in two boxes
-@cut "one point three billion": [cash_stack] Insert: stacks of cash on a cart; tag ~$1.3 BILLION
+@cut "two and a half times": [cash_stack] Insert: stacks of cash on a cart; tag ~$1.3 BILLION
 @cut "Some FTX customers": [protest_sign] Medium: one customer holds a sign: OUR MONEY
 @cut "Five hundred million in": [scale_ftx] CloseUp: a two-pan scale: $500M on one side, $1.3B on the other; it tips
 @mark "Five hundred million in": write "$500M IN → $1.3B OUT"
@@ -526,7 +526,7 @@ HOST (smirk, point): Clue three. The companies that sell Anthropic its computing
 {setup: ftx2}
 {aim: sympathy}
 HOST (thinking): Remember FTX? Its bankruptcy estate now holds that stake, about eight percent, and needs cash to pay customers back.
-HOST (thinking): In 2024, it sells the stake for about one point three billion dollars.
+HOST (thinking): In 2024, it sells the stake for more than two and a half times what FTX paid.
 {joke: deadpan}
 HOST (deadpan): Five hundred million in. One point three billion out.
 HOST (sympathetic): Some FTX customers argue that money was theirs in the first place.
@@ -849,7 +849,7 @@ HOST (sympathetic): Claude got there through the contractor Palantir. Anthropic 
 {serious}
 {intro: Pete Hegseth}
 {fact: F27}
-[card "\"These threats do not change our position: we cannot in good conscience accede to their request.\" Dario Amodei, February 2026"]
+[card "\"…do not change our position: we cannot in good conscience accede to their request.\" Dario Amodei, on the threats, February 2026"]
 {aim: tension}
 HOST (thinking): Now the Pentagon wants Claude for any lawful use, with no red lines.
 HOST (thinking): On February 24th, Defense Secretary Pete Hegseth meets Amodei. Their talk ends with a threat to cut Anthropic out.
@@ -938,7 +938,7 @@ HOST (whisper, whisper): Their job: hunt for security holes before attackers fin
 @action: the trading floor; the board flips to nearly a trillion; the host writes the new line himself; Doug sees the page edge
 @cast: traders
 @angle: [board_h] Wide: the trading floor; tag MAY 2026
-@cut "sixty-five billion": [cheque_h] Insert: a cheque: $65,000,000,000
+@cut "a giant new round": [cheque_h] Insert: a cheque: $65,000,000,000
 @cut "nine hundred sixty-five": [value_965] CloseUp: the ledger: the host climbs a step-stool and writes $965,000,000,000; the digits barely fit
 @host "nine hundred sixty-five": popin-right
 @counter "nine hundred sixty-five": $380,000,000,000 -> $965,000,000,000 | host: writes-it
@@ -955,7 +955,7 @@ HOST (whisper, whisper): Their job: hunt for security holes before attackers fin
 {persona: dry aside}
 {echo_ok: sight}
 {aim: awe}
-HOST (excited, hold): Through all of it, investors keep lining up. In May, they put in sixty-five billion more. That values Anthropic at nine hundred sixty-five billion.
+HOST (excited, hold): Through all of it, investors keep lining up. In May, a giant new round values Anthropic at nine hundred sixty-five billion.
 HOST (shocked): Anthropic says its sales now run at more than forty-seven billion a year.
 HOST (deadpan): A trillion is now within sight.
 {joke: callback}
@@ -970,12 +970,12 @@ HOST (excited, cheer): The edge of this page is in sight too. Go, Doug!
 @cut "The fight with the Pentagon": [fight_doodle] CloseUp: box 5: a price arrow climbs from $380B to $965B straight through two red lines
 @mark "doesn't stop the price": doodle an arrow climbing through two red lines; write "$380B → $965B"
 @act "doesn't stop the price": HOST deadpan point
-@cut "Three hundred eighty billion": [fight_numbers] CloseUp: the two numbers on the arrow: $380B at the bottom, $965B at the top
+@cut "more than doubled": [fight_numbers] CloseUp: the two numbers on the arrow: $380B at the bottom, $965B at the top
 {persona: puzzle host}
 {fact: F25}
 {fact: F30}
 {aim: intrigue}
-HOST (thinking, chin): Clue five. The fight with the Pentagon doesn't stop the price from climbing. Three hundred eighty billion becomes nine hundred sixty-five.
+HOST (thinking, chin): Clue five. The fight with the Pentagon doesn't stop the price from climbing. By May, it has more than doubled.
 
 # CHAPTER: ACT VI · The answer
 = a6_filing | wall_street | CLOSE | 4 | the quiet filing
@@ -1120,8 +1120,8 @@ HOST (shocked, whoa): Here's the trick. Through a company of their own, the foun
 @cast: a crowd at the doors
 @angle: [tower_eve] Wide: the curved stock-market tower in Times Square at night; tag NOVEMBER 18, 2026
 @cut "eighty-three dollars": [sticker_slap] CloseUp: an $83 sticker slaps onto the glass
-@cut "nine hundred eighty million": [share_stack] Medium: stacks of share certificates wheel in on carts
-@cut "eighty-one point three": [cash_mountain] Insert: a mountain of cash; tag $81.3 BILLION
+@cut "nearly a billion shares": [share_stack] Medium: stacks of share certificates wheel in on carts
+@cut "over eighty-one billion": [cash_mountain] Insert: a mountain of cash; tag $81.3 BILLION
 @cut "biggest stock market debut": [record] Medium: the host pops in and rings his RECORD bell doodle from the cold open over the tower
 @host "biggest stock market debut": popin-left
 @act "biggest stock market debut": HOST excited cheer
@@ -1132,7 +1132,7 @@ HOST (shocked, whoa): Here's the trick. Through a company of their own, the foun
 {payoff: record}
 {aim: awe}
 HOST (excited): Then the big day. In New York, on November 18th, the price is set: eighty-three dollars a share.
-HOST (excited): Anthropic sells nine hundred eighty million shares and raises eighty-one point three billion. It's the biggest stock market debut ever.
+HOST (excited): Anthropic sells nearly a billion shares and raises over eighty-one billion. It's the biggest stock market debut ever.
 {joke: callback}
 HOST (shocked, point): The ones who pulled the brake now hold the record.
 
@@ -1149,7 +1149,7 @@ HOST (shocked, point): The ones who pulled the brake now hold the record.
 {why: the first trading day: the record bell finally pays out}
 {fact: F33}
 {aim: awe}
-HOST (shocked, whoa): The next morning, just before noon, the first trade goes through at one hundred eleven dollars fifty. That values Anthropic at about two trillion dollars.
+HOST (shocked, whoa): The next morning, just before noon, the first trade goes through at one hundred eleven dollars fifty. That values Anthropic at about two trillion.
 HOST (excited, whoa): Two. Trillion.
 
 = a6_protest | hq_street | WIDE | 6 | the protest outside
@@ -1167,7 +1167,7 @@ HOST (excited, whoa): Two. Trillion.
 {serious}
 {fact: F35}
 {payoff: brake3}
-[card "\"Anthropic is not a safe AI company.\" Statement by more than 90 academics and AI-safety experts, November 2026"]
+[card "\"Anthropic is not a safe AI company.\" statement by more than 90 academics and AI-safety experts, November 2026"]
 {aim: sympathy}
 HOST (sympathetic): But not everyone is celebrating. Outside Anthropic's San Francisco offices, more than a hundred protesters chant "ban AI that builds AI".
 HOST (sympathetic): Over ninety academics and safety experts say the company has quietly weakened its safety pledges.
@@ -1201,8 +1201,8 @@ HOST (sympathetic, chest): Six years earlier, they quit OpenAI with no product a
 @action: the tower in grey daylight; the board flips under 83; the sticker peels; seven sell slips; analysts hold up their signs
 @cast: three analysts with signs
 @angle: [tower_grey] Wide: the tower in grey daylight; tag NOVEMBER 24, 2026
-@cut "Five days after the debut": [calendar_5] CloseUp: a desk calendar flips five pages to NOV 24
-@cut "dips under eighty-three": [board_82] CloseUp: the board flips: 82.78; the $83 sticker peels at one corner
+@cut "On November 24th": [calendar_5] CloseUp: a desk calendar flips five pages to NOV 24
+@cut "dips under its debut price": [board_82] CloseUp: the board flips: 82.78; the $83 sticker peels at one corner
 @cut "one point five trillion": [value_15t] Medium: the host pops in under the ledger and winces as he writes the new line
 @host "one point five trillion": popin-left
 @counter "one point five trillion": $1,800,000,000,000 -> $1,500,000,000,000 | host: wince
@@ -1215,7 +1215,7 @@ HOST (sympathetic, chest): Six years earlier, they quit OpenAI with no product a
 {fact: F36}
 {persona: even-handed}
 {aim: sting}
-HOST (sympathetic): But the party doesn't last. Five days after the debut, the stock dips under eighty-three dollars.
+HOST (sympathetic): But the party doesn't last. On November 24th, the stock dips under its debut price.
 HOST (cringe): That's about one point five trillion.
 HOST (thinking): Reports say each co-founder sold about two hundred eighty million dollars' worth of shares. The sales were planned before the debut.
 {joke: understatement}
@@ -1226,7 +1226,7 @@ HOST (deadpan): The broker Canaccord Genuity still rates it a buy.
 @action: the dark exchange; the orange FTX slice, now a tiny tag; beside it a huge tag: $1.5 TRILLION
 @cast: none
 @angle: [orange_tag] CloseUp: a small orange tag: $500M IN, $1.3B OUT
-@cut "The estate sold": [estate_cart] Medium: the cash cart from 2024 rolls slowly out of frame
+@cut "Sold in 2024": [estate_cart] Medium: the cash cart from 2024 rolls slowly out of frame
 @cut "At its November low": [value_now] CloseUp: the November board again: 82.78
 @cut "over eighty times": [two_tags_end] Wide: the small $18 BILLION tag from 2023 beside a giant tag: $1.5 TRILLION
 @mark "over eighty times": write "×80+" between the two tags
@@ -1234,7 +1234,7 @@ HOST (deadpan): The broker Canaccord Genuity still rates it a buy.
 {fact: F37}
 {fact: F16}
 {aim: intrigue}
-HOST (deadpan): And FTX's five hundred million? The estate sold it for about one point three billion. At its November low, Anthropic is still worth over eighty times its price at the end of 2023.
+HOST (deadpan): And FTX's five hundred million? Sold in 2024. At its November low, Anthropic is still worth over eighty times its price at the end of 2023.
 
 = a6_answer | clue_page | WIDE | 6 | the answer
 @host: set
