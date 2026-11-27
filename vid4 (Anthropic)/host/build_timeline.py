@@ -135,6 +135,9 @@ for i, v in enumerate(views):
     t0, t1 = v[1], (views[i + 1][1] if i + 1 < len(views) else END)
     if v[3]: d = TL[v[3]]; SHOTS[-1][2] = round(t0 - d, 3); SHOTS.append([v[3] + ":" + v[0], round(t0 - d, 3), round(t0, 3)])
     SHOTS.append([v[0], round(t0, 3), round(t1, 3)])
+if P.get("open_turn"):   # 27 Nov (Part 2+): the part opens with a page turn FROM the previous part's last page (its own view draws it); needs lead >= 0.7
+    assert LEAD >= 0.7, "open_turn needs lead >= 0.7 (the 0.6 s turn ends before the first word)"
+    SHOTS[0][1] = 0.6; SHOTS.insert(0, ["turn:" + SHOTS[0][0], 0.0, 0.6])
 
 # ---- subtitles: Style D, <= 42 characters, hard sentence breaks, numerals, split at cuts ----
 NUM = [(r"one hundred twenty-four million dollars", "$124 million"), (r"five hundred eighty million", "$580 million"), (r"Five hundred million", "$500 million"),

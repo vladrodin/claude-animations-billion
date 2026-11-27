@@ -5,8 +5,9 @@ usage (from Animation/):  .venv/bin/python "2D/Billion Counter/kit_b/mix.py" <vi
   --audio-only: no video needed (after render.py --sound-only): out/<name>.wav + every moment/bed/music check, BEFORE the one render.
   DEFAULT (owner, 26 Nov: "make it the kit's default"): the sound-design master below, with no moments unless --design names a
   moments.json. --loudnorm keeps the old two-pass loudnorm mix (the approved look test's audio, bit-identical).
-  --music <name>[:dB]: a music bed from _shared/sound-pack/music, dB under the voice while he talks (default -17), +4 dB in his
+  --music <name>[:dB][@s]: a music bed (@s: start the track s seconds in, faded in as usual) from _shared/sound-pack/music, dB under the voice while he talks (default -17), +4 dB in his
   pauses, dipped before designed moments with everything else. Off unless named (owner 27 Nov: the host format uses a PixelLab bed, vid4 = bc4-c3:-15; CHANNEL.md).
+  Beds: [file, t0, t1, dB] or [file, t0, t1, dB, {"lp": Hz}] (a soft low-pass on that bed; opt-in, the 4-field form is unchanged).
   --gain <dB>: master by this fixed gain instead of aiming at -14 LUFS (a test page with no voice would otherwise be raised until its
   effects and beds alone hit -14; use the episode's own gain from its mix_report.json, e.g. vid4 Part 1: +5.0).
   The designed mix (sound-design skill, 26 Nov): the big beats in moments.json become layered stacks with a dip before them and the
@@ -44,14 +45,17 @@ for t, f, g in P["events"]:
     fo = min(int(0.15 * SR), len(a) // 3); a[-fo:] *= np.linspace(1, 0, fo)[:, None]
     e = np.convolve(np.abs(a).max(1), np.ones(240) / 240, mode="same"); on = int(np.argmax(e > e.max() * 0.25))   # land the attack on the frame
     add(bg, a, int(t * SR) - on)
-for f, t0, t1, g in P["beds"]:
-    a = dec(SFX / f"{f}.mp3"); n = int((t1 - t0) * SR)
+for f, t0, t1, g, *bo in P["beds"]:          # optional 5th field {lp: Hz}: a soft low-pass on that bed (27 Nov, vid4 Part 2: the office
+    a = dec(SFX / f"{f}.mp3"); n = int((t1 - t0) * SR)   # bed's keyboard clicks read as "typing too loud and long"; the room tone stays)
     while len(a) < n: a = np.concatenate([a, a])
+    if bo and bo[0].get("lp"):
+        from scipy import signal as _sg; a = _sg.sosfiltfilt(_sg.butter(2, bo[0]["lp"], "lowpass", fs=SR, output="sos"), a[:n], axis=0).astype(np.float32)
     a = a[:n] * db(g); fi = int(0.6 * SR); a[:fi] *= np.linspace(0, 1, fi)[:, None]; a[-fi:] *= np.linspace(1, 0, fi)[:, None]; add(bg, a, int(t0 * SR)); add(beds, a, int(t0 * SR))
 MUS = sys.argv[sys.argv.index("--music") + 1] if "--music" in sys.argv else None; music = np.zeros((N, 2), np.float32)
 if MUS:   # a music bed (owner 27 Nov, vid4 Part 1 notes: "maybe we can even add some background music"); off unless named: --music name[:dB]
-    mname, _, mdb = MUS.partition(":"); mdb = float(mdb) if mdb else -17.0       # dB under the voice's active level while he talks
-    m0 = dec(ROOT / "_shared" / "sound-pack" / "music" / f"{mname}.mp3"); m = m0.copy(); xf = SR   # loop with a 1 s crossfade if the track is short
+    mus, _, moff = MUS.partition("@"); moff = float(moff) if moff else 0.0     # name[:dB][@start s]: start the track later (27 Nov, vid4 Part 2: take 3 from its second section)
+    mname, _, mdb = mus.partition(":"); mdb = float(mdb) if mdb else -17.0       # dB under the voice's active level while he talks
+    m0 = dec(ROOT / "_shared" / "sound-pack" / "music" / f"{mname}.mp3")[int(moff * SR):]; m = m0.copy(); xf = SR   # loop with a 1 s crossfade if the track is short
     while len(m) < N: m = np.concatenate([m[:-xf], m[-xf:] * np.linspace(1, 0, xf)[:, None] + m0[:xf] * np.linspace(0, 1, xf)[:, None], m0[xf:]])
     m = m[:N]; fi, fo = int(1.5 * SR), int(3.0 * SR); m[:fi] *= np.linspace(0, 1, fi)[:, None]; m[-fo:] *= np.linspace(1, 0, fo)[:, None]
     fr = int(0.1 * SR); nf = N // fr; fr_rms = lambda x: np.sqrt((x[: nf * fr].reshape(nf, fr, 2) ** 2).mean((1, 2)) + 1e-12)
@@ -64,7 +68,7 @@ if MUS:   # a music bed (owner 27 Nov, vid4 Part 1 notes: "maybe we can even add
     m *= db(20 * np.log10(np.median(vr[spk])) + mdb - 20 * np.log10(np.median(mr[mr > mr.max() * 0.05])))
     lift = np.convolve(np.where(spk, 0.0, 4.0), np.ones(3) / 3, mode="same")         # +4 dB in the narration's gaps, eased over 0.3 s
     gm = np.ones(N, np.float32); gm[: nf * fr] = np.repeat(10 ** (lift / 20), fr); m *= gm[:, None]
-    music = m.astype(np.float32); bg += music; print(f"music: {mname}, {mdb:+.0f} dB under the voice while he talks, +4 dB in his pauses")
+    music = m.astype(np.float32); bg += music; print(f"music: {mname}" + (f" from {moff:g} s" if moff else "") + f", {mdb:+.0f} dB under the voice while he talks, +4 dB in his pauses")
 hero = np.zeros(N, np.float32)
 if DESIGN:                                   # each moment: one layered stack at the voice's active level (+ its tier), everything else dips first
     vdb = sd.active_db(voice.mean(1), SR)
@@ -105,7 +109,7 @@ print("missing effects:", missing or "none")
 def lufs(p): e = subprocess.run(["ffmpeg", "-nostats", "-i", str(p), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr; return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", e)[-1])
 if P["beds"]:
     bw = OUT / "beds_raw.wav"; sf.write(bw, np.clip(beds, -1, 1), SR); gain = lufs(OUT / "mix.wav") - lufs(mixw); per = []
-    for f, t0, t1, g in P["beds"]:
+    for f, t0, t1, g, *_ in P["beds"]:
         seg = beds[int(t0 * SR):int(t1 * SR)]
         if len(seg) > SR: sf.write(bw, seg, SR); per.append((round(lufs(bw) + gain, 1), f, round(t0, 1)))
     bw.unlink(); loud = [x for x in per if x[0] > -28]; quiet = [x for x in per if x[0] < -40]

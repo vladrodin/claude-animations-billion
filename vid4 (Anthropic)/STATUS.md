@@ -2,7 +2,7 @@
 
 Title (owner's pick): **The Entire History of Anthropic, Told by Its Price Tag**. Upload pack folder: `../channel/upload/5_anthropic/` (not started).
 One row per stage. "Waiting for you" means built and checked, not approved. Only the owner moves a row to "approved".
-Last updated: 27 Nov 2026 (Part 1 of the host sketch animatic approved).
+Last updated: 27 Nov 2026 (Parts 1 and 2 of the host sketch animatic approved).
 
 | Stage | State | Date | File | Notes |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@ Last updated: 27 Nov 2026 (Part 1 of the host sketch animatic approved).
 | **Script v2.0, host format, shape 6 "The puzzle"** | superseded by v2.1 | 26 Nov | `script.txt` (v1.2 kept as `script_v1.2_narrator.txt`), notes page https://claude.ai/artifact/UEsSXMSVepfCJBL6gFC7ug | 64 shots, 2,511 words (~15.7 min at 160 wpm). Only HOST speaks. New running joke: Doug the snail (planted 0:29, paid off 4×). See "Script v2.0 checks" below. The v1.2 animatic below is now superseded by the host format |
 | Script v1.2 (your notes + Crayon Capital extract) | **approved** (owner, 24 Nov) | 24 Nov | `script.txt`, notes page https://claude.ai/artifact/MUfFWfEQgK1KMsAMagQzm9 | 58 shots, 2,431 words (~16.2 min at 150 wpm). check_script 99/99. Reviews: blind fact-check, thread reader, story listener, line editor, lore checker. See "Script checks" |
 | **Host sketch animatic, Part 1 of 7 (cold open + Act I "Clue 1 · The Rule")** | **approved** (owner, 27 Nov) | 27 Nov | `host/p1/out/anthropic_p1.mp4` (2:17), page `host/p1/p1.html`, handover `HANDOFF.md` | Reworked from the owner's notes (word cues, acting, emotion sounds, background gags); voice John (ElevenLabs eleven_v4, rich tags) at +16% speed, "A worry" cut; music PixelLab funk take 3 (`bc4-c3`, loop made for later parts). Checks: chk 0 failed, precheck 0 rows, 4/4 designed sound moments pass, −14.3 LUFS; whole film watched. |
+| **Host sketch animatic, Part 2 of 7 (Act II "Clue 2 · The Brake")** | **approved** (owner, 27 Nov) | 27 Nov | `host/p2/out/anthropic_p2.mp4` (1:18), page `host/p2/p2.html`, handover `HANDOFF.md` | Five blocks (brake, window, exchange, Google, clue page) built to Part 1's bar, decisions and end states in `host/p2/CONTINUITY.md`. Voice Kai natural (Fish Audio drama-3, +25%; Part 1 stays John until you ask). Your round-2 sound notes applied: office keyboard clicks softened, money bag and pistol quieter. Music `bc4-c3` from its second section. Checks: chk 0 failed, precheck 0 rows, 5/5 designed sound moments pass, −14.1 LUFS; whole film watched. |
 | Free sketch animatic (Kokoro, 1080p30) | superseded by the host format (round 3 fixes, live page only; last render v2) | 25 Nov | `animatic/index.html?play` (v2 mp4 = before these fixes) | 14:49, 351 cuts (each ≥ 1.85 s), $0. See "Sketch animatic" below |
 | Paid art (Mage plates) | not started | | | Needs the owner's OK with an exact cost; reuse NVIDIA/Apple plates where places recur |
 | Paid voice (Algrow Carter) | not started | | | Last step, owner's OK only |

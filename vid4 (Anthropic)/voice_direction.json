@@ -1,5 +1,5 @@
 {
- "_note": "27 Nov 2026: host voice = John - Conversational (ElevenLabs OEHTkiHZj6OczWZHu0Aj) on eleven_v4, picked by the owner from the rich-direction audition (host/voice_audition/john_v4_rich_opening.mp3). Each entry is the line's exact script text with [tags] inserted, the Brink's-Mat way: a tag on nearly every sentence, [beat] before punchlines, CAPS for emphasis. Tags are direction only (never spoken, never on screen). Part 1 lines only so far.",
+ "_note": "27 Nov 2026: host voice = John - Conversational (ElevenLabs OEHTkiHZj6OczWZHu0Aj) on eleven_v4, picked by the owner from the rich-direction audition (host/voice_audition/john_v4_rich_opening.mp3). Each entry is the line's exact script text with [tags] inserted, the Brink's-Mat way: a tag on nearly every sentence, [beat] before punchlines, CAPS for emphasis. Tags are direction only (never spoken, never on screen). Part 1 lines + Part 2 (Act II) lines (added 27 Nov, chat 3).",
  "open_brake_1": "[excited, warm, talking straight to camera] Hey guys, welcome back to Billion Counter! [playful, holding something up] See this? [beat] [mock-serious] It's a brake.",
  "open_brake_2": "[deadpan, dry] In the summer of 2022, a small AI company called Anthropic pulls one. [beat] [punchy] Hard.",
  "open_paradox_1": "[curious, leaning in] They have a chatbot ready.",
@@ -26,5 +26,16 @@
  "a1_seriesB_1": "[excited, bigger] In April 2022, a much bigger cheque: [impressed] five hundred eighty million. [storytelling, a little wary] Sam Bankman-Fried leads the round, and he runs a cryptocurrency exchange called FTX.",
  "a1_seriesB_2": "[matter-of-fact] Most of it is FTX's own money. [warm, slightly ironic] For a young startup, FTX looks like a dream investor.",
  "a1_seriesB_3": "[fed up, sighing] And again, [exasperated] nobody says what the company is worth.",
- "a1_clue_1": "[thoughtful, summing up] Clue one: the rule Amodei helped find. [clear, building] Better AI takes more data, more chips, [beat] [knowing, with a smile] and that means more money."
+ "a1_clue_1": "[thoughtful, summing up] Clue one: the rule Amodei helped find. [clear, building] Better AI takes more data, more chips, [beat] [knowing, with a smile] and that means more money.",
+ "a2_brake_1": "[knowing, leaning in] Remember that brake? [storytelling, building] In the summer of 2022, here it comes. [matter-of-fact] Anthropic's team of about fifty finishes training its first chatbot: [beat] [proud, warm] Claude.",
+ "a2_brake_2": "[hushed, conspiratorial] Releasing it now would give them a head start. [beat] [firm, quiet] Amodei says no. [earnest, explaining] He wants more safety testing, and he doesn't want to start a race.",
+ "a2_chatgpt_1": "[surprised, picking up speed] But three months later, his old lab, OpenAI, launches ChatGPT. [beat] [wry, deflated] The race starts anyway, just without them.",
+ "a2_chatgpt_2": "[wincing, sucking air through teeth] Ouch.",
+ "a2_time_1": "[curious, weighing it up] How much does the brake cost? [measured, reporting] TIME magazine later reports it likely cost Anthropic BILLIONS. [beat] [lighter, curious] And Amodei? [thoughtful, even-handed] He thinks it was probably right, but not totally clear-cut.",
+ "a2_ftx_1": "[serious, lower] And it gets worse. [quiet, sombre] That November, FTX collapses into bankruptcy.",
+ "a2_ftx_2": "[sympathetic, slow] Anthropic's biggest cheque yet came from an exchange that just failed.",
+ "a2_google_1": "[brightening, relieved] In February 2023, help arrives. [upbeat, storytelling] Google puts in three hundred million for about a tenth of the company.",
+ "a2_google_2": "[pleased, leaning in] And that finally gives us a number. [reporting, clear] The New York Times says it makes Anthropic worth about five BILLION.",
+ "a2_google_3": "[big exhale, relieved] Phew. [playful, dry] It's only a newspaper's estimate, [beat] [triumphant, cheering] but it's a number!",
+ "a2_clue_1": "[thoughtful, summing up] Clue two. [clear, building] The brake costs them the head start, [beat] [knowing, with a smile] but the investors come anyway."
 }

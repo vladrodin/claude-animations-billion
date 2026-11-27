@@ -1,0 +1,38 @@
+END 77.809 s, 23 views, shortest 1.85 s, median 3.12 s
+subtitle warnings: []
+views under 1.85 s: []
+team_count starts 0.17 s before its word
+race_line starts 0.51 s before its word
+rival_lights cut lands 0.18 s after its word
+dark_floor starts 0.60 s before its word
+tape cut lands 0.21 s after its word
+cheque_g starts 0.37 s before its word
+dark_floor starts 0.06 s before its word
+race_line (1.66 s) folded into tests
+turn:team_night           0.00    0.60  0.60
+team_night                0.60    6.71  6.11
+team_count                6.71    8.56  1.85
+claude_screen             8.56   11.14  2.58
+button                   11.14   14.02  2.88
+brake                    14.02   16.40  2.38
+tests                    16.40   19.91  3.51
+window                   19.91   21.75  1.85
+rival_lights             21.75   25.77  4.02
+pistol                   25.77   29.86  4.09
+time_page_in             29.86   34.07  4.21
+time_page                34.07   37.17  3.10
+quote_card               37.17   41.62  4.45
+slide:screens_red        41.62   41.87  0.24
+screens_red              41.87   44.89  3.02
+dark_floor               44.89   46.74  1.85
+tape                     46.74   48.59  1.85
+pie_crack                48.59   52.17  3.58
+slide:envelope           52.17   52.41  0.24
+envelope                 52.41   56.13  3.72
+cheque_g                 56.13   57.98  1.85
+pie_blue                 57.98   62.00  4.02
+newspaper                62.00   66.91  4.91
+ledger_first             66.91   69.74  2.83
+turn:clue_page2          69.74   70.34  0.60
+clue_page2               70.34   74.69  4.35
+brake_bag                74.69   77.81  3.12

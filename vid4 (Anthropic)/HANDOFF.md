@@ -1,33 +1,15 @@
 # HANDOFF: Anthropic (vid4), host-format sketch animatic
 
-Updated 27 Nov 2026 (chat 2: owner answers, acting kit, Part 1 rework, then the owner's round-2 notes). Nothing committed; Part 1 is NOT approved.
+Updated 27 Nov 2026 (chat 3: Part 2 APPROVED by the owner and committed). Part 1 approved + committed (John); Part 2 approved + committed (Kai natural).
 Branch `fix/2d-step2-cleanup` (never switch branches, stash or reset). Spend nothing without the owner's OK on the exact cost.
 
 ## Where it stands
 Part 1 (cold open + Act I "Clue 1 · The Rule") is reworked and re-voiced: John (eleven_v4) at +16%, funk take 3, "A worry" cut,
 2:17. **APPROVED by the owner 27 Nov** ("Approve Part 1") and committed on fix/2d-step2-cleanup. Next: Part 2 in a NEW chat.
 
-## Owner notes on Part 1 (26 Nov evening): status after chat 2 (26 Nov night)
-1. Subtitles → word cues: **tools built** (`kit_b/acting.js`: `cue`, `tick`, `cross`, `checklist`, `cueEvents`); NOT yet in p1.js.
-   Drop `SUBS` from p1.js's drawVideo; place 1–3-word cues on the scene per shot.
-2. "No price, no answer. I tried." **cut** from script.txt (+ its @cut no_sum / @act). Side effect: check_repeats R1 failed
-   ("hundred"/"million" ×3 in 60 words) → a1_seriesB line 2 is now **"Most of it is FTX's own money."** (the FTX $500M tag still shows
-   the number). Owner not yet told before this chat's report: flagged in the report.
-3. 0:42 tilted page turn: **not done** (p1.js / stage.js pageTurn; every turn lands full-frame and straight).
-4. 1:15 jump cut boxes → walk_out: **not done** (one shot or a clear size change).
-5. TIME card: **done in script** (`"It all comes down to trust" Dario Amodei, TIME, 2024`); p1.js card drawing still to update.
-6. Still vibe: **tools built** (`acting.js`: `perform`/`actFig` reactions, `turnAt`, `reachPose` grab/poke/take, `handOver`, `slideTo`,
-   `busy` background business, `snap` hold-then-snap). Test video `kit_b/tests/acting/out/acting_test.mp4` (21.8 s) **awaiting the owner**.
-   Then write each Part 1 shot as a mini cause → effect with them.
-7. More SFX: **tools built** (`PROP_SND`, `reactEvents`, `busyEvents`, `cueEvents`); apply in p1.js events().
-8. Narration speed: **done**: `# VOICES: HOST=am_puck@1.12`; Part 1 re-voiced (other parts' wavs are still 1.05: re-voice each part when built).
-   Timeline rebuilt: Part 1 now **137.2 s** (was 152), 54 views; `times` view 1.78 s (< 1.85, fix in p1 rework).
-9. Doug: **cut everywhere** (open_doug, a4_doug, end_doug shots, the a2_chatgpt and a5_seriesH lines, CAST, header). Old Doug wavs moved
-   to the session scratchpad (not in the repo). check_host **H4 now FAILS** (rule: every episode plants a running gag): asked the owner.
-- Pauses: script lines split at "And they lock it away." (open_paradox_2) and "With market pressure…" (a1_dario_5); part.json
-  `pause_after` open_paradox_1 and a1_dario_4 = 0.3 (on top of the 0.3 s line gap). The padlock / money bag sounds should land IN the gap.
-- Script checks after edits: check_script 107/0, check_voice 8/0, check_thread 48/0, check_repeats 0 fails, check_host 23/24 (H4).
-  open_paradox `{aim}` intrigue → awe (the Doug cut left 4 "intrigue" shots in a row, H8; the shot ends on the shocked record line).
+## Owner notes on Part 1 (26 Nov evening): all applied in the rework (approved 27 Nov)
+Word cues instead of subtitles, acting kit, more SFX, faster narration, Doug cut, pauses before the padlock/bag. Still open with the owner:
+check_host H4 (every episode plants a running gag) FAILS since the Doug cut; Claude suggested skipping it for vid4.
 
 ## Reference pace (measured 26 Nov, 0.25 s frame-diff scan in the built-in browser; memory `billion-counter-alive-not-stills`)
 | | Crayon Capital "The Biggest Hack in History Just Happened" | Paper Billions "Why the AI Bubble Is Finally Popping" | Our Part 1 |
@@ -119,8 +101,51 @@ Method for re-measuring: YouTube watch page → pause → seek every 0.25 s → 
   Its loop was made (4 gens): `_shared/sound-pack/music/bc4-c3-loop1/2.mp3` + `bc4-c3-loops.json` (loop points; catalog check
   passed). A loop take is a NEW performance: Part 1 (137.3 s) uses plain c3; owner to hear a loop before Parts 2+ use it.
 
+## 27 Nov evening: HOST VOICE IS NOW KAI (owner: "use kai")
+Fish Audio official voice Kai on **drama-3** (owner: "use the audio drama"), directions `voice_direction_drama.json`.
+**Later 27 Nov the owner found that version "more AI and robotic"** (temp 0.5, top_p 0.6, Fish speed 1.3, post_tempo 1.17; kept in
+`build/eleven/kai_steady_v1/`). Owner picked the UNTOUCHED drama-3 take (Fish's normal settings) at **+25%** (`post_tempo` 1.25;
++46% was too fast). `voices_kai.json` now has no fish_params. `host/voice_kai/` rebuilt from those takes (no new spend for the takes):
+38 lines, word check 0 failed, voice_edges 0 failed, every line transcribed vs script; retakes a1_leave_3 ("Amode") and a2_google_2
+(added "dollars"), 5 lines levelled to John's balance (`host/voice_kai/RETAKES.json`). Kai is now slower than John:
+Part 1 preview 2:40 (John 2:17), Part 2 1:18 (was 1:05), all voice 223.8 s (was 185.9). **Part 2 is now on this natural Kai
+(chat 3, 27 Nov evening: re-copied, re-timed, rendered; see the Part 2 section).** Free-model version kept in `host/voice_kai_free/` (`voices_kai_free.json`). Spent $0.12 of Fish API credit. Part 2 swapped into `host/voice/` 27 Nov (chat 3, see the Part 2 section);
+Part 1 not yet. Swap = copy voice_kai wavs over host/voice, `make_voice.py --skip-tts --only <shots>`, `build_timeline.py p1/p2`,
+re-check word-timed actions (p1_open opWd, p1_exchange X_WARP), chk + precheck, sound-only mix. Previews: `host/voice_audition/fish/kai_parts/`.
+
+## Part 2 (Act II "Clue 2 · The Brake"): built 27 Nov (chat 3); round 3 = KAI NATURAL voice + levelled sound; **APPROVED by the owner 27 Nov** ("Approve Part 2"), committed
+- Files: `host/p2/` = `p2.html`, `p2.js` (shared cast/props/hooks) + blocks `p2_brake` / `p2_window` / `p2_exchange` / `p2_google` / `p2_clue`
+  (5 Opus helpers, brief `host/p2/BRIEF.md`, real end states + decisions in `host/p2/CONTINUITY.md`), `part.json`, `timeline.js`, `chk.js`, `_q.js`.
+  Sound: `sound/moments_p2.json` (5 moments). Output: `host/p2/out/anthropic_p2.mp4` + `mix_report.json`.
+- **Round 3 (27 Nov evening): Kai NATURAL** (owner: steady Kai "more AI and robotic"). 11 a2_* wavs copied from `host/voice_kai/` (bytes
+  identical; make_voice --skip-tts left them untouched), voice_edges 11 / 0 failed, timeline END 77.81 (was 64.85), same 23 views. All 59 word
+  lookups land on the same words. Fixes for the new pace (CONTINUITY.md note): screens_red pan d 70 / y 416, tape strips wait for the view,
+  BANKRUPT staple waits out Kai's breath after "bankruptcy." (47.43), GOOGLE at the cut + 0.1, Daniela's slump ends before her turn, host
+  `pointup` deadpan on "head start" (2 s still hold), yank "no." + 0.4 (the word rings 0.24 s past its whisper end). chk 0 failed, precheck 0
+  rows, frame_hash 318/0 (no kit change since). ONE full render (77.8 s, 2334 frames, ~4 min) + mix: moments brake 9.1 / pistol 12.2 /
+  staple 13.6 / ding 5.6 / bag 6.7 punch, all PASS; loudness of each hit within 0.5 dB of round 2; -14.10 LUFS / -2.02 dBTP; beds OK. Final
+  file: no blank frames, frame jumps only at cuts, 23 mid-view frames looked at, whisper medium.en hears every script word. Old cuts:
+  `out/round1_anthropic_p2.mp4` (John-era levels), `out/round2_kai_steady/` (steady Kai + levelled sound); steady-Kai voice in
+  `host/voice/kai_steady_p2/`.
+- Rounds 1-2 (superseded): round 1 = steady Kai, 64.85 s (Kai's pace un-folded the script's `tests` and `dark_floor` views); John's Part 2
+  kept in `host/voice/john_p2/`. Designed hits always sit in narration pauses (owner pattern); music `--music bc4-c3:-15@65.4` (take 3 from
+  65.4 s, owner "later section"). `build_timeline.py`: part.json `open_turn` (a part opens with a page turn from the previous part's last page).
+  Part 1 stays John until the owner asks.
+- **Round 2 (owner: "normalize the sounds ... the typing is a bit too loud and long ... the money bag drop is too loud too"):** the "typing"
+  = the office BED's key clicks. p2.js `P2_BED_AT -41` + `P2_BED` office `{ at: -40, lp: 1800 }` (clicks standing out 3.2/s -> 1.3/s);
+  moments_p2.json bag_lands +5/dip -8 -> -4/-5 (-4.5 dB), pistol_bang 0/-6 -> -6/-4. **Part 1 has the same office bed, louder (-32.6 LUFS,
+  71 s, no low-pass)**: ask the owner whether to level it too.
+- Kit (committed with Part 2): `mix.py --music name[:dB][@s]` (start offset); `mix.py` beds take an optional 5th field `{lp: Hz}`
+  (Part 1 audio checked bit-identical with old/new mix.py; frame_hash 318 / 0 differ, events same); `places.js` office `steam: false`.
+- Open (owner 27 Nov: "not now"): every office scene restarts `office-ambience` (one 42 s file) from 0 s (Part 2 plays its first 9 s three
+  times; the office is in all 6 acts) -> fix later with a bed start offset (continue where the last stretch stopped). Music: one 150 s
+  track (bc4-c3) so far; Part 2 replays a stretch Part 1 used -> offer per-part takes (a1/a2/b1/b2/c1/c2, c3 loops) when Part 3 starts.
+- Wish list: kit `swipeLabel` "~" (Marker Felt draws it as a tick; p2.js `approxWrite`/`approxCue` draw a tilde), a running pose, a held-mug
+  helper. Known: the ANTHROPIC wall text sits under the counter's corner in the day office (CHECK_LAYOUT passes: the counter is an overlay).
+
 ## Exact next step
-1. DONE: Part 1 approved 27 Nov and committed.
-2. Part 2 voice: after each ingest `_shared/toolkit/voice_edges.py host/voice <ids>` = 0 failed (PIPELINE_HOST §7 step 3).
-3. Only after Part 1 is approved: commit it (with kit_b/acting.js, tests/acting, rules), then a NEW chat for Part 2 (Act II), from
-   `host/p1/CONTINUITY.md`'s end states, reusing REWORK_BRIEF.md's rules from the start (word cues, acting, emotion sounds, background gags).
+1. Part 2 is approved and committed (`host/p2/out/anthropic_p2.mp4`, 1:18, Kai natural). Later notes on it: sound as remixes (`render.py --sound-only` +
+   `mix.py`), picture with `render.py --range A B`; no new full render.
+2. Part 1 → Kai: only when the owner asks (the parent chat raises it): copy voice_kai a1/open/title wavs, `make_voice.py --skip-tts --only`,
+   `build_timeline.py p1`, re-check word-timed actions (p1_open opWd, p1_exchange X_WARP), chk + precheck, sound-only mix, then one render.
+3. Part 3 (Act III) in a NEW chat from `host/p2/CONTINUITY.md`'s end states and `host/p2/BRIEF.md`'s rules.

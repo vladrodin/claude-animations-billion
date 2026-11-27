@@ -1,164 +1,68 @@
 [
 [
-"open_brake_1",
+"a2_brake_1",
 "am_puck",
 1.12,
-"Hey guys, welcome back to Billion Counter! See this? It's a brake."
+"Remember that brake? In the summer of twenty twenty-two, here it comes. Anthropic's team of about fifty finishes training its first chatbot: Claude."
 ],
 [
-"open_brake_2",
+"a2_brake_2",
 "am_puck",
 1.12,
-"In the summer of twenty twenty-two, a small AI company called Anthropic pulls one. Hard."
+"Releasing it now would give them a head start. Ah-mo-day says no. He wants more safety testing, and he doesn't want to start a race."
 ],
 [
-"open_paradox_1",
+"a2_chatgpt_1",
 "am_puck",
 1.12,
-"They have a chatbot ready."
+"But three months later, his old lab, OpenAI, launches Chat G P T. The race starts anyway, just without them."
 ],
 [
-"open_paradox_2",
+"a2_chatgpt_2",
 "am_puck",
 1.12,
-"And they lock it away. Why? Because they don't want to start an AI race."
+"Ouch."
 ],
 [
-"open_paradox_3",
+"a2_time_1",
 "am_puck",
 1.12,
-"Four years later, that same company has the biggest stock market debut ever."
+"How much does the brake cost? Time magazine later reports it likely cost Anthropic billions. And Ah-mo-day? He thinks it was probably right, but not totally clear-cut."
 ],
 [
-"open_question_1",
+"a2_ftx_1",
 "am_puck",
 1.12,
-"Wait. The ones who hit the brake win the biggest prize on the stock market? How?"
+"And it gets worse. That November, F T X collapses into bankruptcy."
 ],
 [
-"open_question_2",
+"a2_ftx_2",
 "am_puck",
 1.12,
-"That's our puzzle. Five chapters, five clues. By the end, you'll see how they fit."
+"Anthropic's biggest cheque yet came from an exchange that just failed."
 ],
 [
-"title_1",
+"a2_google_1",
 "am_puck",
 1.12,
-"Where does that brake come from?"
+"In February twenty twenty-three, help arrives. Google puts in three hundred million for about a tenth of the company."
 ],
 [
-"title_2",
+"a2_google_2",
 "am_puck",
 1.12,
-"At a research lab in San Francisco, in twenty twenty."
+"And that finally gives us a number. The New York Times says it makes Anthropic worth about five billion."
 ],
 [
-"a1_dario_1",
+"a2_google_3",
 "am_puck",
 1.12,
-"Back then, Dario Ah-mo-day is a physicist and OpenAI's vice president of research. It's the lab behind G P T three, a program that writes like a person."
+"Phew. It's only a newspaper's estimate, but it's a number!"
 ],
 [
-"a1_dario_2",
+"a2_clue_1",
 "am_puck",
 1.12,
-"He's one of the researchers behind a simple rule. Give AI models more data and more chips, and they keep getting better."
-],
-[
-"a1_dario_3",
-"am_puck",
-1.12,
-"Great news, right? Better AI, just add money."
-],
-[
-"a1_dario_4",
-"am_puck",
-1.12,
-"But that's exactly what worries him."
-],
-[
-"a1_dario_5",
-"am_puck",
-1.12,
-"With market pressure, safety could get pushed aside."
-],
-[
-"a1_dario_6",
-"am_puck",
-1.12,
-"And Microsoft put a billion dollars into OpenAI in twenty nineteen."
-],
-[
-"a1_leave_1",
-"am_puck",
-1.12,
-"In late twenty twenty, the worry turns into a walkout. He and six senior colleagues quit."
-],
-[
-"a1_leave_2",
-"am_puck",
-1.12,
-"Fortune magazine says they'd grown disillusioned with OpenAI's strategy and culture."
-],
-[
-"a1_leave_3",
-"am_puck",
-1.12,
-"Ah-mo-day himself keeps it diplomatic. It all comes down to trust, he says."
-],
-[
-"a1_found_1",
-"am_puck",
-1.12,
-"In January twenty twenty-one, they start their own company: Anthropic. Dario becomes C E O, and his sister Daniela, another co-founder, becomes president."
-],
-[
-"a1_found_2",
-"am_puck",
-1.12,
-"And they write the mission into its rules. It's a public benefit corporation. By law, its board can weigh the mission, not just profits."
-],
-[
-"a1_seriesA_1",
-"am_puck",
-1.12,
-"Now they need money. That May, Skype co-founder Yahn Tallinn leads a funding round of one hundred twenty-four million dollars."
-],
-[
-"a1_seriesA_2",
-"am_puck",
-1.12,
-"But here's the odd part. Nobody announces what Anthropic is worth."
-],
-[
-"a1_seriesA_3",
-"am_puck",
-1.12,
-"A company's value is simple math: the price of one slice, times the number of slices."
-],
-[
-"a1_seriesB_1",
-"am_puck",
-1.12,
-"In April twenty twenty-two, a much bigger cheque: five hundred eighty million. Sam Bankman-Fried leads the round, and he runs a cryptocurrency exchange called F T X."
-],
-[
-"a1_seriesB_2",
-"am_puck",
-1.12,
-"Most of it is F T X's own money. For a young startup, F T X looks like a dream investor."
-],
-[
-"a1_seriesB_3",
-"am_puck",
-1.12,
-"And again, nobody says what the company is worth."
-],
-[
-"a1_clue_1",
-"am_puck",
-1.12,
-"Clue one: the rule Ah-mo-day helped find. Better AI takes more data, more chips, and that means more money."
+"Clue two. The brake costs them the head start, but the investors come anyway."
 ]
 ]

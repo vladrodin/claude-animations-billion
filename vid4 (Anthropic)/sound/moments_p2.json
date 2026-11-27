@@ -1,0 +1,208 @@
+{
+ "_note": "Part 2 (Act II) designed moments, 27 Nov 2026 (chat 3). Part 1's are in moments.json (unchanged). Scenes = host/p2 view ids.",
+ "moments": [
+  {
+   "id": "brake_yank",
+   "what": "Dario strains at the brake lever while the narrator says \"Amodei says no.\", then yanks it back in the pause after \"no.\" instead of pressing RELEASE: the cold open's brake, for real",
+   "tier": "hero",
+   "scene": "brake",
+   "anchor": "safe-lock",
+   "nth": 0,
+   "replace": [
+    "creak-door-wind"
+   ],
+   "window": [
+    -1.4,
+    0.3
+   ],
+   "layers": [
+    {
+     "sound": "creak-door-wind",
+     "role": "swell",
+     "from": 0.3,
+     "len": 1.45,
+     "at": -0.418,
+     "db": -12,
+     "_why": "the strain creak: starts as he grabs the lever (1.215 s before the yank, its 70% rise 0.797 s in) and ends 65 ms before the yank"
+    },
+    {
+     "sound": "gear-metal-lock",
+     "role": "swell",
+     "at": -0.04,
+     "db": -8
+    },
+    {
+     "sound": "safe-lock",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "metal-tool-drop",
+     "role": "transient",
+     "at": 0.015,
+     "db": -4,
+     "eq": {
+      "hp": 400
+     }
+    },
+    {
+     "sound": "impact-blow",
+     "role": "body",
+     "at": 0,
+     "db": -2
+    },
+    {
+     "sound": "metal-plate-drop",
+     "role": "tail",
+     "at": 0.2,
+     "db": -10,
+     "len": 0.6
+    }
+   ],
+   "note": "same stack as Part 1's brake_pull (the callback should sound like the same lever); the strain creak (block A's, a 4.5 s file whose tail ran over the yank: punch 5.4) is now a swell layer cut 0.05 s before contact"
+  },
+  {
+   "id": "pistol_bang",
+   "what": "the starter's pistol fires across the street (\"The race starts anyway\")",
+   "tier": "feature",
+   "scene": "pistol",
+   "db": -6,
+   "_why_db": "27 Nov round 1 levelling: the bang jumped 14.5 dB out of the dip before it, more than the brake yank (the part's hero, 8.9); now -6 / dip -4 (from 0 / -6), still over the words (-8 put it at -2.4 dB vs the voice, too near the -3 bar)",
+   "anchor": "gunshot-short",
+   "nth": 0,
+   "replace": [
+    "drum-impact-subtle"
+   ],
+   "window": [
+    -0.05,
+    0.1
+   ],
+   "dip_db": -4,
+   "layers": [
+    {
+     "sound": "gunshot-short",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "drum-impact-subtle",
+     "role": "body",
+     "at": 0,
+     "db": -4
+    }
+   ]
+  },
+  {
+   "id": "bankrupt_staple",
+   "what": "the BANKRUPT sign slams onto the taped door and is stapled (in the pause after \"bankruptcy\")",
+   "tier": "feature",
+   "scene": "tape",
+   "anchor": "stamp-thud",
+   "nth": 0,
+   "replace": [
+    "metal-tap-pin"
+   ],
+   "window": [
+    -0.05,
+    0.1
+   ],
+   "dip_db": -6,
+   "layers": [
+    {
+     "sound": "wood-hard-hit",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "metal-tap-pin",
+     "role": "transient",
+     "at": 0.012,
+     "db": -4
+    },
+    {
+     "sound": "stamp-thud",
+     "role": "body",
+     "at": 0,
+     "db": -2
+    }
+   ]
+  },
+  {
+   "id": "first_number",
+   "what": "the counter gets its first real number, $5,000,000,000, and the coins ring (in the gap after \"five billion.\")",
+   "tier": "feature",
+   "scene": "newspaper",
+   "anchor": "gold-coin-prize",
+   "nth": 0,
+   "dip_db": -6,
+   "layers": [
+    {
+     "sound": "service-bell",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "coin-bag-touch",
+     "role": "transient",
+     "at": 0.015,
+     "db": -5
+    },
+    {
+     "sound": "gold-coin-prize",
+     "role": "swell",
+     "at": 0.05,
+     "db": -4
+    },
+    {
+     "sound": "coins-clink",
+     "role": "tail",
+     "at": 0.14,
+     "db": -10
+    }
+   ],
+   "note": "the payoff of the question mark (Part 1's $ ???): a cash-register ding, timed into the 0.49 s gap before \"Phew\"",
+   "db": 3
+  },
+  {
+   "id": "bag_lands",
+   "what": "on the clue page the money bag hops over the brake and lands (\"the investors come anyway\")",
+   "tier": "feature",
+   "scene": "brake_bag",
+   "anchor": "money-bag-drop",
+   "nth": 0,
+   "dip_db": -5,
+   "db": -4,
+   "layers": [
+    {
+     "sound": "money-bag-drop",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "coin-bag-touch",
+     "role": "transient",
+     "at": 0.012,
+     "db": -4
+    },
+    {
+     "sound": "wood-porch-step",
+     "role": "body",
+     "at": 0,
+     "db": -3
+    },
+    {
+     "sound": "coins-clink",
+     "role": "tail",
+     "at": 0.12,
+     "db": -10
+    }
+   ],
+   "_why_db": "owner 27 Nov round 1: \"the money bag drop is too loud\" (it was +5 / dip -8: it jumped 13.3 dB out of the quiet before it, the most in the part); now -4 / dip -5"
+  }
+ ]
+}

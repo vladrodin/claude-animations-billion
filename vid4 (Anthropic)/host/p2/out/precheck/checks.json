@@ -1,0 +1,24 @@
+{
+ "CHECK_COVER": {
+  "pistol": [],
+  "ledger_first": []
+ },
+ "CHECK_CONTACT": {
+  "team_night": [],
+  "button": [],
+  "brake": [],
+  "tests": [],
+  "window": [],
+  "time_page_in": [],
+  "quote_card": [],
+  "envelope": [],
+  "pie_blue": [],
+  "ledger_first": []
+ },
+ "CHECK_ALIVE": {
+  "alive": []
+ },
+ "CHECK_LAYOUT": {
+  "layout": []
+ }
+}

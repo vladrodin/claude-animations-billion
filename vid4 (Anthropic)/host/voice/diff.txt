@@ -14,15 +14,14 @@ a1_seriesA_2: not heard ['anthropic'] | heard: but here's the odd part nobody an
 a1_seriesB_1: not heard ['twenty', 'twenty', 'two', 'cheque', 'five', 'hundred', 'eighty', 'bankman', 'fried', 'f', 't', 'x'] | heard: in april 2022 a much bigger check 580 million sam bagman freed leads the round and he runs a cryptocurrency exchange called ftx
 a1_seriesB_2: not heard ['f', 't', "x's", 'f', 't', 'x'] | heard: most of it is ftx's own money for a young startup ftx looks like a dream investor
 a1_clue_1: not heard ['one', 'ah', 'mo', 'day'] | heard: clue 1 the rule amode helped find better ai takes more data more chips and that means more money
-a2_brake_1: not heard ['brake', 'twenty', 'twenty', 'two', 'fifty'] | heard: remember that break in the summer of 2022 here it comes anthropic's team of about 50 finishes training its first chatbot claude
-a2_brake_2: not heard ['ah', 'mo'] | heard: releasing it now would give them a head start amo day says no he wants more safety testing and he doesn't want to start a race
+a2_brake_1: not heard ['brake', 'twenty', 'twenty', 'two', "anthropic's", 'fifty'] | heard: remember that break in the summer of 2022 here it comes and thropic's team of about 50 finishes training its first chatbot claude
+a2_brake_2: not heard ['ah', 'mo', 'day'] | heard: releasing it now would give them a head start amadeh says no he wants more safety testing and he doesn't want to start a race
 a2_chatgpt_1: not heard ['g', 'p', 't'] | heard: but three months later his old lab openai launches chat gpt the race starts anyway just without them
-a2_time_1: not heard ['and', 'ah', 'mo'] | heard: how much does the brake cost time magazine later reports it likely cost anthropic billions an armo day he thinks it was probably right but not totally clear cut
+a2_time_1: not heard ['brake', 'ah', 'mo', 'day'] | heard: how much does the break cost time magazine later reports it likely cost anthropic billions and amadeh he thinks it was probably right but not totally clear cut
 a2_ftx_1: not heard ['f', 't', 'x'] | heard: and it gets worse that november ftx collapses into bankruptcy
 a2_ftx_2: not heard ['cheque'] | heard: anthropic's biggest check yet came from an exchange that just failed
 a2_google_1: not heard ['twenty', 'twenty', 'three', 'three', 'hundred'] | heard: in february 2023 help arrives google puts in 300 million for about a tenth of the company
 a2_google_2: not heard ['five'] | heard: and that finally gives us a number the new york times says it makes anthropic worth about 5 billion
-a2_google_3: not heard ['phew'] | heard: view it's only a newspaper's estimate but it's a number
 a2_clue_1: not heard ['two'] | heard: clue 2 the brake costs them the head start but the investors come anyway
 a3_launch_1: not heard ['twenty', 'twenty', 'three'] | heard: in march 2023 claude is finally released to the public
 a3_spark_1: not heard ['spark', 'four', 'hundred', 'fifty'] | heard: two months later spock capital leads another 450 million and anthropic still won't say what it's worth

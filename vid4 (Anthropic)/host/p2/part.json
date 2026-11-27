@@ -1,0 +1,22 @@
+{
+ "name": "Part 2: Act II (Clue 2, The Brake)",
+ "shots": [
+  "a2_brake",
+  "a2_chatgpt",
+  "a2_time",
+  "a2_ftx",
+  "a2_google",
+  "a2_clue"
+ ],
+ "turns": [
+  "a2_clue"
+ ],
+ "pause_after": {},
+ "lead": 0.8,
+ "tail": 1.4,
+ "add_views": {},
+ "gap_in": 0.15,
+ "gap_shot": 0.25,
+ "gap_chapter": 0.6,
+ "open_turn": true
+}

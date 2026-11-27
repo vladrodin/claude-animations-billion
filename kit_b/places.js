@@ -780,7 +780,7 @@ const LIFE = {
   tower(c, t, o) { if (!lifeOn(o)) return; extraWalk(c, t, 'ex1', { x0: -150, x1: 2070, y: 800, per: 10, seed: 78 }); extraWalk(c, t, 'ex6', { x0: 2070, x1: -150, y: 808, per: 13, off: 7, seed: 77 }); },
 };
 const LIFE_MID = {
-  office(c, t, o) { if (o.life === false || o.screens === false) return; const tt = ptw(t);   // steam off the mug on the desk
+  office(c, t, o) { if (o.life === false || o.screens === false || o.steam === false) return; const tt = ptw(t);   // steam off the mug on the desk (o.steam false: none, 27 Nov vid4 Part 2)
     c.save(); c.lineCap = 'round'; for (let k = 0; k < 3; k++) { const ph = (tt * 0.7 + k / 3) % 1, y0 = 668 - ph * 70, x = 1168 + k * 12;
       c.globalAlpha = Math.min(1, 3 * (1 - ph)); c.beginPath(); c.moveTo(x, y0); c.bezierCurveTo(x + 14 * Math.sin(tt * 3 + k), y0 - 14, x - 14 * Math.sin(tt * 3 + k), y0 - 28, x, y0 - 42);
       c.strokeStyle = 'rgba(42,37,48,0.3)'; c.lineWidth = 9; c.stroke(); c.strokeStyle = '#FFFFFF'; c.lineWidth = 5; c.stroke(); } c.restore(); },

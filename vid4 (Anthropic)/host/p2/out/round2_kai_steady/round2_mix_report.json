@@ -1,0 +1,111 @@
+{
+ "moments": [
+  {
+   "id": "brake_yank",
+   "tier": "hero",
+   "t": 12.57,
+   "punch_db": 8.9,
+   "phone_db": 12.1,
+   "over_voice_db": null,
+   "onset_ms": 10,
+   "pass": true
+  },
+  {
+   "id": "pistol_bang",
+   "tier": "feature",
+   "t": 20.745,
+   "punch_db": 12.5,
+   "phone_db": 13.8,
+   "over_voice_db": -0.4,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "bankrupt_staple",
+   "tier": "feature",
+   "t": 37.62,
+   "punch_db": 6.3,
+   "phone_db": 7.1,
+   "over_voice_db": 7.5,
+   "onset_ms": 5,
+   "pass": true
+  },
+  {
+   "id": "first_number",
+   "tier": "feature",
+   "t": 53.76,
+   "punch_db": 7.2,
+   "phone_db": 7.7,
+   "over_voice_db": null,
+   "onset_ms": 10,
+   "pass": true
+  },
+  {
+   "id": "bag_lands",
+   "tier": "feature",
+   "t": 63.52,
+   "punch_db": 11.7,
+   "phone_db": 12.4,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  }
+ ],
+ "moments_premaster": [
+  {
+   "id": "brake_yank",
+   "tier": "hero",
+   "t": 12.57,
+   "punch_db": 13.5,
+   "phone_db": 16.9,
+   "over_voice_db": null,
+   "onset_ms": 10,
+   "pass": true
+  },
+  {
+   "id": "pistol_bang",
+   "tier": "feature",
+   "t": 20.745,
+   "punch_db": 12.5,
+   "phone_db": 13.8,
+   "over_voice_db": -0.4,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "bankrupt_staple",
+   "tier": "feature",
+   "t": 37.62,
+   "punch_db": 7.6,
+   "phone_db": 9.5,
+   "over_voice_db": 7.2,
+   "onset_ms": 5,
+   "pass": true
+  },
+  {
+   "id": "first_number",
+   "tier": "feature",
+   "t": 53.76,
+   "punch_db": 11.1,
+   "phone_db": 11.2,
+   "over_voice_db": null,
+   "onset_ms": 10,
+   "pass": true
+  },
+  {
+   "id": "bag_lands",
+   "tier": "feature",
+   "t": 63.52,
+   "punch_db": 12.0,
+   "phone_db": 12.5,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  }
+ ],
+ "master": {
+  "lufs": -14.1,
+  "true_peak": -2.4,
+  "gain": 3.900000000000002
+ }
+}
