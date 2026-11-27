@@ -1,0 +1,147 @@
+{
+ "moments": [
+  {
+   "id": "brake_pull",
+   "what": "the host yanks the brake lever and it slams home (\"Hard.\")",
+   "tier": "hero",
+   "scene": "lever_hard",
+   "anchor": "safe-lock",
+   "nth": 0,
+   "replace": [],
+   "window": [
+    -0.2,
+    0.3
+   ],
+   "layers": [
+    {
+     "sound": "gear-metal-lock",
+     "role": "swell",
+     "at": -0.04,
+     "db": -8
+    },
+    {
+     "sound": "safe-lock",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "metal-tool-drop",
+     "role": "transient",
+     "at": 0.015,
+     "db": -4,
+     "eq": {
+      "hp": 400
+     }
+    },
+    {
+     "sound": "impact-blow",
+     "role": "body",
+     "at": 0,
+     "db": -2
+    },
+    {
+     "sound": "metal-plate-drop",
+     "role": "tail",
+     "at": 0.2,
+     "db": -10,
+     "len": 0.6
+    }
+   ]
+  },
+  {
+   "id": "padlock",
+   "what": "the padlock snaps shut on the chatbot (\"they lock it away\")",
+   "tier": "feature",
+   "scene": "chat_doodle",
+   "anchor": "safe-lock",
+   "nth": 0,
+   "dip_db": -6,
+   "layers": [
+    {
+     "sound": "safe-lock",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "keys-lock-door",
+     "role": "tail",
+     "at": 0.08,
+     "db": -12,
+     "len": 0.4
+    }
+   ],
+   "db": 3
+  },
+  {
+   "id": "record_bell",
+   "what": "the stock-market bell rings twice for the record debut, in the beat after \"EVER\" (it shakes on each ring)",
+   "tier": "feature",
+   "scene": "bell_doodle",
+   "anchor": "service-bell",
+   "nth": 0,
+   "dip_db": -6,
+   "layers": [
+    {
+     "sound": "service-bell",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "church-bell-hit",
+     "role": "body",
+     "at": 0,
+     "db": -3,
+     "len": 1.6
+    },
+    {
+     "sound": "shop-door-bell",
+     "role": "tail",
+     "at": 0.02,
+     "db": -9,
+     "len": 1.4
+    },
+    {
+     "sound": "service-bell",
+     "role": "transient",
+     "at": 0.3,
+     "db": -4
+    }
+   ],
+   "note": "owner 27 Nov round 2: \"more life or sound effects for like money, bells\": a ringing tail and a second strike on the second shake; 27 Nov John's voice: rung after EVER (on 'biggest' it sat under his words, punch 4.4 < 5), second strike 0.3 s"
+  },
+  {
+   "id": "bag_drop",
+   "what": "a money bag drops on the scale and safety flies up (\"market pressure\")",
+   "tier": "feature",
+   "scene": "worried",
+   "anchor": "money-bag-drop",
+   "nth": 0,
+   "dip_db": -6,
+   "layers": [
+    {
+     "sound": "money-bag-drop",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "wood-porch-step",
+     "role": "body",
+     "at": 0,
+     "db": -3
+    },
+    {
+     "sound": "coins-clink",
+     "role": "tail",
+     "at": 0.12,
+     "db": -10,
+     "len": 0.5
+    }
+   ],
+   "db": 3
+  }
+ ]
+}

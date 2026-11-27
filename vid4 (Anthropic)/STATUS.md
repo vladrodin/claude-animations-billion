@@ -2,20 +2,60 @@
 
 Title (owner's pick): **The Entire History of Anthropic, Told by Its Price Tag**. Upload pack folder: `../channel/upload/5_anthropic/` (not started).
 One row per stage. "Waiting for you" means built and checked, not approved. Only the owner moves a row to "approved".
-Last updated: 26 Nov 2026 (host-format script v2.1 approved at the script gate).
+Last updated: 27 Nov 2026 (Part 1 of the host sketch animatic approved).
 
 | Stage | State | Date | File | Notes |
 |---|---|---|---|---|
 | Topic + title | picked by the owner | 24 Nov | | |
 | Sources + facts | done | 24 Nov | `SOURCES.md`, `facts.json` (F01–F40), `FACTCHECK.md` | Every claim read on an opened page; 18 claims cut (list in FACTCHECK); blind fact-check round: 27/37 confirmed, 10 flags all resolved, 2 missing setbacks added (`build/review/factcheck_blind.json`) |
 | Beats | done | 24 Nov | `BEATS.md` v1 | Motifs: the $83 sticker, the brake, FTX's $500M; neutrality ledger of wins vs setbacks |
-| Script v1.2 (your notes + Crayon Capital extract) | **approved** (owner, 24 Nov) | 24 Nov | `script.txt`, notes page https://claude.ai/artifact/MUfFWfEQgK1KMsAMagQzm9 | 58 shots, 2,431 words (~16.2 min at 150 wpm). check_script 99/99. Reviews: blind fact-check, thread reader, story listener, line editor, lore checker. See "Script checks" |
 | **Script v2.1, host format, shape 6 "The puzzle"** | **approved** (owner, 26 Nov) | 26 Nov | `script.txt` (v2.0 kept as `build/script_v2.0_final.txt`, v1.2 as `script_v1.2_narrator.txt`), notes page https://claude.ai/artifact/UEsSXMSVepfCJBL6gFC7ug | Rewritten for your note ("facts after facts… it should be this happened, but it caused this, therefore this"): every shot carries one `{aim}` feeling, beats link by but / because / which means, the host reacts after big numbers, and the puzzle answer now says how the brake fits. 64 shots, 2,560 words (~16 min at 160 wpm). See "Script v2.1 checks" below |
 | **Script v2.0, host format, shape 6 "The puzzle"** | superseded by v2.1 | 26 Nov | `script.txt` (v1.2 kept as `script_v1.2_narrator.txt`), notes page https://claude.ai/artifact/UEsSXMSVepfCJBL6gFC7ug | 64 shots, 2,511 words (~15.7 min at 160 wpm). Only HOST speaks. New running joke: Doug the snail (planted 0:29, paid off 4×). See "Script v2.0 checks" below. The v1.2 animatic below is now superseded by the host format |
-| Free sketch animatic (Kokoro, 1080p30) | next | | `animatic/` | Script approved 24 Nov |
+| Script v1.2 (your notes + Crayon Capital extract) | **approved** (owner, 24 Nov) | 24 Nov | `script.txt`, notes page https://claude.ai/artifact/MUfFWfEQgK1KMsAMagQzm9 | 58 shots, 2,431 words (~16.2 min at 150 wpm). check_script 99/99. Reviews: blind fact-check, thread reader, story listener, line editor, lore checker. See "Script checks" |
+| **Host sketch animatic, Part 1 of 7 (cold open + Act I "Clue 1 · The Rule")** | **approved** (owner, 27 Nov) | 27 Nov | `host/p1/out/anthropic_p1.mp4` (2:17), page `host/p1/p1.html`, handover `HANDOFF.md` | Reworked from the owner's notes (word cues, acting, emotion sounds, background gags); voice John (ElevenLabs eleven_v4, rich tags) at +16% speed, "A worry" cut; music PixelLab funk take 3 (`bc4-c3`, loop made for later parts). Checks: chk 0 failed, precheck 0 rows, 4/4 designed sound moments pass, −14.3 LUFS; whole film watched. |
+| Free sketch animatic (Kokoro, 1080p30) | superseded by the host format (round 3 fixes, live page only; last render v2) | 25 Nov | `animatic/index.html?play` (v2 mp4 = before these fixes) | 14:49, 351 cuts (each ≥ 1.85 s), $0. See "Sketch animatic" below |
 | Paid art (Mage plates) | not started | | | Needs the owner's OK with an exact cost; reuse NVIDIA/Apple plates where places recur |
 | Paid voice (Algrow Carter) | not started | | | Last step, owner's OK only |
-| Upload pack | not started | | `channel/upload/5_anthropic/` | |
+| Upload pack | thumbnail **APPROVED** (F9b6), copy draft | 27 Nov | `thumb/options.html` (4 thumbnails, `thumb/thumbs.js` + `shoot.py`), `channel/upload/5_anthropic/upload_fields.md` + `thumb/rockets.html` (owner liked the rocket: 7 rocket versions F1–F7) | Thumbnails drawn in code with kit B, poster look after Historically (one moment, big cropped figure, almost no words), $0; round 2 (27 Nov, owner: overlaps, centring, palette/contrast): grid layouts, new palettes, `LAYOUT()` check (margin, timestamp corner, overlaps) = 0 rows on all four; round 3 (27 Nov, owner: more options + better colours): A–D × 3 colour schemes, new E red lines / F rocket / G rollercoaster / H IPO day, 16 options all 0 rows; none picked. Copy: owner's title + 2 test titles, description, tags; chapter times wait for the final cut; AI-disclosure line is your call; round 4 (27 Nov): rocket variations F2–F7 (night, yellow simple, porthole close-up, coin moon, flat red, sunset), smoother flame, all pass the layout check and read at phone size; awaiting pick; round 5 (27 Nov): owner keeps F1 → price sign out, TO THE MOON! moon in, 11 bills, parachute redrawn in 3 styles (F1 yellow, F8 striped, F9 torn red), `thumb/rocket_moon.html`; awaiting pick; **27 Nov owner picked F9** (torn red parachute) → `channel/upload/5_anthropic/anthropic_thumbnail.png`; still open: chapter times (need final cut), AI-disclosure line; owner asked for moon/label options on F9 → 8 styles F9, F9a–F9g in `thumb/moon_options.html` (exported file is still plain F9 until a pick); **final pick 27 Nov: F9b without sparkles** → exported to `anthropic_thumbnail.png`; owner asked for other parachute colours or another element → F9b1–F9b5 (yellow / orange / hazard torn chutes, anchor, ball and chain) in `thumb/brake_options.html`; exported file stays F9b until a pick; **final pick 27 Nov: F9b5 ball and chain** → exported to `anthropic_thumbnail.png`; owner asked for straight bigger clouds + jealous Sam Altman top-left → new cloud bank on all F1-layout options, Sam versions F9b5a–d in `thumb/sam_options.html` (Sam is not in the video, flagged); exported file is still the old F9b5; take 2: smaller straight clouds; Sam human (normal skin) with his name + NO FAIR! bubble, F9b5b rocket / F9b5c cloud (green Sam dropped); take 3 (owner: no label, must still read as Sam): custom Sam caricature `samHead()` in 4 scenes F9b5e rocket / f paper plane / g big face / h storm cloud; **owner: leave Sam out** → final F9b5 with the straight small clouds re-exported to `anthropic_thumbnail.png`; owner: ball not telling → brake ideas F9b6 lever snaps off / F9b7 brake lights + skid marks / F9b8 Dario drags his feet in `thumb/brake_ideas.html`; exported file still F9b5; **final pick 27 Nov: F9b6 lever snaps off**, BRAKE moved to a white sign beside the stub (owner: no overlap with the tail) → exported to `anthropic_thumbnail.png`; owner edits: scene shifted left, thicker lever with BRAKE on it (sign removed), green stock arrow through TO THE MOON → re-exported; owner edits: shorter arrow, smaller BRAKE on a slimmer lever, bills re-placed (8) with a new spacing check (`PADROWS`, 30 px from every element but the clouds, 0 rows) → re-exported (BRAKE is hard to read at phone size now, flagged); **owner 27 Nov: brake removed, Sam Altman gliding on a paper plane, jealous of Dario** → F9b9 (`samPlane()`, Dario now grinning, no lever/SNAP!), layout + spacing checks 0 rows → exported to `anthropic_thumbnail.png`; **owner then kept F9b6** (Sam version F9b9 stays in `thumbs.js`, not used) → F9b6 re-exported to `anthropic_thumbnail.png` |
+
+## Sketch animatic (24 Nov)
+File: `animatic/anthropic_animatic_v2.mp4` (v1 kept in `animatic/build/` for comparison). Built the NVIDIA way (`animatic/BRIEF.md`): Kokoro am_michael voice, word-timed cuts, code-drawn figures on twos
+(`../kit/fig.js` + `Heists/kit/flat.js`), reused NVIDIA plates (lab at night, office, boardroom, trading floor, Wall Street, server hall, newsroom), Style D subtitles,
+counter top-right, ambience + effects only (no music). 9 angle files by 9 drawing agents, each signed off by me on contact sheets.
+
+**Things that differ from the script header, for your OK:**
+- Voice speed 1.27, not 1.0 (your NVIDIA note "narration is a bit slow"; at 1.0 Kokoro read ~124 wpm).
+  Measured on the v2 mp4 (faster-whisper): 156 wpm overall; spoken words land a median 0.00 s from the timeline the cuts were built on, 96% within 0.25 s.
+- Reading pauses (+68.9 s in all) so each view and quote card can be read; the video is 15:15 instead of ~14:06.
+- **Your notes of 25 Nov (timing, layout, Finn), round 3 — not rendered (you said not to); watch it live: `animatic/index.html?play`
+  served from the repo root (e.g. http://127.0.0.1:8796/2D/Billion%20Counter/vid4%20(Anthropic)/animatic/index.html?play):**
+  - v2 put short breaths inside sentences to stop views flashing by; they sounded like cuts ("The sticker price, [gap] set the night before").
+    All removed. Pauses now only at sentence ends: at most 0.5 s added for reading, 0.15 s at a scene change, 0.5 s at a chapter, 1.2 s after a
+    quote card; nothing over 0.8 s of added silence except those quote cards. Longest silence in the voice: 1.6 s.
+  - Instead, every view now lasts at least 1.85 s (2D rulebook, STAGING.md): a short view starts up to 0.6 s before its words or the next
+    cut lands up to 0.9 s after them (79 cuts moved, median 0.3 s); 6 small set-up views that could not fit were folded into their
+    neighbours, never one carrying a name tag, quote, date, number or REPORTED (list in `animatic/build/min_view.txt`). Actions tied to a word
+    spoken before a moved cut now play just after it opens.
+  - Title and act cards: centred on screen and in a box (acts now have a gold-edged box like the title); the stray blank whiteboard under
+    ACT I is gone; the ACT V title no longer sits on the ticker.
+  - The rule graph's arrow now stays inside the whiteboard. A blind layout review of every frame found ~35 more faults (props and text in
+    the subtitle band or under the counter, things cut by the frame edge, a red route line leaving the map, a bodiless arm, clipped words);
+    all fixed by the agents who drew them, then checked again.
+  - Length 14:49 (was 15:15).
+- The counter is hidden during the rewind to 2020 and comes back as "$ ???" when the first round is raised (so it never shows a 2026 value in 2020).
+- Quote cards clear after their reading time instead of staying for the whole shot.
+- A few supporting tags were added by the drawing agents and kept (e.g. NEW INVESTORS, TOP 10 US COMPANIES, FIRST AMERICAN COMPANY, a FAKE stamp on the hacker's
+  visitor badge in the hacking shot). Tell me if any should go.
+
+**Checks:** every cut seen on contact sheets from the finished mp4 (`animatic/build/mp4frames/sheet_*.jpg`) and many at full size; zone check
+(`animatic/check_zones.py`): no faces or key text under the counter or subtitles (103 flags left, all scrolling ticker words or background usernames).
+Rules checked on the sheets: narrator only, mouths closed; SBF only as a faceless silhouette; Venezuela/Iran plain maps with REPORTED; no logos; calm faces in
+serious shots; every tag in the descs shown; nothing says "today". Sound: -14.6 LUFS, true peak -1.9 dB. Fixed after the first full render: the Act V title sat on
+the ticker words, and price boards flipped through letters ("97.MA") before landing.
+
+**Kit suggestions (not applied; kit is shared):** `cheque()` needs a payee param; `faceless()` has no arms; `plBg` overrides an outside blur; the newsroom plate's TV
+rectangles don't match `NEWS.tv`; `BOARD.chairs` are off the plate's chairs; the cheer pose forces an open mouth; `dial` label size is fixed; `tradeBoard` always shows
+ANT (also in 2023 views); `c.w()` finds the first use of a word in the shot; no server-hum sound in the pack.
 
 ## Script checks
 Script v1.2: 58 shots, 301 cuts, **2,431 narration words**. That is ~16.1 min at the channel's 150 wpm; Kokoro's am_michael ran ~157 wpm on Apple, about 15.4 min.
@@ -59,7 +99,7 @@ Reviews (blind agents, prompts in `build/review/`, answers in `build/review/*.js
 - "Who is Fortune?" → "The business magazine Fortune", plus an on-screen tag. TIME and TechCrunch got the same treatment.
 
 ## Cost so far
-0 gems, $0. Research, fact-checks and reviews by subagents only (no paid tools). No voice, no images. Nothing committed.
+0 gems, $0. Research, fact-checks and reviews by subagents only (no paid tools). No voice, no images. Sketch animatic: $0 (Kokoro, code-drawn, reused plates). Nothing committed (waits for your OK on the animatic).
 
 ## Script v2.1 checks (26 Nov, feel and cause)
 **After approval (26 Nov):** another session flagged that check_repeats and check_thread still printed 22 FAIL lines, which I had waved through as v2.0's "accepted" kinds. They are now fixed in the script, not waved: every checker shows 0 failed. Spoken changes: "it sells the stake for more than two and a half times what FTX paid" (was one point three billion dollars), "In May, a giant new round values Anthropic at nine hundred sixty-five billion", clue five "By May, it has more than doubled", "nearly a billion shares… over eighty-one billion", "On November 24th, the stock dips under its debut price", "And FTX's five hundred million? Sold in 2024.", and "dollars" dropped after four amounts. All are still true to facts.json (F08, F30, F32, F36).

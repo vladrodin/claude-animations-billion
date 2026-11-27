@@ -1,0 +1,9 @@
+{
+ "moments": [],
+ "moments_premaster": [],
+ "master": {
+  "lufs": -26.4,
+  "true_peak": -4.8,
+  "gain": 5.0
+ }
+}

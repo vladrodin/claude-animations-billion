@@ -52,3 +52,12 @@ const springIn = d => d <= 0 ? 0 : 1 - Math.exp(-6.5 * d) * Math.cos(13 * d);
 const kick = d => d <= 0 ? 1 : 1 + 0.1 * Math.exp(-10 * d) * Math.cos(22 * d);                           // scale kick on impact
 const shake = (d, A) => d <= 0 ? [0, 0] : [A * Math.exp(-8 * d) * Math.sin(61 * d), A * Math.exp(-8 * d) * Math.cos(47 * d)];
 const twos = t => Math.floor(t * 15) / 15;                                                               // characters + line boil on twos
+
+// ---------- layout recorder (checks.js layoutCheck, owner 27 Nov: "elements that overlap instead of being well laid out with some padding") ----------
+// While LAYOUT is an array, every word overlay (cue, swipeLabel, header, the ledger) adds { kind, label, settled, box } with its box in
+// screen pixels (the canvas transform applied). RENDER.labels === false makes those overlays draw nothing (to see what is under them).
+// Both are off in normal drawing, so frames are unchanged.
+var LAYOUT = null;
+function layoutRec(c, kind, label, x0, y0, x1, y1, settled = true) { if (!LAYOUT) return; const m = c.getTransform(), P = [[x0, y0], [x1, y0], [x0, y1], [x1, y1]].map(([x, y]) => [m.a * x + m.c * y + m.e, m.b * x + m.d * y + m.f]);
+  LAYOUT.push({ kind, label, settled, box: [Math.min(...P.map(p => p[0])), Math.min(...P.map(p => p[1])), Math.max(...P.map(p => p[0])), Math.max(...P.map(p => p[1]))] }); }
+const labelsHidden = () => typeof RENDER !== 'undefined' && RENDER && RENDER.labels === false;

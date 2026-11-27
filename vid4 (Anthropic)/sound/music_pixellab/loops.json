@@ -1,0 +1,4 @@
+{"source": "c3 = PixelLab 9d5704e9-5a3d-452c-8d2f-48d8f2d88fec (owner's pick, 27 Nov)",
+ "c3_loop1.mp3": {"song_id": "cd8c1d54-4b7a-4a2e-b17e-9d206dba0588", "loop_start": 84.915, "loop_end": 224.892, "catalog_check": "passed"},
+ "c3_loop2.mp3": {"song_id": "59984fca-8458-47f5-b684-eb9b88c007ff", "loop_start": 84.242, "loop_end": 218.862, "catalog_check": "passed"},
+ "note": "play to loop_end, jump back to loop_start; a loop take is a NEW performance of c3 (not the same audio): owner to hear before use"}

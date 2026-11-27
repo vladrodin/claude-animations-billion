@@ -27,7 +27,8 @@ const shoulderOf = (o, side) => [o.x + (o.f || 1) * (side === 'r' ? 1 : -1) * 0.
 function aimAt(o, side, tx, ty, reach = 0.27) { const f = o.f || 1, [sx, sy] = shoulderOf(o, side), dx = tx - sx, dy = ty - sy, d = Math.hypot(dx, dy) || 1, L = Math.min(reach * o.H, d);
   return [f * dx / d * L / o.H, dy / d * L / o.H]; }
 const aimPose = (name, o, side, pt, shape = 'point', reach) => { POSE[name] = { l: POSE.hang.l, r: POSE.hang.r }; POSE[name][side] = [...aimAt(o, side, pt[0], pt[1], reach), shape]; };
-function hostOver(c, o, t, wins) { if (typeof RENDER !== 'undefined' && RENDER && !RENDER.host) return; const F = hostFig({ ...o, talk: talkAt(t, wins) }, twos(t), 1, talkWt(t, wins)), L = layer(); drawBig(L.getContext('2d'), F, o.H); LAST_HOST = L;
+function hostOver(c, o, t, wins) { if (typeof RENDER !== 'undefined' && RENDER && !RENDER.host) return; const F = hostFig({ ...o, talk: o.talk ?? talkAt(t, wins) }, twos(t), 1, o.talkW ?? talkWt(t, wins)), L = layer();
+  drawBig(L.getContext('2d'), F, o.H); LAST_HOST = L;   // o.talk / o.talkW: the real voice's mouth (mouthAt / talkW in rig.js), else the talk windows
   c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.shadowColor = 'rgba(40,28,18,0.38)'; c.shadowBlur = 34; c.shadowOffsetX = 16; c.shadowOffsetY = 12; c.drawImage(L, 0, 0); c.restore(); }
 function toScreen(mv, s, t, px, py) { const k = shotCam(mv, s, t); return [W / 2 + k.ox + (px - k.fx) * k.z, H / 2 + k.oy + (py - k.fy) * k.z]; }
 const popUp = (d, tIn, tOut) => d < tOut ? springIn(d - tIn) : 1 - E((d - tOut) / 0.5);

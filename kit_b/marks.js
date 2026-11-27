@@ -42,9 +42,10 @@ function countHeads(c, t, t0, heads, o = {}) { const s0 = o.seed ?? 80;
     c.save(); c.translate(hx, hy - 40); c.scale(q, q); mshape(c, cc => cc.arc(0, 0, o.r || 30, 0, 7), o.col || PB.marigold, { seed: s0 + i, dx: 3, dy: 2, lw: 3 }); mtext(c, String(i + 1), 0, 14, 40, null, { seed: s0 + 10 + i }); c.restore(); }); }
 // a hand-lettered label on a highlighter swipe that pops in ("CHAIRS: 0"). The swipe fits the text unless o.box = [x0, y0, x1, y1]
 // (in the label's own frame, text drawn at x = o.tx). o: col (lavender), alpha (0.75), rot, size (48), seed
-function swipeLabel(c, t, t0, x, y, text, o = {}) { const size = o.size || 48;
+function swipeLabel(c, t, t0, x, y, text, o = {}) { const size = o.size || 48; if (labelsHidden()) return popIn(c, t, t0, x, y, () => {}, { rot: o.rot, until: o.until });
   return popIn(c, t, t0, x, y, cc => { let [x0, y0, x1, y1] = o.box || [];
     if (!o.box) { cc.save(); cc.font = `${size}px "Marker Felt"`; const w = cc.measureText(text).width; cc.restore(); x0 = -14; x1 = w + 14; y0 = -size * 0.92; y1 = size * 0.33; }
+    layoutRec(cc, 'label', text, x0, y0, x1, y1, t - t0 > 0.35);
     const tx = o.tx ?? (x0 + x1) / 2;
     cc.save(); cc.globalAlpha = o.alpha ?? 0.75; cc.fillStyle = o.col || PB.lavender; cc.beginPath(); wobble(cc, [[x0 + 4, y0 + 6], [x1 - 6, y0], [x1, y1 - 4], [x0, y1], [x0 + 4, y0 + 6]], o.wseed ?? 9, 2); cc.fill(); cc.restore();
     mtext(cc, text, tx, 0, size, null, { seed: o.seed || 95 }); }, { rot: o.rot, until: o.until }); }
@@ -59,9 +60,9 @@ function arrowTag(c, t, t0, from, to, text, o = {}) {
     strokePart(c, [[ex - Math.cos(ha - 0.5) * 26, ey - Math.sin(ha - 0.5) * 26], [ex, ey], [ex - Math.cos(ha + 0.5) * 26, ey - Math.sin(ha + 0.5) * 26]], 1, PB.ink, 5); }
   swipeLabel(c, t, t0 + 0.12, fx, fy + (o.size || 44) * 0.3, text.toUpperCase(), { size: o.size || 44, col: o.col || PB.marigold, alpha: 0.8, rot: o.rot ?? -0.03, seed: (o.seed || 41) + 1 }); }
 // the date / place header, hand-lettered at the top of the page ("NOV 2021 · SAN FRANCISCO") with a marker underline under it
-function header(c, t, t0, text, o = {}) { const x = o.x ?? 120, y = o.y ?? 120, size = o.size || 56, rate = o.rate || 34;
+function header(c, t, t0, text, o = {}) { const x = o.x ?? 120, y = o.y ?? 120, size = o.size || 56, rate = o.rate || 34; if (labelsHidden()) return;
   const n = writeOn(c, t, t0, text, x, y, size, null, { rate, align: 'left', seed: o.seed || 51 }); if (n <= 0) return;
-  c.save(); c.font = `${size}px "Marker Felt"`; const w = c.measureText(text).width; c.restore();
+  c.save(); c.font = `${size}px "Marker Felt"`; const w = c.measureText(text).width; c.restore(); layoutRec(c, 'header', text, x - 6, y - size * 0.9, x + w + 10, y + 26, n >= text.length);
   underlineOn(c, t, t0 + text.length / rate, x - 6, x + w + 10, y + 18, { col: o.col || PB.coral, lw: 7, seed: (o.seed || 51) + 1 }); }
 // a number that writes on, then gets circled o.circle s later (big jumps go to the ledger instead)
 function numberOn(c, t, t0, s, x, y, size, o = {}) { writeOn(c, t, t0, s, x, y, size, o.fill ?? PB.teal, { rate: o.rate || 25, seed: o.seed || 3, lw: o.lw || size * 0.033 });

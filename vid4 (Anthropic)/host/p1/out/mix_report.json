@@ -1,0 +1,91 @@
+{
+ "moments": [
+  {
+   "id": "brake_pull",
+   "tier": "hero",
+   "t": 9.915,
+   "punch_db": 26.2,
+   "phone_db": 25.7,
+   "over_voice_db": 5.6,
+   "onset_ms": 10,
+   "pass": true
+  },
+  {
+   "id": "padlock",
+   "tier": "feature",
+   "t": 12.52,
+   "punch_db": 6.7,
+   "phone_db": 10.8,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "record_bell",
+   "tier": "feature",
+   "t": 21.685,
+   "punch_db": 6.6,
+   "phone_db": 6.9,
+   "over_voice_db": 10.9,
+   "onset_ms": 0,
+   "pass": true
+  },
+  {
+   "id": "bag_drop",
+   "tier": "feature",
+   "t": 58.22,
+   "punch_db": 12.4,
+   "phone_db": 13.7,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  }
+ ],
+ "moments_premaster": [
+  {
+   "id": "brake_pull",
+   "tier": "hero",
+   "t": 9.915,
+   "punch_db": 28.3,
+   "phone_db": 28.5,
+   "over_voice_db": 5.6,
+   "onset_ms": 10,
+   "pass": true
+  },
+  {
+   "id": "padlock",
+   "tier": "feature",
+   "t": 12.52,
+   "punch_db": 14.0,
+   "phone_db": 18.1,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "record_bell",
+   "tier": "feature",
+   "t": 21.685,
+   "punch_db": 7.4,
+   "phone_db": 7.5,
+   "over_voice_db": 10.2,
+   "onset_ms": 0,
+   "pass": true
+  },
+  {
+   "id": "bag_drop",
+   "tier": "feature",
+   "t": 58.22,
+   "punch_db": 17.9,
+   "phone_db": 19.4,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  }
+ ],
+ "master": {
+  "lufs": -14.2,
+  "true_peak": -2.5,
+  "gain": 6.5
+ }
+}

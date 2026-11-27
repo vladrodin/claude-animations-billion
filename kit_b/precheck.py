@@ -3,7 +3,7 @@ A full render of a 2-minute page takes ~17 min; this takes a few minutes and cat
 people touching, walkers crossing the cast, the host hiding things, lines before their moment, subtitles too short to read.
 
 usage (from Animation/):  .venv/bin/python "2D/Billion Counter/kit_b/precheck.py" <page.html> [--checks-only] [--stills-only] [--step S] [--per N]
-  checks: whichever of CHECK_COVER(), CHECK_CONTACT(), CHECK_LINES() the page defines (each must give 0 rows)
+  checks: whichever of CHECK_COVER(), CHECK_CONTACT(), CHECK_LINES(), CHECK_ALIVE() (acting.js aliveCheck), CHECK_LAYOUT() (checks.js layoutCheck) the page defines (each must give 0 rows)
   stills: <page folder>/out/precheck/NN_<shot>_<t>.png, one per shot of 1 s or more (slides and turns skipped), and sheets
           sheet_N.jpg of --per (default 9) stills each, made with _shared/toolkit/look.py (layout check; crop for pixel detail)
 Exits 1 if any check has rows. Then look at every sheet before rendering (watch as a viewer: poses, contacts, staging, words)."""
@@ -11,7 +11,7 @@ import sys, json, pathlib, asyncio, subprocess
 HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parents[2]
 sys.path.insert(0, str(ROOT / "_shared" / "toolkit")); import tk
 from playwright.async_api import async_playwright
-CHECKS = ["CHECK_COVER", "CHECK_CONTACT", "CHECK_LINES"]
+CHECKS = ["CHECK_COVER", "CHECK_CONTACT", "CHECK_LINES", "CHECK_ALIVE", "CHECK_LAYOUT"]
 
 async def run(page, do_checks, do_stills, step, per):
     page = pathlib.Path(page).resolve(); OUT = page.parent / "out" / "precheck"; OUT.mkdir(parents=True, exist_ok=True); fails = 0

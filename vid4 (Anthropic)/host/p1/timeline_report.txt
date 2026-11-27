@@ -1,0 +1,77 @@
+END 137.295 s, 55 views, shortest 1.85 s, median 2.35 s
+subtitle warnings: ["38.45 'Back then,' up 1.00 s in beat a1_dario/a1_leave", "79.06 'In January 2021,' up 1.00 s in beat a1_found/a1_seriesA"]
+views under 1.85 s: []
+lever_med folded: its first cut lands on the shot's first word (chat_doodle)
+race_doodle starts 0.15 s before its word
+host_close starts 0.30 s before its word
+arrow_q cut lands 0.17 s after its word
+lab_desk starts 0.26 s before its word
+name_tag cut lands 0.15 s after its word
+bars_grow starts 0.11 s before its word
+cash_rain starts 0.15 s before its word
+sign starts 0.60 s before its word
+siblings cut lands 0.61 s after its word
+tallinn starts 0.43 s before its word
+big_cheque starts 0.17 s before its word
+startup starts 0.03 s before its word
+still_q cut lands 0.15 s after its word
+sign starts 0.53 s before its word
+page_wide                 0.00    2.98  2.98
+lever_draw                2.98    5.05  2.07
+lever_pull                5.05    8.73  3.68
+lever_hard                8.73   10.74  2.01
+chat_doodle              10.74   13.20  2.46
+lock_doodle              13.20   15.79  2.59
+race_doodle              15.79   17.64  1.85
+page_corner              17.64   19.95  2.32
+bell_doodle              19.95   21.80  1.85
+host_close               21.80   23.66  1.85
+arrow_q                  23.66   27.55  3.89
+clue_boxes               27.55   33.45  5.90
+title_page               33.45   35.39  1.94
+lab_peek                 35.39   37.91  2.52
+turn:lab_desk            37.91   38.51  0.60
+lab_desk                 38.51   40.35  1.85
+dario_med                40.35   42.20  1.85
+name_tag                 42.20   44.30  2.09
+gpt_screen               44.30   47.57  3.27
+whiteboard               47.57   50.32  2.75
+bars_grow                50.32   52.17  1.85
+line_up                  52.17   54.96  2.79
+cash_rain                54.96   56.81  1.85
+worried                  56.81   58.84  2.03
+scale_tip                58.84   61.66  2.82
+cheque                   61.66   65.11  3.44
+boxes                    65.11   68.53  3.43
+walk_out                 68.53   70.50  1.96
+mag_cover                70.50   73.06  2.56
+mag_quote                73.06   75.25  2.20
+door                     75.25   77.64  2.38
+trust_card               77.64   79.53  1.89
+slide:office_in          79.53   79.77  0.24
+office_in                79.77   82.22  2.46
+sign                     82.22   84.08  1.85
+dario_ceo                84.08   85.92  1.85
+siblings                 85.92   88.31  2.38
+mission_pen              88.31   90.25  1.94
+rulebook                 90.25   92.94  2.70
+scale_even               92.94   94.94  1.99
+cheque_in                94.94   97.56  2.62
+tallinn                  97.56   99.41  1.85
+cheque_cu                99.41  101.90  2.50
+tag_close               101.90  106.22  4.32
+slices                  106.22  108.32  2.10
+times                   108.32  110.26  1.94
+slide:exchange_wide     110.26  110.50  0.24
+exchange_wide           110.50  113.16  2.66
+big_cheque              113.16  115.01  1.85
+sbf                     115.01  117.37  2.36
+coins                   117.37  119.93  2.56
+slice                   119.93  122.12  2.19
+startup                 122.12  123.97  1.85
+handshake               123.97  125.82  1.85
+still_q                 125.82  128.43  2.61
+turn:clue_page          128.43  129.03  0.60
+clue_page               129.03  131.74  2.71
+rule_doodle             131.74  134.94  3.20
+clue_host               134.94  137.29  2.35

@@ -4,19 +4,18 @@
 # Not copied from Crayon Capital's Anthropic video (Oct 2026): no childhood scenes, no future-valuation opening (the IPO numbers are only told in their place in Act VI), no open-question ending.
 # Only HOST speaks. HOST (emotion, pose) = on screen; HOST (emotion) = voice over a story shot. Real people act in silence, mouths never talk; sourced quotes are on-screen cards the host may read.
 # @host: set | off | popin-right | popin-left | guide <x> | note ; @act "phrase": who emotion pose ; @mark "phrase": a write-on ; @counter "phrase": old -> new | host: reaction ; @gag "phrase": name plant|pay ; @turn "phrase": chapter title.
-# @gag is written with its phrase ("@gag "phrase": doug plant") because scriptfmt.py cannot read §3's "@gag doug: plant" form yet (it fails S0); the kit session teaches scriptfmt the new lines.
+# @gag is written with its phrase ("@gag "phrase": name plant") because scriptfmt.py cannot read §3's "@gag name: plant" form yet (it fails S0); the kit session teaches scriptfmt the new lines.
 # The ledger counter (top-right, in marker) moves only at sourced points (facts.json); the host reacts to it with his face and hands, never with a spoken metaphor. "$ ???" = no value announced.
 # Neutrality (owner, 24 Nov; Anthropic makes the model that wrote this): setbacks get the same weight as wins, every claim is attributed, both sides speak in a dispute, the host never praises or blames. The host's verdict is about the puzzle, not about the company.
-# Running gag (new this episode): DOUG, a snail doodled in the page margin, trying to cross the page before the video ends. Planted at 0:35, paid off 4 times, never in a {serious} shot.
 # Motifs from v1.2 kept: the brake (cold open -> Act II -> Act V pledge -> the answer); FTX's $500 million (Act I -> Act IV -> the answer); the question mark ($ ??? in Act I -> the first number in Act II).
 # Real people under fraud charges (Sam Bankman-Fried) appear only as a faceless silhouette; protesters and experts are unnamed crowds; Venezuela and Iran are plain maps with REPORTED, no picture of any raid.
 # Length: 14-16 min at about 160 wpm (2,240-2,560 words). check_script.py times new lines at 180 wpm, so its estimate runs about 11% short; # TARGET is set to match.
-# VOICES: HOST=am_puck@1.05
+# VOICES: HOST=am_puck@1.12
 # PLACES: host=host_page lab=research_lab office=anthropic_office street=wall_street crypto=crypto_exchange servers=server_hall court=courtroom pentagon=pentagon_hall news=news_desk studio=record_studio forum=message_board nasdaq=nasdaq_tower hq=hq_street
 # DEVICES: host_page clue_page
 # NARRATOR: Billion Counter = the channel's host, the guy from the channel avatar, who presents every video from his sketchbook page
 # PERSONA: chatty, curious puzzle-solver; quick asides; plain about money; strictly even-handed | lens: the puzzle, one clue a chapter | moves: margin doodles, the clue page, reacting to the ledger with his face | never: takes a side in a lawsuit or in the Pentagon fight; jokes about the raid, the fraud's victims or the protesters; praises or blames the company
-# CAST: Dario Amodei=a physicist, OpenAI's vice president of research, then Anthropic's co-founder and CEO | Daniela=his sister, co-founder and president | Jaan Tallinn=co-founder of Skype, the first lead investor | Sam Bankman-Fried=runs FTX, a crypto exchange | William Alsup=judge in the authors' case | Jared Kaplan=co-founder | Pete Hegseth=Defense Secretary | Donald Trump=President | Rita Lin=judge | Nicolas Maduro=Venezuela's president | Jacob Coxon=a researcher who has worked at both labs | Doug=a snail, the host's margin doodle
+# CAST: Dario Amodei=a physicist, OpenAI's vice president of research, then Anthropic's co-founder and CEO | Daniela=his sister, co-founder and president | Jaan Tallinn=co-founder of Skype, the first lead investor | Sam Bankman-Fried=runs FTX, a crypto exchange | William Alsup=judge in the authors' case | Jared Kaplan=co-founder | Pete Hegseth=Defense Secretary | Donald Trump=President | Rita Lin=judge | Nicolas Maduro=Venezuela's president | Jacob Coxon=a researcher who has worked at both labs
 # NAMES: Amodei, Bankman-Fried, Trump, Canaccord Genuity, Canaccord, Genuity, Founder LLC, Billion Counter, Anthropic, OpenAI, Claude, Claude 3, Claude Code, Mythos, Fable 5, ChatGPT, GPT-3, FTX, Skype, Google, Amazon, Microsoft, Nvidia, Spark Capital, Universal, Reddit, Palantir, Pentagon, Nasdaq, Wall Street Journal, TIME, Fortune, BBC, TechCrunch, Bitdefender, Long-Term Benefit Trust, San Francisco, New York, Venezuela, Iran, America, Americans, Chinese, Katy Perry, Roar, Orwellian, ANT, US, January, February, March, April, May, June, July, August, September, October, November, December, Billion, Counter, San, Francisco, New, York, Times, Wall, Street, Journal, Jaan, Tallinn, Sam, Bankman, Fried, Spark, Capital, Long, Term, Benefit, Trust, Katy, Perry, William, Alsup, Jared, Kaplan, Pete, Hegseth, Donald, Rita, Lin, Nicolás, Maduro, Jacob, Coxon, Daniela, Dario, Code, Fable, Judge, Defense, Secretary, President, American, China
 # TARGET: 780-900
 
@@ -59,8 +58,9 @@ HOST (deadpan, hold): In the summer of 2022, a small AI company called Anthropic
 {fact: F07}
 {fact: F32}
 {setup: record}
-{aim: intrigue}
-HOST (thinking, chin): They have a chatbot ready, and they lock it away. Why? Because they don't want to start an AI race.
+{aim: awe}
+HOST (thinking, chin): They have a chatbot ready.
+HOST (thinking): And they lock it away. Why? Because they don't want to start an AI race.
 {joke: irony}
 HOST (shocked, whoa): Four years later, that same company has the biggest stock market debut ever.
 
@@ -80,22 +80,6 @@ HOST (shocked, whoa): Four years later, that same company has the biggest stock 
 HOST (confused, shrug): Wait. The ones who hit the brake win the biggest prize on the stock market? How?
 HOST (smirk, point): That's our puzzle. Five chapters, five clues. By the end, you'll see how they fit.
 
-= open_doug | host_page | MED | 4 | Doug
-@host: set
-@action: the host crouches by the bottom margin; a tiny snail doodle; a dotted line to a finish flag on the far edge
-@angle: [margin] Medium: the bottom margin of the page; the host crouches beside a tiny snail doodle
-@mark "this is Doug": doodle a snail in the bottom-left margin; tag "DOUG"
-@act "this is Doug": HOST grin present
-@gag "this is Doug": doug plant
-@cut "He's trying to cross": [doug_path] Wide: a dotted line from Doug to the right edge of the page; a tiny finish flag
-@mark "cross this page": dotted line to the right edge, finish flag
-@cut "No pressure": [doug_close] CloseUp: Doug, one eye-stalk turned to the host
-@act "No pressure": HOST whisper whisper
-{aim: laugh}
-{joke: absurd}
-HOST (grin, present): Oh, and this is Doug. Doug is a snail. He's trying to cross this page before the video ends.
-HOST (whisper, whisper): No pressure, Doug.
-
 = title | host_page | WIDE | 3 | title card
 @host: set
 @action: the title writes itself across the page in marker; the host stands aside, hands on hips
@@ -108,7 +92,7 @@ HOST (whisper, whisper): No pressure, Doug.
 [card "THE ENTIRE HISTORY OF ANTHROPIC"]
 {aim: intrigue}
 HOST (excited, hips): Where does that brake come from?
-HOST (smirk): A worry, at a research lab in San Francisco, in 2020.
+HOST (smirk): At a research lab in San Francisco, in 2020.
 
 # CHAPTER: ACT I · The rule
 = a1_dario | research_lab | MED | 5 | the physicist and the rule
@@ -142,7 +126,8 @@ HOST (thinking): Back then, Dario Amodei is a physicist and OpenAI's vice presid
 HOST (thinking): He's one of the researchers behind a simple rule. Give AI models more data and more chips, and they keep getting better.
 {joke: irony}
 HOST (excited, thumbs): Great news, right? Better AI, just add money.
-HOST (sympathetic): But that's exactly what worries him. With market pressure, safety could get pushed aside.
+HOST (sympathetic): But that's exactly what worries him.
+HOST (sympathetic): With market pressure, safety could get pushed aside.
 HOST (thinking): And Microsoft put a billion dollars into OpenAI in 2019.
 
 = a1_leave | research_lab | WIDE | 4 | seven walk out
@@ -160,7 +145,7 @@ HOST (thinking): And Microsoft put a billion dollars into OpenAI in 2019.
 @cut "trust": [trust_card] CloseUp: the quote card types on
 {fact: F02}
 {fact: F03}
-[card "\"It all comes down to trust, and having the same values and the same mission alignments.\" Dario Amodei, TIME, 2024"]
+[card "\"It all comes down to trust\" Dario Amodei, TIME, 2024"]
 {aim: tension}
 HOST (shocked): In late 2020, the worry turns into a walkout. He and six senior colleagues quit.
 HOST (thinking): Fortune magazine says they'd grown disillusioned with OpenAI's strategy and culture.
@@ -175,7 +160,7 @@ HOST (deadpan, crossed): Amodei himself keeps it diplomatic. It all comes down t
 @cut "Anthropic": [sign] CloseUp: letters write on across the wall: ANTHROPIC
 @cut "his sister Daniela": [siblings] Medium: Dario and Daniela side by side; name tags DARIO · CEO and DANIELA · PRESIDENT
 @act "his sister Daniela": daniela grin hips
-@cut "write the mission into": [worry_box] CloseUp: Dario drops a small box marked WORRY into an open rulebook
+@cut "write the mission into": [mission_pen] CloseUp: Dario writes MISSION into an open rulebook with his pen (owner 27 Nov: the WORRY box read as a stray tag)
 @cut "public benefit corporation": [rulebook] Insert: a rulebook opens; the left page says PROFIT, the right says MISSION
 @cut "weigh the mission": [scale_even] Medium: a scale with a coin bag on one pan and a small globe on the other, level
 @host "weigh the mission": note
@@ -207,8 +192,6 @@ HOST (thinking): And they write the mission into its rules. It's a public benefi
 @mark "one slice": circle one slice; tag "PRICE?"
 @cut "times the number": [times] CloseUp: the slice's blank tag, a big ×, then every slice of the pie
 @mark "times the number": write "× ALL SLICES = $ ???"
-@cut "No price, no answer": [no_sum] CloseUp: the sum stays $ ???; the host taps it
-@act "No price, no answer": HOST deadpan hold
 {intro: Jaan Tallinn}
 {fact: F05}
 {persona: plain about money}
@@ -218,7 +201,7 @@ HOST (thinking): And they write the mission into its rules. It's a public benefi
 HOST (excited): Now they need money. That May, Skype co-founder Jaan Tallinn leads a funding round of one hundred twenty-four million dollars.
 HOST (confused, shrug): But here's the odd part. Nobody announces what Anthropic is worth.
 {joke: dry}
-HOST (smirk, present): A company's value is simple math: the price of one slice, times the number of slices. No price, no answer. I tried.
+HOST (smirk, present): A company's value is simple math: the price of one slice, times the number of slices.
 
 = a1_seriesB | crypto_exchange | WIDE | 5 | the crypto money
 @host: off
@@ -228,8 +211,8 @@ HOST (smirk, present): A company's value is simple math: the price of one slice,
 @cut "five hundred eighty": [big_cheque] Insert: a giant cheque: $580,000,000
 @cut "Sam Bankman-Fried": [sbf] Medium: a faceless silhouette signs it; name tag SAM BANKMAN-FRIED, FTX
 @cut "a cryptocurrency exchange": [coins] CloseUp: digital coins swap on a screen, like a currency booth
-@cut "Five hundred million of it": [slice] Medium: a pie chart of the cheque; a big slice turns orange: FTX $500M
-@mark "Five hundred million": tag "FTX $500M" on the orange slice
+@cut "Most of it": [slice] Medium: a pie chart of the cheque; a big slice turns orange: FTX $500M
+@mark "Most of it": tag "FTX $500M" on the orange slice
 @cut "a dream investor": [handshake] Medium: the silhouette shakes hands across the table
 @cut "Again, nobody says": [still_q] CloseUp: the notebook again: VALUE ___ , and a shrug doodled beside it
 @host "Again, nobody says": note
@@ -240,7 +223,7 @@ HOST (smirk, present): A company's value is simple math: the price of one slice,
 {setup: ftx}
 {aim: intrigue}
 HOST (excited): In April 2022, a much bigger cheque: five hundred eighty million. Sam Bankman-Fried leads the round, and he runs a cryptocurrency exchange called FTX.
-HOST (thinking): Five hundred million of it is FTX's own money. For a young startup, FTX looks like a dream investor.
+HOST (thinking): Most of it is FTX's own money. For a young startup, FTX looks like a dream investor.
 {joke: deadpan}
 HOST (fedup, crossed): And again, nobody says what the company is worth.
 
@@ -250,12 +233,12 @@ HOST (fedup, crossed): And again, nobody says what the company is worth.
 @angle: [clue_page] Medium: the clue page, five boxes; the host with his marker at box 1
 @act "Clue one": HOST thinking chin
 @mark "Clue one": write "1. THE RULE" in box 1
-@cut "the rule is expensive": [rule_doodle] CloseUp: box 1: a doodle of the DATA and COMPUTE bars with a $ sign on each
+@cut "Better AI takes": [rule_doodle] CloseUp: box 1: a doodle of the DATA and COMPUTE bars with a $ sign on each
 @mark "more data, more chips": doodle the two bars with a $ on each
 @act "more money": HOST smirk point
 {persona: puzzle host}
 {aim: intrigue}
-HOST (thinking, chin): Clue one. Amodei helped find the rule, and the rule is expensive. More data, more chips, more money.
+HOST (thinking, chin): Clue one: the rule Amodei helped find. Better AI takes more data, more chips, and that means more money.
 
 # CHAPTER: ACT II · The brake
 = a2_brake | anthropic_office | MED | 6 | the brake
@@ -289,16 +272,10 @@ HOST (whisper): Releasing it now would give them a head start. Amodei says no. H
 @cut "The race starts anyway": [pistol] CloseUp: a starter's pistol puffs smoke; runners blur past the window
 @host "The race starts anyway": popin-right
 @act "The race starts anyway": HOST cringe cringe
-@cut "Doug, don't look": [doug_bib] Insert: the margin: Doug now wears a tiny race number, 1
-@gag "Doug, don't look": doug pay
-@act "Doug, don't look": HOST fedup point
-@mark "Doug, don't look": a tiny race number "1" on Doug's shell
 {fact: F07}
 {aim: sting}
 HOST (shocked): But three months later, his old lab, OpenAI, launches ChatGPT. The race starts anyway, just without them.
 HOST (cringe, cringe): Ouch.
-{joke: callback}
-HOST (fedup, point): Doug, don't look. Bad day for slow starters.
 
 = a2_time | anthropic_office | MED | 4 | the cost
 @host: off
@@ -659,7 +636,7 @@ HOST (thinking): Anthropic's reply: it disagrees, and it will defend itself vigo
 
 = a4_seriesF | wall_street | WIDE | 5 | one hundred eighty-three
 @host: off
-@action: the trading floor; the board flips; a cheque for the authors slides across a courtroom table; a sliver breaks off a giant price tag; Doug in the margin
+@action: the trading floor; the board flips; a cheque for the authors slides across a courtroom table; a sliver breaks off a giant price tag
 @cast: traders
 @angle: [board_f] Wide: the trading floor; tag SEPTEMBER 2025
 @cut "one hundred eighty-three": [value_183] CloseUp: the board flips to $183B
@@ -684,17 +661,6 @@ HOST (thinking): The same week, instead of a trial, Anthropic settles with the a
 HOST (shocked): The authors' lawyers call it the largest publicly reported copyright recovery in history.
 {joke: understatement}
 HOST (deadpan): It's less than one percent of the new price.
-
-= a4_doug | host_page | CLOSE | 3 | Doug checks in
-@host: note
-@action: a margin note: the host on his knees beside Doug, a ruler between them; Doug has moved about two centimetres
-@angle: [doug_ruler] CloseUp: Doug beside a ruler; the dotted line to the finish flag is still long
-@mark "two centimetres": write "2 CM" beside the ruler
-@act "Proud of you": HOST grin thumbs
-@gag "two centimetres": doug pay
-{aim: laugh}
-{joke: callback}
-HOST (grin, thumbs): Quick check on Doug. He's moved about two centimetres. Proud of you, buddy.
 
 = a4_hack | news_desk | WIDE | 6 | the hacking report
 @host: off
@@ -936,7 +902,7 @@ HOST (whisper, whisper): Their job: hunt for security holes before attackers fin
 
 = a5_seriesH | wall_street | WIDE | 5 | nine hundred sixty-five
 @host: off
-@action: the trading floor; the board flips to nearly a trillion; the host writes the new line himself; Doug sees the page edge
+@action: the trading floor; the board flips to nearly a trillion; the host writes the new line himself
 @cast: traders
 @angle: [board_h] Wide: the trading floor; tag MAY 2026
 @cut "a giant new round": [cheque_h] Insert: a cheque: $65,000,000,000
@@ -948,19 +914,12 @@ HOST (whisper, whisper): Their job: hunt for security holes before attackers fin
 @cut "Anthropic says": [press_h] Insert: a press release: ANTHROPIC SAYS
 @cut "forty-seven billion": [dial_47] Insert: the PER YEAR dial swings to $47B; tag ANTHROPIC'S FIGURES
 @cut "A trillion is now": [trillion_door] Wide: down the trading floor, a door marked $1 TRILLION, a few steps away
-@cut "The edge of this page": [doug_edge] Insert: the margin: Doug, the finish flag now in view
-@host "The edge of this page": note
-@gag "The edge of this page": doug pay
-@act "Go, Doug": HOST excited cheer
 {fact: F30}
 {persona: dry aside}
-{echo_ok: sight}
 {aim: awe}
 HOST (excited, hold): Through all of it, investors keep lining up. In May, a giant new round values Anthropic at nine hundred sixty-five billion.
 HOST (shocked): Anthropic says its sales now run at more than forty-seven billion a year.
 HOST (deadpan): A trillion is now within sight.
-{joke: callback}
-HOST (excited, cheer): The edge of this page is in sight too. Go, Doug!
 
 = a5_clue | clue_page | MED | 4 | clue five
 @host: set
@@ -1286,18 +1245,6 @@ HOST (thinking, chin): In 2022, Anthropic pulled the brake to avoid a race.
 HOST (deadpan, present): Four years later, the race has a ticker symbol.
 
 # CHAPTER: End
-= end_doug | host_page | MED | 4 | Doug made it
-@host: set
-@action: the host crouches by the margin; Doug crosses the dotted line at the page edge; the tiny finish flag waves
-@angle: [doug_finish] Medium: the bottom margin; Doug at the finish flag; the host crouched beside him
-@gag "Doug made it": doug pay
-@act "Doug made it": HOST excited cheer
-@mark "Doug made it": the finish flag waves; tag "FINISH" over Doug
-@act "one page of snail": HOST laughing clap
-{aim: laugh}
-{joke: callback}
-HOST (excited, cheer): Oh! And look. Doug made it. Six years of AI history, one page of snail.
-
 = end_question | host_page | CLOSE | 4 | the comment question
 @host: set
 @action: the host points at the five clue boxes, then at the viewer

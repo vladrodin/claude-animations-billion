@@ -1,0 +1,222 @@
+{
+ "host_31fb9ccc": [
+  {
+   "id": "open_brake_1",
+   "words_found": 0.92,
+   "ok": true,
+   "heard": "Hey guys, welcome back to Billion Counter. See this? It's a",
+   "last_word_heard": false,
+   "seconds": 5.11
+  },
+  {
+   "id": "open_brake_2",
+   "words_found": 0.93,
+   "ok": true,
+   "heard": "In the summer of a small AI company called Anthropic pulls one. Hard.",
+   "last_word_heard": true,
+   "seconds": 6.23
+  },
+  {
+   "id": "open_paradox_1",
+   "words_found": 1.0,
+   "ok": true,
+   "heard": "They have a chatbot ready.",
+   "last_word_heard": true,
+   "seconds": 1.87
+  },
+  {
+   "id": "open_paradox_2",
+   "words_found": 1.0,
+   "ok": true,
+   "heard": "And they lock it away. Why? Because they don't want to start an AI race.",
+   "last_word_heard": true,
+   "seconds": 5.33
+  },
+  {
+   "id": "open_paradox_3",
+   "words_found": 1.0,
+   "ok": true,
+   "heard": "Four years later, that same company has the biggest stock market debut ever.",
+   "last_word_heard": true,
+   "seconds": 5.09
+  },
+  {
+   "id": "open_question_1",
+   "words_found": 0.94,
+   "ok": true,
+   "heard": "Wait, the ones who hit the win the biggest prize on the stock market? How?",
+   "last_word_heard": true,
+   "seconds": 5.89
+  },
+  {
+   "id": "open_question_2",
+   "words_found": 1.0,
+   "ok": true,
+   "heard": "That's our puzzle. Five chapters, five clues. By the end, you'll see how they fit.",
+   "last_word_heard": true,
+   "seconds": 6.68
+  },
+  {
+   "id": "title_1",
+   "words_found": 0.83,
+   "ok": true,
+   "heard": "Where does that come from?",
+   "last_word_heard": true,
+   "seconds": 1.8
+  },
+  {
+   "id": "title_2",
+   "words_found": 0.91,
+   "ok": true,
+   "heard": "A worry at a research lab in San Francisco in",
+   "last_word_heard": false,
+   "seconds": 4.09
+  }
+ ],
+ "host_70e31c0c": [
+  {
+   "id": "a1_dario_1",
+   "words_found": 0.96,
+   "ok": true,
+   "heard": "Back then, Dario Amodei is a physicist and OpenAI's Vice President of Research. It's the lab behind a program that writes like a person.",
+   "last_word_heard": true,
+   "seconds": 9.46
+  },
+  {
+   "id": "a1_dario_2",
+   "words_found": 1.0,
+   "ok": true,
+   "heard": "He's one of the researchers behind a simple rule. Give AI models more data and more chips and they keep getting better.",
+   "last_word_heard": true,
+   "seconds": 6.81
+  },
+  {
+   "id": "a1_dario_3",
+   "words_found": 1.0,
+   "ok": true,
+   "heard": "Great news, right? Better AI, just add money.",
+   "last_word_heard": true,
+   "seconds": 3.37
+  },
+  {
+   "id": "a1_dario_4",
+   "words_found": 1.0,
+   "ok": true,
+   "heard": "But that's exactly what worries him.",
+   "last_word_heard": true,
+   "seconds": 2.18
+  },
+  {
+   "id": "a1_dario_5",
+   "words_found": 1.0,
+   "ok": true,
+   "heard": "With market pressure, safety could get pushed aside.",
+   "last_word_heard": true,
+   "seconds": 3.07
+  },
+  {
+   "id": "a1_dario_6",
+   "words_found": 0.9,
+   "ok": true,
+   "heard": "And Microsoft put a billion dollars into OpenAI in",
+   "last_word_heard": false,
+   "seconds": 3.92
+  },
+  {
+   "id": "a1_leave_1",
+   "words_found": 0.93,
+   "ok": true,
+   "heard": "In late the worry turns into a walkout. He and six senior colleagues quit.",
+   "last_word_heard": true,
+   "seconds": 6.16
+  },
+  {
+   "id": "a1_leave_2",
+   "words_found": 1.0,
+   "ok": true,
+   "heard": "Fortune magazine says they'd grown disillusioned with OpenAI's strategy and culture.",
+   "last_word_heard": true,
+   "seconds": 4.67
+  },
+  {
+   "id": "a1_leave_3",
+   "words_found": 1.0,
+   "ok": true,
+   "heard": "Amodei himself keeps it diplomatic. It all comes down to trust, he says.",
+   "last_word_heard": true,
+   "seconds": 4.97
+  },
+  {
+   "id": "a1_found_1",
+   "words_found": 0.9,
+   "ok": true,
+   "heard": "In January they start their own company, Anthropic. Dario becomes CEO and his sister, Daniela, another becomes president.",
+   "last_word_heard": true,
+   "seconds": 9.33
+  },
+  {
+   "id": "a1_found_2",
+   "words_found": 1.0,
+   "ok": true,
+   "heard": "And they write the mission into its rules. It's a public benefit corporation. By law, its board can weigh the mission, not just profits.",
+   "last_word_heard": true,
+   "seconds": 7.84
+  },
+  {
+   "id": "a1_seriesA_1",
+   "words_found": 0.65,
+   "ok": true,
+   "heard": "Now they need money. That May, Skype leads a funding round of million.",
+   "last_word_heard": false,
+   "seconds": 7.44
+  },
+  {
+   "id": "a1_seriesA_2",
+   "words_found": 1.0,
+   "ok": true,
+   "heard": "But here's the odd part. Nobody announces what Anthropic is worth.",
+   "last_word_heard": true,
+   "seconds": 4.46
+  },
+  {
+   "id": "a1_seriesA_3",
+   "words_found": 1.0,
+   "ok": true,
+   "heard": "A company's value is simple math. The price of one slice times the number of slices.",
+   "last_word_heard": true,
+   "seconds": 4.9
+  },
+  {
+   "id": "a1_seriesB_1",
+   "words_found": 0.75,
+   "ok": true,
+   "heard": "In April a much bigger million. Sam leads the round, and he runs a cryptocurrency exchange called FTX.",
+   "last_word_heard": true,
+   "seconds": 10.61
+  },
+  {
+   "id": "a1_seriesB_2",
+   "words_found": 1.0,
+   "ok": true,
+   "heard": "Most of it is FTX's own money. For a young startup, FTX looks like a dream investor.",
+   "last_word_heard": true,
+   "seconds": 6.1
+  },
+  {
+   "id": "a1_seriesB_3",
+   "words_found": 1.0,
+   "ok": true,
+   "heard": "And again, nobody says what the company is worth.",
+   "last_word_heard": true,
+   "seconds": 3.61
+  },
+  {
+   "id": "a1_clue_1",
+   "words_found": 0.95,
+   "ok": true,
+   "heard": "Clue 1, the rule helped find. Better AI takes more data, more chips, and that means more money.",
+   "last_word_heard": true,
+   "seconds": 7.84
+  }
+ ]
+}

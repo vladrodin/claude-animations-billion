@@ -15,6 +15,15 @@
 //                       a line sits wholly inside its shot (within: no subtitle running over a cut), and stays up long enough to
 //                       read (>= 1 s, and 17 characters a second at most: the usual subtitle reading speed).
 //                       lines: [{ t0, t1, text, after: <time the thing is shown>, within: [a, b] }] (page times)
+//   layoutCheck(spec)   word overlays (cues, name tags, headers, the counter) against each other, the frame edge and the drawing under
+//                       them (owner 27 Nov: "elements that overlap instead of being well laid out with some padding"; name tags "in places
+//                       that we can read them well. There it overlaps with some graphs"). Every `step` s of every view the frame is drawn
+//                       twice: with the overlays (layoutRec in core.js records their screen boxes) and without (RENDER.labels = false).
+//                       A settled overlay fails when its box, padded by `pad` px, meets another overlay's; when it comes within `margin`
+//                       px of the frame edge; or when the drawing under it is busy (outlines, graphs, people, the host): more than `busy`
+//                       of the sampled pixels under it sit on a hard edge.
+//                       spec: { shots, draw(t), canvas, step (0.25), pad (12), margin (24), busy (0.04), skip: { view: reason },
+//                       allow: { view: { label: reason } } }. Rows: [view, t, label, problem], each problem once per view.
 
 const TOUCH_CELLS = 2, CROSS_CELLS = 6;    // 1 cell = 4x4 px at 1080p
 function contactCheck(spec) { const out = [], step = spec.step || 0.4, base = { host: false, cast: 'none', extras: false, words: true };
@@ -52,4 +61,24 @@ function lineCheck(lines) { const out = [];
     if (l.within && (l.t0 < l.within[0] - 0.01 || l.t1 > l.within[1] + 0.01)) bad.push('runs outside its shot (' + l.within.map(x => x.toFixed(2)).join('–') + ')');
     if (d < need - 0.01) bad.push('up ' + d.toFixed(2) + ' s, needs ' + need.toFixed(2) + ' s to read');
     if (bad.length) out.push([+l.t0.toFixed(2), l.text, bad]); }
+  return out; }
+
+function layoutCheck(spec) { const out = [], seen = new Set(), step = spec.step || 0.25, pad = spec.pad ?? 12, mg = spec.margin ?? 24, busyMax = spec.busy ?? 0.04;
+  const ctx = spec.canvas.getContext('2d');
+  for (const sh of spec.shots) { const id = sh[0]; if (id.includes(':') || (spec.skip || {})[id]) continue; const allow = (spec.allow || {})[id] || {};
+    for (let t = sh[1] + 0.05; t < sh[2] - 0.02; t += step) {
+      LAYOUT = []; spec.draw(t); const rec = LAYOUT; LAYOUT = null;
+      // keep settled overlays that show in the frame (a box wholly off frame is not seen), the last record of each
+      const B = []; for (const r of rec) { if (!r.settled || allow[r.label] || r.box[2] <= 0 || r.box[0] >= W || r.box[3] <= 0 || r.box[1] >= H) continue; const i = B.findIndex(b => b.kind === r.kind && b.label === r.label); if (i >= 0) B[i] = r; else B.push(r); }
+      if (!B.length) continue;
+      const bad = (lab, why) => { const key = id + '|' + lab + '|' + why.split(' (')[0]; if (seen.has(key)) return; seen.add(key); out.push([id, +t.toFixed(2), lab, why]); };
+      for (let i = 0; i < B.length; i++) for (let j = i + 1; j < B.length; j++) { const a = B[i].box, b = B[j].box;
+        if (a[0] - pad < b[2] + pad && b[0] - pad < a[2] + pad && a[1] - pad < b[3] + pad && b[1] - pad < a[3] + pad) bad(B[i].label, 'overlaps "' + B[j].label + '" (needs ' + 2 * pad + ' px between them)'); }
+      for (const r of B) { const [x0, y0, x1, y1] = r.box; if (x0 < mg || y0 < mg || x1 > W - mg || y1 > H - mg) bad(r.label, 'within ' + mg + ' px of the frame edge (box ' + r.box.map(Math.round).join(',') + ')'); }
+      RENDER = { host: true, cast: 'all', extras: true, words: true, labels: false }; try { spec.draw(t); } finally { RENDER = null; }
+      const img = ctx.getImageData(0, 0, W, H).data, L = i => 0.3 * img[i] + 0.59 * img[i + 1] + 0.11 * img[i + 2];
+      for (const r of B) { if (r.kind === 'counter') continue;
+        const x0 = Math.max(0, Math.floor(r.box[0])), y0 = Math.max(0, Math.floor(r.box[1])), x1 = Math.min(W - 3, Math.ceil(r.box[2])), y1 = Math.min(H - 3, Math.ceil(r.box[3])); let n = 0, e = 0;
+        for (let y = y0; y < y1; y += 2) for (let x = x0; x < x1; x += 2) { const i = (y * W + x) * 4, l = L(i); n++; if (Math.abs(l - L(i + 8)) > 70 || Math.abs(l - L(i + 8 * W)) > 70) e++; }
+        if (n && e / n > busyMax) bad(r.label, 'sits on busy drawing (' + Math.round(100 * e / n) + '% hard edges under it)'); } } }
   return out; }

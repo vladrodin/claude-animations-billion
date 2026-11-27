@@ -23,6 +23,7 @@ function ledger(c, t, entries, o = {}) {
   const v = entries[k].v, n = v.length, wn = Math.floor(since(t, entries[k].t + 0.3, n / 28) * n + 0.001), s1 = fit(v, S1);
   if (wn > 0 || k >= 2) { const hw = s1 < S1 ? LEDGER.maxW / 2 + 10 : 140; c.save(); c.globalAlpha = 0.7; c.fillStyle = PB.marigold; c.beginPath(); wobble(c, [[cx - hw, Y1 - 24], [cx + hw, Y1 - 32], [cx + hw + 6, Y1 + 4], [cx - hw - 4, Y1 + 10], [cx - hw, Y1 - 24]], 6, 2); c.fill(); c.restore(); }
   if (wn > 0) mtext(c, v.slice(0, wn), cx, Y1, s1, null, { seed: sb + k });
+  if (wn > 0 || k >= 2) layoutRec(c, 'counter', v, cx - (s1 < S1 ? LEDGER.maxW / 2 + 16 : 146), Y0 - S0 * 0.9, cx + (s1 < S1 ? LEDGER.maxW / 2 + 16 : 146), Y1 + 12, true);
 }
 // the ledger's sounds: a marker squeak as each value writes on (the look test's mix). No pen-cap click exists in
 // _shared/sound-pack yet (PIPELINE_HOST.md §2 wants one), so o.click adds one only when a file is named.

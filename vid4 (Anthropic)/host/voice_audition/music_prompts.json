@@ -1,0 +1,23 @@
+[
+ {
+  "key": "A",
+  "name": "Lo-fi jazz-hop",
+  "bpm": 85,
+  "style": "Chill lo-fi jazz-hop bed for a funny money explainer: dusty boom-bap drums with a lazy swung hi-hat, a warm upright bass walking a simple groove, a soft Rhodes electric piano playing mellow seventh chords, and a little vinyl crackle. Relaxed, playful and a bit groovy, the same level all the way through with no solos, ending on a soft held Rhodes chord.",
+  "exclude": "vocals, saxophone solo, loud cymbals, fade out"
+ },
+ {
+  "key": "B",
+  "name": "Brushed jazz trio",
+  "bpm": 92,
+  "style": "Laid-back jazz trio groove: brushed snare and a light ride cymbal keeping a soft swing, a bouncy upright bass line, muted jazz guitar comping short chords on the off-beats, and a vibraphone adding a few sparse notes. Warm, cheeky and relaxed background music that never gets busy, ending on a gentle guitar chord.",
+  "exclude": "vocals, saxophone, trumpet, drum fills, fade out"
+ },
+ {
+  "key": "C",
+  "name": "Lo-fi funk",
+  "bpm": 88,
+  "style": "Mellow lo-fi funk groove: a soft kick and rim-click beat with a slight swing, a round, rubbery bass guitar riff, muted wah guitar scratching on the off-beats, and warm Wurlitzer chords with a little tape wobble. Chill but head-nodding, even and unobtrusive under a voice, ending on a short bass slide.",
+  "exclude": "vocals, guitar solo, brass, fade out"
+ }
+]

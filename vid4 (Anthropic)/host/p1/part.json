@@ -1,0 +1,53 @@
+{
+ "name": "Part 1: Cold open + Act I (Clue 1, The Rule)",
+ "shots": [
+  "open_brake",
+  "open_paradox",
+  "open_question",
+  "title",
+  "a1_dario",
+  "a1_leave",
+  "a1_found",
+  "a1_seriesA",
+  "a1_seriesB",
+  "a1_clue"
+ ],
+ "turns": [
+  "a1_clue"
+ ],
+ "pause_after": {
+  "a1_leave_3": 0.65,
+  "open_brake_2": 0.2,
+  "open_paradox_1": 0.3,
+  "a1_dario_4": 0.3,
+  "a1_seriesA_3": 0.55,
+  "title_2": 0.55
+ },
+ "lead": 0.5,
+ "tail": 1.4,
+ "add_views": {
+  "lever_hard": [
+   "open_brake",
+   "pulls one"
+  ],
+  "dario_med": [
+   "a1_dario",
+   "is a physicist"
+  ],
+  "startup": [
+   "a1_seriesB",
+   "For a young startup"
+  ],
+  "clue_host": [
+   "a1_clue",
+   "more money"
+  ],
+  "dario_ceo": [
+   "a1_found",
+   "Dario becomes CEO"
+  ]
+ },
+ "gap_in": 0.15,
+ "gap_shot": 0.25,
+ "gap_chapter": 0.6
+}

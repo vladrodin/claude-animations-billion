@@ -1,0 +1,49 @@
+{
+ "CHECK_COVER": {
+  "line_up": [],
+  "door": [],
+  "scale_even": [],
+  "tag_close": [],
+  "slices": [],
+  "still_q": []
+ },
+ "CHECK_CONTACT": {
+  "lab_desk": [],
+  "dario_med": [],
+  "name_tag": [],
+  "gpt_screen": [],
+  "whiteboard": [],
+  "bars_grow": [],
+  "line_up": [],
+  "cash_rain": [],
+  "worried": [],
+  "scale_tip": [],
+  "boxes": [],
+  "walk_out": [],
+  "door": [],
+  "office_in": [],
+  "dario_ceo": [],
+  "siblings": [],
+  "scale_even": [],
+  "cheque_in": [],
+  "tallinn": [],
+  "cheque_cu": [],
+  "tag_close": [],
+  "slices": [],
+  "times": [],
+  "exchange_wide": [],
+  "big_cheque": [],
+  "sbf": [],
+  "coins": [],
+  "slice": [],
+  "startup": [],
+  "handshake": [],
+  "still_q": []
+ },
+ "CHECK_ALIVE": {
+  "alive": []
+ },
+ "CHECK_LAYOUT": {
+  "layout": []
+ }
+}
