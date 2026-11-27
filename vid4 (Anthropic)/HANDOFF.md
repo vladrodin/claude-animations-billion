@@ -121,5 +121,6 @@ Method for re-measuring: YouTube watch page → pause → seek every 0.25 s → 
 
 ## Exact next step
 1. DONE: Part 1 approved 27 Nov and committed.
-2. Only after Part 1 is approved: commit it (with kit_b/acting.js, tests/acting, rules), then a NEW chat for Part 2 (Act II), from
+2. Part 2 voice: after each ingest `_shared/toolkit/voice_edges.py host/voice <ids>` = 0 failed (PIPELINE_HOST §7 step 3).
+3. Only after Part 1 is approved: commit it (with kit_b/acting.js, tests/acting, rules), then a NEW chat for Part 2 (Act II), from
    `host/p1/CONTINUITY.md`'s end states, reusing REWORK_BRIEF.md's rules from the start (word cues, acting, emotion sounds, background gags).

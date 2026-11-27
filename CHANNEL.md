@@ -28,14 +28,14 @@ effect density only. Detail and history: `FORMAT.md` (format, counter, thumbnail
 - Characters and line boil on twos (15 fps); camera, pops and write-ons smooth. Founders are recognisable by era, now through hair, clothes and props on the shared build (`FORMAT.md`).
 
 ## Voice and text
-- **Host voice:** John on eleven_v4 (see above; owner 27 Nov). eleven_v4 bills 3x the directed text, so the price is shown before each part is voiced. Kokoro `am_puck` is the scratch voice while a part is built. The old narrator voice was Algrow Stealth 2.0 Carter (21 Nov).
+- **Host voice:** John on eleven_v4 (see above; owner 27 Nov). eleven_v4 bills 3x the directed text, so the price is shown before each part is voiced. Kokoro `am_puck` is the scratch voice while a part is built. **Pace (owner 27 Nov, "a bit too slow"):** John plays 16% faster (`post_tempo` 1.16 in the episode's voices.json, one even speed-up of the take, pitch kept; about 168 wpm), and the added gaps between lines are short (0.15 s in a shot, 0.25 s between shots, 0.6 s at a chapter). **Never shorten a pause inside a line**: John's pauses hold breaths and the owner hears every cut ("we hear the audio cuts off"). A cut-down line is trimmed only at its start or end, where silence follows. The old narrator voice was Algrow Stealth 2.0 Carter (21 Nov).
 - **Music** (owner 27 Nov, replaces "no music"): a quiet bed, chill and almost lo-fi but a bit groovy, jazz/funk feel, made in PixelLab (the free Mixkit tracks "all sound bad"). Mixed by `kit_b/mix.py --music <name>:-15` (under the voice while he talks, +4 dB in pauses). A take PixelLab flags as matching a catalog recording is never used (copyright-claim risk).
 - **Host format (vid4 on): no subtitles**, word cues instead (owner 26 Nov; PIPELINE_HOST §6c). Narrator format: **Subtitles are burned in:** Style D (bold outline, no box, Avenir Next Heavy 36 px at 720p = 54 px at 1080p, max 42 characters, hard sentence breaks, numerals for every number). This channel opts in; the base has none. (owner, 24 Nov)
 - Overlay safe zones at 1080p: counter x > 1440, y < 188; subtitles y > 945. (NVIDIA brief, scaled)
 - **The counter is written in marker** in its corner: each new value goes under the old one, which is struck through in coral (look test, 25 Nov).
 
 ## Sound
-- No music: ambience beds and effects only (base rule, owner 24 Nov).
+- Music: a quiet PixelLab bed under the voice (see "Voice and text"; owner 27 Nov, replaces the 24 Nov "no music" base rule). vid4 uses funk take 3 (`bc4-c3`).
 - Effect density is matched against NVIDIA (481 effects in 11:58). Style B's own sounds: marker squeaks on every write-on, pops on tags, a paper flip on page turns, typing on visible typing.
 
 ## Thumbnail

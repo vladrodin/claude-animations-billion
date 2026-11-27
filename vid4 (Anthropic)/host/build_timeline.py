@@ -53,7 +53,7 @@ def word_times(lid, text):
     return out
 
 # ---- the lines, back to back ----
-GAP_IN, GAP_SHOT, GAP_CH, LEAD = P.get("gap_in", 0.3), P.get("gap_shot", 0.45), P.get("gap_chapter", 0.9), P.get("lead", 0.5)
+GAP_IN, GAP_SHOT, GAP_CH, LEAD = P.get("gap_in", 0.15), P.get("gap_shot", 0.25), P.get("gap_chapter", 0.6), P.get("lead", 0.5)   # 27 Nov owner: "pauses between lines a bit long" (were 0.3 / 0.45 / 0.9)
 t = LEAD; VO = {}; LINES = []; ALLW = []; prev_ch = None; extra = P.get("pause_after", {})
 for s in SH:
     if prev_ch is not None: t += GAP_CH if s["chapter"] != prev_ch or s["id"] in P.get("turns", []) else GAP_SHOT

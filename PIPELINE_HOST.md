@@ -14,7 +14,7 @@ Reference shot: `channel/look_test_b/out/look_test_b.mp4` (approved 25 Nov).
 | Cards, tags, boards, stamps, banners | The same kit **hand-drawn in marker** (§5): it writes itself on, circles, underlines, scribbles out |
 | Push between places, splat at chapters | **Hard cut** inside a place; a **page slide** between places; a **page turn** at chapters (§6) |
 | Music beds | **A quiet PixelLab bed** (owner 27 Nov): chill, almost lo-fi, a bit groovy (jazz/funk), `mix.py --music <name>:-15`; effects and ambience as before. Never a take PixelLab flags as matching a catalog recording |
-| ElevenLabs narrator at 170–180 wpm | **John** on eleven_v4 with rich per-line direction (owner 27 Nov); Kokoro `am_puck` as scratch while building. About 160 wpm |
+| ElevenLabs narrator at 170–180 wpm | **John** on eleven_v4 with rich per-line direction (owner 27 Nov); Kokoro `am_puck` as scratch while building. +16% (`post_tempo` 1.16), about 168 wpm (owner 27 Nov) |
 | Burned-in subtitles banned | No subtitles in the host format: word cues instead (owner 26 Nov, §6c); Style D stays for the narrator format |
 
 ## 2. Our twists (what makes it ours)
@@ -129,7 +129,7 @@ He is **not in every shot**: H1 still holds (on screen 25–35% of the runtime, 
 ## 7. Stages (pipeline v4 order, owner-approved gates)
 1. **Topic + research:** `facts.json` + `SOURCES.md`, beat sheet (`BEATS.md`), running gag and cold-open type picked.
 2. **Script** in the format above → all checks (§4) → **script gate** on the notes page (`notes_view.py`).
-3. **Voice:** Kokoro `am_puck`, word times with faster-whisper, diffed against the script. Pauses follow Finn's rules.
+3. **Voice:** Kokoro `am_puck` as scratch while the part is built (word times with faster-whisper, diffed against the script). The final voice is John (27 Nov): `_shared/toolkit/eleven_voice.py plan <ep> --part host/pN/part.json`, quote the pool characters (x3 on eleven_v4) and get the owner's OK, generate, then `ingest` each take (it applies `post_tempo` 1.16 and cuts lines at the real silence). Then **`.venv-voice/bin/python _shared/toolkit/voice_edges.py host/voice <ids>` must show 0 failed**: no word split across two lines (the vid4 "2019 ... teen" stutter) and each line's first and last word heard. Then `make_voice.py --skip-tts --only <shots>` and `build_timeline.py pN`. Gaps between lines default to 0.15 / 0.25 / 0.6 s (in a shot / between shots / at a chapter); `pause_after` adds a beat only where a view needs its 1.85 s or a sound must land in a pause. **Never cut a pause inside a line** (breaths: the owner hears it). These replace Finn's speed and pause rules in `_shared/rules-2d/STORY.md` for this channel (eleven_v4 ignores the speed setting).
 4. **Places:** see decision 1 below.
 5. **Shots, chapter by chapter:** one shot file per chapter, built from the script's `@` lines, then a contact sheet per chapter (one frame every 2 s). Each chapter goes to a fresh helper with a brief and the chapter's `CONTINUITY.md` (project rules).
 6. **Sound:** effects from the events list, ambience beds, Finn's gate (voice 15 dB over the rest), −14 LUFS.

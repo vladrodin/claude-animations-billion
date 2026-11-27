@@ -6,7 +6,7 @@ usage (from Animation/):  .venv/bin/python "2D/Billion Counter/kit_b/mix.py" <vi
   DEFAULT (owner, 26 Nov: "make it the kit's default"): the sound-design master below, with no moments unless --design names a
   moments.json. --loudnorm keeps the old two-pass loudnorm mix (the approved look test's audio, bit-identical).
   --music <name>[:dB]: a music bed from _shared/sound-pack/music, dB under the voice while he talks (default -17), +4 dB in his
-  pauses, dipped before designed moments with everything else. Off unless named (CHANNEL.md base rule: no music).
+  pauses, dipped before designed moments with everything else. Off unless named (owner 27 Nov: the host format uses a PixelLab bed, vid4 = bc4-c3:-15; CHANNEL.md).
   --gain <dB>: master by this fixed gain instead of aiming at -14 LUFS (a test page with no voice would otherwise be raised until its
   effects and beds alone hit -14; use the episode's own gain from its mix_report.json, e.g. vid4 Part 1: +5.0).
   The designed mix (sound-design skill, 26 Nov): the big beats in moments.json become layered stacks with a dip before them and the
