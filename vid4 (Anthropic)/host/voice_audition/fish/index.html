@@ -1,0 +1,130 @@
+<title>Fish Host Voice Audition</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one listening column, reference on top, shortlist cards, dropped voices as a compact list */
+:root{
+  --bg:#f3f5f7; --card:#ffffff; --fg:#17202a; --muted:#5b6876; --line:#dbe1e7;
+  --accent:#1f6feb; --ok:#1a7f4b; --warn:#a15c00;
+  --display:"Space Grotesk",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#10151b; --card:#18202a; --fg:#e6ebf0; --muted:#97a4b2; --line:#2a3542;
+  --accent:#6ea8ff; --ok:#4cc38a; --warn:#e0a24a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#10151b; --card:#18202a; --fg:#e6ebf0; --muted:#97a4b2; --line:#2a3542;
+  --accent:#6ea8ff; --ok:#4cc38a; --warn:#e0a24a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.5}
+.wrap{max-width:760px;margin:0 auto;padding-block:32px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:22px}
+h1{font-family:var(--display);font-size:1.7rem;margin:0;text-wrap:balance}
+h2{font-family:var(--display);font-size:1.05rem;margin:8px 0 0;letter-spacing:.02em}
+p{margin:0;max-width:65ch}
+.lead{color:var(--muted)}
+.list{display:grid;gap:12px}
+.v{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:grid;gap:8px}
+.v.ref{border-color:var(--accent)}
+.top{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px}
+.name{font-family:var(--display);font-weight:700;font-size:1.1rem}
+.tag{font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.tag.ok{color:var(--ok)} .tag.warn{color:var(--warn)}
+.note{color:var(--fg);min-width:0}
+audio{width:100%;height:36px}
+.small{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.small .v{padding:10px 12px;gap:6px}
+.small .name{font-size:.95rem}
+.small .note{font-size:.85rem;color:var(--muted)}
+.foot{font-size:.85rem;color:var(--muted)}
+</style>
+
+<div class="wrap">
+  <header style="display:grid;gap:8px">
+    <h1>Fish Host Voice Audition</h1>
+    <p class="lead">Every voice reads the same Billion Counter opening with John's exact directions. All takes are raw speed (John was approved at +16% speed, which we add later for free). Fish takes were made on Fish's free model and have no watermark.</p>
+  </header>
+
+  <h2>Kai untouched: pick a speed</h2>
+  <p class="lead">The untouched Drama 3 take (version 4 below) with a plain speed-up that keeps the pitch. Words per minute are for this passage. For scale: 46% faster was too fast, John's approved pace is 160 here, and John before his speed-up (about 145) felt “a bit too slow”.</p>
+  <div class="small">
+    <div class="v"><span class="name">+10%</span><p class="note">120 words/min</p><audio id="a-rs110" controls preload="none" src="audio/rs_110.mp3"></audio></div>
+    <div class="v"><span class="name">+18%</span><p class="note">129 words/min</p><audio id="a-rs118" controls preload="none" src="audio/rs_118.mp3"></audio></div>
+    <div class="v"><span class="name">+25%</span><p class="note">137 words/min</p><audio id="a-rs125" controls preload="none" src="audio/rs_125.mp3"></audio></div>
+    <div class="v"><span class="name">+32%</span><p class="note">145 words/min (John unsped)</p><audio id="a-rs132" controls preload="none" src="audio/rs_132.mp3"></audio></div>
+    <div class="v"><span class="name">+39%</span><p class="note">152 words/min</p><audio id="a-rs139" controls preload="none" src="audio/rs_139.mp3"></audio></div>
+    <div class="v"><span class="name">+46% (too fast)</span><p class="note">160 words/min, for reference</p><audio id="a-rs146" controls preload="none" src="audio/rb_natural_fast.mp3"></audio></div>
+  </div>
+
+  <h2>Why does Drama 3 sound robotic? Same lines, seven ways</h2>
+  <p class="lead">“Remember that brake?” through “Ouch.” (Part 2). All are the same loudness. Listen for which one first sounds like a real person.</p>
+  <div class="small">
+    <div class="v ref"><span class="name">1 · Drama 3, as used now</span><p class="note">Steady setting + Fish speed-up + our 17% speed-up.</p><audio id="a-rb1" controls preload="none" src="audio/rb_current.mp3"></audio></div>
+    <div class="v"><span class="name">2 · Same, without our 17%</span><p class="note">Only Fish's speed-up. A bit slower than John.</p><audio id="a-rb2" controls preload="none" src="audio/rb_steady.mp3"></audio></div>
+    <div class="v"><span class="name">3 · Normal setting + Fish speed</span><p class="note">Freer delivery, no extra speed-up. This setting sometimes adds words.</p><audio id="a-rb3" controls preload="none" src="audio/rb_fishspeed.mp3"></audio></div>
+    <div class="v"><span class="name">4 · Drama 3 untouched</span><p class="note">Normal setting, natural pace. Slow (about 35 s).</p><audio id="a-rb4" controls preload="none" src="audio/rb_natural.mp3"></audio></div>
+    <div class="v"><span class="name">5 · Untouched, sped up by us</span><p class="note">Version 4 made 46% faster to reach John's pace.</p><audio id="a-rb5" controls preload="none" src="audio/rb_natural_fast.mp3"></audio></div>
+    <div class="v"><span class="name">6 · Kai, free model</span><p class="note">The first Kai you heard.</p><audio id="a-rb6" controls preload="none" src="audio/rb_free.mp3"></audio></div>
+    <div class="v"><span class="name">7 · John</span><p class="note">The yardstick.</p><audio id="a-rb7" controls preload="none" src="audio/rb_john.mp3"></audio></div>
+  </div>
+
+  <h2>Kai on Drama 3, on the real episode</h2>
+  <p class="lead">Parts 1 and 2 of the Anthropic episode with the same gaps and the funk music bed. The current pick is the untouched Drama 3 take at +25%. The “steady” ones are the earlier robotic version.</p>
+  <div class="small">
+    <div class="v ref"><span class="name">Part 1 · Kai, untouched +25%</span><p class="note">2:40 · current pick</p><audio id="a-p1nat" controls preload="none" src="audio/p1_kai_natural.mp3"></audio></div>
+    <div class="v ref"><span class="name">Part 2 · Kai, untouched +25%</span><p class="note">1:18 · current pick</p><audio id="a-p2nat" controls preload="none" src="audio/p2_kai_natural.mp3"></audio></div>
+    <div class="v"><span class="name">Part 1 · Kai, Drama 3 steady</span><p class="note">2:16 · sounded robotic</p><audio id="a-p1drama" controls preload="none" src="audio/p1_kai_drama.mp3"></audio></div>
+    <div class="v"><span class="name">Part 1 · Kai, free model</span><p class="note">2:17</p><audio id="a-p1free" controls preload="none" src="audio/p1_kai_free.mp3"></audio></div>
+    <div class="v"><span class="name">Part 1 · John</span><p class="note">2:17, as approved</p><audio id="a-p1john" controls preload="none" src="audio/p1_john.mp3"></audio></div>
+    <div class="v"><span class="name">Part 2 · Kai, Drama 3 steady</span><p class="note">1:05 · sounded robotic</p><audio id="a-p2drama" controls preload="none" src="audio/p2_kai_drama.mp3"></audio></div>
+    <div class="v"><span class="name">Part 2 · Kai, free model</span><p class="note">1:04</p><audio id="a-p2free" controls preload="none" src="audio/p2_kai_free.mp3"></audio></div>
+    <div class="v"><span class="name">Part 2 · John</span><p class="note">1:04</p><audio id="a-p2john" controls preload="none" src="audio/p2_john.mp3"></audio></div>
+  </div>
+
+  <h2>Audition: current voice</h2>
+  <div class="list">
+    <div class="v ref"><div class="top"><span class="name">John</span><span class="tag">ElevenLabs · current pick</span></div>
+      <p class="note">The yardstick. Lively, warm, clean.</p>
+      <audio id="a-john" controls preload="none" src="audio/john_ref.mp3"></audio></div>
+  </div>
+
+  <h2>Fish shortlist</h2>
+  <div class="list">
+    <div class="v"><div class="top"><span class="name">Kai</span><span class="tag ok">closest to John</span></div>
+      <p class="note">Nearly John's pitch and liveliness. Clean, bright sound with no hiss.</p>
+      <audio id="a-kai" controls preload="none" src="audio/kai.mp3"></audio></div>
+    <div class="v"><div class="top"><span class="name">Sawyer</span><span class="tag warn">lively, but muffled</span></div>
+      <p class="note">As lively as John and the same pitch, but the sound is dull, as if behind a curtain.</p>
+      <audio id="a-sawyer" controls preload="none" src="audio/sawyer.mp3"></audio></div>
+    <div class="v"><div class="top"><span class="name">Jonah</span><span class="tag">clean, a bit flatter</span></div>
+      <p class="note">Friendly and clean. Less up-and-down than John. A faint hiss under the voice.</p>
+      <audio id="a-jonah" controls preload="none" src="audio/jonah.mp3"></audio></div>
+    <div class="v"><div class="top"><span class="name">Hugo</span><span class="tag">cleanest, deeper</span></div>
+      <p class="note">Very clean studio sound. Deeper and calmer than John.</p>
+      <audio id="a-hugo" controls preload="none" src="audio/hugo.mp3"></audio></div>
+    <div class="v"><div class="top"><span class="name">Theo</span><span class="tag">clean, deep, slow</span></div>
+      <p class="note">Very clean. Deep and slow (needs more speed-up than John).</p>
+      <audio id="a-theo" controls preload="none" src="audio/theo.mp3"></audio></div>
+    <div class="v"><div class="top"><span class="name">Simon</span><span class="tag">higher, announcer feel</span></div>
+      <p class="note">Higher and punchier, a bit like an ad read. Slightly dull top end.</p>
+      <audio id="a-simon" controls preload="none" src="audio/simon.mp3"></audio></div>
+  </div>
+
+  <h2>Also heard, dropped</h2>
+  <div class="small">
+    <div class="v"><span class="name">Miles</span><p class="note">Flat, fast.</p><audio id="a-miles" controls preload="none" src="audio/miles.mp3"></audio></div>
+    <div class="v"><span class="name">Ethan</span><p class="note">Roomy, documentary tone.</p><audio id="a-ethan" controls preload="none" src="audio/ethan.mp3"></audio></div>
+    <div class="v"><span class="name">Adrian</span><p class="note">Deep, serious narrator.</p><audio id="a-adrian" controls preload="none" src="audio/adrian.mp3"></audio></div>
+    <div class="v"><span class="name">Wesley</span><p class="note">Flat, dull.</p><audio id="a-wesley" controls preload="none" src="audio/wesley.mp3"></audio></div>
+    <div class="v"><span class="name">Jordan</span><p class="note">Older, echoey.</p><audio id="a-jordan" controls preload="none" src="audio/jordan.mp3"></audio></div>
+    <div class="v"><span class="name">Caleb</span><p class="note">Muffled.</p><audio id="a-caleb" controls preload="none" src="audio/caleb.mp3"></audio></div>
+    <div class="v"><span class="name">Cody</span><p class="note">Muffled, some hiss.</p><audio id="a-cody" controls preload="none" src="audio/cody.mp3"></audio></div>
+    <div class="v"><span class="name">Dax</span><p class="note">Muffled.</p><audio id="a-dax" controls preload="none" src="audio/dax.mp3"></audio></div>
+    <div class="v"><span class="name">Gregory</span><p class="note">Muffled, roomy.</p><audio id="a-gregory" controls preload="none" src="audio/gregory.mp3"></audio></div>
+    <div class="v"><span class="name">Graham</span><p class="note">Muffled, hiss.</p><audio id="a-graham" controls preload="none" src="audio/graham.mp3"></audio></div>
+    <div class="v"><span class="name">Beau</span><p class="note">Muffled, long echo.</p><audio id="a-beau" controls preload="none" src="audio/beau.mp3"></audio></div>
+  </div>
+
+  <p class="foot">Only Fish's own official voices are here. Most popular community voices on Fish are clones of real people (YouTubers, celebrities, cartoon characters), so they were left out to avoid impersonation and claim problems.</p>
+</div>
+<script>
+// one take at a time
+document.addEventListener('play',e=>{document.querySelectorAll('audio').forEach(a=>{if(a!==e.target)a.pause()})},true);
+</script>

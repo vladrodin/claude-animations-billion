@@ -1,0 +1,87 @@
+{
+ "Sawyer": {
+  "id": "fa4c9eb3dccc4806b382b40d61c6b10a",
+  "text": "Okay, real talk \u2014 I used to think making coffee was just, you know, hot water plus beans. Then a friend showed me how to",
+  "desc": "Natural American male voice. Versatile for narration and conversation."
+ },
+ "Caleb": {
+  "id": "274434b3256f4e4cb35f8fc9fd54c1b8",
+  "text": "I was walking through the park this morning and noticed how much the trees have changed already. There is something real",
+  "desc": "An American-accented English man's voice, in his late forties. Warm, friendly, smooth. A landscape architect from Oregon who enjoys quiet mornings and long walks. Best suited to companion apps and casual everyday conversation."
+ },
+ "Cody": {
+  "id": "f663fef9788d4ac0a6bfe36f1b3c871f",
+  "text": "A low pressure system will bring heavy rainfall on Thursday.",
+  "desc": "An upbeat young English man's voice."
+ },
+ "Kai": {
+  "id": "0db6e93af420470b9d9b9a886dbaa954",
+  "text": "Precipitation will fall as snow across the higher mountain passes.",
+  "desc": "A friendly English man's voice for companion apps and everyday conversation."
+ },
+ "Jonah": {
+  "id": "8451cb6e7e204684973f172cc616ec20",
+  "text": "Fog will linger in low-lying areas well into the morning commute.",
+  "desc": "A friendly English man's voice for companion apps and everyday conversation."
+ },
+ "Beau": {
+  "id": "732ea755bd9e446eb31dc79966b50428",
+  "text": "A light rain will move in this evening, so an umbrella may be worth carrying.",
+  "desc": "A laid-back American English man's voice."
+ },
+ "Gregory": {
+  "id": "2680da81de8348a68e1f4dbaa79272f1",
+  "text": "Before we move on to the next chapter, I want us to pause and consider the underlying causes of these events. It might s",
+  "desc": "An American-accented English man's voice, in his late forties. Clear, professional, energetic. A high school history teacher from Chicago who loves explaining complex events. Best suited to lessons, tutoring and explainer content."
+ },
+ "Hugo": {
+  "id": "1f97ab64476c4e468a0888ae22954dab",
+  "text": "A band of showers moves through around lunchtime, clearing by early evening.",
+  "desc": "A friendly English man's voice for companion apps and everyday conversation."
+ },
+ "Miles": {
+  "id": "f983ef416c87413f986e1a5a000c385e",
+  "text": "Clear skies tonight make for excellent stargazing conditions.",
+  "desc": "A relaxed young English man's voice."
+ },
+ "Theo": {
+  "id": "db6abd0e4d5544e4ac75d777d90b9a35",
+  "text": "Temperatures peak in the late afternoon before falling steadily.",
+  "desc": "A friendly English man's voice for companion apps and everyday conversation."
+ },
+ "Wesley": {
+  "id": "8634617958764b539e0cdd5eb6c7723e",
+  "text": "A cold front is approaching from the west and will arrive by the weekend.",
+  "desc": "A warm American English man's voice."
+ },
+ "Dax": {
+  "id": "9fa4b7a1b67446b48208f2f5d4bcd8da",
+  "text": "Northerly winds will bring a noticeable drop in temperature overnight.",
+  "desc": "A casual American English man's voice."
+ },
+ "Ethan": {
+  "id": "536d3a5e000945adb7038665781a4aca",
+  "text": "Is SpaceX's Starship really revolutionary for space travel? While the vehicle's fully reusable design and impressive pay",
+  "desc": "A curious explainer. "
+ },
+ "Graham": {
+  "id": "d16c5ee7505e4403b1f56b3d4d6aadc3",
+  "text": "The energy is absolutely electric today as we gear up for the grand opening tonight. You can feel the excitement buildin",
+  "desc": "A Canadian-accented English man's voice, in his early fifties. Energetic, clear, authoritative. A professional Canadian event announcer. Best suited to announcements, adverts and promos."
+ },
+ "Simon": {
+  "id": "094e73cb70ee47778ed42e3599b519dc",
+  "text": "Prepare yourself for a spectacular celebration under the stars tonight. The atmosphere is absolutely electric as the cro",
+  "desc": "A Canadian-accented English man's voice, in his mid-forties. Energetic, clear, bright. A polished radio broadcaster from Toronto. Best suited to announcements, adverts and promos."
+ },
+ "Jordan": {
+  "id": "79d0bd3e4e5444b18f7b6d89b5927bf1",
+  "text": "Think about this: what's the difference between where you are now and where you want to be? It's not just knowledge or o",
+  "desc": "A motivational speaker. "
+ },
+ "Adrian": {
+  "id": "bf322df2096a46f18c579d0baa36f41d",
+  "text": "The morning brings little comfort - a handful of dried berries, a cup of water from yesterday's rain. The wooden bowl is",
+  "desc": "A steady and reliable narrator. "
+ }
+}

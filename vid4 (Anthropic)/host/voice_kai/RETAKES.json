@@ -1,0 +1,21 @@
+{
+ "_note": "Kai on Fish drama-3 (27 Nov, owner picked the untouched take at +25%): Fish's normal settings (no temperature/top_p/speed), post_tempo 1.25. Line gains so the balance matches John's approved Part 1/2 (originals in build/eleven/natural_unlevelled/). The steady version (temp 0.5, speed 1.3, +17%) is kept in build/eleven/kai_steady_v1/.",
+ "a2_brake_1": "+2.3 dB",
+ "a2_clue_1": "+2.4 dB",
+ "open_paradox_2": "-2.0 dB",
+ "open_question_1": "-3.9 dB",
+ "title_1": "-3.3 dB",
+ "a1_leave_3": "single-line retake r2 (take heard as 'Amode'), +1.2 dB to match the take; all takes in build/eleven/retake_natural",
+ "a2_google_2": "single-line retake r3 (take added 'dollars' after 'five billion'), +0.5 dB to match the take; all takes in build/eleven/retake_natural",
+ "_note_p37": "Parts 3-7 (27 Nov late, voice chat): 116 lines (a3_* .. end_*) recorded in 8 drama-3 batches, Fish normal settings, post_tempo 1.25, directions in voice_direction_drama.json. Levels: each batch's median moved to Parts 1-2's -16.4 LUFS when it was 0.5 dB or more off; then the 4 lines still over 2 dB off were nudged to 1.5 dB off (the hushed a5_mythos_2 to 3 dB under). Untouched originals + every line's gain: build/eleven/natural_unlevelled_p37/ (gains.json). Retakes in build/eleven/retake_p37/.",
+ "a3_trust_2": "tail trimmed at 6.950 s: Drama 3 spoke its direction ('uh-oh') after the last word; untrimmed take build/eleven/retake_p37/a3_trust_2_take.wav. Never re-ingest this chapter (the extra words come back).",
+ "a3_amazon_4": "take kept: whisper wrote '$4 billion' (its money formatting); the prompted read and the word timing show no 'dollars' spoken. 3 retakes made before that was proven (r1-r3, unused).",
+ "a4_code_4": "retake r3 (the take was heard as 'ClodCode'; r1 'Clod Code', r2/r3 'Claude Code'): r3 picked, -16.0 LUFS, no gain; old take build/eleven/retake_p37/a4_code_4_take.wav, all retakes beside it",
+ "a4_estate_3 / a6_books_2": "takes kept: their edge-check fails were the checker misreading whisper's '500' and '1,200%'; fixed in _shared/toolkit/voice_edges.py (27 Nov), both pass now.",
+ "a5_court_1": "take kept: says 'twenty-sixth' (an ordinal-biased read hears '26th'; the 'th' hiss follows 'six').",
+ "a4_seriesE_1 / a4_seriesF_1 / a6_books_3": "takes kept: no added 'dollars' (prompted read; each ends on one 'billion' and a breath). The same check flags Part 2's real slip (a2_google_2 take) as ADDED.",
+ "a5_rsp_1": "+0.4 dB (still over 2 dB off after its batch's shift; now -17.9 LUFS)",
+ "a5_mythos_2": "+0.8 dB (still over 2 dB off after its batch's shift; now -19.4 LUFS)",
+ "a5_seriesH_2": "-1.7 dB (still over 2 dB off after its batch's shift; now -14.9 LUFS)",
+ "a6_ipo_3": "-1.3 dB (still over 2 dB off after its batch's shift; now -14.9 LUFS)"
+}
