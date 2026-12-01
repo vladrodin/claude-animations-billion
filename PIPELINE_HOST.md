@@ -143,6 +143,12 @@ He is **not in every shot**: H1 still holds (on screen 25–35% of the runtime, 
 - A place kit (only if decision 1 is "code"): reusable marker places such as office, street, stage, bank, lab, courtroom and newsroom, plus props.
 
 ## 9. Owner decisions (26 Nov 2026)
+   - **Block helpers, the lean way (owner, 1 Dec: "the most efficiency while keeping the quality"; measured on Part 4: 11 helpers, ~90 turns each, 403M tokens, ~60% of turns spent reading files one piece at a time and ~21 on checks run one step at a time).** Same craft, same checks, same model (Opus), one block per helper:
+     1. Once the stubs, `timeline.js` and every planned CONTINUITY row exist: `python3 "2D/Billion Counter/kit_b/scene_pack.py" <part dir> <block>.js` for each block → `<part dir>/packs/<block>.md` (~25K tokens: BRIEF.md whole, the CONTINUITY sections + own and neighbour rows + seams, the script lines, view/phrase/word times, every page name with its arguments and comment, places with options and marks, the reference block's function list; generated from the files, never hand-written). Re-run it if any of those change before the helper starts.
+     2. The part's BRIEF.md says "read your pack" in place of the long "Read first" list, and names `blockcheck.py` as the check round.
+     3. Start each helper with `subagent_type: "scene-block"` (`.claude/agents/scene-block.md`: only Bash/Read/Write/Edit, so it starts at ~22K instead of ~69K) and a short brief: the block, its pack path, anything decided in chat since the pack was made.
+     4. Check round = `python3 "2D/Billion Counter/kit_b/blockcheck.py" <part dir> <block>.js`: chk.js + precheck --checks-only + 3 stills per view + look sheets in one step, printing only that block's rows. The helper still looks at every sheet and crops every contact, as before.
+     5. Run 4–6 helpers at a time rather than all 11: they share one heavy-job lock, so more at once only queue.
 1. **Places are drawn in code, like the look test** ($0). If an AI image would really help a place, Claude asks first with the prompt and the gem cost.
 2. **Length stays 14–16 min** for now (about 160 wpm, 2,200–2,500 words).
 3. **The sign-off is said only at the very end** of the video, after the comment question; never in the intro or mid-video. Wording still to pick.
