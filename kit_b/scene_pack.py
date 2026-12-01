@@ -28,6 +28,7 @@ The pack holds, in this order:
 """
 import json, pathlib, re, subprocess, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); from blockinfo import block_info, pick
+from kitsrc import kit_files, api, code_body, places
 
 a = sys.argv[1:]
 if len(a) < 2: sys.exit(__doc__)
@@ -82,120 +83,42 @@ timing = [f"Your views span {A0:.3f} – {B1:.3f} s (script shot(s) {', '.join(s
           "Every word (word start-end, for wd(word, after)): " + " ".join(f"{w[0]} {w[1]:.2f}-{w[2]:.2f}" for w in TL["words"])]
 
 # ---------- 5. API from the code ----------
-html = PAGE.read_text() if PAGE.exists() else ""
-srcs = re.findall(r'src="([^"]+\.js)"', html)
-kit = [(PART / s).resolve() for s in srcs if "kit_b/" in s] + [PART / f"p{N}.js"]
+_, _, kit = kit_files(PART)
 
-def cmt(line):
-    m = re.search(r"\s//\s?(.*)$", line); return m.group(1).strip() if m else ""
-
-def api(path):
-    L = path.read_text().splitlines(); out = []
-    hdr = []
-    for l in L:
-        if l.startswith("//"): hdr.append(l[2:].strip())
-        else: break
-    if hdr: out.append("  " + " ".join(hdr)[:900])
-    depth = 0; obj = None
-    for n, l in enumerate(L):
-        above = []
-        k = n - 1
-        while k >= 0 and L[k].lstrip().startswith("//") and len(above) < 3: above.insert(0, L[k].strip()[2:].strip()); k -= 1
-        note = (" ".join(above) + (" | " if above and cmt(l) else "") + cmt(l)).strip()
-        if depth == 0:
-            m = (re.match(r"^(?:async\s+)?function\s+(\w+)\s*\(([^)]*)\)", l)
-                 or re.match(r"^(?:const|let|var)\s+(\w+)\s*=\s*(?:async\s*)?\(([^)]*)\)\s*=>", l)
-                 or re.match(r"^(?:const|let|var)\s+(\w+)\s*=\s*(?:async\s*)?(\w+)\s*=>", l)
-                 or re.match(r"^((?:[A-Z_]+)\.\w+)\s*=\s*(?:\(([^)]*)\)\s*=>|function\s*\(([^)]*)\))?", l))
-            if m:
-                args = next((g for g in m.groups()[1:] if g is not None), None)
-                sig = m.group(1) + (f"({args})" if args is not None else "")
-                if re.match(r"^((?:[A-Z_]+)\.\w+)\s*=\s*\{", l): sig = m.group(1) + " = " + l.split("=", 1)[1].strip()[:110]
-                out.append(f"- `{sig}`" + (f": {note[:260]}" if note else ""))
-            else:
-                m = re.match(r"^(?:const|let|var)\s+(\w+)\s*=\s*(.*)", l)
-                if m:
-                    names = [m.group(1)] + re.findall(r",\s*(\w+)\s*=", m.group(2))
-                    val = re.sub(r"\s+//.*$", "", m.group(2)).strip()
-                    if val.startswith("{") or val.startswith("["): obj = m.group(1)
-                    out.append(f"- `{', '.join(names)}`" + (f" = {val[:80]}" if not val.startswith(("{", "[")) else (" = {…}" if val.startswith("{") else " = […]")) + (f": {note[:220]}" if note else ""))
-        elif depth == 1 and obj and obj != "PLACES":
-            m = re.match(r"^\s{2,4}(\w+)\s*(?:\(([^)]*)\)\s*\{|:\s*(?:\(([^)]*)\)\s*=>|function\s*\(([^)]*)\)))", l)
-            if m:
-                args = next((g for g in m.groups()[1:] if g is not None), "")
-                out.append(f"  - `{obj}.{m.group(1)}({args})`" + (f": {note[:220]}" if note else ""))
-        depth += l.count("{") - l.count("}") if not l.lstrip().startswith("//") else 0
-        if depth <= 0: depth = 0; obj = None if depth == 0 and not l.rstrip().endswith("{") else obj
-    return out
-
-def places(path):
-    """every place: options comment, spots, bed (node reads PLACES so spots are exact)."""
-    t = path.read_text(); L = t.splitlines(); out = []
-    i0 = next(n for n, l in enumerate(L) if l.startswith("const PLACES = {"))
-    extra = [n for n, l in enumerate(L) if re.match(r"^Object\.assign\(PLACES", l)]
-    for start in [i0] + extra:
-        depth = 0
-        for n in range(start, len(L)):
-            l = L[n]
-            if depth == 1:
-                m = re.match(r"^\s{2}(\w+):\s*\{(.*)", l)
-                if m:
-                    opts = []; k = n + 1
-                    while k < len(L) and L[k].lstrip().startswith("//"): opts.append(L[k].strip()[2:].strip()); k += 1
-                    bed = re.search(r"bed:\s*'([^']+)'", m.group(2)); snd = re.search(r"sounds:\s*(\[[^\]]*\])", m.group(2))
-                    out.append(f"- **{m.group(1)}**" + (f" (bed {bed.group(1)}" + (f", sounds {snd.group(1)}" if snd else "") + ")" if bed else "")
-                               + (": o = " + " ".join(opts) if opts else ""))
-            depth += l.count("{") - l.count("}")
-            if n > start and depth <= 0: break
-    js = f"""const ctx={{console,Math,document:{{createElement:()=>({{getContext:()=>({{}})}}),fonts:{{load:()=>Promise.resolve()}},getElementById:()=>({{getContext:()=>({{}})}})}},window:{{}},performance:{{now:()=>0}}}};
-const vm=require('vm'),fs=require('fs');vm.createContext(ctx);for(const f of {json.dumps([str(p) for p in kit if p.name in ('core.js','paper.js','rig.js','marks.js','ledger.js','stage.js','places.js')])})vm.runInContext(fs.readFileSync(f,'utf8'),ctx);
-vm.runInContext("globalThis.__S=Object.fromEntries(Object.entries(PLACES).map(([k,v])=>[k,v.spots||{{}}]))",ctx);console.log(JSON.stringify(ctx.__S))"""
-    r = subprocess.run(["node", "-e", js], capture_output=True, text=True)
-    if r.returncode == 0:
-        sp = json.loads(r.stdout)
-        out.append("\nStanding marks per place (PLACES[name].spots: name [x, y, H, layer]):")
-        for k, v in sp.items():
-            out.append(f"- {k}: " + "; ".join(f"{n} {json.dumps(s)}" for n, s in v.items()))
-    else:
-        out.append("(spots: node could not load the kit: " + r.stderr.strip().splitlines()[-1][:200] + "; read PLACES[name].spots with _q.js)")
-    return out
-
+FULL = "--full" in a          # the old whole pack (35-40K tokens); the default is the core pack (1 Dec, token review 2)
+KD = f'python3 "2D/Billion Counter/kit_b/kitdoc.py" "{PART.relative_to(PART.parents[4])}"'
+SIG = lambda l: (lambda m: m.group(1).split(" = ")[0][:70] if m else None)(re.match(r"^\s*- `([^`]*)`", l))
+used_places = set(re.findall(r"\b([a-z]+)\b", body[i] + " " + " ".join(script_parts)))
 api_parts = []
 for p in kit:
     if not p.exists(): continue
     rel = f"kit_b/{p.name}" if p.parent.name == "kit_b" else p.name
-    api_parts.append(f"### {rel}\n" + "\n".join(api(p)))
-    if p.name == "places.js": api_parts.append("### Places (places.js `PLACES`, draw with drawPlace(c, name, t, o, { far, near }))\n" + "\n".join(places(p)))
+    if FULL:
+        api_parts.append(f"### {rel}\n" + "\n".join(api(p)))
+        if p.name == "places.js": api_parts.append("### Places (places.js `PLACES`, draw with drawPlace(c, name, t, o, { far, near }))\n" + "\n".join(places(p, kit)))
+        continue
+    if p.name == f"p{N}.js": continue                              # section 9 lists it with its comments
+    L = api(p); hdr = L[0] if L and not L[0].lstrip().startswith("- ") else ""
+    api_parts.append(f"### {rel}" + (f": {hdr.strip()[:300]}" if hdr else "") + "\n" + ", ".join(f"`{n}`" for n in map(SIG, L) if n))
+    if p.name == "places.js":
+        PL = places(p, kit); names = [re.match(r"- \*\*(\w+)\*\*", l).group(1) for l in PL if l.startswith("- **")]
+        mine_pl = [n for n in names if n in used_places and len(n) > 3]
+        full = [l for l in PL if any(l.startswith(f"- **{n}**") or l.startswith(f"- {n}: ") for n in mine_pl)]
+        api_parts.append("### Places (places.js `PLACES`, draw with drawPlace(c, name, t, o, { far, near }))\n"
+                         + "Every place: " + ", ".join(names) + f"\nAny place's options, marks and code: `{KD} place:NAME`\n"
+                         + ("The places your row / script name (options; standing marks [x, y, H, layer]):\n" + "\n".join(full) if full else ""))
 
 # ---------- 6. reference block ----------
 ref_parts = []
 for f in re.findall(r"`?(p\d+_\w+\.js)`?", ref_col):
     pn = re.match(r"p(\d+)", f).group(1); rp = PART.parent / f"p{pn}" / f
-    if rp.exists(): ref_parts.append(f"### {rp.relative_to(PART.parent)} (grep for the function you want; copy it under YOUR prefix)\n" + "\n".join(api(rp)))
+    if rp.exists() and FULL: ref_parts.append(f"### {rp.relative_to(PART.parent)} (grep for the function you want; copy it under YOUR prefix)\n" + "\n".join(api(rp)))
+    elif rp.exists(): ref_parts.append(f"### {rp.relative_to(PART.parent)} (copy what you need under YOUR prefix; comments: `{KD} --list {f}`, code: `{KD} {f}:NAME`)\n"
+                                       + ", ".join(f"`{n}`" for n in map(SIG, api(rp)) if n))
     else: ref_parts.append(f"### {f}: not found")
 
 
 # ---------- 7. code bodies the helper would otherwise look up (1 Dec, measured on Part 6's first helpers: ~10 lookups each) ----------
-def code_body(path, name):
-    """the full text of a top-level definition (function / const / Obj.key =) or an object member ('  name(' / '  name:'),
-    found by name; ends where its brackets close."""
-    L = path.read_text().splitlines()
-    pats = [rf"^(?:async\s+)?function\s+{re.escape(name)}\s*\(", rf"^(?:const|let|var)\s+{re.escape(name)}\b", rf"^(?:const|let|var)\s+[\w\s,=]*,\s*{re.escape(name)}\s*=",
-            rf"^[A-Z_]+\.{re.escape(name)}\s*=", rf"^\s{{2,4}}{re.escape(name)}\s*(?:\(|:)"]
-    for n, l in enumerate(L):
-        if any(re.match(p_, l) for p_ in pats):
-            k = n
-            while k > 0 and L[k - 1].lstrip().startswith("//") and n - k < 3: k -= 1
-            depth, out = 0, []
-            for m in range(n, len(L)):
-                ln = L[m]; out.append(ln)
-                code = re.sub(r"//.*$", "", re.sub(r"'(?:\\.|[^'])*'|\"(?:\\.|[^\"])*\"|`(?:\\.|[^`])*`", "''", ln))
-                depth += code.count("{") + code.count("(") + code.count("[") - code.count("}") - code.count(")") - code.count("]")
-                if depth <= 0 and (m > n or not code.rstrip().endswith((",", "=", "=>", "{", "(", "["))): break
-                if m - n > 260: out.append("// … (cut at 260 lines: open the file for the rest)"); break
-            return k + 1, "\n".join(L[k:n] + out)
-    return None, None
-
 ref_files = []
 for f in re.findall(r"(p\d+_\w+\.js)", ref_col + " " + " ".join(a)):
     pn = re.match(r"p(\d+)", f).group(1); rp = PART.parent / f"p{pn}" / f
@@ -251,12 +174,17 @@ else: lists.append("(the kit's lists could not be read by node: " + (r.stderr.st
 sfx = sorted({f.stem for f in (PART.parents[4] / "_shared" / "sound-pack" / "sfx").glob("*") if f.is_file()})
 if sfx: lists.append(f"- **sound files** (_shared/sound-pack/sfx, {len(sfx)}): " + " ".join(sfx))
 partjs = (PART / f"p{N}.js").read_text() if (PART / f"p{N}.js").exists() else ""
+sec9 = ([f"## 9. p{N}.js, whole (the part's shared cast, props, helpers and how a block plugs in)", f"```js\n{partjs}\n```"] if FULL else
+        [f"## 9. p{N}.js: every name with its comment (the part's shared cast, props, helpers and how a block plugs in)",
+         f"Code of any of them: `{KD} NAME NAME ...` (several at once).", "\n".join(api(PART / f"p{N}.js")) if partjs else "(no pN.js)"])
 
 # ---------- write ----------
 doc = [f"# Scene pack: {BLOCK} (block {letter}), Part {N}",
        "Generated by `kit_b/scene_pack.py` from the files themselves. This ONE file replaces reading BRIEF.md, CONTINUITY.md, script.txt,",
        "timeline.js and the kit for orientation. Read it once, whole. Open a source file only for code you will copy or a body you must see",
        "(grep -n the name, then sed -n a,bp that range). Batch independent commands in one call.", "",
+       *([] if FULL else ["**Core pack:** sections 5, 6 and 9 list names, not code. For any code body, a place's options and marks, or names by topic,",
+         f"use ONE command for everything you need at once: `{KD} NAME NAME place:NAME p5_x.js:NAME` (or `--find REGEX`, `--list FILE`).", ""]),
        "## 1. The brief (BRIEF.md, whole)",
        "(Its 'Read first' list is already in sections 2-6 of this pack: CONTINUITY, script, timing, the page's names, the reference block.",
        "Open those files only for a code body you will copy or check.)",
@@ -264,11 +192,11 @@ doc = [f"# Scene pack: {BLOCK} (block {letter}), Part {N}",
        "## 2. Continuity (CONTINUITY.md)", "\n\n".join(cont_parts), "",
        "## 3. Your script", "\n\n".join(script_parts), "",
        "## 4. Your timing (timeline.js)", "\n".join(timing), "",
-       "## 5. What the page gives you (generated from the code)", "\n\n".join(api_parts), "",
+       "## 5. What the page gives you (generated from the code)" + ("" if FULL else ": every kit name; code with kitdoc.py"), "\n\n".join(api_parts), "",
        "## 6. Reference block(s) named in your row", "\n\n".join(ref_parts) or "(none named)", "",
        "## 7. Lists (sound maps, room, camera moves, faces, poses, sound files)", "\n".join(lists), "",
        "## 8. Code bodies named in your row (and --ref), and the places you use", "\n\n".join(bodies) or "(none)", "",
-       f"## 9. p{N}.js, whole (the part's shared cast, props, helpers and how a block plugs in)", f"```js\n{partjs}\n```", ""]
+       *sec9, ""]
 OUT.parent.mkdir(parents=True, exist_ok=True); OUT.write_text("\n".join(doc))
 txt = OUT.read_text()
 print(f"{OUT}: {len(txt):,} characters (~{len(txt) // 4 / 1000:.0f}K tokens); views {len(TL['shots'])}, words {len(TL['words'])}, shots {shots}")

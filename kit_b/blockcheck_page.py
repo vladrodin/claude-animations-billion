@@ -8,6 +8,9 @@ those views (each view is checked from its own frames only). CHECK_ALIVE (no dra
 whole and are filtered by blockcheck.py, because a gap can span a seam.
 
 usage: python blockcheck_page.py <page.html> --views v1 v2 ... [--stills t1 t2 ... --out DIR] [--whole]
+  --out DIR also gets row_<t>.png: a full-size still at the time of every check row inside these views (at most 16), drawn in this
+  same page load, so the helper looks at the fault without another round (1 Dec, token review 2: fixers spent ~a third of their
+  tokens finding where a row points).
   --whole  run every CHECK_* over the whole part exactly as precheck.py does (used to prove both give the same rows)
 """
 import asyncio, json, pathlib, sys, time
@@ -15,6 +18,7 @@ import asyncio, json, pathlib, sys, time
 HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parents[2]
 sys.path.insert(0, str(ROOT / "_shared" / "toolkit")); import tk
 from playwright.async_api import async_playwright
+sys.path.insert(0, str(HERE)); from blockinfo import row_time
 
 a = sys.argv[1:]; PAGE = pathlib.Path(a[0]).resolve()
 def opt(name):
@@ -54,6 +58,20 @@ async def main():
             try: res["checks"][name] = await pg.evaluate(expr)
             except Exception as e: res["errors"].append(f"{name}: {e}"[:400])
             res["secs"][name] = round(time.time() - t0, 1)
+        if OUT and not WHOLE:                                          # a still at every row's time (rows for these views only)
+            spans = [s[1:3] for s in await pg.evaluate("SHOTS") if s[0] in VIEWS or s[0].split(":")[-1] in VIEWS]
+            ts = []
+            for res_ in res["checks"].values():
+                for k, rows in (res_.items() if isinstance(res_, dict) else [("", res_)]):
+                    for row in rows if isinstance(rows, list) else []:
+                        t = row_time(k, row)
+                        if t is not None and any(a - 0.01 <= t <= b + 0.01 for a, b in spans): ts.append(round(t, 2))
+            OUT.mkdir(parents=True, exist_ok=True)
+            for f in OUT.glob("row_*.png"): f.unlink()
+            t0 = time.time()
+            for t in sorted(set(ts))[:16]:
+                f = OUT / f"row_{t}.png"; await pg.evaluate(f"draw({t})"); await pg.locator("canvas").screenshot(path=str(f)); res["stills"].append(str(f))
+            res["secs"]["row stills"] = round(time.time() - t0, 1)
         if STILLS and OUT:
             OUT.mkdir(parents=True, exist_ok=True); t0 = time.time()
             for t in STILLS:

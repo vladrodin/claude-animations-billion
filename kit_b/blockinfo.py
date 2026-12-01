@@ -48,3 +48,15 @@ def block_info(part, block):
     shots = [k for k, (x, y) in X["BEATS"].items() if min(y, b) - max(x, a) > 0.3]
     return dict(part=part, cont=cont, S=S, kb=kb, head=head, body=body, i=i, cells=cells, letter=cells[0].split()[0],
                 X=X, views=views, a=a, b=b, shots=shots)
+
+
+def row_time(key, row):
+    """the time a page check row is about (shared by blockcheck.py and blockcheck_page.py, 1 Dec 2026, token review 2):
+    CHECK_COVER / CHECK_CONTACT rows are [t, [...]] under their view id, CHECK_LAYOUT rows [view, t, label, why],
+    lineCheck rows [t0, text, [...]], anything else: the first number in the row."""
+    if isinstance(row, list):
+        if len(row) >= 2 and isinstance(row[0], str) and isinstance(row[1], (int, float)): return float(row[1])
+        for x in row:
+            if isinstance(x, (int, float)) and not isinstance(x, bool): return float(x)
+    m = re.search(r"(?<![\w.])(\d{1,4}\.\d{1,3})(?![\w.])", json.dumps(row))
+    return float(m.group(1)) if m else None

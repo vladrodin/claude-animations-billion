@@ -171,6 +171,73 @@ retakes a1_leave_3 + a2_google_2, 5 lines levelled to John's balance (`host/voic
   page; map ring circled nothing) -> fixer 2 18 / 73K / 1.0M. TOTAL 5.6M vs B/G/J 18.8-23M each (about -75%). Keep the main-chat sheet look
   after the last fixer: it caught what the fixer passed. Bed: Part 5's real -37 (row D AS BUILT). Other blocks wait for the owner.
 
+- 2nd Part 6 chat (1 Dec, draw-then-fix): A filing, C breakout, E books, F votes DONE (0 rows, main-chat sheet look passed; A needed a 2nd fixer
+  for a raise lost in tfN's fringe, found by the main-chat look). Tokens (steps / peak / total): A fix1 58/126K/5.3M + fix2 28/88K/1.7M;
+  C draw 24/241K/4.5M + fix1 40/129K/4.0M = 8.5M; E draw 31/223K/5.3M + fix1 40/125K/3.7M = 9.0M; F draw 31/221K/5.3M + fix1 30/108K/2.4M = 7.7M
+  (fixers were cut by an app restart / network error and resumed, which adds some re-read). Decisions: E drops the analysts' gasp (off screen);
+  big beats that land <0.3 s before a cut moved to ~+0.25-0.28 after the word (A pie, E -$104B). OPEN: B->C hall-hum bed dips at 63.41 (mix.py
+  can't start a bed mid-file): merge at the sound pass. Batch 3 running: H open, I protest (MEDIUM test), K slide, L ftx; then M, N.
+  part.json: a6_ftx_1 +0.6 pause added (L's big beat after "2023."), timeline rebuilt END 334.36 s (only M, N moved); packs L/M/N re-made.
+
+- Batch 3+ (same chat): K slide DONE (draw 28/208K/3.9M + fix 26/94K/1.7M = 5.6M; main-chat look passed). L ftx DONE (draw 16/151K/1.8M
+  + fix1 25/76K/1.4M + fix2 13/59K/0.6M = 3.8M; fix2 matched K's end: sticker peel 0.94 + flutter + glass patch fxRipGlass/slRipGlass).
+  H open DONE: draw 24/204K/3.7M + fix1 50/131K/4.8M = 8.5M; main-chat look passed (judge at preview: host on a step-stool INSIDE the scene in value_2t to reach the counter strip) (decisions in packs/p6_open.notes.md: value_2t hit stays ~0.2 s as a small accent; $111.50 left).
+  I protest (MEDIUM test): draw 21/213K/3.3M left 24 rows + 6 faults (K default: 2 rows + 9 faults); fixer 1 (default) running.
+  Draw-stage sheets saved for the owner's side-by-side: host/p6/out/medium_test/{I_draw,K_draw}/. M answer draw running (owns OPEN_OLD).
+  N ticker not started. Helper ids/tokens: run the tok script in the 2nd chat's scratchpad or re-measure from the session's subagents/ dir.
+
+- Final state of the 2nd Part 6 chat (1 Dec, late): ALL 14 blocks drawn and at 0 rows. Main-chat sheet look PASSED: A B C D E F G H J K L.
+  UPDATE (end of chat): M, I (after fix2) and N (fix2 0.4M: end present toward ANT) looked at and PASSED: all 14 blocks DONE.
+  Medium test shown to the owner (out/medium_test/side_by_side.jpg), owner, 1 Dec: "Yes, default" -> every draw/fix helper stays on default effort; scene-block-medium is retired.
+  (superseded:) Still to look at (main chat): M answer (fix1 done, 0 rows on my rerun; 7 sheets in out/blockcheck/p6_answer/ not yet looked at),
+  I protest after fix2 (far crowd prFar added; 0 rows; look at out/blockcheck/p6_protest/ sheets: does `protest` read as a crowd?),
+  N ticker fix2 running (end present hand = Part 7's OPEN_OLD); then look at N's sheets.
+  Tokens: I draw(MEDIUM) 21/213K/3.3M + fix1 71/173K/8.4M + fix2 30/114K/2.3M = 14.0M  vs  K draw(default) 3.9M + fix 1.7M = 5.6M.
+  -> medium drew cheaper but left 24 rows + 6 faults (K: 2 + 9) and cost 2.5x overall. Show the owner: draw sheets side by side
+  (out/medium_test/I_draw + K_draw) + these totals; recommend staying on default effort.
+  M draw 28/227K/4.9M + fix1 53/170K/6.3M = 11.2M; N draw 18/166K/2.4M + fix1 31/90K/2.1M (+ fix2 running).
+  H fix1 was 4.8M (50 steps). Several fixers passed the ~150K cap (I fix1 173K, M fix1 170K): brief them harder on the cap.
+  Then: seams (one look.py sheet per seam, 13 seams), whole-act key-frame sheet, chk + precheck.py 0 rows, sound pass (merge B->C
+  hall-hum dip at 63.41), --preview watched whole (WATCH_BRIEF), fixes, ONE render (note render time vs Part 5's ~17 min / 7,186 frames:
+  kit streak-skip speed-up landed), watch final whole. part.json changed today: a6_ftx_1 +0.6 (END 334.36 s).
+
+- 3rd Part 6 chat (1 Dec, finishing): seams 13/13 + P5->A + N end looked at (`host/p6/out/seams/`), whole-act sheet `seams/whole_act.jpg`: no drift.
+  ONE seam fix: G->H the two suits swapped sides (H moved ipS2 for framing): p6_open.js odS1 1300 / odS2 1500 now keep G's order (0 rows).
+  Sound pass: `sound/moments_p6.json` (14 big beats: 4 hero screens_dark / loss_stamp / sticker_slap / bell_verdict, 10 feature) 14/14 PASS;
+  B->C hall hum = ONE bed (p6.js `mergeBeds` joins touching identical beds); 4 short beds raised (D bbc_desk/calendar_back, I no_comment2, K analyst_signs)
+  from < -40 LUFS into -30..-38; -14.1 LUFS, -2.4 dBTP. part.json: a6_books_3 +0.3 (END 334.7) so the -$104B stamp sits 0.45 s after "billion!"
+  (p6_books.js bkK.hit +0.45; it failed at +0.28: punch -6.4). Music `--music bc4-c3-loop2:-15@120` (every take already played in P1-P5;
+  115-215 s of it overlaps Part 4): judge at the preview. mix: `mix.py <p6> --name anthropic_p6 --design sound/moments_p6.json --music bc4-c3-loop2:-15@120`.
+  Whole-part precheck: 2 rows fixed (B screens_on c4/c5 subframe touch: c4 x 1135->1120; J close_board CLOSE tag 23 px from the edge after the
+  +0.3 shift: x 446->471) -> chk + precheck 0 rows; all 12 precheck sheets looked at. Preview render started (`out/preview_run.log`).
+  OWNER (1 Dec): "ease on the cores": heavy jobs 2 pages / one at a time (`turn.sh`, `--pages 2`), fixers 2 at a time, ffmpeg -threads 2.
+  Preview DONE (`out/preview.mp4`, 4.9 min on 4 pages). Watches: `out/watch_0-168.md` (6 MUST + 5 MINOR), `out/watch_167-end.md` (5 MUST + 7 MINOR).
+  Owner questions answered by the watchers: step-stool reads well; N lever_again wide reads (busy but clear); A pie beat at +0.24 feels right; bed 10-20 dB
+  under the voice (pleasant? needs the owner's ear); J's 7 too short (fixing).
+  Main chat: counter on dark hall views -> p6.js `ledCard` (paper card behind the counter on mythos_us/sealed/cable_creep/alarm/pause_sign): stills
+  61.5 63.5 72.4 77.7 87.5 to LOOK AT (queued); then rerun chk + precheck --checks-only.
+  Fixers (scene-fix, FIX_BRIEF, 2 at a time, blockcheck via turn.sh): RUNNING G ipo (counter on bun hair in big_buyers; counter hides board's last
+  digit in share_stack; minor off-centre board) and J close (false 7 landing + 0.35 s hold; minor board centring).
+  TO START: C breakout (sealed->cable_creep jump cut MUST; quote_coxon pin on "N" minor) | D pentagon (door_shut "DE" sign cut; ruling_desk BLOCKED
+  over SUPPLY CHAIN RISK: minors) | E books (analyst_shrug host covers "~$94B ON PAPER"/-$104B + "?" on tag MUST; prospectus empty desk 2.9 s MUST;
+  ious bare 0.5 s, ious/iou_turn/ious_up ~1.35x size jumps: minors) | F votes (ballot: clock behind the counter's "$380" MUST; buyers: the queue
+  dropping grey shares missing MUST) | I protest (protest_wide->protest 1.15x jump cut MUST) | L ftx ("$1.3B OUT" finishes 0.08 s before the cut:
+  both lines by ~279.0 MUST) | H open (morning wide only ~1.15x G's: make clearly wider, minor) | K slide (slip_value 3.7 s still + "~$280M" chip
+  cut by edge, minor) | M answer (counter over box 2's top edge 297-305, counter on box 1 art 314-322: frame lower/left, minors) | N ticker (banner
+  into the counter tape 325-330; loose red arc stub + lever knob only in the last frame = Part 7's OPEN_OLD: minors).
+  After every fixer: main-chat look at its sheets (standard), then chk + precheck 0 rows, then ONE full render on --pages 2 (background), watch whole.
+  ledCard DONE and looked at (61.5/63.5/72.4/77.7/87.5: counter readable, card fades with the slide).
+  PAUSED BY THE OWNER (1 Dec, "pause"), after asking about time and tokens (estimate: fixes 2.5-3.5 h / ~25-50M tokens; render ~35-45 min on 2 pages).
+  G and J fixers were already running when paused (see their notes files). Do not start C E F I L / minors until the owner resumes.
+  DEADLOCK (my brief's fault): I told the fixers to wrap blockcheck in turn.sh; blockcheck already takes the lock -> stuck. Owner OK'd the kill;
+  FIX_BRIEF now says never wrap. J: edited (one flap run to 7 at czHit, jolt 12 px) but NOT checked: next fixer runs blockcheck
+  `--at 243.67 244.13 244.35 244.42 244.5 244.6 244.75` and crops (packs/p6_close.notes.md). $111.50 stays 7-on-8 flaps (shared board, matches H).
+  G ipo fixer DONE (0 rows, its sheets looked at by the fixer): big_buyers camera y 655->570 + tag BIG INVESTMENT FIRMS to (56,330);
+  share_stack y 640->500 (whole board clear of the counter; trade-off: ipC1/ipC2 now cut below the knee, wider zoom cuts ipS1 or shows the paper
+  edge: judge in the final). Board flaps left (kit places.js, shared). Its note: record ~204.2 the host's red "!" sits over the coral billboard
+  with the bell rope through it (reads; look). STILL TO DO for G: the main-chat look at out/blockcheck/p6_ipo/ sheets (standard), not done (paused).
+  PAUSED HERE. Resume order: main-chat look G; fixer J (check only); then C E F I L (MUST), then D H K M N (minors), 2 fixers at a time, unwrapped.
+
 ## Lessons from Parts 4-5 (now built into the kit, 1 Dec)
 - Stubs draw a blank page per view (no scratch harness pages). Measured on Part 4: ~60% of helper turns were single file reads and
   ~21 were checks run one at a time -> `kit_b/scene_pack.py` + `kit_b/blockcheck.py` + the `scene-block` helper (PIPELINE_HOST §7 step 5).
@@ -194,6 +261,12 @@ retakes a1_leave_3 + a2_google_2, 5 lines levelled to John's balance (`host/voic
    `--preview` watched whole by 2 watch helpers (`host/p6/WATCH_BRIEF.md`), fixes (`FIX_BRIEF.md`), ONE render, watch the final whole, fix with
    --range/--from. Write AS BUILT into host/p6/CONTINUITY.md and the helpers' total tokens here (vs Part 4's ~241M).
 2. Part 7 the same way; then join the 7 parts into one film and check it whole.
+   TOKEN TRIAL (owner, 1 Dec: "Yes, build them"; tools built in the token-review-2 chat): Part 7's packs are the new CORE pack
+   (`scene_pack.py`, ~15-18K tokens vs 35-40K; `--full` = the old pack), helpers fetch code with `kit_b/kitdoc.py`, blockcheck rows
+   print still / crop / where, fixers may recheck `--views` (the clean round is whole), main chats hand off at ~150K (CLAUDE.md).
+   Measure Part 7's first block (draw + fixers: steps / peak / total, as in the Part 6 lines above) against Part 6's per block
+   (draw 1.8-5.3M, fixers 0.6-8.4M, ~5.6-9M a block) and the main-chat look's findings. If a core-pack helper comes back weaker,
+   rerun that block with `--full` and note it here. Measure with `python3 _shared/toolkit/helper_tokens.py` (that chat's helpers + main thread).
 - If a note changes Part 5's last frame, Part 6's OPEN_OLD must follow.
 - Kit follow-up (not done, needs the 13-min frame_hash look test): contactCheck counts GPU anti-alias side effects (Part 4 workaround in p4.js;
   Part 5 holes row above); move a fix into kit_b/checks.js.
