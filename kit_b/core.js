@@ -5,7 +5,14 @@ const W = 1920, H = 1080;
 const lerp = (a, b, t) => a + (b - a) * t, clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
 const ease = t => t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
 function rng(seed) { let s = seed % 2147483647; if (s <= 0) s += 2147483646; return () => (s = s * 16807 % 2147483647) / 2147483647; }
-function layer() { const c = document.createElement('canvas'); c.width = W; c.height = H; return c; }
+function newLayer() { const c = document.createElement('canvas'); c.width = W; c.height = H; return c; }
+// 1 Dec 2026 (render speed): inside pooled() (drawVideo, grab_) layer() hands out the same canvases frame after frame, each
+// reset() to a blank canvas with default state (exactly what a new canvas is), instead of making new 1920x1080 canvases every
+// frame. Outside pooled() it makes a new canvas as before (anything that keeps a layer, e.g. a thumbnail, is unchanged).
+const LAYER_POOL = []; let LAYER_I = 0, LAYER_DEPTH = 0;
+function layer() { if (!LAYER_DEPTH) return newLayer(); let c = LAYER_POOL[LAYER_I];
+  if (c) c.getContext('2d').reset(); else { c = newLayer(); LAYER_POOL.push(c); } LAYER_I++; return c; }
+function pooled(fn) { LAYER_DEPTH++; try { return fn(); } finally { if (--LAYER_DEPTH === 0) LAYER_I = 0; } }
 
 // two-bone IK: elbow/knee for a limb from (ax,ay) to (bx,by)
 function ik2(ax, ay, bx, by, l1, l2, bend) {
@@ -21,14 +28,22 @@ function capsule(c, ax, ay, bx, by, wa, wb) {
   c.lineTo(ax - nx * wa, ay - ny * wa);
   c.arc(ax, ay, wa, ang - Math.PI / 2, ang + Math.PI / 2, true); c.closePath();
 }
-// parallel lines over everything inside the current clip
-function lines(c, ang, gap, lw, col, wFn) {
+// parallel lines over everything inside the current clip. box (1 Dec, render speed): the clip's bounds in device pixels
+// [x0, y0, x1, y1]; a line that cannot come within its width + 3 px of the box would draw nothing inside the clip, so it is
+// skipped (wFn is still called for every line, so a seeded pattern keeps its sequence and every drawn line is the same).
+function lines(c, ang, gap, lw, col, wFn, box) {
   const cs = Math.cos(ang), sn = Math.sin(ang), R = Math.hypot(W, H);
+  let o0 = -Infinity, o1 = Infinity;
+  // only with plain painting: a shadow, a filter (blur) or a blend mode other than source-over lets a line outside the box change
+  // pixels inside it (or clear them), so then nothing is skipped
+  const plain = c.globalCompositeOperation === 'source-over' && c.filter === 'none' && (c.shadowColor === 'rgba(0, 0, 0, 0)' || (!c.shadowBlur && !c.shadowOffsetX && !c.shadowOffsetY));
+  if (box && plain) { const os = [[box[0], box[1]], [box[2], box[1]], [box[0], box[3]], [box[2], box[3]]].map(([x, y]) => -sn * (x - W / 2) + cs * (y - H / 2)); o0 = Math.min(...os); o1 = Math.max(...os); }
   c.strokeStyle = col; c.lineCap = 'butt';
   for (let d = -R; d < R; d += gap) {
     const cx = W / 2 - sn * d, cy = H / 2 + cs * d;
     c.lineWidth = wFn ? wFn(cx, cy) : lw;
     if (c.lineWidth <= 0.05) continue;
+    if (d < o0 - c.lineWidth / 2 - 3 || d > o1 + c.lineWidth / 2 + 3) continue;
     c.beginPath(); c.moveTo(cx - cs * R, cy - sn * R); c.lineTo(cx + cs * R, cy + sn * R); c.stroke();
   }
 }

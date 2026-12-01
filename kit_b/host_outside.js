@@ -56,7 +56,8 @@ const R_ = () => RENDER || { host: true, cast: 'all', extras: true, words: true 
 const castOn = n => { const c = R_().cast; return c === 'all' || c === n; };
 const placeO = (o, noWords = {}) => { const r = R_(); return { ...o, ...(r.extras ? {} : { extras: false }), ...(r.words ? {} : noWords) }; };
 const CW = 480, CH = 270;
-function grab_(view, t, r) { RENDER = r; LAST_HOST = null; const L = layer(), q = L.getContext('2d'); view(q, t); RENDER = null;
+function grab_(view, t, r) { return pooled(() => grab__(view, t, r)); }
+function grab__(view, t, r) { RENDER = r; LAST_HOST = null; const L = layer(), q = L.getContext('2d'); view(q, t); RENDER = null;
   const S = document.createElement('canvas'); S.width = CW; S.height = CH; const s = S.getContext('2d');
   s.drawImage(L, 0, 0, CW, CH); const img = s.getImageData(0, 0, CW, CH).data; let host = null;
   if (LAST_HOST) { s.clearRect(0, 0, CW, CH); s.drawImage(LAST_HOST, 0, 0, CW, CH); host = s.getImageData(0, 0, CW, CH).data; }

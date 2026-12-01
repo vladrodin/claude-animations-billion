@@ -10,12 +10,27 @@ let BOIL = 0;   // line-boil step: hand-drawn lines re-roll their wobble each st
 let BOIL_AMP = 1;   // how far the lines wobble (1 = the look test; drawVideo's o.boil and drawShot's zoom set it)
 const BOIL_CALM = { rate: 7.5, amp: 0.5 };   // owner, 26 Nov: "less jittery, it hurts the eye": half the wobble, re-rolled half as often
 
-function streaks(c, fill, seed) { const r = rng(seed); c.save(); c.globalAlpha = 0.5; lines(c, -0.42, 11, 0, hexMix(fill, '#000000', 0.13), () => r() < 0.35 ? 1 + r() * 6 : 0); c.restore();
-  c.save(); c.globalAlpha = 0.35; lines(c, -0.42, 23, 0, hexMix(fill, '#FFFFFF', 0.25), () => r() < 0.3 ? 2 + r() * 5 : 0); c.restore(); }
+function streaks(c, fill, seed, box) { const r = rng(seed); c.save(); c.globalAlpha = 0.5; lines(c, -0.42, 11, 0, hexMix(fill, '#000000', 0.13), () => r() < 0.35 ? 1 + r() * 6 : 0, box); c.restore();
+  c.save(); c.globalAlpha = 0.35; lines(c, -0.42, 23, 0, hexMix(fill, '#FFFFFF', 0.25), () => r() < 0.3 ? 2 + r() * 5 : 0, box); c.restore(); }
+// pathRec (1 Dec, render speed): hands path() the real context through a recorder that forwards every call unchanged and
+// notes the points of the known path calls in device pixels. box() = their bounds (curves by their control points, arcs and
+// ellipses by a square of their largest radius: always at least the real shape), or null when the path did anything else
+// (a transform, a property, an unknown call): then nothing is skipped.
+function pathRec(c) { const m = c.getTransform(); let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity, ok = true;
+  const P = (x, y) => { const X = m.a * x + m.c * y + m.e, Y = m.b * x + m.d * y + m.f; if (X < x0) x0 = X; if (X > x1) x1 = X; if (Y < y0) y0 = Y; if (Y > y1) y1 = Y; };
+  const sq = (x, y, r) => { P(x - r, y - r); P(x + r, y - r); P(x - r, y + r); P(x + r, y + r); };
+  const note = { moveTo: (x, y) => P(x, y), lineTo: (x, y) => P(x, y), bezierCurveTo: (a, b, d, e, x, y) => { P(a, b); P(d, e); P(x, y); },
+    quadraticCurveTo: (a, b, x, y) => { P(a, b); P(x, y); }, arcTo: (a, b, x, y) => { P(a, b); P(x, y); }, arc: (x, y, r) => sq(x, y, Math.abs(r)),
+    ellipse: (x, y, rx, ry) => sq(x, y, Math.max(Math.abs(rx), Math.abs(ry))), rect: (x, y, w, h) => { P(x, y); P(x + w, y); P(x, y + h); P(x + w, y + h); },
+    roundRect: (x, y, w, h) => { P(x, y); P(x + w, y); P(x, y + h); P(x + w, y + h); }, closePath: () => {}, beginPath: () => {} };
+  const ctx = new Proxy(c, { get(t, k) { const v = t[k]; if (typeof v !== 'function') { ok = false; return v; }
+      return (...a) => { if (note[k]) note[k](...a); else ok = false; return v.apply(t, a); }; },
+    set(t, k, v) { ok = false; t[k] = v; return true; } });
+  return { ctx, box: () => ok && x0 <= x1 ? [x0, y0, x1, y1] : null }; }
 // a marker shape: offset streaky fill + a boiling double fine-liner. o: seed, dx, dy (fill offset), lw, ink, line:false
 function mshape(c, path, fill, o = {}) {
   const r = rng((o.seed || 3) + BOIL * 101), dx = o.dx ?? 7, dy = o.dy ?? 5;
-  if (fill) { c.save(); c.translate(dx, dy); c.beginPath(); path(c); c.fillStyle = fill; c.fill(); c.clip(); c.setTransform(1, 0, 0, 1, 0, 0); streaks(c, fill, o.seed || 3); c.restore(); }
+  if (fill) { c.save(); c.translate(dx, dy); c.beginPath(); const rb = pathRec(c); path(rb.ctx); c.fillStyle = fill; c.fill(); c.clip(); c.setTransform(1, 0, 0, 1, 0, 0); streaks(c, fill, o.seed || 3, rb.box()); c.restore(); }
   if (o.line !== false) for (let k = 0; k < 2; k++) { c.save(); c.translate((r() - 0.5) * 3 * BOIL_AMP, (r() - 0.5) * 3 * BOIL_AMP); c.beginPath(); path(c); c.strokeStyle = o.ink || PB.ink;
     c.lineWidth = (o.lw || 3.4) * (k ? 0.6 : 1); c.lineJoin = 'round'; c.lineCap = 'round'; c.stroke(); c.restore(); }
 }

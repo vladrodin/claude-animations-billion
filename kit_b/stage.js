@@ -17,7 +17,8 @@ function withCam(c, [z, fx, fy], fn) { c.save(); c.translate(W / 2, H / 2); c.sc
 // o = { shots, frame(c, t), overlay(c, t) (ledger etc., sharp), subs: [[t0, t1, text], ...], sharp: ['slide', ...] (shots drawn once) }
 // motion blur: 4 subframes over half a frame, averaged; no blur across a cut; overlays and subtitles stay sharp on top
 // o.boil: the line boil { rate (re-rolls a second), amp }; BOIL_CALM for new pages (without it: the look test's 15 a second, full size)
-function drawVideo(X, t, o) { const bo = o.boil || { rate: 15, amp: 1 }; BOIL = Math.floor(t * bo.rate) % 3; BOIL_AMP = bo.amp; const S = layer(), s = S.getContext('2d'), SH = o.shots;
+function drawVideo(X, t, o) { return pooled(() => drawVideo_(X, t, o)); }
+function drawVideo_(X, t, o) { const bo = o.boil || { rate: 15, amp: 1 }; BOIL = Math.floor(t * bo.rate) % 3; BOIL_AMP = bo.amp; const S = layer(), s = S.getContext('2d'), SH = o.shots;
   X.setTransform(1, 0, 0, 1, 0, 0); X.globalAlpha = 1; X.clearRect(0, 0, W, H);
   const cut = SH.find(x => Math.abs(x[1] - t) < 1 / 60 && x[1] > 0), nsub = o.sharp && o.sharp.includes(shotAt(SH, t)[0]) ? 1 : 4;   // o.sharp: shots that blur themselves (pageSlide)
   for (let i = 0; i < nsub; i++) { const ts = t + i / 240; if (cut === undefined && SH.some(x => x[1] > t && x[1] <= ts)) break;
