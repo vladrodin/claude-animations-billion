@@ -7,10 +7,12 @@ usage (from Animation/):
   python3 "2D/Billion Counter/kit_b/blockcheck.py" <part dir> <block file> [--views v1 v2 ...] [--at t1 t2 ...] [--no-stills] [--out DIR]
   e.g.  python3 "2D/Billion Counter/kit_b/blockcheck.py" "2D/Billion Counter/vid4 (Anthropic)/host/p6" p6_seriesI.js --at 21.4 22.0
 
-It runs, in order (the heavy ones through _shared/toolkit/turn.sh, so they take turns with other helpers):
+It runs, in order (the page through _shared/toolkit/turn.sh, so it takes turns with other helpers):
   1. node chk.js                          -> SHORT / CUT lines for YOUR views, the "views without drawing" line, any error
-  2. precheck.py --checks-only            -> every CHECK_* row that names one of YOUR views, and each check's count for you
-  3. render.py --stills (--pages 2)       -> 3 stills per view (just after the start, the middle, just before the end) + any --at times
+  2. ONE page load (blockcheck_page.py):  CHECK_COVER / CHECK_CONTACT / CHECK_LAYOUT on YOUR views only (the same per-view checks
+     precheck.py runs, so the same rows for your views), CHECK_ALIVE / CHECK_LINES whole (cheap; filtered to your views)
+  3. ... and in the same page: 3 stills per view (just after the start, the middle, just before the end) + any --at times
+  --whole runs step 2 over every view of the part, as precheck.py does (slower; for proving the rows match)
   4. look.py sheet                        -> sheets of <= 6 stills each, in --out (default <part dir>/out/blockcheck/<block>/)
 Then YOU look at every sheet (layout / staging), and use `look.py crop` at full size on every hand on a prop, grip, contact, overlap
 or pixel doubt, exactly as the brief says. Exit code 1 if any check has a row for your views (fix all of them, then run again).
@@ -52,23 +54,9 @@ for line in (r.stdout + r.stderr).splitlines():
     elif re.search(r"Error|error|throw", line): print("  " + line[:300]); bad += 1
 print("  (your views: no SHORT / CUT lines)" if bad == 0 else "")
 
-# ---------- 2. precheck --checks-only ----------
-print("== 2. precheck --checks-only (rows for your views)")
-r = subprocess.run(TURN + [PY, str(ROOT / "2D/Billion Counter/kit_b/precheck.py"), str(PAGE), "--checks-only"], cwd=ROOT, capture_output=True, text=True)
-cur, counts, rows = None, {}, []
-for line in r.stdout.splitlines():
-    m = re.match(r"^(CHECK_\w+): (\d+) rows", line)
-    if m: cur = m.group(1); counts[cur] = 0; continue
-    if line.startswith("   ") and cur and mine(line): counts[cur] += 1; rows.append(f"  {cur}: {line.strip()[:300]}")
-    elif "not defined" in line: print("  " + line)
-for k, v in counts.items(): print(f"  {k}: {v} rows for your views")
-print("\n".join(rows)); bad += len(rows)
-errs = [l for l in (r.stdout + r.stderr).splitlines() if re.search(r"Error|pageerror|Traceback", l)]
-if errs: print("  page errors:\n    " + "\n    ".join(e[:300] for e in errs[-8:])); bad += 1
-
-# ---------- 3 + 4. stills and sheets ----------
+# ---------- 2 + 3. the page checks for YOUR views and the stills: ONE page load (blockcheck_page.py, through turn.sh) ----------
+ts = []
 if "--no-stills" not in a:
-    ts = []
     for v in views:
         s, e = v[1], v[2]
         if ":" in v[0]: ts.append(round((s + e) / 2, 2)); continue   # a slide / turn: one still in the middle
@@ -76,12 +64,31 @@ if "--no-stills" not in a:
     ts = sorted(set(ts + [round(float(t), 2) for t in opt("--at")]))
     for f in OUT.glob("still_*.png"): f.unlink()
     for f in OUT.glob("sheet_*.jpg"): f.unlink()
-    r = subprocess.run(TURN + [PY, str(ROOT / "2D/Billion Counter/kit_b/render.py"), str(PAGE), "--stills", *map(str, ts), "--pages", "2", "--out", str(OUT)],
-                       cwd=ROOT, capture_output=True, text=True)
-    err = [l for l in (r.stdout + r.stderr).splitlines() if l.startswith("errors:") and "none" not in l]
+story_ids = [v[0] for v in views if ":" not in v[0]]
+cmd = TURN + [PY, str(ROOT / "2D/Billion Counter/kit_b/blockcheck_page.py"), str(PAGE), "--views", *story_ids]
+if ts: cmd += ["--stills", *map(str, ts), "--out", str(OUT)]
+if "--whole" in a: cmd += ["--whole"]
+r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+J = next((json.loads(l[len("BLOCKCHECK_JSON "):]) for l in r.stdout.splitlines() if l.startswith("BLOCKCHECK_JSON ")), None)
+print("== 2. page checks (rows for your views)" + (" [--whole: every view checked]" if "--whole" in a else ""))
+if J is None:
+    print("  the page run failed:\n" + (r.stderr or r.stdout)[-1200:]); bad += 1; J = {"checks": {}, "secs": {}, "errors": [], "stills": []}
+rows = []
+for name, res in J["checks"].items():
+    items = res.items() if isinstance(res, dict) else [("", res)]
+    n = 0
+    for k, v in items:
+        for row in v:
+            line = f"{k} {json.dumps(row, ensure_ascii=False)}"
+            if mine(line): n += 1; rows.append(f"  {name}: {line[:300]}")
+    print(f"  {name}: {n} rows for your views")
+print("\n".join(rows)); bad += len(rows)
+if J["errors"]: print("  page errors:\n    " + "\n    ".join(e[:300] for e in J["errors"][-8:])); bad += 1
+print("  seconds: " + ", ".join(f"{k} {v}" for k, v in J["secs"].items()))
+if "--no-stills" not in a:
     files = sorted(OUT.glob("still_*.png"), key=lambda f: float(f.stem[6:]))
-    print(f"== 3. stills: {len(files)} of {len(ts)} at {ts}" + ("\n  " + "\n  ".join(err) if err else ""))
-    if err or r.returncode: bad += 1; print((r.stderr or r.stdout)[-600:])
+    print(f"== 3. stills: {len(files)} of {len(ts)} at {ts}")
+    if len(files) != len(ts): bad += 1
     sheets = []
     for k in range(0, len(files), 6):
         sh = OUT / f"sheet_{k // 6 + 1}.jpg"

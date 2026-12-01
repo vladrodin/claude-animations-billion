@@ -1,27 +1,19 @@
 # HANDOFF: Anthropic (vid4), host-format sketch animatic
 
-Updated 27 Nov 2026 (chat 3: Part 2 APPROVED by the owner and committed). Part 1 approved + committed (John); Part 2 approved + committed (Kai natural).
+Updated 30 Nov 2026 (side session of the BC vid4 chat: Parts 1-3 rebuilt on script v2.3 + the Kai v2.3 voice). Earlier: 28 Nov sketch chat
+(act sketches), 28 Nov Part 3 chat, 27 Nov Parts 1-2 approved and committed (John / Kai).
 Branch `fix/2d-step2-cleanup` (never switch branches, stash or reset). Spend nothing without the owner's OK on the exact cost.
 
 ## Where it stands
-Part 1 (cold open + Act I "Clue 1 · The Rule") is reworked and re-voiced: John (eleven_v4) at +16%, funk take 3, "A worry" cut,
-2:17. **APPROVED by the owner 27 Nov** ("Approve Part 1") and committed on fix/2d-step2-cleanup. Next: Part 2 in a NEW chat.
+Script v2.3 APPROVED (owner 30 Nov). Parts 1-5 built on it with the Kai v2.3 voice, each rendered, watched whole and fixed: **all awaiting
+the owner** (owner calls in STATUS). **Part 6 in progress (1 Dec chat, the lean way): see "1 Dec: Part 6" below.**
 
 ## Owner notes on Part 1 (26 Nov evening): all applied in the rework (approved 27 Nov)
 Word cues instead of subtitles, acting kit, more SFX, faster narration, Doug cut, pauses before the padlock/bag. Still open with the owner:
 check_host H4 (every episode plants a running gag) FAILS since the Doug cut; Claude suggested skipping it for vid4.
 
-## Reference pace (measured 26 Nov, 0.25 s frame-diff scan in the built-in browser; memory `billion-counter-alive-not-stills`)
-| | Crayon Capital "The Biggest Hack in History Just Happened" | Paper Billions "Why the AI Bubble Is Finally Popping" | Our Part 1 |
-|---|---|---|---|
-| cuts / min | ~16 (whole video) | ~23–24 (0–4 min + 10:00–11:30) | ~21 |
-| median shot | 3 s | 2.3–2.5 s | 2.5 s |
-| longest still | 3.75 s | ~2 s | 1–2 s |
-Owner: PB feels alive but a bit too fast → aim between. What both have that we lack: one visible action about every second inside the shot
-(Crayon: safe opens and fills, checklist ticks in item by item, people turn and react, camera slides to the next object;
-PB: stacks grow, prices tick, queues, props pop into hands, black cards with type-on lines). No subtitles in either.
-Method for re-measuring: YouTube watch page → pause → seek every 0.25 s → draw to a 96×54 canvas → count changed pixels; skip ads by hand
-(hidden pane stalls ad playback). The Crayon handle is `@Crayon_Capital` (`@CrayonCapital` is an empty lookalike).
+## Reference pace (26 Nov; table in memory `billion-counter-alive-not-stills`): Crayon ~16 cuts/min, Paper Billions ~23, our Part 1 ~21: aim
+between; one visible action about every second inside a shot, no subtitles. Crayon's handle is `@Crayon_Capital`.
 
 ## Files (Part 1)
 - Page `host/p1/p1.html` + `p1.js` (shared kit loaded from `../../../kit_b/`, never copied); parts list `host/p1/part.json`.
@@ -29,9 +21,9 @@ Method for re-measuring: YouTube watch page → pause → seek every 0.25 s → 
 - Voice: `host/voice/make_voice.py` (+ `make_voice_say.py`) → wavs, `words.json`, `talk.js`, `diff.txt` (whisper slips: "pulls"→"pools", "corporation"→"cooperation", "board"→"bod").
 - Checks: `node host/p1/chk.js` (run from `host/p1/`), `.venv/bin/python "2D/Billion Counter/kit_b/precheck.py" <page>` → must be 0 rows.
 - Render/mix: `kit_b/render.py <page>`; `kit_b/mix.py <part dir> --name anthropic_p1 --design "<vid4>/sound/moments.json"` (must print "beds: OK").
-- Output: `host/p1/out/anthropic_p1.mp4` (2:32), `part1_keyframes.jpg`, `mix_report.json`. Continuity: `host/p1/CONTINUITY.md`.
+- Output: `host/p1/out/anthropic_p1.mp4` (2:46 on v2.3), `part1_keyframes.jpg`, `mix_report.json`. Continuity: `host/p1/CONTINUITY.md`.
 - Sound: `sound/catalog.json`, `sound/moments.json` (brake = hero; padlock, record bell, money bag = features). Beds now `bedGain(f, -39)` in p1.js.
-- Sound-only remix: dump `events()` to `out/sfx.json` without re-rendering (scratchpad helper; worth adding `--sound-only` to kit render.py).
+- Sound-only remix: `render.py <page> --sound-only --pages 2`, then `mix.py <part dir> --audio-only ...` (no frames drawn).
 
 ## Kit changes (shared `2D/Billion Counter/kit_b/`, uncommitted)
 - 26 Nov chat 1: `host_outside.js` (`o.talk` / `o.talkW`), `render.py` (writes `out/shots.json`), `mix.py --design`.
@@ -45,107 +37,163 @@ Method for re-measuring: YouTube watch page → pause → seek every 0.25 s → 
 - Real people never talk (wordless emotion sounds OK); SBF faceless; no logos. Music = PixelLab funk take 3 (`bc4-c3`). Sounds only for visible actions.
 - Fixes made after watching render 1: padlock now snaps inside its close-up; title bar 420–1500 under the text; clue header x 1030, close-up frame starts x 1000.
 
-## Owner add-ons (27 Nov, this chat): built, in the test video, not yet in p1.js
-- **Emotion sounds** ("a small grinch when angry"): wordless human sounds for anyone, real people included (owner: "Wordless sounds OK"),
-  never a word. `acting.js` `VOX` / `voxEvents` / `voxGain` (-24). 13 free Mixkit humans + cat downloaded (owner OK) and 10 PixelLab
-  vox-* sounds made (owner OK'd up to 12 gens; **10 spent, 2 left**), all in `_shared/sound-pack/sfx` (README lists them).
-- **Fun with the environment** (office goofing off, a cat at home): `zzz`, `paperPlane`, `thrown`, `cat`; rules in PIPELINE_HOST §6c
-  (light shots only, never on a story beat or a {serious} shot, never at a real person's or victim's misfortune, paid off in the shot).
-  Owner 27 Nov (later): **gags are background only**, something the viewer may choose to watch: never framed or cut to, sounds ~8 dB under.
-  Test shot E restaged: the founders sign a contract in front ("SIGNED"), the paper plane plays small behind them.
-- **New render rule** (owner: "check if you need new render rules"): `CHECK_ALIVE` (no gap > 1.8 s inside a shot) in precheck.py;
-  CHANNEL.md + PIPELINE_HOST.md updated (no subtitles in the host format, emotion sounds, gags, §6c).
+## Owner add-ons (27 Nov): wordless emotion sounds (`voxEvents`, -24), background gags ~8 dB under, never framed; CHECK_ALIVE (git history)
 
-## Earlier rounds on Part 1 (26–27 Nov, all done; condensed 27 Nov)
-- 26 Nov answers: Doug CUT everywhere; ~0.3 s narration pause before the padlock click and the bag drop; designed master = mix.py default;
-  old `sketch/` folder: still not asked. Open with the owner: H4 running gag (Claude suggests skipping for vid4).
-- Rework (5 Opus block helpers, brief `host/p1/REWORK_BRIEF.md`, end states in CONTINUITY.md): p1.js split into p1_open / p1_lab /
-  p1_office / p1_exchange / p1_clue (shared global scope: block-prefixed names); background gags (lab sleeper, office paper plane).
-- Round 2: CHECK_LAYOUT (kit_b/checks.js) fixed 14 rows; no tilted views; mission_pen close-up; record bell rings twice; coin jingles
-  on each big cheque amount; kids-yay on "money." (0:53); whole-film watch fixed GPT-3 text overprint, $ signs, board under the card.
-- Known, not changed: drawVideo motion-blur sub-frames blend two views at a hard cut (kit-wide).
-
-- 27 Nov sound/voice choices (details: memory `billion-counter-voice-music`, artifact 4o4Q9fCBA2vbSwjXqRASpy): library music all rejected;
-  VOICE = John (`OEHTkiHZj6OczWZHu0Aj`, eleven_v4, rich tags in `voice_direction.json`); MUSIC = PixelLab lo-fi funk. Funk take 2 (c2) was
-  refused by PixelLab's loop step as a catalog match → never use it; owner chose to regenerate: `sound/music_pixellab/c3.mp3`, `c4.mp3`
-  (10 gens; 1-4 kHz share 1.2 % / 0.8 %, far clearer than c1/c2's 5-6 %; copies `_shared/sound-pack/music/bc4-c3/c4.mp3`). Loop the winner (4 gens, OK'd).
-- 27 Nov John voiced Part 1 (OK'd, 3,417 chars x3 = 10,251 pool chars): `voices.json` (voice_dir host/voice, narrators HOST), 2 jobs,
-  raw takes `host/voice/eleven_raw/`, Kokoro lines kept in `host/voice/kokoro_p1/`. All 27 lines pass V1; every line checked with
-  whisper medium.en (first/last words, edges) — "dollars", "A worry", "2020" are spoken. Part 1 is now 162.5 s (was 136.8).
-  Shared `eleven_voice.py`: `--part`, `voice_dir`, `narrators`; the take's last line runs to the end of the file; lines are cut at the
-  quietest point between words (midpoint cuts clipped "profits"/"dollars"). Brink's-Mat/Knightsbridge plans unchanged (regression).
-- Re-timing for John: `build_timeline.py` reads whisper digits/homophones in the script's spoken form (395/413 tokens matched).
-  `p1_open.js` actions use `opWd(line, word)` (the fixed `opW` offsets were Kokoro's); `p1_exchange.js` X0 maps the old times through
-  `X_WARP` (Kokoro word times → John's). The `tallinn` close-up is back (it had been folded): tags on the desk front; Dario's cheque lift
-  now waits for the `cheque_cu` cut. New life in John's pauses: padlock rattle on "Because", "!" by the bell on "EVER", "?" by the $ ??? on
-  "nobody says". chk 0 failed, precheck 0 rows, 55 stills + 8 close stills looked at. Old Kokoro cut: `host/p1/out/round2_kokoro/`.
-- 27 Nov after the John render: record bell failed its punch bar (narration under it) → the ring moved to the beat after "EVER"
-  (25.495 s, PASS 6.2 dB); the chat window now pops on "They have a chatbot" (script's own @cut; it popped 0.6 s late on an empty page).
-  Owner: "you cannot do these kind of renders every time" → kit_b `render.py --sound-only` + `mix.py --audio-only` (every sound check,
-  no picture, ~35 s), full renders keep 5 s segments (`out/video_segments/`), `render.py --range A B` re-draws only those, `--adopt`.
-  Rule: checks + sound-only mix BEFORE the one render; after it, only remixes (`-c:v copy`) and `--range` fixes (memory `render-efficiency`).
-
-- 27 Nov owner: "narration a bit too slow" → plain 16% speed-up (voices.json `post_tempo` 1.16, re-ingested from the raw takes, free;
-  1.0 lines kept in `host/voice/john_100/`). Pause cutting inside lines was tried and REJECTED ("we hear the audio cuts off").
-  Added gaps: part.json gap_in 0.15, gap_shot 0.25, gap_chapter 0.6; pause_after title_2 0.55 (lab_desk >= 1.85 s), a1_leave_3 0.65,
-  a1_seriesA_3 0.55. Part 1 = 138.2 s. Fixes: eleven_voice.py matched years only on whisper's side (a1_dario_6 lost "in 2019"):
-  script words now get spoken forms too; build_timeline lets a view arriving by a turn/slide start early (its transition after the
-  last word + 0.12 s); p1_exchange X_WARP remapped to the new word times. chk 0 failed, precheck 0 rows, 55 stills looked at,
-  sound-only mixes: 4/4 moments PASS. Audio sent: `host/p1/out/p1_audio_16pct_funk3.mp3` / `_funk4.mp3`.
-- 27 Nov owner on that audio: (1) "A worry," CUT (script + voice_direction now "At a research lab in San Francisco, in 2020.";
-  title_2.wav = the take trimmed before "At", 15 ms fade; untrimmed copy `host/voice/john_100/title_2_116_with_worry.wav`;
-  RE-INGESTING the take brings "A worry," back: re-trim at the dip before "At"); WORRY tag, its sound and worried face removed;
-  the title banner now writes at 70 chars/s so it reads 1.25 s. (2) "stutter at 1:05 for 2019": the line cut fell inside "nineteen"
-  (whisper glued the pause onto "In"); `eleven_voice.py` quiet_cut now searches into the neighbouring words; every line edge
-  scanned for split words (scratchpad fragments.py logic: 0 of 27). (3) MUSIC = funk take 3 (`bc4-c3`, PixelLab 9d5704e9).
-  Its loop was made (4 gens): `_shared/sound-pack/music/bc4-c3-loop1/2.mp3` + `bc4-c3-loops.json` (loop points; catalog check
-  passed). A loop take is a NEW performance: Part 1 (137.3 s) uses plain c3; owner to hear a loop before Parts 2+ use it.
+## Rules from the earlier Part 1 rounds (26-27 Nov; full text in git history): NEVER music `bc4-c2` (catalog match); unheard takes/loops flagged
+to the owner; library music rejected. No pause cutting inside voice lines (gaps only from part.json; re-ingesting title_2.wav brings back "A worry,").
+Checks + `render.py --sound-only` + `mix.py --audio-only` BEFORE the one render; after it only remixes and `--range`. Hits sit in pauses.
 
 ## 27 Nov evening: HOST VOICE IS NOW KAI (owner: "use kai")
-Fish Audio official voice Kai on **drama-3** (owner: "use the audio drama"), directions `voice_direction_drama.json`.
-**Later 27 Nov the owner found that version "more AI and robotic"** (temp 0.5, top_p 0.6, Fish speed 1.3, post_tempo 1.17; kept in
-`build/eleven/kai_steady_v1/`). Owner picked the UNTOUCHED drama-3 take (Fish's normal settings) at **+25%** (`post_tempo` 1.25;
-+46% was too fast). `voices_kai.json` now has no fish_params. `host/voice_kai/` rebuilt from those takes (no new spend for the takes):
-38 lines, word check 0 failed, voice_edges 0 failed, every line transcribed vs script; retakes a1_leave_3 ("Amode") and a2_google_2
-(added "dollars"), 5 lines levelled to John's balance (`host/voice_kai/RETAKES.json`). Kai is now slower than John:
-Part 1 preview 2:40 (John 2:17), Part 2 1:18 (was 1:05), all voice 223.8 s (was 185.9). **Part 2 is now on this natural Kai
-(chat 3, 27 Nov evening: re-copied, re-timed, rendered; see the Part 2 section).** Free-model version kept in `host/voice_kai_free/` (`voices_kai_free.json`). Spent $0.12 of Fish API credit. Part 2 swapped into `host/voice/` 27 Nov (chat 3, see the Part 2 section);
-Part 1 not yet. Swap = copy voice_kai wavs over host/voice, `make_voice.py --skip-tts --only <shots>`, `build_timeline.py p1/p2`,
-re-check word-timed actions (p1_open opWd, p1_exchange X_WARP), chk + precheck, sound-only mix. Previews: `host/voice_audition/fish/kai_parts/`.
+Fish Audio voice Kai on **drama-3** (owner: "use the audio drama"), directions `voice_direction_drama.json`. The steady version (temp 0.5,
+Fish speed 1.3) was "more AI and robotic" (kept in `build/eleven/kai_steady_v1/`): the owner picked the UNTOUCHED take (Fish's normal
+settings, no fish_params) at **+25%** (`post_tempo` 1.25). Parts 1-2 lines in `host/voice_kai/`: 38 lines, all checks 0 failed,
+retakes a1_leave_3 + a2_google_2, 5 lines levelled to John's balance (`host/voice_kai/RETAKES.json`); $0.12. Part 2 plays from
+`host/voice/` (swapped in chat 3); Part 1 stays John. Swap = copy voice_kai wavs over host/voice, `make_voice.py --skip-tts --only <shots>`,
+`build_timeline.py p1/p2`, re-check word-timed actions, chk + precheck, sound-only mix. Previews: `host/voice_audition/fish/kai_parts/`.
 
-## Part 2 (Act II "Clue 2 · The Brake"): built 27 Nov (chat 3); round 3 = KAI NATURAL voice + levelled sound; **APPROVED by the owner 27 Nov** ("Approve Part 2"), committed
-- Files: `host/p2/` = `p2.html`, `p2.js` (shared cast/props/hooks) + blocks `p2_brake` / `p2_window` / `p2_exchange` / `p2_google` / `p2_clue`
-  (5 Opus helpers, brief `host/p2/BRIEF.md`, real end states + decisions in `host/p2/CONTINUITY.md`), `part.json`, `timeline.js`, `chk.js`, `_q.js`.
-  Sound: `sound/moments_p2.json` (5 moments). Output: `host/p2/out/anthropic_p2.mp4` + `mix_report.json`.
-- **Round 3 (27 Nov evening): Kai NATURAL** (owner: steady Kai "more AI and robotic"). 11 a2_* wavs copied from `host/voice_kai/` (bytes
-  identical; make_voice --skip-tts left them untouched), voice_edges 11 / 0 failed, timeline END 77.81 (was 64.85), same 23 views. All 59 word
-  lookups land on the same words. Fixes for the new pace (CONTINUITY.md note): screens_red pan d 70 / y 416, tape strips wait for the view,
-  BANKRUPT staple waits out Kai's breath after "bankruptcy." (47.43), GOOGLE at the cut + 0.1, Daniela's slump ends before her turn, host
-  `pointup` deadpan on "head start" (2 s still hold), yank "no." + 0.4 (the word rings 0.24 s past its whisper end). chk 0 failed, precheck 0
-  rows, frame_hash 318/0 (no kit change since). ONE full render (77.8 s, 2334 frames, ~4 min) + mix: moments brake 9.1 / pistol 12.2 /
-  staple 13.6 / ding 5.6 / bag 6.7 punch, all PASS; loudness of each hit within 0.5 dB of round 2; -14.10 LUFS / -2.02 dBTP; beds OK. Final
-  file: no blank frames, frame jumps only at cuts, 23 mid-view frames looked at, whisper medium.en hears every script word. Old cuts:
-  `out/round1_anthropic_p2.mp4` (John-era levels), `out/round2_kai_steady/` (steady Kai + levelled sound); steady-Kai voice in
-  `host/voice/kai_steady_p2/`.
-- Rounds 1-2 (superseded): round 1 = steady Kai, 64.85 s (Kai's pace un-folded the script's `tests` and `dark_floor` views); John's Part 2
-  kept in `host/voice/john_p2/`. Designed hits always sit in narration pauses (owner pattern); music `--music bc4-c3:-15@65.4` (take 3 from
-  65.4 s, owner "later section"). `build_timeline.py`: part.json `open_turn` (a part opens with a page turn from the previous part's last page).
-  Part 1 stays John until the owner asks.
-- **Round 2 (owner: "normalize the sounds ... the typing is a bit too loud and long ... the money bag drop is too loud too"):** the "typing"
-  = the office BED's key clicks. p2.js `P2_BED_AT -41` + `P2_BED` office `{ at: -40, lp: 1800 }` (clicks standing out 3.2/s -> 1.3/s);
-  moments_p2.json bag_lands +5/dip -8 -> -4/-5 (-4.5 dB), pistol_bang 0/-6 -> -6/-4. **Part 1 has the same office bed, louder (-32.6 LUFS,
-  71 s, no low-pass)**: ask the owner whether to level it too.
-- Kit (committed with Part 2): `mix.py --music name[:dB][@s]` (start offset); `mix.py` beds take an optional 5th field `{lp: Hz}`
-  (Part 1 audio checked bit-identical with old/new mix.py; frame_hash 318 / 0 differ, events same); `places.js` office `steam: false`.
-- Open (owner 27 Nov: "not now"): every office scene restarts `office-ambience` (one 42 s file) from 0 s (Part 2 plays its first 9 s three
-  times; the office is in all 6 acts) -> fix later with a bed start offset (continue where the last stretch stopped). Music: one 150 s
-  track (bc4-c3) so far; Part 2 replays a stretch Part 1 used -> offer per-part takes (a1/a2/b1/b2/c1/c2, c3 loops) when Part 3 starts.
-- Wish list: kit `swipeLabel` "~" (Marker Felt draws it as a tick; p2.js `approxWrite`/`approxCue` draw a tilde), a running pose, a held-mug
-  helper. Known: the ANTHROPIC wall text sits under the counter's corner in the day office (CHECK_LAYOUT passes: the counter is an overlay).
+## Part 2 (Act II "Clue 2 · The Brake"): **APPROVED by the owner 27 Nov**, committed (full round-by-round notes in git history of this file)
+- Files: `host/p2/` = `p2.html`, `p2.js` + blocks `p2_brake` / `p2_window` / `p2_exchange` / `p2_google` / `p2_clue` (brief `host/p2/BRIEF.md`, end states
+  `host/p2/CONTINUITY.md`), `part.json`, `timeline.js`, `chk.js`. Sound `sound/moments_p2.json`. Output `host/p2/out/anthropic_p2.mp4` (round 3 = Kai natural).
+- Rules learned: designed hits sit in narration pauses; music `--music bc4-c3:-15@65.4`; office bed `P2_BED_AT -41` + low-pass 1800 (owner: typing too loud);
+  `build_timeline.py` part.json `open_turn`. Part 1's office bed is louder (-32.6 LUFS, no low-pass): ask the owner whether to level it too.
+- Open (owner "not now"): every office scene restarts `office-ambience` from 0 s (fix: bed start offset). Wish list: kit `swipeLabel` "~", a running pose,
+  a held-mug helper. Known: the ANTHROPIC wall text sits under the counter's corner in the day office (CHECK_LAYOUT passes).
+
+## Owner, 27 Nov late: "Do fully the video until the end" (decisions, same evening)
+- Build Parts 3-7 back to back, ONE chat per part (Part 3 = Act III, 4 = Act IV, 5 = Act V, 6 = Act VI, 7 = End), each fully checked + ONE
+  render; the owner watches each as it lands; commit a part only after the owner's OK. One heavy job at a time (owner: "ease on the core usage").
+- Voice for Parts 3-7 on Kai now, sign-off wording, the August ruling line, F38: all DONE (Voice chat section below). The answer's verdict
+  ("All five, working together...") stays as written.
+- Music ($0): rotate the funk takes already made (bc4-c3 at other offsets, bc4-c4, bc4-c3-loop1/2; never bc4-c2); the owner hears them in
+  each part's render. Part 1 -> Kai: ask the owner when the parts are joined.
+
+## Voice chat, 27 Nov late: DONE, superseded by `host/voice_kai_v23/` (30 Nov; full notes in git history of this file)
+- Old Parts 3-7 takes in `host/voice_kai/` ($0.17). Shared kit (uncommitted): `_shared/toolkit/voice_edges.py` words() spells 100+, decimals, "%".
+
+## Part 3 (Act III "Clue 3 · The Rent"): first built 28 Nov on the old script (rebuilt 30 Nov on v2.3, below; full notes in git history)
+- Page `host/p3/p3.html` + p3.js + 7 block files (launch, rent, landlord, trust, music, street, clue), `BRIEF.md`, `CONTINUITY.md`.
+- `build_timeline.py` (shared by Parts 1-3): possessive fallback ("Perry's"); view lengths subtract the next view's slide/turn.
+- mix.py: a moment's "db" REPLACES the hero tier's +4 (hero +2 = db 6). Hits 0.3-0.6 s after whisper's word ends (the voice rings on).
+- Owner to know: trustees drawn generic; no truck reverse-beep in the free pack (engine sound used). Office bed restarting at slides: open.
+
+## Script v2.2 (28 Nov, same chat as Part 3): owner "some parts are not explaining enough" -> "All 10"
+- 10 explanation gaps filled in `script.txt` (diff: `build/review/gaps_28nov_diff.txt`; v2.1 in `build/script_v2.1_before_28nov.txt`); facts F42-F51
+  + 16 new SOURCES rows from `research_gaps_28nov.md`. Checks 0 failed except S7 length (~16:09 est.). Readers: lore (3 softened), line editor
+  (applied), confused viewer (`build/review/confused_viewer.json`: 9 more major gaps, awaiting the owner). Notes page `review/script_notes.html`.
+- v2.3 (same chat): owner "Only do big ones" -> 8 big confused-viewer gaps filled (F52-F56, research_gaps2_28nov.md, before-copy build/script_v2.2_before_bigfix.txt); 15 small gaps skipped by owner. Est. 17:09 vs 13-15 target: owner call. Unverified pre-existing: "first big AI lab ... classified work" (BBC page blocked).
+- AFTER the owner approves v2.3 (= all act sketches approved): re-voice only the changed lines with Kai (quote cost first), rebuild Parts 1-3 shots they touch, then Part 4+.
+
+## Rough act sketches (28 Nov, sketch chat): the script gate is now a watch (PIPELINE_HOST §7 step 2)
+- Shared tool (kit_b, README row): `sketch_voice.py` (free voice) + `sketch.py` / `sketch.js` (the sketch). Per-episode overrides `sketch/views.json`.
+- **Free voice DONE for the whole v2.3 script**: 175 lines in `host/voice_kai_free/` (Kai, Fish `s2.1-pro-free`, $0, cast `voices_kai_free.json`
+  via the copy `sketch/voice_free/cast_free.json`). 31 takes reused, 144 voiced (19 requests), 18 lines retaken single-line (`host/voice_kai_free/RETAKES.json`).
+  - Trap found: `voice_direction.json` is keyed by line id and v2.3 inserted lines, so 7 entries held another line's OLD words
+    (a1_seriesA_2/3, a1_seriesB_2, a2_ftx_2, a2_google_1/2/3). The tool keeps only directions whose words match. **`voice_direction_drama.json` (paid voice) has
+    26 such stale entries + 21 lines with none: rebuild it from v2.3 before any paid re-voice** (some stale entries are old-text edits, not shifts).
+  - The free model SPEAKS pose words in tags ("[shocked, whoa]" -> "Whoa! ..."): retakes use the emotion only (`sketch/voice_free/direction_retake.json`).
+  - Checks: word check at ingest 0 failed; every line transcribed (medium.en) vs the script (`sketch/voice_free/check.json`): every remaining
+    difference is whisper's (it invents "Thanks for watching" on line tails; proven by line lengths and by re-hearing each clip's last seconds:
+    every line ends on its own last word); `voice_edges.py` 175 lines, **1 failed: a6_open_2 "Two. Trillion."** (3 takes; its first 0.6 s
+    alone is the word "Two": the written pause trips SPLIT. Owner 28 Nov: "keep it as it is": the pause stays, this SPLIT is an accepted false alarm).
+- **Act I sketch DONE, awaiting the owner**: `sketch/act1.mp4` (cold open + Act I, 2:25, 1080p30, voice only, -16.6 LUFS), 52 views, render 4.2 min.
+  Script notes: "Wait." close-up 1.2 s; the lever view at "They have a chatbot" never shows (next cut on the same word); poses not acted.
+- **Act II sketch DONE**: `sketch/act2.mp4` (1:23). Script notes: Google cheque 1.1 s, "screens go dark" 0.7 s.
+- **Act III sketch DONE (30 Nov)**: `sketch/act3.mp4` (2:11). Script notes: Daniela's switch view 0.1 s; studio wide never shows.
+- **Act IV sketch DONE (30 Nov)**: `sketch/act4.mp4` (3:03). One look per person (header cast order + `views.json` "pal"). Script notes: lawyers-arrive and
+  $1B run-rate views never show; 61.5 and 183 timed from the text. Kit note (shared ledger.js, not fixed): counter comma after "183" squeezed.
+- **Act V sketch DONE (30 Nov), awaiting the owner**: `sketch/act5.mp4` ("The red lines", 3:21, 1080p30, -16.9 LUFS), 74 views. New props: towers,
+  old-vs-new tag, pledge frame (lift, rewrite), checklist + locked lever, pinned sheets, runners, contract (red lines / clean / ANY LAWFUL USE),
+  camera/drone X cards, Caribbean + contractor maps, say-cards, scissors, signed letter, chain of command, phone post, columned building, folder,
+  foreign-files drawer, stamps (two-word, "over/beside" a second stamp), week of crossed days, circled month, cage + MYTHOS, patched code wall,
+  press release, price arrow through red lines. pal: Hegseth = investor look, Rita Lin = banker look. Script notes: Hegseth's second post on screen
+  0.26 s; "On March 5th", "Judge Rita Lin", "nine hundred sixty-five" timed from the text.
+- **Act VI + End sketch DONE (30 Nov), awaiting the owner**: `sketch/act6.mp4` (4:57, 1080p30, -16.4 LUFS), 110 views. Tower place now takes its time
+  of day, board price and $83 sticker from the words; clue boxes glow with their own emblem; one line joins the five boxes (stamps, RECORD bell, dip).
+  New props: test pen, red-light racks, wall socket, prospectus, column sheet, year bars, IOU stack, share certificate, ballot box, gold/orange tags,
+  sell slips, protest/signers, big screen, passports, flip board, clock; day-of-month and "+N days" calendars. Jacob Coxon = ex4 look.
+  Script notes: "cash mountain" 0.22 s, sales column 0.6 s; Pentagon corridor and the academics' statement view never show (next cut on the same
+  words); "Each co-founder now" and "On November 24th" timed from the text. Acts I-V mp4s were rendered before these sketch.js keyword additions.
+- How to rebuild an act, from `Animation/`:
+  `.venv/bin/python "2D/Billion Counter/kit_b/sketch.py" stills "2D/Billion Counter/vid4 (Anthropic)" --act N` -> look at `sketch/actN/stills/sheet_*.jpg`
+  (every view shows what its line says? fix with a keyword in sketch.js or a `sketch/views.json` override), then `sketch.py render ... --act N --pages 2`
+  -> `sketch/actN.mp4`; watch it whole. `sketch/actN/views.txt` lists each view's time and any warnings. Voice is done: do not re-voice.
+- After a script change: `sketch_voice.py voice <ep>` re-voices only changed lines (free), then `check <ep> <ids>`, `voice_edges.py`, re-render the act.
+
+## 30 Nov: Parts 1-3 rebuilt on script v2.3 + Kai v2.3: DONE, awaiting the owner (full notes in git history of this file)
+- `host/p1..p3/out/anthropic_p1..3.mp4` (2:46 / 1:39 / 2:29); each part's `CONTINUITY.md` opens with AS BUILT (times, fixes, end state).
+  Moments P1 4/4, P2 5/5, P3 7/8. Music P1 `bc4-c3-loop1:-15`, P2 `bc4-c3:-15@44.6`, P3 `bc4-c4:-15`.
+- OPEN_OLD: each part opens on the previous part's last frame, constants in the NEXT part's clue file. **A change to a part's end =
+  update those + `render.py --range 0 1` on the next part.**
+- mix.py `-shortest` drops last frames: count frames after every mix; fix = remux video_only.mp4 + the mix wav with explicit `-map`.
+- render.py: 1 s segments, `--range`, `--from T`, `--preview` (960x540, 1 drawing a frame, ~4x cheaper): watch it whole before ONE final.
+- Owner calls (STATUS): soft rent coin (P3), paper patch behind the counter (kit, all parts), host share. Known: 2 Part 1 office
+  close-ups show a strip of blank paper.
+- Kit follow-ups (not done): serverRack lights RNG; mix.py `-shortest`; stage.js `drawVideo` 50/50 blend on the frame just before a cut
+  (drop its `cut === undefined` guard; frame_hash will differ at cuts: owner OK); `fedup` steam static.
+- Heavy jobs take turns: every headless-browser job through `bash _shared/toolkit/turn.sh <cmd>` (--pages 2).
+
+## 30 Nov: Part 4 built (`host/p4/out/anthropic_p4.mp4` 3:35), awaiting the owner; details in `host/p4/CONTINUITY.md` AS BUILT.
+
+## 1 Dec: Part 5 (Act V "The red lines") built on v2.3 + Kai v2.3: DONE, awaiting the owner
+- `host/p5/out/anthropic_p5.mp4` 4:00, 7198 frames, 12/12 moments PASS, beds OK, -14.15 LUFS, music `bc4-c3-loop1:-15@50` (from 1:56 into
+  Part 5 the loop plays a stretch the owner has not heard). End state + last frame for Part 6: `host/p5/CONTINUITY.md` AS BUILT, `host/p5/out/p5_last.png`.
+- Pauses added (part.json): 1.6 s after "under review." (the stamped memo is a card to read), 0.6 s after "position.", 0.4 s after "sixty-five billion.".
+- Sound lesson: a hit cannot pass while the narrator's word sits in the 0.45 s before it (punch is measured against that window, voice included):
+  put big hits ~0.45 s after the word, in the pause. The law-book beat became the POLICY binder slam after "policy." for this reason.
+- Two watches (preview, then final) by 2 Opus watch helpers each (`host/p5/WATCH_BRIEF.md`); fixes by one-block helpers (`FIX_BRIEF.md`).
+- Open: CHECK_CONTACT row at Mythos holes 212.00 s (anti-alias cells on a code line while my1 moves; every spacing tried trips it; no visible touch):
+  owner 1 Dec "Accept it" (false alarm). Kit fix idea: render contact masks with one subframe (no motion blur) or drop cells far from both people's ink.
+- Pentagon room: the wall emblem is moved in p5.js `pentaView` (50 px up, x0.875) for every Pentagon view; Dario is shown from behind (kit `mv.ots`).
+
+## 1 Dec: Part 6 (Act VI "The answer") PAUSED by the owner (1 Dec, after batch 1); first chat stopped at ~280K (300K rule)
+- Set up (DONE): a6_*.wav copied from `host/voice_kai_v23` into `host/voice`; make_voice --skip-tts --only a6_*; `build_timeline.py p6`: END 332.80 s,
+  108 views. part.json pauses: a6_breakout_4 +1.0 (Coxon's quote card gets its own view `quote_coxon`), a6_protest_2 +1.6 (the academics'
+  statement card inside `pledge_fade`), a6_summer_3 +1.0 (B's blackout beat holds; added after B was built). END now 333.80 s; packs of the 10 unstarted blocks rebuilt after it. a6_answer_2 has whisper ghost words after "climb." (13.86 s into the line): never anchor on them.
+- `host/p6/` (DONE): p6.js (Part 5's shared file + Part 6 counter LED/T2T/T18T/T15T, analysts an1-3, towerView, shareCert, deskCal, recBell/recWob;
+  props test-rendered OK), p6.html, chk.js, _q.js, 14 stub blocks, BRIEF.md (read your pack + blockcheck), CONTINUITY.md (14 planned rows A-N +
+  seams), packs/, WATCH_BRIEF.md, FIX_BRIEF.md (lean: pack + blockcheck).
+- Batch 1 STARTED by the first chat (scene-block, Opus, background): A filing, B summer, G ipo, J close. Their results land in their CONTINUITY rows
+  (AS BUILT text) and block files; the first chat records their hand-backs/tokens below if they finish before it closes.
+- Owner, 1 Dec (via the token-review chat, "Yes, do both"), for the 10 blocks not started (C D E F H I K L M N):
+  1. Packs REBUILT with the new scene_pack.py (kit lists, code of every backticked name in the row, p6.js whole): 35-40K tokens each, 0 NOT FOUND.
+     Optionally re-run a block's pack with `--ref p5_raid.js:raK,raNR ...` to put the exact reference functions in (check names with grep -n first).
+  2. ONE medium-effort test: run I Protest with `subagent_type: "scene-block-medium"` (compare with G IPO, both 7 views, default effort). Same brief,
+     same checks, 0 failed rows. When both are done: one stills sheet of each side by side for the owner, and record each helper's steps, peak context
+     and output tokens here. Every other block stays on `scene-block` until the owner judges the test.
+- Remaining batches: batch 2 = C breakout, D pentagon, E books, F votes; batch 3 = H open (after G), K slide (after J), I protest (MEDIUM test),
+  L ftx; batch 4 = M answer (owns OPEN_OLD = Part 5's last frame), N ticker. Short helper brief: block, pack path, anything decided since
+  (see the first chat's batch-1 briefs: file, prefix, pack, "edit only your file + row", the one blockcheck command, 0 rows before hand-back).
+- Git (owner, 1 Dec): Animation/ is now 4 repos; 2D/Billion Counter/ has its own. Use `git -C <folder>`, never `git add -f` from Animation/; read `_shared/GIT.md` before any commit (`bash _shared/toolkit/repos.sh` lists them).
+- Tell H open and K slide (and L ftx if it flips the board): kit `PROPS.flipBoard` shows the NEW text before the tiles flip; G worked around it in p6_ipo.js (own tile spin over a blank board): copy that, or fix the kit once (frame_hash check). Match G's tower cameras/crowd marks (its row).
+- Helper tokens (to compare with Part 4's ~241M for 11 helpers, ~22M each): G ipo DONE (0 rows; big beat sticker slap 191.55; host 6.2 s in record; its row records tower cameras + crowd marks for H/J/K; 124 tool calls, 116 min, ~324K peak context). J close DONE (0 rows; host A corner in worry_card since B pop-up HY 1610 cut his chest; its $97.17 big beat is mid-line in a6_close_1 so the 7 shows only ~0.25 s before the cut: judge at the preview; 96 tool calls, 101 min, ~283K peak context). B summer DONE (0 rows; 88 tool calls, 98 min, ~319K peak context); A filing interim 73 calls / ~291K.
+- TEST of draw-then-fix (owner, 1 Dec: "test on 1 scene"): D pentagon DONE, 0 rows, sheets reviewed by the main chat. Draw 18 steps / peak
+  212K / 2.8M; fixer 1 26 / 94K / 1.8M (cleared all rows + 9 faults); main-chat sheet review found 2 more (calendar_back ended on a blank
+  page; map ring circled nothing) -> fixer 2 18 / 73K / 1.0M. TOTAL 5.6M vs B/G/J 18.8-23M each (about -75%). Keep the main-chat sheet look
+  after the last fixer: it caught what the fixer passed. Bed: Part 5's real -37 (row D AS BUILT). Other blocks wait for the owner.
+
+## Lessons from Parts 4-5 (now built into the kit, 1 Dec)
+- Stubs draw a blank page per view (no scratch harness pages). Measured on Part 4: ~60% of helper turns were single file reads and
+  ~21 were checks run one at a time -> `kit_b/scene_pack.py` + `kit_b/blockcheck.py` + the `scene-block` helper (PIPELINE_HOST §7 step 5).
 
 ## Exact next step
-1. Part 2 is approved and committed (`host/p2/out/anthropic_p2.mp4`, 1:18, Kai natural). Later notes on it: sound as remixes (`render.py --sound-only` +
-   `mix.py`), picture with `render.py --range A B`; no new full render.
-2. Part 1 → Kai: only when the owner asks (the parent chat raises it): copy voice_kai a1/open/title wavs, `make_voice.py --skip-tts --only`,
-   `build_timeline.py p1`, re-check word-timed actions (p1_open opWd, p1_exchange X_WARP), chk + precheck, sound-only mix, then one render.
-3. Part 3 (Act III) in a NEW chat from `host/p2/CONTINUITY.md`'s end states and `host/p2/BRIEF.md`'s rules.
+0. Owner watches Parts 1-5 and answers the open calls in STATUS. Notes = remixes or `render.py --range` only; commit after the OK.
+   Script v2.3 APPROVED 30 Nov; `host/voice_kai_v23/` = the whole script on Kai: use it for every part, never re-voice.
+1. Part 6: CONTINUE in a new chat from "1 Dec: Part 6" above (the owner stopped the first Part 6 chat on 1 Dec, 17:15, to fix speed and
+   tokens). Batch 1: B summer, G ipo, J close DONE; A filing UNFINISHED (73 calls, stopped mid-fix).
+   NEW WAY for every block from here (PIPELINE_HOST §7 step 5, owner 1 Dec): DRAW then FIX in fresh helpers.
+   - A filing: first run blockcheck on it yourself, write `host/p6/packs/p6_filing.notes.md` (## Built from its CONTINUITY row,
+     ## Decisions, ## To fix = the rows + what the sheets show), then start a `scene-fix` helper on it.
+   - Batches 2-4 (C D E F / H I K L / M N): one `scene-block` DRAW helper per block, then fresh `scene-fix` helpers from its notes
+     until 0 rows + clean sheets (each fixer hands back at ~150K). 3-4 helpers at a time. Packs are already rebuilt (1 Dec).
+   - Medium-effort test (owner OK'd ONE block): draw I protest with `scene-block-medium`, and K slide (similar size, 8 views) with
+     `scene-block`; fixers default for both. Record steps / peak / tokens of each draw + its fixers below, and show the owner one stills
+     sheet of each side by side.
+   - Blockcheck now checks only the block's own views (same rows, ~45 s instead of ~7 min). A render speed-up in kit_b is being
+     proved frame-identical in the token-review chat: do not edit kit_b/*.js meanwhile.
+   Then as Part 5: chk + precheck 0 rows, seam sheets, sound pass (big hits ~0.45 s after their word),
+   `--preview` watched whole by 2 watch helpers (`host/p6/WATCH_BRIEF.md`), fixes (`FIX_BRIEF.md`), ONE render, watch the final whole, fix with
+   --range/--from. Write AS BUILT into host/p6/CONTINUITY.md and the helpers' total tokens here (vs Part 4's ~241M).
+2. Part 7 the same way; then join the 7 parts into one film and check it whole.
+- If a note changes Part 5's last frame, Part 6's OPEN_OLD must follow.
+- Kit follow-up (not done, needs the 13-min frame_hash look test): contactCheck counts GPU anti-alias side effects (Part 4 workaround in p4.js;
+  Part 5 holes row above); move a fix into kit_b/checks.js.
