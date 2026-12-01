@@ -12,6 +12,9 @@ usage (from Animation/):
           load kit_b/templates.js (after acting.js). Prints one line per view: the template it used, or HAND.
 Every time in the draft is a wd() / T() / V0() expression, so a re-voice moves it. The recognised words are listed in RULES below:
 grow them when a block's plan uses a new phrasing, never hand-tune a draft's output here.
+2 Dec (owner: "go ahead", levers 1-2): the PLAN only (an AS BUILT note is cut off), clue pages -> tplCams over one page drawer,
+tickers -> tplBoard, charts -> tplChart, more document inserts -> tplDoc, cards -> tplCard, wide + tag, the place's extras off in
+board closes / host pop-ups. Part 6 dry run (14 blocks, --out to a scratch dir): 48 -> 75 of 108 views get a template.
 """
 import json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); from blockinfo import block_info
@@ -27,6 +30,8 @@ CAP = PRE.upper()
 VIEWS = [v for v in B["views"] if ":" not in v[0]]
 IDS = [v[0] for v in VIEWS]
 PLACE_CELL, ROW = cells[3], cells[4]
+ROW = ROW.split("**AS BUILT")[0]      # the PLAN only: an AS BUILT note names other things (2 Dec: Part 6 N's ticker_ant read "calendar" there)
+CLUEPAGE = bool(re.search(r"clue page|cluePage|hostPage|host's page", PLACE_CELL))   # one drawer, camera-only views (tplCams)
 GAG = cells[5] if len(cells) > 5 else ""
 WORDS = X["WORDS"]
 NUM = {w: i for i, w in enumerate("zero one two three four five six seven eight nine ten eleven twelve".split())}
@@ -108,28 +113,33 @@ out_views, hand, used, events = [], [], {}, []
 lines = []
 L = lines.append
 
-def place_expr(extra=None):
+def place_expr(extra=None, raw=None):
     o = dict(PLACE_ARGS); o.update(extra or {})
-    os_ = "{ " + ", ".join(f"{k}: {js(v)}" for k, v in o.items()) + " }"
+    os_ = "{ " + ", ".join([f"{k}: {js(v)}" for k, v in o.items()] + [f"{k}: {v}" for k, v in (raw or {}).items()]) + " }"
     if PLACE_FN: return f"(c, t, L = {{}}) => {PLACE_FN.group(1)}(c, t, L, {os_})"
     if PLACE_KIT: return f"(c, t, L = {{}}) => drawPlace(c, {js(PLACE_KIT)}, t, {os_}, L)"
     return None
 
 # ---------- classify each view ----------
 RULES = [  # (template, test on the lower-case plan text)
-    ("calendar", lambda s: "calendar" in s),
-    ("board", lambda s: "board" in s and ("flip" in s or "flips" in s)),
+    ("calendar", lambda s: "calendar" in s and not re.search(r"\bticker\b", s)),
+    ("ticker", lambda s: re.search(r"\bticker\b", s)),                       # a split-flap ticker board: tplBoard with letters / dashes
+    ("board", lambda s: "board" in s and not re.search(r"tally card|ballot", s) and ("flip" in s or "flips" in s or re.search(r"\b(close|medium)\b[^.;]{0,60}\bboard\b", s))),
+    ("chart", lambda s: re.search(r"bar chart|\bchart of\b|\bbars? (grow|tower|rise)", s) and "pie" not in s),   # tplChart (2 Dec)
     ("host", lambda s: "host" in s and ("pop" in s or "pops in" in s)),
     ("desksign", lambda s: "desk" in s and re.search(r"\bsigns?\b|sign for|signing", s) and re.search(r"bankers|lawyers|people|executives|officials|founders|behind", s)),
     ("docs", lambda s: re.search(r"\b(slips|cheques|checks|documents|filings|certificates|memos|letters|forms|papers)\b", s) and re.search(r"fan|spread|insert|desk", s)
                        or re.search(r"\beach (slip|cheque|check|document|filing|certificate|memo|letter|form)\b", s)),
-    ("doc", lambda s: re.search(r"\b(slip|cheque|check|document|filing|memo|letter|form|contract)\b", s) and re.search(r"desk|insert|stamp|top-down", s)),
-    ("lineup", lambda s: re.search(r"analysts|crowd|line-up|lineup|protesters|holds? up a (sign|card|placard)|placards?", s)),
+    ("doc", lambda s: re.search(r"\b(slip|cheque|check|document|filing|memo|letter|form|contract|prospectus|passport|ledger|label|envelope|sheet|columns?|tally card|file)\b", s)
+                      and re.search(r"desk|insert|stamp|top-down|writes? on|fills|slams|ticks|thuds|falls open|drop", s)),
+    # a crowd that is only the place's life in a wide or a close (G's tower_eve "a small crowd at the doors") is not a line-up
+    ("lineup", lambda s: re.search(r"analysts|line-up|lineup|protesters|holds? up a (sign|card|placard)|placards?", s) or ("crowd" in s and not re.search(r"\b(wide|close)\b", s))),
     ("card", lambda s: "card" in s and re.search(r"slides in|reply|quote|post", s)),
     ("wide", lambda s: re.search(r"\bwide\b", s)),
 ]
 def kind_of(vid):
     s = (SC.get(vid, {}).get("kind", "") + ": " + SC.get(vid, {}).get("desc", "") + " " + SEG.get(vid, "")).lower()
+    if CLUEPAGE: return "ticker" if re.search(r"\bticker\b", s) else "cams"     # the host's page: every view is a camera on ONE drawer
     hosted = any(h[2].startswith("popin") and SC.get(vid, {}).get("phrase") == h[1] for h in HOSTLN)
     if hosted: return "host"
     for k, f in RULES:
@@ -139,6 +149,8 @@ def kind_of(vid):
 KIND = {v: kind_of(v) for v in IDS}
 has_board = "board" in KIND.values()
 PLACEV = {v for v, k in KIND.items() if k in ("wide", "board", "host", "lineup")}
+# the place's walkers / taxi stay out of the board closes and the host pop-ups (2 Dec: Part 6 K's helper switched them off by hand)
+QUIET = [v for v in IDS if KIND[v] in ("board", "host")]
 
 # ---------- the voice block ----------
 body = []; B_ = body.append
@@ -147,7 +159,14 @@ if has_board:
     place_o["board"] = " " * 8
     st = re.search(r"(\$\d+) sticker", ROW + " " + " ".join(SC.get(v, {}).get("desc", "") for v in IDS))
     if st: place_o["sticker"] = st.group(1)
-pe = place_expr(place_o)
+pe = None if CLUEPAGE else place_expr(place_o, {"extras": f"!{CAP}_QUIET.some(v => t >= V0(v) && t < V1(v))"} if QUIET else None)
+CAMS = {}; page_parts = []; cam_z = [2.4]
+BOXN = lambda i: (1380, 332 + 124 * (i - 1))           # the clue page's five boxes (p4_clue.js cl4BOX = [1000, 280 + i * 124, 760, 104])
+def caps_list(s):
+    return [x.strip(" ,.") for x in re.findall(r"(?<![\w$])((?:~|-)?[A-Z$][A-Z0-9$,.·&'%:~/() -]*[A-Z0-9%)])(?![\w])", s) if len(x.strip()) > 2 and x.count("(") == x.count(")") and "BIG BEAT" not in x]
+def cue_of(s):
+    m = re.search(r"\bcue\s+(~)?\s*([A-Z0-9$][A-Z0-9$,.%' -]*[A-Z0-9%])", s)
+    return (m.group(2), bool(m.group(1))) if m else (None, False)
 far_parts = []
 
 # ---------- each view ----------
@@ -173,9 +192,11 @@ for vid in IDS:
         B_(f"const {nm} = tplCalendar({{ t0: V0({js(vid)}) + 0.1, pages: {json.dumps(pages)}, top: {js((mon + ' ' + yr).strip())}, tag: {tag or 'null'}, seed: {seed} }});")
         VIEWDEF[vid] = (nm, f"MOVE.shake([1.0, 960, 540], {{ hits: [[{nm}.land, 4]] }})", "")
     elif k == "board":
-        prices = re.findall(r"'?(\$\d[\d,.]*)'?", ROW)
-        nw = re.search(r"flips(?: to)?:?\s*'?\$?(\d[\d,.]*)'?", text); nw = "$" + nw.group(1).rstrip(".,") if nw else (prices[-1] if prices else "$0")
-        old = next((p for p in prices if p != nw), "$0")
+        prices = [p.rstrip(".,") for p in re.findall(r"'?(\$\d[\d,.]*)'?", ROW)]; pv = [p.rstrip(".,") for p in re.findall(r"'?(\$\d[\d,.]*)'?", text)]
+        flip = re.search(r"\bflips?\b", text)
+        nw = re.search(r"flips(?: to)?:?\s*'?\$?(\d[\d,.]*)'?", text); nw = "$" + nw.group(1).rstrip(".,") if nw else ((pv or prices or ["$0"])[-1])
+        nost = [p.rstrip(".,") for p in re.findall(r"'?(\$\d[\d,.]*)(?![\d,.])'?(?!\s*sticker)", ROW)]   # a "$83 sticker" on the glass is not a board price
+        old = next((p for p in nost if p != nw), "$0") if flip else nw          # no flip: a still close of the board (L's value_now)
         pad = lambda s: s.center(8)[:8]
         ph = re.search(r'on\s+"([^"]+)"', seg) or (re.search(r"(.+)", sc.get("phrase") or "") if sc.get("phrase") else None)
         phw = re.findall(r"[\w$']+", ph.group(1)) if ph else []
@@ -186,7 +207,7 @@ for vid in IDS:
         else: hit = f"V0({js(vid)}) + 1.5"
         B_(f"// {vid}: BOARD (tplBoard): {old} -> {nw}, the last changed tile spins and lands on the hit; drawn in the place's far layer in EVERY view of it")
         B_(f"const {CAP}_HIT = {hit};")
-        B_(f"const {PRE}Board = tplBoard({{ old: {js(pad(old))}, nw: {js(pad(nw))}, t0: {r0[0] if r0 else 'V0(' + js(vid) + ')'}[1], hit: {CAP}_HIT }});")
+        B_(f"const {PRE}Board = tplBoard({{ old: {js(pad(old))}, nw: {js(pad(nw))}, t0: {r0[0] if r0 else 'V0(' + js(vid) + ')'}[1], hit: {CAP}_HIT{'' if flip else ', sound: false'} }});")
         far_parts.append(f"{PRE}Board.draw(cc, t)")
         mv = (f"{{ a: [2.0, 975, 434], b: [2.04, 975, 431], hand: 1.2, hits: [[{CAP}_HIT, 6]] }}" if (PLACE_FN and "tower" in PLACE_FN.group(1)) or PLACE_KIT == "tower"
               else f"MOVE.hand(frameOf({js(PLACE_KIT or 'office')}, 'close'), {{ hits: [[{CAP}_HIT, 6]] }})")
@@ -275,10 +296,97 @@ for vid in IDS:
         hand.append(f"{vid}: each person's reactions (tplLineup react: {{ k: [['nod' | 'raise' | …, t]] }}): who looks where, the deadpan beat")
         VIEWDEF[vid] = (nm, f"MOVE.push([1.28, {min(1160, max(760, cx))}, 560])", ""); events.append(nm)
     elif k == "wide":
-        B_(f"// {vid}: WIDE (tplWide): the place; its business is HAND (below)")
-        VIEWDEF[vid] = (f"{PRE}Wide", "MOVE.hand([1.0, 960, 540], { hand: 1.2 })", "")
+        if tag and pe:
+            B_(f"// {vid}: WIDE (tplWide) + its tag {tagtxt}; the business is HAND (below)")
+            B_(f"const {nm}Tag = {tag};")
+            B_(f"const {nm} = {{ draw: (c, t) => {{ {PRE}Wide.draw(c, t); tplTag(c, t, {nm}Tag); }}, ppl: {PRE}Wide.ppl, ev: (add, ev, S) => tplTagEv({nm}Tag, add, ev, S) }};")
+            VIEWDEF[vid] = (nm, "MOVE.hand([1.0, 960, 540], { hand: 1.2 })", ""); events.append(nm)
+        else:
+            B_(f"// {vid}: WIDE (tplWide): the place; its business is HAND (below)")
+            VIEWDEF[vid] = (f"{PRE}Wide", "MOVE.hand([1.0, 960, 540], { hand: 1.2 })", "")
         hand.append(f"{vid}: the place's life + this view's business: {seg[:300]}")
+    elif k == "ticker":                 # a split-flap ticker board (tplBoard with letters or dashes): A N T, or blank dashes waiting
+        lm = re.search(r"flips:?\s*((?:[A-Z]\s){1,7}[A-Z]\b|[A-Z]{2,8}\b)", seg + " " + sc.get("desc", ""))
+        nw = lm.group(1).replace(" ", "") if lm else "-" * 4
+        n = len(nw) + 2; nwp = (" " + nw + " "); old = " " * n if lm else nwp
+        ph = re.search(r'on\s+"([^"]+)"', seg) or re.search(r'"([^"]+)"', sc.get("phrase") and f'"{sc["phrase"]}"' or "")
+        phw = re.findall(r"[\w$']+", ph.group(1)) if ph else []
+        r0 = W(phw[0], vid) if phw else None
+        hm = re.search(r"~?([\d.]+)\s*s after \"([\w']+)", text)
+        if hm and lm: rh = W(hm.group(2), vid); hit = f"{rh[0]}[2] + {hm.group(1)}" if rh else f"V0({js(vid)}) + 1.5"
+        elif phw and lm: rh = W(phw[-1], vid, after=r0[1][1] if r0 else None); hit = f"{rh[0]}[2] + 0.45" if rh else f"V0({js(vid)}) + 1.5"
+        else: hit = f"V0({js(vid)}) + 0.1"
+        bw = max(300, 120 * n)
+        B_(f"// {vid}: TICKER (tplBoard as a split-flap ticker): {'flips to ' + nw if lm else 'blank dashes, waiting'}" + ("; drawn on the page" if CLUEPAGE else ""))
+        B_(f"const {CAP}_{vid.upper()}_HIT = {hit};")
+        B_(f"const {nm} = tplBoard({{ box: {{ x: {960 - bw // 2}, y: 400, w: {bw}, h: 150, n: {n} }}, old: {js(old)}, nw: {js(nwp)}, ink: PB.marigold, t0: {r0[0] + '[1]' if r0 else 'V0(' + js(vid) + ')'}, hit: {CAP}_{vid.upper()}_HIT{'' if lm else ', sound: false'} }});")
+        hand.append(f"{vid}: the ticker's frame / post / where it sits (box x y w h in {nm}'s settings) and the rest of the view: {seg[:220]}")
+        if CLUEPAGE:
+            page_parts.append(f"{nm}.draw(c, t)"); events.append(nm)
+            CAMS[vid] = f"MOVE.shake([2.0, 960, 480], {{ hits: [[{CAP}_{vid.upper()}_HIT, 8]] }})" if lm else "MOVE.push([1.6, 960, 480])"
+            VIEWDEF[vid] = ("CAMS", "", "")
+        else:
+            B_(f"const {nm}V = {{ draw: (c, t) => {{ paperB(c, {seed}); {nm}.draw(c, t); tplTag(c, t, {tag or 'null'}); }}, ev: (add, ev, S) => {{ {nm}.ev(add, ev, S); tplTagEv({tag or 'null'}, add, ev, S); }} }};")
+            VIEWDEF[vid] = (f"{nm}V", f"MOVE.shake([1.0, 960, 540], {{ hits: [[{CAP}_{vid.upper()}_HIT, 6]] }})" if lm else "MOVE.push([1.0, 960, 540])", ""); events.append(f"{nm}V")
+    elif k == "chart":                  # tplChart: an easel with bars that spring up on the word (Part 6 E bkEasel)
+        pw = phrase_word(text, vid); rr = W(pw, vid) if pw else None
+        ct, ap = cue_of(text)
+        cue = f", cue: {{ text: {js(ct)}, t: {rr[0]}[1] + 0.3, approx: {str(ap).lower()} }}" if ct and rr else ""
+        ttl = caps_after(text, r"(?:chart|bars?)(?: of)?")
+        tw = f"{rr[0]}[1]" if rr else f"V0({js(vid)}) + 0.3"
+        B_(f"// {vid}: CHART (tplChart): bars on an easel; the last bar springs up on \"{pw or ''}\"")
+        B_(f"const {nm} = tplChart({{ {('title: { text: ' + js(ttl) + ' }, ') if ttl else ''}bars: [{{ label: 'BEFORE', h: 40, col: '#9FD8BD' }}, {{ label: 'NOW', h: 300, t: {tw} }}]{cue}, x0: 610, x1: 1310, y0: 200, y1: 760, seed: {seed} }});")
+        under = f"{PRE}Wide.draw(c, t); " if (pe and re.search(r"\b(wide|floor)\b", text)) else f"paperB(c, {seed + 1}); "
+        B_(f"const {nm}V = {{ draw: (c, t) => {{ {under}{nm}.draw(c, t); }}, ev: {nm}.ev }};")
+        hand.append(f"{vid}: the chart's bars / labels / where it stands ({nm} settings): {seg[:220]}")
+        VIEWDEF[vid] = (f"{nm}V", "MOVE.push([1.0, 960, 540])", ""); events.append(f"{nm}V")
+    elif k == "doc":                    # tplDoc: one document lands on a desk, its lines write on, a stamp slams
+        pw = phrase_word(text, vid); rr = W(pw, vid) if pw else None
+        t0 = f"{rr[0]}[1]" if rr else f"V0({js(vid)}) + 0.1"
+        ct, ap = cue_of(text)
+        skip = {tagtxt, ct}
+        sm = re.search(r"(?:stamps?|slams)\s+(?:down\s+)?([A-Z][A-Z !-]*[A-Z!])|\ba red ([A-Z]{2,})\b", sc.get("desc", "") + " " + seg)
+        stx = (sm.group(1) or sm.group(2)).strip() if sm else None
+        caps = [x for x in caps_list(sc.get("desc", "") + " ; " + seg) if x not in skip and x != stx and not re.fullmatch(r"[A-Z]{1,3}", x)]
+        caps = list(dict.fromkeys(caps))[:4]
+        head = caps[0] if caps else None; rest = caps[1:]
+        dl = ", ".join(f"[{t0} + {0.5 + 0.45 * i:.2f}, {js(s)}]" for i, s in enumerate(rest)) + (", " if rest else "") + "[0, ''], [0, '']"
+        st = f", stamp: {{ t: {t0} + 0.6, text: {js(stx)} }}" if stx else ""
+        cu = f", cue: {{ text: {js(ct)}, t: {t0} + 0.3, approx: {str(ap).lower()} }}" if ct else ""
+        B_(f"// {vid}: DOC (tplDoc): {head or 'a document'} lands on a desk{', its lines write on' if rest else ''}{', a stamp ' + stx if stx else ''}")
+        B_(f"const {nm} = tplDoc({{ t0: {t0}{(', head: { text: ' + js(head) + ' }') if head else ''}, lines: [{dl}]{st}, tag: {tag or 'null'}{cu}, seed: {seed} }});")
+        hand.append(f"{vid}: the document's look (size, colour, what it is: {seg[:160]}) via {nm}'s settings")
+        VIEWDEF[vid] = (nm, f"MOVE.push([1.0, 960, 540], {{ hits: [[{t0} + 0.6, 9]] }})" if stx else "MOVE.push([1.0, 960, 540])", ""); events.append(nm)
+    elif k == "card":                   # tplCard over the view's world (the place wide, or a plain page)
+        pw = phrase_word(text, vid); rr = W(pw, vid) if pw else None
+        t0 = f"{rr[0]}[1]" if rr else f"V0({js(vid)}) + 0.1"
+        qs = list(dict.fromkeys(q for q in re.findall(r'"([^"]+)"', sc.get("desc", "") + " " + seg) if q.upper() == q and re.search(r"[A-Z]", q)))
+        cl = caps_list(re.sub(r'"[^"]*"', "", sc.get("desc", "") + " " + seg))
+        band = next((x for x in cl if x != tagtxt), None)
+        dl = ", ".join(f"[{t0} + {0.4 + 0.5 * i:.2f}, {js(q)}]" for i, q in enumerate(qs[:3]))
+        under = f"{PRE}Wide.draw(c, t); " if pe else f"paperB(c, {seed + 1}); "
+        B_(f"// {vid}: CARD (tplCard): a card slides in over the view{': ' + ' / '.join(qs[:3]) if qs else ''}")
+        B_(f"const {nm} = tplCard({{ t0: {t0}{(', band: { text: ' + js(band) + ' }') if band else ''}, lines: [{dl}], seed: {seed} }});")
+        B_(f"const {nm}V = {{ draw: (c, t) => {{ {under}{nm}.draw(c, t); tplTag(c, t, {tag or 'null'}); }}, ev: (add, ev, S) => {{ {nm}.ev(add, ev, S); tplTagEv({tag or 'null'}, add, ev, S); }} }};")
+        hand.append(f"{vid}: the card's words (the source's exact words) and its backdrop: {seg[:220]}")
+        VIEWDEF[vid] = (f"{nm}V", "MOVE.push([1.0, 960, 540])", ""); events.append(f"{nm}V")
+    elif k == "cams":                   # the host's clue page: one drawer, a camera per view (tplCams); sizes alternate so no two cuts match
+        nums = [int(x) for x in re.findall(r"box(\d)", vid)]
+        if not nums:
+            bm = re.search(r"\bbox(?:es)?\b(.{0,40})", text)
+            nums = [int(x) for x in re.findall(r"\b([1-5])\b", "box " + bm.group(1))] if bm else []
+        low = (sc.get("kind", "") + " " + seg[:30]).lower()
+        if nums:
+            ys = [BOXN(i)[1] for i in nums if 1 <= i <= 5] or [540]
+            z = 1.6 if len(nums) > 1 else cam_z[0]; cam_z[0] = 1.9 if cam_z[0] == 2.4 else 2.4
+            mv = f"MOVE.push([{z}, 1380, {round(sum(ys) / len(ys))}])"
+        elif "wide" in low: mv = "MOVE.push([1.0, 960, 540])"
+        elif "medium" in low: mv = "MOVE.push([1.45, 760, 560])"
+        else: mv = "MOVE.push([1.9, 960, 540])"
+        CAMS[vid] = mv; VIEWDEF[vid] = ("CAMS", "", "")
+        hand.append(f"{vid}: on the page: {seg[:240]}")
     else:
+        k = "hand"
         VIEWDEF[vid] = (None, "{ a: [1.0, 960, 540], b: [1.0, 960, 540] }", "")
         hand.append(f"{vid}: WHOLE VIEW (no template recognised): {sc.get('kind', '')}: {sc.get('desc', '')} | plan: {seg[:300]}")
     used[vid] = k
@@ -301,6 +409,9 @@ if desk_cast:
     L("Object.assign(CAST, { " + ", ".join(f"{nm2}: {{ skin: '{p[0]}', hair: '{p[1]}', top: '{p[2]}', tie: '{p[3]}', legs: '{p[4]}' }}" for nm2, p in zip(desk_cast, pal * 3)) + " });")
     L("Object.assign(CASTDEF, { " + ", ".join(f"{nm2}: {p[5]}" for nm2, p in zip(desk_cast, pal * 3)) + " });")
     L("Object.assign(SEED, { " + ", ".join(f"{nm2}: {7900 + i}" for i, nm2 in enumerate(desk_cast)) + " });")
+if pe and QUIET:
+    L(f"\n// the place's walkers / taxi stay out of the board closes and the host pop-ups (extras: false while one of these is on)")
+    L(f"const {CAP}_QUIET = {json.dumps(QUIET)};")
 if pe:
     L("\n// ---------- the place (every view of it draws the same world; the block's gags go in far / near) ----------")
     L(f"const {PRE}Place = {pe};")
@@ -310,9 +421,15 @@ if pe:
     L(f"const {PRE}Wide = tplWide({{ place: {PRE}Place, far: {PRE}Far, near: {PRE}Near }});")
 L("\n// ---------- the templates ----------")
 lines += body
+if CAMS:
+    L("\n// ---------- the host's page: ONE drawer, every view a camera on it (tplCams); boxes 1-5 at [1000, 280 + i * 124, 760, 104] ----------")
+    L(f"// HAND: the page as the last block / part left it (copy the reference block's page drawer under {PRE}) + this block's doodles, washes, the line, the host")
+    L(f"const {PRE}Page = (c, t) => {{ paperB(c, 6); {'; '.join(page_parts)} }};")
 L("\n// ---------- the views ----------")
+if CAMS: L(f"tplCams({PRE}Page, {{ " + ", ".join(f"{v}: {m}" for v, m in CAMS.items()) + " });")
 for vid in IDS:
     nm, mv, ex = VIEWDEF[vid]
+    if nm == "CAMS": continue
     if nm: L(f"tplUse({js(vid)}, {nm}, {mv}{ex});")
     else: L(f"VIEWS[{js(vid)}] = {{ mv: {mv}, draw: c => paperB(c, 6) }};   // HAND: the whole view")
 # the sounds of bundles tplUse does not register (the board drawn inside the wide, the host)

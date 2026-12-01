@@ -214,3 +214,27 @@ function tplCard(o) { const sd = o.seed || 7200, X = o.x ?? 1215, Y = o.y ?? 330
 // ---------- 10. CAMERAS: one drawer, many views (the host's clue page, a place drawn once for a block: 10 % of views are camera-only entries) ----------
 // tplCams(draw, { view_id: mv, … }, extra) -> every view gets the same draw (and extra: ppl, host …). Alternate sizes so no two cuts match (no jump cuts).
 function tplCams(draw, cams, extra = {}) { for (const id in cams) VIEWS[id] = { mv: cams[id], draw, ...extra }; }
+
+// ---------- 11. CHART: a flip-chart easel (or a bare paper panel) with bars that spring up on their words (Part 6 E bkEasel + bkSalesPg; charts 3.5 % of views) ----------
+// o: x0 x1 y0 y1 (the paper: 1300 1800 380 800), easel (true: legs + top bar + tray; false: the paper alone, e.g. on a page or a wall),
+//    title { text, col } (written on at the top), bars [{ label, h (px at full), col, t (it springs up at t; null = already up) }, …],
+//    axis (y of the base line, default y1 - 100), cue { text, t, x, y, approx } (a cue over the view), mark { t, i } (a dashed coral box + ? over bar i), seed.
+function tplChart(o) { const x0 = o.x0 ?? 1300, x1 = o.x1 ?? 1800, y0 = o.y0 ?? 380, y1 = o.y1 ?? 800, sd = o.seed || 7300, ax = o.axis ?? y1 - 100, B = o.bars || [];
+  const bw = Math.min(90, (x1 - x0 - 120) / Math.max(1, B.length) * 0.6), gap = (x1 - x0 - 80) / Math.max(1, B.length), bx = i => x0 + 40 + gap * (i + 0.5) - bw / 2;
+  const hAt = (b, t) => { if (b.t == null) return b.h; const p = clamp((t - b.t) / 0.75); return p <= 0 ? 0 : b.h * (1 - Math.exp(-6 * p) * Math.cos(9 * p)); };
+  function draw(c, t) { const tc = twos(t);
+    if (o.easel !== false) { mshape(c, q => capsule(q, (x0 + x1) / 2, y1 - 10, (x0 + x1) / 2 + 2, 878, 6, 6), '#B08A5E', { seed: sd, dx: 1, dy: 1, lw: 2.2 });
+      mshape(c, q => { capsule(q, x0 + 40, y0 - 20, x0 + 8, 915, 8, 8); capsule(q, x1 - 40, y0 - 20, x1 - 8, 915, 8, 8); }, WOOD, { seed: sd + 1, dx: 2, dy: 1 });
+      shadowE(c, x0 + 8, 917, 26, 5, 0.18); shadowE(c, x1 - 8, 917, 26, 5, 0.18); }
+    mshape(c, q => q.rect(x0, y0, x1 - x0, y1 - y0), '#FFFFFF', { seed: sd + 2, dx: 3, dy: 2 });
+    if (o.easel !== false) { mshape(c, q => q.rect(x0 - 12, y0 - 14, x1 - x0 + 24, 22), PT.slate, { seed: sd + 3, dx: 1, dy: 1 });
+      mshape(c, q => q.rect(x0 - 6, y1, x1 - x0 + 12, 14), WOOD, { seed: sd + 4, dx: 1, dy: 1 }); }
+    if (o.title) mtext(c, o.title.text, (x0 + x1) / 2, y0 + 60, 44, o.title.col || PB.mint, { seed: sd + 5 });
+    mshape(c, q => { q.moveTo(x0 + 40, ax); q.lineTo(x1 - 30, ax); }, null, { seed: sd + 6, lw: 4 });
+    B.forEach((b, i) => { const h = hAt(b, tc); if (h > 1) mshape(c, q => q.rect(bx(i), ax - h, bw, h), b.col || PB.teal, { seed: sd + 10 + i * 3, dx: 2, dy: 1, lw: 3 });
+      if (b.label) mtext(c, b.label, bx(i) + bw / 2, ax + 36, 26, null, { seed: sd + 11 + i * 3, passes: 1 }); });
+    const M = o.mark; if (M && t >= M.t) at(c, bx(M.i) + bw / 2, ax, pop(clamp((t - M.t) / 0.3)), q => { q.save(); q.setLineDash([10, 8]); q.strokeStyle = PB.coral; q.lineWidth = 4;
+      q.strokeRect(-36, 4, 72, 82); q.restore(); mtext(q, '?', 0, 62, 46, PB.coral, { seed: sd + 40 }); });
+    if (o.cue) tplTag(c, t, { style: 'cue', size: 64, x: 640, y: 300, seed: sd + 41, ...o.cue }); }
+  return { draw,
+    ev(add, ev, S) { B.forEach(b => b.t != null && add(b.t, S.badge, -22)); if (o.mark) add(o.mark.t, S.write, -22); if (o.cue) ev.push(...cueEvents([{ t: o.cue.t }])); } }; }

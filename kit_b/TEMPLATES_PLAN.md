@@ -59,3 +59,13 @@ Object.assign(VIEWS, Object.fromEntries(['tower_grey', 'calendar_5', 'board_82',
   Main-chat look: fixer skipped 2 sheets (rechecked: 0 rows) and the helper had swapped the row's "3,378,378 SHARES EACH" cue (restored).
   Open taste points for the owner: square gags differ (bunting + sweeper, less confetti), an2 smiles under BUY (approved: deadpan).
 - Owner sheet: `vid4 (Anthropic)/host/p6k/out/templates_owner/owner_sheet.jpg`. Agents scene-block (1b) / scene-fix (6) edited, conditional on a DRAFT.
+
+## Status 2 Dec, later (levers 1-2, owner: "go ahead"; nothing committed)
+- Lever 1: `.claude/agents/scene-block.md` Budget section (one pack read, ONE kitdoc call, edits in 1-2 batches, blockcheck in the foreground,
+  all sheets in one look, no full stills, ~100K cap that hands unchecked items on). Lever 2: draft.py grows (plan only, tplCams clue pages,
+  tickers, new `tplChart`, doc/card branches that were counted but fell to HAND, wide + tag, extras off in board/host views);
+  frame_hash 318 frames 0 differ. Part 6 dry run: 48 (true; the old log said 52) -> 75 of 108 views templated.
+- Block K in p6k (trial 2): draw 1.6M (19 steps, peak 110K) + fix 0.8M (Sonnet) = **2.4M** vs 3.3M / 5.6M. Blockcheck 0 rows; main-chat
+  look: wall chart in `banks` turned to 'down' (it rose while the price slides). Saved: p6_slide.templates1.js (+ notes).
+  Owner sheet: `vid4 (Anthropic)/host/p6k/out/templates_owner/owner_sheet_v2.jpg`. Taste for the owner: the new K's gag is a sinking balloon +
+  confetti (the approved K has the sweeper + bunting), so the square is quieter.
