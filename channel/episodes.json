@@ -1,0 +1,50 @@
+{
+ "about": "Billion Counter episodes in upload order, for check_host.py H7 (PIPELINE_HOST.md §11): each new script must differ from each of the last 3 in shape, opening type and ending type, with a new running gag. Shapes are the §11 numbers (11 = follow the money, added 4 Dec 2026). Openings: stakes-number, paradox, cold-open-gag, end-first, myth-scribbled, everyday-object, two-numbers. Endings: opening-image, verdict-question, open-question, where-now, joke-lesson, lessons-list. A script's own '# SHAPE: / # OPENING: / # ENDING: / # GAG:' header lines win over its entry here.",
+ "episodes": [
+  {
+   "n": 1,
+   "folder": "vid1 (NVIDIA)",
+   "shape": 1,
+   "opening": "stakes-number",
+   "ending": "opening-image",
+   "gag": null,
+   "source": "shape: PIPELINE_HOST.md §11 ('vid1 NVIDIA = shape 1'); opening: vid4 script header ('vid1-3 all opened on a stakes number'); ending: BEATS.md 'Back to the Denny's booth'. Narrator format, no running gag (motif only)."
+  },
+  {
+   "n": 2,
+   "folder": "vid2 (Warren Buffett)",
+   "shape": 1,
+   "opening": "stakes-number",
+   "ending": "opening-image",
+   "gag": null,
+   "source": "read from BEATS.md on 26 Nov, owner to confirm: cold open $1.22T then 'spin back' to $0.25 (peak, then rewind); ending 'Back to the $31,500 Omaha house'. Narrator format, motif only."
+  },
+  {
+   "n": 3,
+   "folder": "vid3 (Apple)",
+   "shape": 1,
+   "opening": "stakes-number",
+   "ending": "opening-image",
+   "gag": null,
+   "source": "read from BEATS.md on 26 Nov, owner to confirm: cold open counter $5.096T -> $1.68B; 'Ending pays off the opening: the garage'. Narrator format, motifs only."
+  },
+  {
+   "n": 4,
+   "folder": "vid4 (Anthropic)",
+   "shape": 6,
+   "opening": "paradox",
+   "ending": "verdict-question",
+   "gag": "doug",
+   "source": "owner decision 26 Nov (shape 6, The puzzle, HANDOFF.md); opening, ending and gag from the v2.0 host script header (26 Nov). Not uploaded yet."
+  },
+  {
+   "n": 5,
+   "folder": "vid5 (OpenAI)",
+   "shape": 11,
+   "opening": "everyday-object",
+   "ending": "where-now",
+   "gag": "burn-meter",
+   "source": "owner approved 4 Dec 2026 (BEATS.md v3: \"Looks good\") (shape 11, Follow the money; opening 'every time you hit Enter, someone pays'; ending: where the cash stands now + the runway clock; gag: the burn meter). Not uploaded yet."
+  }
+ ]
+}

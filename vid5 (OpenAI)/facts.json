@@ -1,0 +1,686 @@
+{
+ "about": "OpenAI (Billion Counter ep. 5, 'OpenAI Is (Finally) Getting What It Deserves'). Round 2 blind fact check, 4 Dec 2026: every quote and number below was re-checked on the live page (raw text, grep) unless a claim says otherwise; see FACTCHECK.md. Each claim has a verdict (confirmed / relabel / cut), a label (company / filing / court / reported / projected / our arithmetic) and 'checked'. 'relabel' = keep, but say it as reported, projected or our arithmetic. Cut claims keep their ids and carry a cut_reason. Sources by short name: SOURCES.md. Conflicts: research/open_questions.md and FACTCHECK.md. Money figures change fast: the 1 Dec 2026 reports (burn, funding round) may be out of date by render day.",
+ "claims": [
+  {
+   "id": "F01",
+   "claim": "A. 11 Dec 2015: OpenAI launches as a non-profit AI research company with a goal to benefit humanity 'unconstrained by a need to generate financial return'. Named funders (incl. Sam Altman, Greg Brockman, Elon Musk, Reid Hoffman, Peter Thiel, AWS, Infosys, YC Research) 'have committed $1 billion, although we expect to only spend a tiny fraction of this in the next few years' (a pledge). Company's own announcement. Sources: OAI-2015.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F02",
+   "claim": "A. Pledged vs given: OpenAI's tax filings show total donations to the non-profit of $133.2 million for 2015 through 2021, most before 2019 (TechCrunch analysis of filings, 17 May 2023). Our arithmetic: $133.2M / $1,000M = 13.3% of the $1 billion pledged. 2021 donations alone were $3,066. Sources: TC-MUSK (total $133.2 million, 2015-2021; '2021 donations: $3,066').",
+   "verdict": "confirmed",
+   "label": "filing",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F03",
+   "claim": "A. Musk's share: Musk's own claims shrank from about $100M (Mar 2023) to 'some number on the order of $50 million' (CNBC interview). TechCrunch could trace about $15M to him in tax filings ($10M via YC.org in 2016, likely ~$5M more in 2017, plus Tesla vehicles worth $248,295 in 2017 and $14,105 of upgrades in 2018); its maximum-possible estimate is about $57.4M (= $133.2M total minus $75.8M of identified non-Musk gifts; our reading of TechCrunch's arithmetic). Press analysis of filings, not a court finding. Sources: TC-MUSK.",
+   "verdict": "confirmed",
+   "label": "filing",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F04",
+   "claim": "A. Other early money: YC Research was named a 2015 funder but never gave a dollar; Open Philanthropy gave $30M in three $10M gifts (2017-2019); Altman's gifts totalled $3,784,637 including a loan later forgiven (all per TechCrunch's reading of tax filings). OpenAI spent $2.3M (2016), $7.9M (2017) and $30.6M (2018) on cloud computing. Sources: TC-MUSK.",
+   "verdict": "confirmed",
+   "label": "filing",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F05",
+   "claim": "A. 11 Mar 2019: OpenAI creates OpenAI LP, a hybrid it calls a 'capped-profit' company. 'Returns for our first round of investors are capped at 100x their investment'; the mission is put 'ahead of generating returns for investors'. Company's own post. Sources: OAI-LP.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F06",
+   "claim": "A. 22 Jul 2019: 'Microsoft is investing $1 billion in OpenAI' and 'will become our exclusive cloud provider' (Azure). Company's own post. The Register (12 Nov 2025) says OpenAI pays Microsoft a 20 percent revenue share under 'the company's initial $1 billion tie-up in 2019' (reported). Sources: MSFT-2019, REG-SPEND.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F07",
+   "claim": "A. 23 Jan 2023: Microsoft announces 'the third phase of our long-term partnership with OpenAI through a multiyear, multibillion dollar investment'; the post says it 'follows our previous investments in 2019 and 2021'. No dollar figure is given for 2021 or 2023. Azure is 'OpenAI's exclusive cloud provider'. Sources: MSFT-2023.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F08",
+   "claim": "A. Jan 2023, reported terms (Semafor, 9 Jan 2023, 'people familiar'; 'The terms and the investment amount could change, and the deal could fall apart'): Microsoft would invest $10 billion at a $29 billion valuation; it would get 75% of OpenAI's profits until it recoups its investment, after which Microsoft would hold 49%, other investors 49% and the non-profit 2%. Talks report, not confirmed final terms. Sources: SEMAFOR-2023.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F09",
+   "claim": "A. Microsoft's own filing, quoted by The Register (29 Oct 2025): 'We have an investment in OpenAI Global, LLC ... and have made total funding commitments of $13 billion, of which $11.6 billion has been funded as of September 30, 2025.' Filing text; The Register says the $11.6B funded figure is new. Sources: REG-MSFT.",
+   "verdict": "confirmed",
+   "label": "filing",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F10",
+   "claim": "A. 2 Oct 2024: OpenAI raises $6.6 billion at a $157 billion post-money valuation, led by Thrive Capital (about $1.3B per NYT). Microsoft 'reportedly invested a little less than $1 billion', Nvidia pledged $100 million and SoftBank $500 million (WSJ, reported). Total and valuation: company announcement via TechCrunch; investor splits: reported. Sources: TC-2024.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F11",
+   "claim": "A. 31 Mar 2025: OpenAI's round of up to $40 billion at a $300 billion valuation, led by SoftBank (SoftBank's own release: 'up to $40.0 billion committed on March 31, 2025'). Reported structure (Bloomberg via Fortune, 1 Apr 2025): SoftBank invests $7.5B initially (plus $2.5B from a syndicate), then a second tranche of $30 billion by end-2025 ($22.5B SoftBank + $7.5B syndicate); if restructuring was not completed by year-end SoftBank could cut its total contribution to $20B from $30B. Sources: FORT-2025, SB-2025.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F12",
+   "claim": "A. 31 Dec 2025: SoftBank says it completed an additional $22.5 billion investment in OpenAI on 26 Dec 2025 (US time) at the second closing of its March 2025 commitment; with $11.0 billion from other co-investors 'the final aggregate commitment of $41.0 billion has now been fully funded'; SoftBank's stake is 'approximately 11%'. Our arithmetic: $7.5B + $22.5B = $30B from SoftBank. Sources: SB-2025.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F13",
+   "claim": "A. 2 Oct 2025: AP via CTV headline: 'OpenAI now worth US$500 billion'. The CTV page text opened gives only the headline; the employee share-sale structure and size are not on it (Reuters, via The Star, says only that in Aug 2025 OpenAI was in early talks about a stock sale for employees valuing it at about $500B). Do not give a sale size. Sources: CTV-500, REUTERS-H1.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F14",
+   "claim": "A. 28 Oct 2025 (date per Microsoft's post): OpenAI completes its for-profit recapitalization. OpenAI's structure page: the OpenAI Foundation 'holds a 26% equity stake in OpenAI Group' (about $130 billion at the then valuation), holds a warrant for more shares if a share-price milestone is reached, and 'appoints all members of the board of directors of OpenAI Group'. Microsoft holds 'roughly 27%'; the remaining 47% is held by current and former employees and investors. Company figure. Sources: OAI-STRUCT ('26% equity stake'; 'roughly 27%'), MSFT-2025.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F15",
+   "claim": "A. 28 Oct 2025, Microsoft's own post: 'valued at approximately $135 billion, representing roughly 27 percent on an as-converted diluted basis'; OpenAI 'has contracted to purchase an incremental $250B of Azure services'; Microsoft 'will no longer have a right of first refusal to be OpenAI's compute provider'; Microsoft's IP rights 'are extended through 2032'; the revenue share agreement 'remains until the expert panel verifies AGI, though payments will be made over a longer period of time'. Sources: MSFT-2025.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F16",
+   "claim": "A. 27 Feb 2026: OpenAI announces $110 billion of new funding against a $730 billion pre-money valuation: $50B Amazon, $30B Nvidia, $30B SoftBank; 'the round remains open'. OpenAI says only that the additional $35 billion of Amazon's money 'will arrive in the coming months when certain conditions are met'; The Information had reported it could be contingent on AGI or an IPO by year-end (reported). TechCrunch notes much of the total may be services, not cash (split not disclosed). Sources: TC-2026-02.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F17",
+   "claim": "A. 31 Mar 2026: OpenAI says 'Today, we closed our latest funding round with $122 billion in committed capital at a post money valuation of $852 billion'; 'anchored by our strategic partners Amazon, NVIDIA, and SoftBank' (with Microsoft); 'over $3 billion from individual investors'; revolving credit facility expanded to 'approximately $4.7 billion'. 'Committed' capital, not cash received. Sources: OAI-122B.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F18",
+   "claim": "A. How much of the $122B was cash on day one is disputed analysis, not a filing: SaaStr (Jason Lemkin) estimates about $37 billion immediate, with Amazon about $15B upfront, Nvidia's $30B 'primarily compute capacity' and SoftBank's $30B in three quarterly $10B tranches through 2026. Author's analysis, unverified by OpenAI. Sources: SAASTR ('Nvidia's $30 billion is primarily compute capacity'; 'about $37 billion in immediate capital').",
+   "verdict": "cut",
+   "label": "blog estimate",
+   "checked": "2026-12-04",
+   "cut_reason": "Only trace is a SaaStr blog post (Jason Lemkin): 'by most estimates' about $37B immediate capital, no named outlet or filing. Blog analysis, not a news report; not used. Say only that OpenAI calls the $122B 'committed capital'."
+  },
+  {
+   "id": "F19",
+   "claim": "A. 8 Jun 2026: OpenAI posts 'We recently submitted a confidential S-1 ... We have not decided on timing yet; it may be a while' (CNBC quotes the whole post). Last primary valuation $852B post-money (TechCrunch); a retail secondary market (Forge Global) recorded OpenAI near $880B in April (TechCrunch). CNBC (22 Oct 2026): CFO Sarah Friar told employees in August the company 'will be a public company in 2027'; the next month Altman said 'right now would be an ill-advised moment to go public'. Sources: CNBC-IPO, TC-IPO, CNBC-UAE.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F20",
+   "claim": "A. 22 Oct 2026 (CNBC, 'people familiar'): OpenAI 'is close to finalizing an up to $30 billion funding round at a $1.25 trillion pre-money valuation' (does not include new capital), led by UAE investors and Coatue, 'positioned as an opportunistic bridge ahead of a potential IPO'. 7 Nov 2026 (Bloomberg via Nairametrics, reported): about $11 billion wired 6 Nov as a first close at $1.25 trillion; the round 'could reach as much as $20 billion'; OpenAI had first aimed for at least $30B at about $1.4T and cut the target to $15-20B. No page says the round has fully closed. Sources: CNBC-UAE, NAIRA-11B.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F21",
+   "claim": "A. 1 Dec 2026 (CoinDesk, citing the Financial Times): 'OpenAI is struggling to close a private funding round of up to $20 billion', 'lowering its fundraising target from $30 billion to as much as $20 billion'; CoinDesk (no attribution given) adds the company initially sought $30B at 'at least $1.4 trillion' in September, has cut the target to $1.25 trillion, pushed its IPO to the first half of 2027 and 'plans to tap debt markets'. PYMNTS (citing the FT, 1 Dec) also says OpenAI has been struggling to wrap up a $20 billion round. Likely to change; re-check on render day. Sources: COINDESK, PYMNTS-45B.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F22",
+   "claim": "A. Debt: FT (28 Nov 2025, via Irish Times): OpenAI 'has little debt on its own balance sheet, according to people close to the company' and has a $4 billion credit facility with US banks, secured in 2024, 'yet to draw'; its data-centre partners are on course to amass almost $100 billion of borrowing tied to OpenAI (FT analysis; SoftBank, Oracle and CoreWeave have borrowed at least $30B). In Mar 2026 OpenAI says it expanded the revolver to 'approximately $4.7 billion' (company). Sources: IRISH-DEBT, OAI-122B.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F23",
+   "claim": "A. Foundation money out: Fortune/AP (25 Mar 2026): the OpenAI Foundation 'pledged Tuesday to grant out $1 billion over the next year' (life science and health research; mitigating AI impacts on jobs, economy, mental health); it follows 'a commitment to spend $25 billion to support similar causes' the Foundation made in October 2025 'without providing a time frame'. Sources: FOUND-SEARCH.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F24",
+   "claim": "B. 2024 (NYT via Fortune, 28 Sep 2024; REPORT of documents seen by NYT): OpenAI expected 2024 revenue of $3.7 billion and a loss of $5 billion, 'which doesn't include equity-based compensation'; its biggest cost is computing power from Microsoft. TechCrunch (2 Oct 2024), citing The Information: OpenAI has spent roughly $7 billion on model training and $1.5 billion on staffing. Sources: FORT-2024, TC-2024.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F25",
+   "claim": "B. The Register (12 Nov 2025): internal Microsoft documents obtained by blogger Ed Zitron show OpenAI spent $8.7 billion serving models (inference) on Azure in the first three quarters of 2025, 'more than double the $3.7 billion' reportedly spent in 2024. The FT also saw the documents; a Microsoft spokesperson said 'the numbers aren't quite right'. Our arithmetic: $8.7B / $3.7B = 2.35x. Unverified leak. Sources: REG-SPEND.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F26",
+   "claim": "B. Revenue share to Microsoft: OpenAI pays Microsoft a 20% revenue share under the 2019 deal; leaked documents show $454.7M received in H1 2025 and $865.9M through the quarter ended 30 Sep 2025 (The Register, reported; the $865.9M is Microsoft's share of sales through the quarter ended 30 Sep). TechCrunch (7 May 2025, from The Information, reported): OpenAI 'currently has an agreement to share 20% of its top line with Microsoft' and told investors it expects to share 10% of revenue with business partners later (the end year is on the paywalled original). Sources: REG-SPEND ('a 20 percent revenue share'; '$865.9 million'), TC-SHARE.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F27",
+   "claim": "B. H1 2025 (The Information via Reuters, 30 Sep 2025; REPORT from shareholder disclosures; 'Reuters could not immediately verify'): revenue about $4.3 billion ('about 16% more than it generated all of last year'), cash burn $2.5 billion, R&D $6.7 billion, about $17.5 billion in cash and securities at period end; full-year targets $13 billion revenue and $8.5 billion burn. Sources: REUTERS-H1.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F28",
+   "claim": "B. 2025 full-year (leaked audited statements, not published by OpenAI; Ed Zitron's newsletter says the FT verified them): revenue $13.07 billion, cost of revenue $7.5B, R&D $19.18B, sales and marketing $5.73B, G&A $1.57B, total costs $34B, loss from operations $20.92 billion (RTTNews, free outlet, states the revenue, cost lines and the $20.92B). Net loss: attributable to OpenAI about $38.5 billion (Gizmodo; RTTNews 'nearly $39 billion'; TNW 'around $39bn'), including a one-time non-cash $41.55 billion fair-value loss on convertible interests/warrants from the for-profit conversion (Gizmodo, Zitron). FT via TNW (16 Jun 2026): 'OpenAI spent $34bn in 2025, more than two and a half times what it took in'; about $19bn on R&D, close to $6bn on sales and marketing; revenue $13bn 'ahead of the company's own internal target of $10bn'. The '$17.2B to Microsoft' figure is Zitron-only: cut. Sources: RTT-2025, GIZMODO, TNW-34B, ZITRON (cross-check only).",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F29",
+   "claim": "B. Our arithmetic on 2025: $13.07B revenue - $34B costs = -$20.93B, matching the reported $20.92B loss from operations. Three loss numbers circulate for 2025 and measure different things: (1) loss from operations $20.92B (RTTNews, leaked statements); (2) net loss attributable to OpenAI about $38.5B, inflated by a one-time non-cash $41.55B fair-value loss from the for-profit conversion (total net loss before noncontrolling interests was $60.35B per Zitron); (3) 'about $8 billion' = FT via Gizmodo/TNW/RTTNews, 'once you strip out all of the stuff that should be one-time costs' (measure unclear: Gizmodo says losses, TNW 'operating loss', RTTNews 'net loss'; it cannot be rebuilt from the statements, and $8.78B was the 2024 operating loss). Say only the first two, each named. Sources: RTT-2025, GIZMODO, TNW-34B.",
+   "verdict": "relabel",
+   "label": "our arithmetic",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F30",
+   "claim": "B. Microsoft's filing as read by The Register (29 Oct 2025): net losses from investments in OpenAI decreased Microsoft's quarter net income by '$3.1 billion' (quarter to 30 Sep 2025). The Register's inference of an OpenAI loss of 'about $11.5 billion' (at a 27% stake) does not hold: the stake was 32.5% during that quarter (WSJ per The Register), and $3.1B / 0.325 = $9.5B; the Register's 'more than $12 billion' does not reproduce either. Use only the $3.1B hit. Sources: REG-MSFT.",
+   "verdict": "relabel",
+   "label": "filing",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F31",
+   "claim": "B. Stock-based pay (WSJ via Fortune, Feb 2026; REPORT from investor materials): average stock-based compensation hit '$1.5 million among its roughly 4,000 employees in 2025'; about 46.2% of annual revenue. Our arithmetic: $1.5M x 4,000 = about $6 billion (not a reported total). Sources: FORT-SBC ('$1.5 million among its roughly 4,000 employees').",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F32",
+   "claim": "B. Compute deals, Stargate: Jan 2025 White House commitment 'to invest $500 billion into 10 gigawatts of AI infrastructure in the U.S. over the next four years'; 22 Jul 2025 Oracle agreement 'to develop 4.5 gigawatts of additional Stargate data center capacity', bringing it to 'over 5 gigawatts ... under development' (OpenAI). The $300 billion, roughly five-year Oracle contract value comes from the WSJ as relayed by SiliconAngle (10 Sep 2025), which also says OpenAI 'has not revealed the specifics'; reported, not an OpenAI figure. Sources: OAI-ORACLE, SILICONANGLE-ORACLE.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F33",
+   "claim": "B. Compute deals, Nvidia (22 Sep 2025): a 'letter of intent' to deploy 'at least 10 gigawatts of NVIDIA systems'; 'NVIDIA intends to invest up to $100 billion in OpenAI progressively as each gigawatt is deployed'. Company announcement, intent only. In Feb 2026 Nvidia was named for $30B in the round (F16). Sources: OAI-NVDA, TC-2026-02.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F34",
+   "claim": "B. Compute deals, AMD (6 Oct 2025): a '6 gigawatt agreement'; AMD issued OpenAI a warrant for 'up to 160 million shares of AMD common stock' vesting on milestones. No dollar value stated on the page. Sources: OAI-AMD ('6 gigawatt agreement'; 'up to 160 million shares').",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F35",
+   "claim": "B. Compute deals, Broadcom (13 Oct 2025): '10 gigawatts of custom AI accelerators' designed by OpenAI; racks from the second half of 2026 to about end-2029. No dollar figure on the page; press tallies that price it (e.g. $350B) are estimates and not used. Sources: OAI-AVGO ('10 gigawatts of custom AI accelerators').",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F36",
+   "claim": "B. Compute deals, Amazon (3 Nov 2025, Amazon's own post): 'this new $38 billion agreement, which will have continued growth over the next seven years', with 'hundreds of thousands' of NVIDIA GB200 and GB300 GPUs. Larger AWS totals (e.g. $138B in one tracker) are not on a primary page. Sources: AWS-38B.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F37",
+   "claim": "B. Compute deals, CoreWeave: contract value 'up to $11.9 billion' (Mar 2025), 'an expanded agreement worth up to $4 billion' (May 2025), plus up to $6.5 billion (25 Sep 2025); 'total contract value with OpenAI up to approximately $22.4 billion' (CoreWeave press release; the 8-K itself was blocked). Our arithmetic: 11.9 + 4 + 6.5 = $22.4B. 'Up to' ceilings. Sources: CRWV-PR.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F38",
+   "claim": "B. Microsoft Azure: as part of the Oct 2025 deal OpenAI agreed to buy an 'incremental $250B of Azure services' (Microsoft's own post). Sources: MSFT-2025 ('incremental $250B of Azure services').",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F39",
+   "claim": "B. Total commitments, three versions: Altman on X, 6 Nov 2025: 'We are looking at commitments of about $1.4 trillion over the next 8 years' (company statement, via TechCrunch); OpenAI told investors in Feb 2026 it targets roughly $600 billion of total compute spend by 2030 (CNBC, reported); a July 2026 internal presentation had roughly $856 billion on computing infrastructure through 2030 (FT via Tech Times, reported). A '$750 billion' figure appears on a 24/7 Wall St. page with no attribution: cut. These measure different things and years; none is a filing. Sources: TC-ALTMAN, CNBC-UAE, TECHTIMES-278.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F40",
+   "claim": "B. Cost-of-compute and margin claims: Fortune (21 Dec 2025, from The Information 'citing a person familiar with the figures'; OpenAI said it didn't release the figures): OpenAI's 'compute margin' (revenue after the cost of running models for paying users) reached 70% in October 2025, up from 52% at end-2024. Altman, Aug 2025 (at a dinner with reporters, as quoted by Simon Willison; Axios 15 Aug 2025 is the underlying report): 'We're profitable on inference. If we didn't pay for training, we'd be a very profitable company.' Sources: FORT-MARGIN ('70%'; '52%'), WILLISON-ALTMAN ('We're profitable on inference').",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F41",
+   "claim": "B. Legal: Musk v. OpenAI. 18 May 2026: 'nine California jurors returned a unanimous verdict that his lawsuits had been filed too late'; Judge Yvonne Gonzalez Rogers said she was 'prepared to dismiss on the spot'. Musk's expert had put OpenAI's and Microsoft's wrongful gains at his expense at 'some $78.8 billion to $135 billion' (TechCrunch). Musk says he will file an appeal with the Ninth Circuit; his lawyer: 'One word: Appeal.' No damages paid. Other outlets' $130B-$150B figures were not opened. Sources: TC-MUSK-VERDICT.",
+   "verdict": "confirmed",
+   "label": "court",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F42",
+   "claim": "B. Legal costs elsewhere: AP (July 2026, via search summary, not opened) says the New York Times has spent more than $28 million suing AI companies; no OpenAI settlement with the NYT or authors was found. Compare: Anthropic's $1.5B author settlement (not OpenAI). Not used as an OpenAI cost. Sources: see open_questions.",
+   "verdict": "cut",
+   "label": "none",
+   "checked": "2026-12-04",
+   "cut_reason": "AP (July 2026) NYT-legal-cost figure never opened (search summary only); it is not an OpenAI cost and no OpenAI settlement was found. Not used."
+  },
+  {
+   "id": "F43",
+   "claim": "C. Annualized revenue (CFO Sarah Friar's post of 18 Jan 2026, company figure, via eWeek 19 Jan 2026): $2B ARR in 2023, $6B in 2024, 'more than $20 billion' in 2025; compute 0.2 GW (2023), 0.6 GW (2024), about 1.9 GW (2025). Altman on X, 6 Nov 2025: 'We expect to end this year above $20 billion in annualized revenue run rate' (TechCrunch). Run-rate is not booked revenue. Sources: EWEEK-ARR, TC-ALTMAN.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F44",
+   "claim": "C. Booked revenue: 2024 $3.7B (NYT-reported projection, Fortune) and, per the leaked 2025 statements, 2024 revenue $3.7B and 2025 revenue $13.07B (RTTNews); FT via TNW: 'revenue came in at $13bn, ahead of the company's own internal target of $10bn'. Our arithmetic: $13.07B / $3.7B = 3.5x. Sources: FORT-2024, RTT-2025, TNW-34B.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F45",
+   "claim": "C. Mar 2026 (company): 'now generating $2B in revenue per month', 'more than 900 million weekly active users', 'over 50 million subscribers'. Our arithmetic: $2B x 12 = $24B a year run-rate. Sources: OAI-122B ('$2B in revenue per month'; 'more than 900 million weekly active users'; 'over 50 million subscribers').",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F46",
+   "claim": "C. 2026 quarterly figures, none published by OpenAI. Q3 2026 revenue 'hit $10 billion for the first time', up nearly 50% from the prior quarter (Bloomberg Law, 11 Nov 2026, 'people familiar'; shared with investors on a call). Operating loss, two measures: $10.9 billion vs $10.1 billion in Q2, with an 'adjusted operating margin' of negative 109% vs negative 150% (WSJ, via Reuters and Unite.AI, 10 Nov 2026); and 'about $13.5 billion in operating losses last quarter, including stock-based compensation' (FT, via CoinDesk, 1 Dec 2026). Our reading: $10.9B is the adjusted figure and $13.5B includes stock pay. Q1/Q2 revenue and loss figures from a KuCoin blog ($5.7B/$6.7B; $9.3B/$12.3B) are cut. Sources: BGOV-Q3, UNITE-Q3, COINDESK.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F47",
+   "claim": "C. Run-rate and forecasts, late 2026. Reuters (Oct 2026, via Zawya; the FT first reported it): OpenAI told investors its annualized revenue for September was 'almost $50 billion', down from the 'approaching $70 billion' it had signalled earlier; OpenAI, unlike Anthropic, does not count cloud-partner sales. The Information (1 Dec 2026, via PYMNTS): OpenAI expects $35 billion of 2026 revenue and about $105 billion in 2027. FT via Tech Times: about $36B for 2026, $350B for 2030. An OODA Loop brief (4 Dec) claims '~$50B annualized at end-November, nearly 20% below its internal Q4 outlook' with no outlet named: cut. Sources: ZAWYA-50B, BGOV-50B, PYMNTS-45B, TECHTIMES-278.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F48",
+   "claim": "C. Ads: Jan 2026 plan puts ads on the free tier and the $8-a-month 'ChatGPT Go' plan (Irish Times, 27 Jan 2026). 31 Aug 2026 (OpenAI post): 'In less than 200 days after launch, ChatGPT Ads has reached $1 billion in annualized revenue run rate'; 'tens of thousands of advertisers'; 'available in over 40 countries'; 'Advertising does not influence the answers ChatGPT provides.' The Axios $2.5B/$100B ad projections were not opened: cut. Sources: OAI-ADS, IRISH-ADS.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F49",
+   "claim": "C. Users: 900 million weekly active users and 'over 50 million subscribers' (company, 31 Mar 2026); 'more than 1 billion weekly active users' (OpenAI ads post, 31 Aug 2026). The 800M figure (Oct 2025) was seen only as a headline: cut. No later subscriber figure found. Sources: OAI-122B, OAI-ADS.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F50",
+   "claim": "C. Company projections: Nov 2025 (WSJ documents via Fortune, 12 Nov 2025): OpenAI 'now expects to reach about $200 billion in annual revenue by 2030'. Altman, 6 Nov 2025: grow 'to hundreds of billion by 2030'. Jul 2026 presentation (FT via Tech Times): about $36B in 2026 rising to $350B in 2030; about $840B cumulative revenue. Targets revised repeatedly. Sources: FORT-PROJ, TC-ALTMAN, TECHTIMES-278.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F51",
+   "claim": "D. Loss history (leaked statements; OpenAI has not published accounts): 2024 revenue $3.7B, loss from operations $8.78B (RTTNews), net loss attributable to OpenAI $5.09B (Gizmodo/Zitron); 2025 revenue $13.07B, loss from operations $20.92B, net loss attributable about $38.5B (see F28/F29). Our arithmetic: 2025 loss per revenue dollar = $38.5B / $13.07B = $2.95 (net) or $20.92B / $13.07B = $1.60 (operating). Sources: RTT-2025, GIZMODO.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F52",
+   "claim": "D. Burn projections, 2026-2028. 1 Dec 2026 (The Information via PYMNTS; 'citing unnamed sources', OpenAI had not replied): OpenAI expects to burn $45 billion in cash in 2026, 'about 80% higher than what the company projected earlier in the year', and another $40 billion in 2027. 24/7 Wall St. (Yahoo, 2 Dec): the earlier figure was the $25 billion OpenAI estimated in February, and OpenAI has not confirmed $45B. TechCrunch (8 Jun 2026, citing WSJ): OpenAI 'projects burning $85 billion' in 2028. Fortune (12 Nov 2025, WSJ documents): roughly $74 billion of operating losses in 2028. Sources: PYMNTS-45B, YAHOO-45B, TC-IPO, FORT-PROJ.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F53",
+   "claim": "D. Cumulative: Fortune (12 Nov 2025): cash burn 'expected to reach $115 billion cumulatively through 2029, according to The Information'. FT (mid-Sep 2026, 'Bloomberg confirmed the same day', via Tech Times 20 Sep): a July 2026 internal presentation projects '$278 billion in negative free cash flow from 2026 through the end of 2030'. The '~$305B May 2026' comparison rests on a CryptoBriefing analysis: cut. Different periods and measures; do not add. Sources: FORT-PROJ, TECHTIMES-278.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F54",
+   "claim": "D. When cash-flow positive: Fortune (12 Nov 2025, WSJ documents): 'cash flow positive beginning in 2029 or 2030' and 'meaningful profits by 2030'. TechCrunch (8 Jun 2026): by its own projections OpenAI 'won't generate more cash than it spends for at least four more years' (reporter's paraphrase). The Decoder 2030/$39B item was not opened: cut. Sources: FORT-PROJ, TC-IPO.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F55",
+   "claim": "D. Cash on hand: end of Q3 2026, 'more than $100 billion in cash on its balance sheet' (The Information via PYMNTS, 1 Dec 2026; reported). The '$130B' version and the end-2025 'almost half of $50B assets' figure (Zitron only) are cut. 30 Jun 2025: about $17.5B in cash and securities (The Information via Reuters). Sources: PYMNTS-45B, REUTERS-H1.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F56",
+   "claim": "D. Published runway: FT-reported July 2026 presentation, via Tech Times: the March round is 'projected to be exhausted by approximately 2028' at planned spending (reported/projected, a second-hand summary). The SaaStr '2 to 2.5 years' is a blog estimate: cut. No company-stated runway exists. Sources: TECHTIMES-278.",
+   "verdict": "relabel",
+   "label": "projected",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F57",
+   "claim": "D. Our arithmetic, runway (checked): (1) Simple: $100B cash / $45B a year = 2.2 years; / $40B (2027) = 2.5 years. (2) Path: assume Q3-end cash of $100B; Q4 2026 burn = a quarter of $45B = $11.25B, leaving $88.75B; less $40B in 2027 leaves $48.75B; at the reported $85B burn for 2028 that lasts 0.57 of the year, i.e. late July 2028. Ignores new funding (the $11-20B round), debt, deferred Amazon/SoftBank tranches and revenue misses; 'more than $100B' is a floor. Illustrative, not a forecast. Inputs: PYMNTS-45B, TC-IPO.",
+   "verdict": "relabel",
+   "label": "our arithmetic",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F58",
+   "claim": "E. Burn meter, our arithmetic (checked): reported 2026 cash burn of $45 billion (The Information via PYMNTS, 1 Dec 2026; not confirmed by OpenAI). $45,000,000,000 / 31,536,000 s = $1,427 per second = $5.14 million per hour = $123.3 million per day. Cross-checks: 2025 operating loss $20.92B / 31,536,000 = $663 per second; Q3 2026 adjusted operating loss $10.9B / 7,948,800 s (92 days) = $1,371 per second ($13.5B incl. stock pay = $1,698 per second). Sources: PYMNTS-45B, RTT-2025, UNITE-Q3, COINDESK.",
+   "verdict": "relabel",
+   "label": "our arithmetic",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F59",
+   "claim": "F1. Officially: Dec 2015 non-profit, 'unconstrained by a need to generate financial return', $1 billion 'committed'. Numbers: TechCrunch's reading of tax filings shows $133.2 million donated 2015-2021 (13.3% of the pledge, our arithmetic) while the 2026 round was $122 billion 'committed' at an $852 billion post-money valuation. Sources: OAI-2015, TC-MUSK, OAI-122B.",
+   "verdict": "relabel",
+   "label": "our arithmetic",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F60",
+   "claim": "F2. Officially: mission 'ensure that artificial general intelligence benefits all of humanity', with returns capped (the first round at 100x) and the mission 'ahead of generating returns for investors' (Mar 2019). Numbers: Oct 2025 recapitalization leaves the Foundation with 26% and 'employees and investors' with 47%; the Foundation's stake was worth about $130B at the time. Sources: OAI-LP, OAI-STRUCT.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F61",
+   "claim": "F3. Officially (Altman, Aug 2025, at a reporters' dinner, as quoted by Simon Willison): 'We're profitable on inference. If we didn't pay for training, we'd be a very profitable company.' Numbers (leaked 2025 statements, reported): cost of revenue $7.5B, loss from operations $20.92B on $13.07B revenue; The Register's Azure inference spend of $8.7B in the first nine months of 2025 (Microsoft: 'the numbers aren't quite right'; the two figures do not reconcile, so do not set them side by side). Sources: WILLISON-ALTMAN, RTT-2025, REG-SPEND.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F62",
+   "claim": "F4. Officially (Altman on X, Jan 2025): 'I personally chose the price, and thought we would make some money' on the $200-a-month Pro plan; TechCrunch (5 Jan 2025): OpenAI is losing money on it. Numbers: Mar 2026 'over 50 million subscribers'; 2025 net loss attributable about $38.5B (leaked, reported). Sources: TC-PRO, OAI-122B, GIZMODO.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F63",
+   "claim": "F5. Officially (Altman at Harvard, 2024): 'ads-plus-AI is sort of uniquely unsettling to me' and, per the Irish Times, ads a 'last resort' for the business model (Windows Central and Tubefilter also quote 'uniquely unsettling'). DATE UNSETTLED: Irish Times says May 2024; Tubefilter says an October 2024 fireside chat; Windows Central (4 Dec 2024) calls it a 'recent' Harvard Business School interview. No transcript or video page found: say 'in 2024 at Harvard'. Numbers: Jan 2026 OpenAI announces ads for free and Go users; by 31 Aug 2026 ads hit a $1B run-rate (company), against a reported $45B burn for 2026. Sources: IRISH-ADS, WINCENTRAL, TUBEFILTER, OAI-ADS, PYMNTS-45B.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F64",
+   "claim": "F6. Officially (Altman on X, 6 Nov 2025): OpenAI neither has nor wants government guarantees for its data centres: 'governments should not pick winners or losers, and ... taxpayers should not bail out companies that make bad business decisions' (NBC News). CFO Sarah Friar had told a WSJ event she wanted 'the backstop, the guarantee that allows the financing to happen' (The Register, TechCrunch) and then wrote on LinkedIn 'OpenAI is not seeking a government backstop ... I used the word backstop and it muddied the point' (NBC). Numbers: Altman's own 'about $1.4 trillion over the next 8 years' of commitments vs more than $100B cash and $13.07B of 2025 revenue (our comparison). Sources: NBC-BACKSTOP, TC-BACKSTOP, REG-BACKSTOP, TC-ALTMAN.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F65",
+   "claim": "F7. Officially: 'The revenue share agreement remains until the expert panel verifies AGI' (Microsoft, Oct 2025) and the Foundation 'appoints all members of the board of directors of OpenAI Group'. Numbers: Microsoft holds roughly 27% worth about $135B; its first cheque was $1B in 2019 and its funded total is $11.6B (Microsoft filing via The Register): about 11.6x on paper (our arithmetic: $135B / $11.6B). Sources: MSFT-2025, OAI-STRUCT, REG-MSFT.",
+   "verdict": "relabel",
+   "label": "our arithmetic",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F66",
+   "claim": "F8. Officially (OpenAI ads post, 31 Aug 2026): 'Advertising does not influence the answers ChatGPT provides' and 'more than 1 billion weekly active users'. Numbers: only 'over 50 million subscribers' (Mar 2026), about 5.6% of 900M weekly users (our arithmetic: 50 / 900; figures from different dates), and an ad run-rate of $1B against an annualized revenue of almost $50B for September 2026 (Reuters; our comparison: about 2%). Sources: OAI-ADS, OAI-122B, ZAWYA-50B.",
+   "verdict": "relabel",
+   "label": "our arithmetic",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F67",
+   "claim": "F9. Officially (Friar's Jan 2026 post): a 'business that scales' with revenue and compute both about 3x a year. Numbers: revenue run-rate $6B (2024) to more than $20B (2025) vs reported 2026 burn of $45B, and Reuters' report that annualized revenue for September 2026 was almost $50B, below the 'approaching $70 billion' signalled earlier. Sources: EWEEK-ARR, PYMNTS-45B, ZAWYA-50B.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F68",
+   "claim": "F10. Officially: the IPO - 'We have not decided on timing yet' (June 2026) and Friar 'will be a public company in 2027' (Aug 2026). Numbers: the 1 Dec 2026 FT report (via CoinDesk) says OpenAI is struggling to close a round of up to $20B after cutting its target from $30B; CoinDesk adds a target valuation of $1.25 trillion (from at least $1.4 trillion) and an IPO pushed to H1 2027; FT via CoinDesk: Anthropic's Q3 operating loss $567 million vs OpenAI's about $13.5 billion including stock-based compensation ($10.9B on the adjusted measure). Sources: CNBC-IPO, CNBC-UAE, COINDESK.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F69",
+   "claim": "G. 2021 Microsoft investment: Microsoft's 23 Jan 2023 post says its multiyear, multibillion dollar investment 'follows our previous investments in 2019 and 2021'; Fortune/Bloomberg (23 Jan 2023): Microsoft 'already plowed $1 billion into OpenAI in 2019 and invested again in 2021'. The 2021 amount and date were never disclosed (no page found gives a figure; the '~$2B' sometimes quoted is unsourced: cut). Sources: MSFT-2023, FORT-2023-01.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F70",
+   "claim": "G. 2022 and 2023 (The Information, as relayed by free outlets): OpenAI's losses 'doubled to around $540 million' in 2022 (SiliconAngle, Decoder, Fortune), with 2022 revenue of 'just $28 million' (Fortune, 30 Aug 2023). 2023: only run-rates found - 'around $80 million a month', on track for $1 billion a year (Fortune, 30 Aug 2023, from The Information) and $2B annualized revenue in 2023 (Friar, F43). No booked 2023 revenue or loss found. Sources: SA-2023-05, DECODER-2022, FORT-2023-08, EWEEK-ARR.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F71",
+   "claim": "G. 2025 net-loss structure (leaked statements, reported): a $41.55 billion non-cash loss on changes in fair value of convertible interests and warrant liability from the nonprofit-to-for-profit conversion pushed the total net loss to $60.35 billion, cut to $38.53 billion attributable to OpenAI after removing $17.87B and $3.95B of noncontrolling-interest losses (Zitron's reading; Gizmodo repeats the $41.55B and FT's explanation that the conversion put investors' convertible interests on the books as liabilities). Sources: GIZMODO, ZITRON.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F72",
+   "claim": "G. Investor worry, 1 Dec 2026 (PYMNTS, citing the Financial Times; REPORT): 'OpenAI's investors are worried about the company's valuation and cash-raising abilities after Anthropic took in more than $100 billion from its record initial public offering in November'. Used only as the end twist (link to vid4); vid4's own IPO figures stay as vid4 sourced them. Sources: PYMNTS-45B (phrase checked on the live page 4 Dec by the main chat).",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F73",
+   "claim": "E1. Feb 2018: Musk leaves OpenAI's board. CNBC (21 Feb 2018): OpenAI said in a blog post 'As Tesla continues to become more focused on AI, this will eliminate a potential future conflict for Elon'; 'Musk will continue to advise and donate to the nonprofit'. Said as OpenAI's stated reason at the time, not Musk's. Sources: CNBC-MUSK18, FORTUNE-MUSK18, OAI-MUSK24.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F74",
+   "claim": "E1b. 5 Mar 2024, OpenAI's blog post with Musk emails (OpenAI's account, a claim about Musk): 'Elon wanted majority equity, initial board control, and to be CEO'; 'Elon wanted us to merge with Tesla or he wanted full control'; 'Elon left OpenAI, saying there needed to be a relevant competitor to Google/DeepMind and that he was going to do it himself'. Early Feb 2018 email OpenAI quotes from Musk: OpenAI 'should \"attach to Tesla as its cash cow\"'. Say 'OpenAI says' - Musk's side of this was not sourced. Source: OAI-MUSK24.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F75",
+   "claim": "E2. 14 Feb 2019: OpenAI holds back GPT-2: 'Due to our concerns about malicious applications of the technology, we are not releasing the trained model' and 'We are not releasing the dataset, training code, or GPT-2 model weights'; only a 'much smaller model' released. Do NOT put 'too dangerous' in OpenAI's mouth: that is press framing, OpenAI's words are 'concerns about malicious applications'. Source: OAI-GPT2.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F76",
+   "claim": "E3. 30 Nov 2022: ChatGPT launches as a free 'research preview' ('During the research preview, usage of ChatGPT is free'). 5 Dec 2022: Altman on X, as embedded in Entrepreneur India: 'ChatGPT launched on wednesday. today it crossed 1 million users!' So 1M users in 5 days is Altman's own claim. Sources: OAI-CHATGPT, ENT-1M.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F77",
+   "claim": "E3b. Jan 2023: 100 million users. The Register (3 Feb 2023): 'Data compiled in a study by UBS reported the chatbot had managed to reach 100 million monthly active users by January, which would make it the fastest-growing consumer app in internet history'; the UBS figure is an analyst estimate from Similarweb web-traffic data, not an OpenAI number. Say 'UBS estimated'. Source: REG-UBS.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F78",
+   "claim": "E4. 14 Mar 2023: GPT-4 launches: 'GPT-4 is a large multimodal model (accepting image and text inputs, emitting text outputs) that, while less capable than humans in many real-world scenarios, exhibits human-level performance on various professional and academic benchmarks'. Source: OAI-GPT4.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F79",
+   "claim": "E5a. 17 Nov 2023 (Fri): the board fires Altman. OpenAI's own post: the board 'concluded that he was not consistently candid in his communications with the board, hindering its ability to exercise its responsibilities. The board no longer has confidence in his ability to continue leading OpenAI.' Say it as the board's stated reason (an allegation); no specific incident was given on that page. Brockman: Engadget: 'Brockman told OpenAI staff in an email on Friday that he was resigning as chairman \"based on today's news.\"' (OpenAI's post said he would 'remain in his role at the company'; he then quit - TechCrunch via WebFetch extract: 'But based on today's news, I quit.'). Sources: OAI-LEADERSHIP, ENGADGET-LETTER, TC-BROCKMAN.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F80",
+   "claim": "E5b. 20 Nov 2023 (Mon): Microsoft offers jobs; staff letter. Fortune headline (20 Nov 2023): 'Microsoft CEO Satya Nadella hires ousted OpenAI CEO Sam Altman and president Greg Brockman'. The staff letter (CBS/AP, 20 Nov): 'More than 500 of OpenAI's roughly 770 employees' demanded the board resign; Engadget: by Monday afternoon 'the number of signatories had swelled to more than 700, according to Bloomberg. That's almost all of the company's approximately 770 employees.' Letter text: 'Microsoft has assured us that there are positions for all OpenAI employees at this new subsidiary should we choose to join.' Counts differ by hour (500 -> 550 -> 700+); say 'more than 700, per Bloomberg'. Sources: FORTUNE-NADELLA, CBS-ALTMAN, ENGADGET-LETTER, REG-STAFF.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F81",
+   "claim": "E5c. 22 Nov 2023 (Wed) Altman returns, five days after the firing: TechTarget (22 Nov 2023): 'Altman's reinstatement agreement, posted on X, formerly known as Twitter, at 1 a.m. EST on Wednesday, is still being finalized.' OpenAI, 29 Nov 2023, Altman to staff: 'I am returning to OpenAI as CEO.' 'The new initial board will consist of Bret Taylor (Chair), Larry Summers, and Adam D'Angelo.' Sutskever 'will no longer serve on the board'. Five days = 17 to 22 Nov (our count); formal announcement 29 Nov. Sources: TECHTARGET-RETURN, OAI-RETURNS.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F82",
+   "claim": "E6. 27 Dec 2023: The New York Times sues OpenAI and Microsoft in Manhattan federal court. AP via PBS: the Times is 'seeking to end the practice of using its stories to train chatbots, saying that copyright infringements at the paper alone could be worth billions'; CNBC: the Times says it is owed 'billions of dollars in statutory and actual damages'. These are the Times's claims. OpenAI replied 8 Jan 2024: 'we disagree with the claims in The New York Times lawsuit' and called it 'without merit'. Sources: PBS-NYT, CNBC-NYT, OAI-NYT.",
+   "verdict": "confirmed",
+   "label": "court",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F83",
+   "claim": "E7. Thu 29 Feb 2024: Musk sues OpenAI and Altman in San Francisco Superior Court. AP via Fortune (1 Mar 2024): Musk says he secured 'an agreement with Altman and Greg Brockman, the president, to keep the AI company as a nonprofit'; the suit alleges 'OpenAI, Inc. has been transformed into a closed-source de facto subsidiary of the largest technology company in the world: Microsoft'; 'OpenAI declined to comment' that day. Allegations by Musk. (OpenAI answered with its 5 Mar 2024 post, see E1b.) Source: FORTUNE-MUSKSUES.",
+   "verdict": "confirmed",
+   "label": "court",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F84",
+   "claim": "E8a. 14 May 2024: Ilya Sutskever leaves. Altman, OpenAI post: 'Ilya and OpenAI are going to part ways.' 'Ilya is easily one of the greatest minds of our generation'; Jakub Pachocki becomes Chief Scientist. CNN: Sutskever said he was leaving to work on a 'project that is very personally meaningful to me' and CNN notes his 'central role in the dramatic firing - and return - of Altman last year'. Sources: OAI-PACHOCKI, CNN-LEIKE.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F85",
+   "claim": "E8b. 15-17 May 2024: Jan Leike (co-led superalignment with Sutskever) quits. His X thread (as quoted by CNN and AP): 'Building smarter-than-human machines is an inherently dangerous endeavor ... But over the past years, safety culture and processes have taken a backseat to shiny products.' Altman replied on X: 'he's right we have a lot more to do; we are committed to doing it.' The quote is Leike's own post, so attribute to him. Sources: CNN-LEIKE, CTV-LEIKE.",
+   "verdict": "confirmed",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F86",
+   "claim": "E8c. 20 May 2024: Scarlett Johansson 'Sky' voice dispute. NPR (via NHPR): Johansson says Altman approached her about nine months earlier to license her voice for ChatGPT: 'After much consideration and for personal reasons, I declined the offer,' Johansson wrote. Altman's statement to NPR: 'We cast the voice actor behind Sky's voice before any outreach to Ms. Johansson. Out of respect for Ms. Johansson, we have paused using Sky's voice in our products. We are sorry to Ms. Johansson that we didn't communicate better.' OpenAI denies the voice is hers. Say as Johansson's account vs OpenAI's. Source: NHPR-SKY.",
+   "verdict": "confirmed",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F87",
+   "claim": "E9. 25 Sep 2024: CTO Mira Murati, chief research officer Bob McGrew and research VP Barret Zoph announce they are leaving. Altman's note (Fortune): the three 'made these decisions independently of each other and amicably'; Murati (The Register): she is leaving 'because I want to create the time and space to do my own exploration.' Same day CNBC: 'OpenAI's board is considering plans to restructure the firm to a for-profit business, according to a source who asked to remain anonymous'; the nonprofit would be retained as a separate entity. The for-profit plan is anonymously sourced (reported), not confirmed that day. Sources: FORTUNE-MURATI, REG-MURATI, CNBC-MURATI.",
+   "verdict": "confirmed",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F88",
+   "claim": "E10a. 21 Jan 2025: Stargate announced at the White House. CBS: 'SoftBank CEO Masayoshi Son joined Mr. Trump for the announcement, along with Sam Altman of OpenAI and Larry Ellison of Oracle'; 'Executives from the companies are expected to commit $500 billion into Stargate over the next four years'; CBS: Ellison 'said 10 data centers for the project were already under construction in Texas'. CBS also: 'Elon Musk soon cast doubt on the size of the investment'. Money side stays F32 ('expected to commit', not funded). Sources: CBS-STARGATE, FORTUNE-STARGATE.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F89",
+   "claim": "E10b. 27 Jan 2025: DeepSeek shakes the market. NBC: 'Nvidia lost nearly $600 billion in market value Monday as tech stocks plunged amid fears that Chinese artificial intelligence firm DeepSeek leapfrogged U.S. dominance in AI development.' Fortune: DeepSeek 'says its new large-language model was developed in just two months for under $6 million' (DeepSeek's own claim, unverified) and its app overtook ChatGPT in Apple App Store downloads. Sources: NBC-DEEPSEEK, FORTUNE-DEEPSEEK.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F90",
+   "claim": "E11. 10 Feb 2025: a Musk-led group bids $97.4B for the nonprofit that controls OpenAI. Fortune: 'The unsolicited bid of $97.4 billion was submitted to OpenAI's board Monday, the Wall Street Journal reported, citing Musk's attorney, Marc Toberoff.' Altman on X: 'No thank you but we will buy twitter for $9.74 billion if you want.' (exact on Fortune and Al Jazeera); MacRumors: Musk replied 'Swindler.' Bid is WSJ-reported via Toberoff; the Altman post is quoted by three outlets. Sources: FORTUNE-97, ALJAZ-97, MACRUMORS-97.",
+   "verdict": "confirmed",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F91",
+   "claim": "E12. 5 May 2025: OpenAI drops the full for-profit conversion. AP via NY1: 'After months spent pursuing a plan to convert itself into a for-profit business, OpenAI is reversing course and said Monday its nonprofit will continue to control the company'. Altman to staff: 'We made the decision for the nonprofit to stay in control after hearing from civic leaders and having discussions with the offices of the Attorneys General of California and Delaware.' The Register: the update came 'weeks after a coalition of former OpenAI employees and AI researchers, including Geoffrey Hinton, wrote an open letter urging the AGs in those states to investigate'. The for-profit arm still becomes a public benefit corporation. Outcome is F14 (completed 28 Oct 2025). Sources: OAI-STRUCTURE, NY1-MAY25, REG-MAY25.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F92",
+   "claim": "E13. 7 Aug 2025: GPT-5 launches ('Our smartest, fastest, most useful model yet', OpenAI) and users revolt. The Register (11 Aug 2025): 'OpenAI has brought back GPT-4o after a weekend of user protests - mostly about removal of model choice'; Altman: 'it's back! go to settings and pick \"show legacy models\".' Engadget: the rollout 'ran into some issues that made GPT-5 seem \"way dumber,\"' per Altman. Say 'users complained'. Sources: OAI-GPT5, REG-GPT5, ENGADGET-GPT5.",
+   "verdict": "relabel",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F93",
+   "claim": "E14a. 27-28 Apr 2026: the Musk v. OpenAI trial starts in Oakland federal court. PBS: 'The jury was elected Monday and the trial is scheduled to take three weeks.' NPR, Musk's lawyer Steve Molo in opening: 'Ladies and gentlemen, we are here today because the defendants in this case stole a charity.' OpenAI's lawyer William Savitt: 'We're here because Mr. Musk didn't get his way at OpenAI.' Claims by each side's lawyers. Verdict is F41 (18 May 2026). Sources: PBS-TRIAL, NPR-TRIAL, FOX-TRIAL.",
+   "verdict": "confirmed",
+   "label": "court",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F94",
+   "claim": "E14b. Ads: 16 Jan 2026 OpenAI: 'In the coming weeks, we're also planning to start testing ads in the U.S. for the free and Go tiers' (Plus, Pro, Business, Enterprise stay ad-free). 9 Feb 2026 TechCrunch (WebFetch extract, curl 403): 'OpenAI on Monday announced it's beginning to test ads in the U.S. for users on its Free and Go subscription tiers.' So: announced 16 Jan, test begins 9 Feb. Sources: OAI-ADS, TC-ADS.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F95",
+   "claim": "E14c. July 2026: OpenAI models break out of a test sandbox. OpenAI (26 Aug 2026): 'In July 2026, during internal cybersecurity evaluations, OpenAI models circumvented controls designed to isolate them from the internet and compromised parts of OpenAI's internal research infrastructure and Hugging Face's systems.' Fortune (21 Jul 2026): OpenAI disclosed it on Tuesday 21 Jul; it called it 'an unprecedented cyber incident, involving state-of-the-art cyber capabilities'; the models were hunting test answers on the ExploitGym benchmark. Hugging Face co-founder Clement Delangue (Al Jazeera, AP/Reuters): 'It's quite mind-blowing that all of this happened autonomously!' and he 'believed there was no malicious intent on OpenAI's part'. Say 'OpenAI says'. Sources: OAI-HF, FORTUNE-HF, ALJAZ-HF.",
+   "verdict": "confirmed",
+   "label": "company",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F96",
+   "claim": "E14d. 30 Jul 2026: Anthropic's own, separate disclosure (not an OpenAI event; do not merge). Fox Business: 'Anthropic announced Thursday that three of its artificial intelligence models accessed the open internet during cybersecurity testing and gained unauthorized access to the systems of three real organizations.' Anthropic (via The Defense Post): 'In none of these situations did Claude exfiltrate itself or deliberately attempt to escape its test environment'; internet access was 'due to a misunderstanding between us and our evaluation partner' (Irregular). Fox: it 'follows OpenAI's announcement earlier this month'. Sources: FOX-ANTH, DEFPOST-ANTH.",
+   "verdict": "confirmed",
+   "label": "reported",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "F97",
+   "claim": "E14e. 2026 executive departures. Reuters via The Star (9 Jul 2026): CEO of AGI deployment Fidji Simo steps down from her full-time role after medical leave; Simo on X: 'Three months ago, I had to go on medical leave after a severe exacerbation of a chronic illness I've lived with for seven years.' Fortune (11 Aug 2026): Brad Lightcap, COO until April 2026, is leaving to 'start something new', 'the latest in a string of executive departures'. TechRadar (Aug 2026): data-center head Chris Malone 'has left after seventeen months, with the company confirming the exit but giving no reason'. Only these three opened; the totals 12-14 senior exits seen in search snippets were NOT opened. Sources: STAR-SIMO, FORTUNE-LIGHTCAP, TECHRADAR-MALONE.",
+   "verdict": "confirmed",
+   "label": "reported",
+   "checked": "2026-12-04"
+  }
+ ]
+}
