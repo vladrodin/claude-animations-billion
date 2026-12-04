@@ -1,6 +1,7 @@
 # HANDOFF: OpenAI (vid5), beats approved; next: script
 
 Repo: `2D/Billion Counter` (own git repo). vid5 research, fact check and approved beats are committed (4 Dec, "Billion Counter vid5: fact check + approved beats"); diff against that commit (`git -C "2D/Billion Counter" log -1 -- "vid5 (OpenAI)"`).
+Written at: the billion commit \"Billion Counter vid5: script v1.2\" (4 Dec); the next chat diffs vid5 against `git -C \"2D/Billion Counter\" log -1 --format=%h -- \"vid5 (OpenAI)/script.txt\"`.
 
 ## The video (owner, 4 Dec 2026)
 - **Title:** "OpenAI Is (Finally) Getting What It Deserves"
@@ -71,6 +72,14 @@ Repo: `2D/Billion Counter` (own git repo). vid5 research, fact check and approve
   - keeping the 2028 runway path (late July 2028, our maths);
   - re-checking F20, F21, F52 and F55 before voice.
 
+## Script (4 Dec, script chat): `script.txt` v1.2, reviewed, all checks pass
+- Host format, 51 shots, 2,313 words, check_script estimate 13:37 (target 13:00-15:00, = ~15 min at 160 wpm). Header: SHAPE 11 / everyday-object / where-now / burn-meter.
+- Passing: check_script S0-S11, check_host H0-H8 (host share 25%: at the floor, keep it there), check_voice, check_repeats, check_thread. H9 checked by hand: every chapter's last line is a hook.
+- Hand rules checked: max 2 ledger moves per chapter (1:2, 2:2, 3:0, 4:2, 5:2, end:1), 1 money reveal per chapter, never 2 figures in a line or 3 figure lines in a row, labels said aloud.
+- Ledger encoding: one @counter chain, each value = the row that moves + its newest entry (rows not summed; only CASH LEFT shows a total, from F55). The kit chat reads this.
+- Choices made in this chat (tell the owner): F74's "we and Elon decided ... for-profit entity" quote is NOT in facts.json, so Reveal 1 uses "Elon wanted majority equity..." + the "cash cow" email instead. Ch 3's cliffhanger now says Musk is "already in court" (his suit, Feb 2024, comes before the Sep 2024 for-profit report); ch 4 opens with {jump: back}. F17 ($122B committed, Mar 2026) added to ch 5 so CASH LEFT >$100B makes sense. "The Times case is still running" dropped (not in facts.json). Stargate's Son/Ellison and the trial lawyers are shown by name tag, not said (name load). Added sourced detail for time: Microsoft's undisclosed 2021 cheque, Azure exclusivity, Brockman's "I quit", Leike's first line, Murati's and Altman's September quotes, Ellison's Texas sites, GPT-5's "way dumber", the judge's "dismiss on the spot", ads in 40+ countries, Altman's "ill-advised moment to go public".
+- Reviewers (fresh helpers, prompts in `build/review/prompts/`, answers in `build/review/*.json`): lore_checker, line_editor, thread_reader (Sonnet), story_listener, confused_viewer (Opus; required by PIPELINE_HOST §7 before the script gate). All five ran and v1.2 applies their fixes: all 18 lore points (e.g. 'not since' dropped, FT/Information labels, 'within four years', 'says he'll appeal'), pronoun fixes, the rival named (Anthropic), the $1,400/s line says what it is, the poem gag paid off, DeepSeek and the sandbox tied back, the round put in time order, Ellison named. The end burn line says 'over a million dollars'; the mark's exact figure is recomputed from the final runtime x $1,427/s at the voice stage. Open small items for the owner: why AI costs so much is only implied (no compute-cost fact in facts.json); 'Musk owns Twitter, now X' is common knowledge, not in facts.json.
+
 ## Exact next step
-1. In a new chat, write `script.txt` from the approved `BEATS.md` v3 (story first: events lead, money stays in the background, follow its time budget), in host format (PIPELINE_HOST §3) with the header lines `# SHAPE: 11 follow the money / # OPENING: everyday-object / # ENDING: where-now / # GAG: burn-meter`. The host never says "meter" or "ledger" (H6). There must be no "so" and no "and then" in HOST lines (H8). Run `check_host.py` and `check_script.py`.
+1. Owner read script.txt v1.2 on the notes page (`review/script_notes.html`, notes_view.py) and said "looks good" (4 Dec). No commit until told. The script gate itself is still the act-sketch watch (PIPELINE_HOST §7). Then the script gate per PIPELINE_HOST §7: rough act sketches + Fish act takes (directions pass ~13 tags/100 words), after the kit chat lands ledger.js IN/OUT + runway clock + burn meter + H9. Re-check F20, F21, F52, F55 before voice.
 2. Kit (a separate kit chat): `ledger.js` IN/OUT rows + runway clock + burn meter; H9 in `check_host.py` (the last HOST line of each chapter is a hook: a question, "but", "until", or a forward link).
