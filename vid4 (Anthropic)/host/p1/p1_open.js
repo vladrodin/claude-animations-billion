@@ -36,7 +36,7 @@ function opKey(c, x, y, rot, turn = 1) { c.save(); c.translate(x, y); c.rotate(r
   mshape(c, q => { q.rect(0, -6, 62, 12); q.moveTo(10, 6); q.lineTo(10, 18); q.lineTo(22, 18); q.lineTo(22, 6); q.moveTo(30, 6); q.lineTo(30, 14); q.lineTo(40, 14); q.lineTo(40, 6); }, '#C9CED6', { seed: 1330, dx: 2, dy: 1, lw: 3 });
   c.save(); c.translate(84, 0); c.scale(1, Math.max(0.18, turn)); mshape(c, q => { q.arc(0, 0, 24, 0, 7); q.moveTo(9, 0); q.arc(0, 0, 9, 0, 7, true); }, PB.marigold, { seed: 1331, dx: 2, dy: 1, lw: 3 }); c.restore(); c.restore(); }
 // the small AI company: a little office block that pops in on "small", then shoots up on "that same company" (g 0 -> 1, overshoot)
-const OP_BLD = { x: 1092, y: 812, w: 64, h0: 100, h1: 260 };   // x 1058-1126: fully in or fully out of every view's frame (clue_boxes ends at x 1046, lock_doodle starts at 1140)
+const OP_BLD = { x: 1092, y: 812, w: 64, h0: 100, h1: 260 };   // x 1058-1126: fully in or fully out of every view's frame (clue_boxes ends at x 1046, lock_doodle starts at 1346)
 function opCompany(c, t, t0, tg) { if (t < t0) return 0; const q = pop(since(t, t0, 0.3)), g = snapOut(clamp((t - tg) / 0.45)), { x, y: yb, w } = OP_BLD, h = lerp(OP_BLD.h0, OP_BLD.h1, g);
   c.save(); c.translate(x, yb); c.scale(q, q); c.translate(-x, -yb);
   mshape(c, p => { p.moveTo(x - 34, yb); p.lineTo(x + 34, yb); }, null, { seed: 1340, lw: 4 });
@@ -73,16 +73,21 @@ const opReach = tFour - 0.1, opGrow = opWd('open_paradox_3', 'company');        
 const opArrow = tHit + 0.04, opArr = opArrow + 1.1, opScratch = opWd('open_question_1', 'stock') - 0.07, opHow = opWd('open_question_1', 'How');   // arrow brake -> bell (rings it), "stock market", "how?"
 const opPz = opWd('open_question_2', 'puzzle'), opFiveCh = opWd('open_question_2', 'Five'), opQ = opWd('open_question_2', 'end') - 0.2, opFit = opWd('open_question_2', 'fit');   // "puzzle", "5 chapters", "(by) the end" (John chuckles before it), "fit"
 const opTurnL = tPuzzle - 0.3, opTurnR = V0('title_page') - 0.1, opPat = opWd('title_1', 'brake') + 0.02, opWorry = opW('title_2', 0.0), opSF = opWd('title_2', 'San'), opY20 = opWd('title_2', '2020');
-const OP_TAPS = [opTapLev, opPat];                                                    // the lever wobbles where his hand lands on it
-const leverAng = t => { let a; if (t < tHard) a = 0.1 - 0.07 * E((t - opCreak) / 0.9);   // he takes the strain: it creaks and budges
-  else { const d = t - tHard; a = 0.03 - 0.88 * E(d / 0.12) + 0.08 * Math.exp(-7 * d) * Math.sin(30 * d) * (d > 0.12 ? 1 : 0); }
+const opFrom = opWd('title_1', 'from');                                              // (30 Nov, Kai: a shrug on "come from?" fills the 1.84 s still stretch after the pat)
+// the yank (main chat 30 Nov, Kai): whisper gives "Hard." no length (10.64-10.64); the audio has it 10.38-10.88 (= tHard + 0.24). Yanked ON the
+// word, its slam sat under Kai's voice (punch 2.8 dB, hero FAIL); now part.json pause_after open_brake_2 is 0.5 (was 0.2) and he yanks just
+// after the word, so the slam (opYank + 0.12) lands 0.3 s after "Hard." ends, in the silence (kit rule: hits 0.3-0.6 s after the word end)
+const opYank = tHard + 0.42, opStrain = tHard - 0.3;   // opStrain: on "Hard." (heard from 10.38) he grits his teeth and the lever shudders + creaks (fills the 1.88 s CHECK_ALIVE gap the later yank left)
+const OP_TAPS = [opTapLev, opPat, opStrain];                                                    // the lever wobbles where his hand lands on it
+const leverAng = t => { let a; if (t < opYank) a = 0.1 - 0.07 * E((t - opCreak) / 0.9);   // he takes the strain: it creaks and budges
+  else { const d = t - opYank; a = 0.03 - 0.88 * E(d / 0.12) + 0.08 * Math.exp(-7 * d) * Math.sin(30 * d) * (d > 0.12 ? 1 : 0); }
   for (const k of OP_TAPS) if (t > k) a += 0.06 * Math.exp(-5 * (t - k)) * Math.sin(24 * (t - k)); return a; };
 const opKnob = (t, f = 1) => [LEV.x + Math.sin(leverAng(t)) * 330 * f, LEV.y - Math.cos(leverAng(t)) * 330 * f];
 const HOST_PAGE_KEYS = [[0, 'smirk', 'hips'], [opHey - 0.05, 'excited', 'wave'], [opBC - 0.1, 'grin', 'present'], [tLev - 0.05, 'grin', 'AIMLEV'],
-  [opTapLev - 0.3, 'grin', 'TAPLEV'], [opTapLev + 0.25, 'grin', 'AIMLEV'], [V0('lever_pull'), 'grin', 'GRAB'], [opCreak - 0.05, 'cringe', 'GRAB'], [tPull, 'deadpan', 'GRAB'],
+  [opTapLev - 0.3, 'grin', 'TAPLEV'], [opTapLev + 0.25, 'grin', 'AIMLEV'], [V0('lever_pull'), 'grin', 'GRAB'], [opCreak - 0.05, 'cringe', 'GRAB'], [tPull, 'deadpan', 'GRAB'], [opStrain, 'cringe', 'GRAB'], [opYank + 0.2, 'deadpan', 'GRAB'],
   [tChat, 'thinking', 'hang'], [tLock, 'thinking', 'chin'], [tRace, 'thinking', 'whoa'], [opReach, 'smirk', 'FLIPCAL'], [opGrow - 0.4, 'smirk', 'AIMBLD'], [tDebut, 'shocked', 'whoa'],
   [V0('host_close'), 'raised', 'whoa'], [tWait - 0.1, 'raised', 'shrug'], [opScratch - 0.1, 'confused', 'SCRATCH'], [opHow - 0.15, 'confused', 'shrug'], [tPuzzle, 'smirk', 'AIMBOX'], [opFiveCh - 0.1, 'excited', 'FIVE'], [tFive - 0.1, 'smirk', 'AIMBOX'],
-  [tWhere - 0.1, 'excited', 'hips'], [opPat - 0.3, 'excited', 'PATLEV'], [opPat + 0.3, 'excited', 'hips'], [opWorry - 0.05, 'smirk', 'hips'], [tLabPeek - 0.1, 'smirk', 'hips']];
+  [tWhere - 0.1, 'excited', 'hips'], [opPat - 0.3, 'excited', 'PATLEV'], [opPat + 0.3, 'excited', 'hips'], [opFrom - 0.1, 'confused', 'shrug'], [opWorry - 0.05, 'smirk', 'hips'], [tLabPeek - 0.1, 'smirk', 'hips']];
 const OP_REACT = [['raise', tWait - 0.02]];               // the double take on "Wait"
 function hostOnPage(c, t) { const tc = twos(t), f = t >= opTurnL && t < opTurnR ? -1 : 1;   // he turns left for the clue boxes, back to us for the title
   const near = V0('host_close') <= t && t < V1('host_close') ? E((t - V0('host_close')) / 0.4) : 0;
@@ -105,7 +110,8 @@ function hostPage(c, t, o = {}) { paperB(c, 2); spiral(c);
   cue(c, t, opBC, 'BILLION COUNTER', 1240, 330, { size: 76, until: V1('page_wide') - 0.25, seed: 1360 });
   // the brake lever: draws itself on "See this", tagged, patted on "brake", creaks as he takes the strain, pulled hard
   const lp = since(t, tLev + 0.1, 0.5); if (lp > 0) { c.save(); c.globalAlpha = Math.min(1, lp * 1.6); lever(c, LEV.x, LEV.y, leverAng(t), { L: 330 * E(lp) }); c.restore(); }
-  if (t >= tHard && t < tHard + 0.6) shoutLines(c, [[480, 600, 440, 570], [470, 660, 420, 660], [480, 720, 440, 750]], true, { col: PB.coral, lw: 5 });
+  // the yank's jolt lines, just off his far side (30 Nov watch: at x 420-480 they sat behind his jacket, one coral sliver poked out by his hip)
+  if (t >= opYank && t < opYank + 0.6) shoutLines(c, [[355, 600, 315, 570], [345, 660, 295, 660], [355, 720, 315, 750]], true, { col: PB.coral, lw: 5 });
   if (t >= tBrake) writeOn(c, t, tBrake, 'BRAKE', LEV.x, LEV.y + 30, 32, '#FFFFFF', { rate: 24, seed: 1301 });   // lettered on the lever's base
   for (const k of OP_TAPS) { const [px, py] = k === opPat ? opKnob(k, 0.55) : opKnob(k); tapBurst(c, t, k, px, py); }
   // "a small AI company called Anthropic": a little office block pops in, ANTHROPIC slaps on over it (a cue: a lasting tag would be cut by the close-ups' edges); "that same company" -> it shoots up
@@ -136,7 +142,7 @@ function hostPage(c, t, o = {}) { paperB(c, 2); spiral(c);
   BOX5.forEach(([x, y, w, h], i) => { const q = pop(since(t, tFive + i * 0.14, 0.3)); if (q <= 0) return; c.save(); c.translate(x + w / 2, y + h / 2); c.scale(q, q); c.translate(-x - w / 2, -y - h / 2); clueBox(c, x, y, w, h, i + 1); c.restore();
     exclaim(c, t, opQ + i * 0.12, x + 62, y + 74, '?', { size: 50, rot: 0.1, seed: 1350 + i }); });
   drawOn(c, t, opFit, OP_BRACE, { dur: 0.35, col: PB.coral, lw: 6 });
-  cue(c, t, opPz, 'PUZZLE', 790, 600, { style: 'pop', size: 64, until: opFiveCh + 0.6, seed: 1364 });
+  cue(c, t, opPz, 'PUZZLE', 870, 600, { style: 'pop', size: 64, until: opFiveCh + 0.6, seed: 1364 });   // x 870 (was 790; 30 Nov watch): his raised fist ("five") reaches x ~700
   // the title writes on across the page (27 Nov owner: "A worry" cut from the narration, its WORRY tag with it)
   banner(c, t, V0('title_page') + 0.1, 120, 'THE ENTIRE HISTORY OF ANTHROPIC', { x0: 420, x1: 1500, size: 66, rate: 70, seed: 1308 });
   if (o.host !== false) hostOnPage(c, t); }
@@ -144,20 +150,31 @@ function hostPage(c, t, o = {}) { paperB(c, 2); spiral(c);
 // (the night lab is drawn at 0.6 so it fills the lifted corner to the page edge; 0.5 left a dark strip at the right)
 function cornerPeek(c, t) { hostPage(c, t); const p = E(since(t, tLabPeek, 0.8)) + 0.14 * E(since(t, opY20, 0.35)), a = 40 + 560 * p, b = 30 + 430 * p, cx = W, cy = H;
   c.save(); c.beginPath(); c.moveTo(cx - a, cy); c.lineTo(cx, cy - b); c.lineTo(cx, cy); c.closePath(); c.clip(); c.fillStyle = '#1E2233'; c.fillRect(0, 0, W, H);
-  c.translate(cx - a * 0.52, cy - b * 0.55); c.scale(0.6, 0.6); c.translate(-1400, -600); drawPlace(c, 'lab', t, LABO, {}); c.restore();
+  // the lab slides with the flap up to the full lift, then stays put while "2020" lifts the corner further (30 Nov watch: sliding on,
+  // its right edge pulled 40 px inside the page and a navy strip showed at the right of the close frame)
+  c.translate(cx - Math.min(a, 590) * 0.52, cy - Math.min(b, 460) * 0.55); c.scale(0.6, 0.6); c.translate(-1400, -600); drawPlace(c, 'lab', t, LABO, {}); c.restore();
   mshape(c, q => { q.moveTo(cx - a, cy); q.lineTo(cx, cy - b); q.lineTo(cx - a * 0.92, cy - b * 0.92); q.closePath(); }, '#EFE5CF', { seed: 1320, dx: 0, dy: 0, lw: 3 });
   // on the page beside the peek: where and when
-  cue(c, t, opSF, 'SAN FRANCISCO', 1430, 800, { style: 'pop', size: 26, seed: 1368 }); }   // no '2020' here: the lab's own header says 2020 a second later (main chat, 27 Nov)
+  cue(c, t, opSF, 'SAN FRANCISCO', 1430, 800, { style: 'pop', size: 26, seed: 1368 });
+  // "in 2020.": the date tag swipes in on the word, on the flap under SAN FRANCISCO (30 Nov watch: the voice said 2020 over a blank flap;
+  // the lab header's 2020 follows after the turn)
+  swipeLabel(c, t, opY20 + 0.05, 1372, 872, '2020', { size: 26, seed: 1369 }); }
 
 Object.assign(VIEWS, {
   // cold open + title (the host's page)
   page_wide: { mv: MOVE.push([1.0, 960, 540]), draw: (c, t) => hostPage(c, t) },
   lever_draw: { mv: MOVE.pan([1.5, 760, 610], { d: 60 }), draw: (c, t) => hostPage(c, t) },
-  lever_pull: { mv: MOVE.push([1.7, 680, 585]), draw: (c, t) => hostPage(c, t) },
-  lever_hard: { mv: MOVE.shake([2.0, 700, 548], { hits: [[tHard + 0.08, 16]] }), draw: (c, t) => hostPage(c, t) },
-  chat_doodle: { mv: MOVE.shake([2.4, 1300, 640], { hits: [[opSnap, 8]] }), draw: (c, t) => hostPage(c, t) },
-  lock_doodle: { mv: MOVE.shake([3.0, 1460, 620], { hits: [[opKeyTurn + 0.1, 5]] }), draw: (c, t) => hostPage(c, t) },
-  race_doodle: { mv: MOVE.pan([1.3, 990, 600], { d: 60 }), draw: (c, t) => hostPage(c, t) },
+  // 30 Nov watch (no jump cuts, STAGING): each cut in this run changes size clearly (>= 1.5x). lever_draw 1.53 -> lever_pull back to the
+  // whole page (1.0: the calendar, the little company and its tag arrive round the lever; BRAKE whole) -> lever_hard 1.8 (the calendar
+  // top and the company's foot both ~30 px in) -> chat_doodle 2.25 (left edge 18 px past the lever base) -> lock_doodle 3.5 (CLAUDE and
+  // the chat's first row stay out at the left, the star whole at the right)
+  lever_pull: { mv: MOVE.push([1.0, 960, 540]), draw: (c, t) => hostPage(c, t) },
+  lever_hard: { mv: MOVE.shake([1.8, 710, 547], { hits: [[opYank + 0.08, 16]] }), draw: (c, t) => hostPage(c, t) },
+  chat_doodle: { mv: MOVE.shake([2.25, 1330, 640], { hits: [[opSnap, 8]] }), draw: (c, t) => hostPage(c, t) },
+  lock_doodle: { mv: MOVE.shake([3.5, 1620, 625], { hits: [[opKeyTurn + 0.1, 5]] }), draw: (c, t) => hostPage(c, t) },
+  // race_doodle: his raised fist reaches x 257 and the crossed START line x 1674, so the frame stays <= 1.31 (the pan to x 1020 cut the fist,
+  // 30 Nov watch); top y >= 203 keeps the little star at (300, 170) out
+  race_doodle: { mv: MOVE.push([1.265, 965, 630]), draw: (c, t) => hostPage(c, t) },
   // page_corner: the whole page (27 Nov round 2): the office block sits 14 px from the chat card, so any close frame cuts one of them
   page_corner: { mv: MOVE.push([1.0, 960, 540]), draw: (c, t) => hostPage(c, t) },
   bell_doodle: { mv: MOVE.shake([3.2, 1720, 340], { hits: [[opRing + 0.05, 10], [opRing + 0.35, 6]] }), draw: (c, t) => hostPage(c, t) },
@@ -176,9 +193,9 @@ EVENT_BLOCKS.push((add, ev, S) => {
   // lever_draw: the lever draws itself, BRAKE letters on, his hand pats the knob (clank)
   add(tLev + 0.1, S.write, -12); add(tBrake, S.pop, -10); add(opTapLev, 'metal-tap-pin', opFx('metal-tap-pin', -29));
   // lever_pull: his hand lands on the knob, the calendar pops on, the little opCompany pops in, its tag, the lever creaks under the strain
-  add(opGrab, PROP_SND.grab, opFx(PROP_SND.grab, -33)); add(tSummer, S.write, -14); add(opSmall, S.pop, -12); ev.push(...cueEvents([{ t: opAnth }])); add(opCreak, 'creak-door-wind', opFx('creak-door-wind', -30));
+  add(opGrab, PROP_SND.grab, opFx(PROP_SND.grab, -33)); add(tSummer, S.write, -14); add(opSmall, S.pop, -12); ev.push(...cueEvents([{ t: opAnth }])); add(opCreak, 'creak-door-wind', opFx('creak-door-wind', -30)); add(opStrain, 'creak-door-wind', opFx('creak-door-wind', -32));
   // lever_hard: the yank (designed moment brake_pull, sound/moments.json)
-  add(tHard + 0.12, 'safe-lock', -8);
+  add(opYank + 0.12, 'safe-lock', -8);
   // chat_doodle: the window pops in, CLAUDE, the padlock lands and CLICKS in the pause (designed moment padlock: its scene is now chat_doodle)
   add(tChat - 0.1, S.pop, -10); add(tChat + 0.35, S.badge, -14); add(opLand, PROP_SND.drop, opFx(PROP_SND.drop, -32)); add(opSnap, 'safe-lock', -6);
   // lock_doodle: the key slides in, turns (click), gets tossed away; WHY? slaps on
@@ -197,7 +214,8 @@ EVENT_BLOCKS.push((add, ev, S) => {
   ev.push(...cueEvents([{ t: opPz, kind: 'pop' }])); add(opFiveCh, 'sweep-small', opFx('sweep-small', -34)); for (let i = 0; i < 5; i++) add(tFive + i * 0.14, S.badge, -18);
   for (let i = 0; i < 5; i++) add(opQ + i * 0.12, S.badge, -20); add(opFit, S.write, -12); add(opTurnR, 'quick-swoosh-accent', opFx('quick-swoosh-accent', -33));
   // title_page: the banner writes on, he pats the brake (clank)
-  add(V0('title_page') + 0.1, S.write, -10); add(opPat, 'metal-tap-pin', opFx('metal-tap-pin', -29));
+  add(V0('title_page') + 0.1, S.write, -10); add(opPat, 'metal-tap-pin', opFx('metal-tap-pin', -29)); add(opFrom - 0.05, 'sweep-small', opFx('sweep-small', -32));   // ... and shrugs on "from?"
   // lab_peek: the corner lifts, SAN FRANCISCO pops (2020 comes with the lab's header)
   add(tLabPeek, 'paper-flick', -12); ev.push(...cueEvents([{ t: opSF, kind: 'pop' }])); add(opY20, 'paper-flick', -16);   // the corner lifts further
+  add(opY20 + 0.05, S.badge, -14);   // ... and the 2020 tag swipes in (as the parts' other date tags: S.badge -14)
 });

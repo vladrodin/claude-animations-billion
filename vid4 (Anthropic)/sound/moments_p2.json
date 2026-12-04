@@ -134,7 +134,7 @@
    "id": "first_number",
    "what": "the counter gets its first real number, $5,000,000,000, and the coins ring (in the gap after \"five billion.\")",
    "tier": "feature",
-   "scene": "newspaper",
+   "scene": "ledger_wait",
    "anchor": "gold-coin-prize",
    "nth": 0,
    "dip_db": -6,
@@ -164,7 +164,7 @@
      "db": -10
     }
    ],
-   "note": "the payoff of the question mark (Part 1's $ ???): a cash-register ding, timed into the 0.49 s gap before \"Phew\"",
+   "note": "the payoff of the question mark (Part 1's $ ???): a cash-register ding, timed into the 0.49 s gap before \"Phew\" 30 Nov (script v2.3): the ding moved to ledger_wait (77.76 s, the pause after \"billion.\"), where block D now writes the number.",
    "db": 3
   },
   {

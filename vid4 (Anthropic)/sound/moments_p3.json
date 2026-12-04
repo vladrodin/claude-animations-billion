@@ -1,0 +1,354 @@
+{
+ "_note": "Part 3 (Act III) designed moments, 27 Nov 2026 late (Part 3 chat). Parts 1-2's are in moments.json / moments_p2.json (unchanged). Scenes = host/p3 view ids. Every moment sits in a narration pause (owner pattern). Callbacks reuse the earlier part's stack: the brake (Part 1/2 lever), the padlock (Part 1), the counter's new number (Part 2's first_number), the clue page's last beat (Part 2's bag_lands levels).",
+ "moments": [
+  {
+   "id": "brake_release",
+   "what": "Daniela drives the brake lever back upright and it bangs home in the pause after \"In March 2023,\"; the RELEASE button lights and the screen flips to OPEN (the brake from Parts 1-2, released)",
+   "tier": "feature",
+   "scene": "launch_screen",
+   "anchor": "gear-metal-lock",
+   "nth": 0,
+   "replace": [
+    "drum-impact-subtle"
+   ],
+   "window": [
+    -0.05,
+    0.1
+   ],
+   "dip_db": -5,
+   "layers": [
+    {
+     "sound": "gear-metal-lock",
+     "role": "swell",
+     "at": -0.04,
+     "db": -8
+    },
+    {
+     "sound": "safe-lock",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "impact-blow",
+     "role": "body",
+     "at": 0,
+     "db": -3
+    },
+    {
+     "sound": "metal-plate-drop",
+     "role": "tail",
+     "at": 0.2,
+     "db": -12
+    }
+   ],
+   "note": "the same metal as Part 1/2's brake stack (safe-lock + gear + impact-blow), lighter: a feature, not the hero; the light-switch / sparkle of the button and screen stay as the block's own events 0.12-0.16 s later"
+  },
+  {
+   "id": "third_tag",
+   "what": "the host slaps a third blank price tag ($ ???) onto its pin in the pause after \"I'm starting a collection.\"; c4 wakes with a jolt",
+   "tier": "feature",
+   "scene": "tag_collection",
+   "anchor": "metal-tap-pin",
+   "nth": 0,
+   "replace": [
+    "stamp-thud"
+   ],
+   "window": [
+    -0.05,
+    0.1
+   ],
+   "dip_db": -5,
+   "db": -2,
+   "layers": [
+    {
+     "sound": "metal-tap-pin",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "stamp-thud",
+     "role": "body",
+     "at": 0,
+     "db": -3
+    }
+   ]
+  },
+  {
+   "id": "rent_due",
+   "what": "the RENT DUE sign slams onto the server-hall wall in the pause after \"In AI, computing power is the rent.\" (the act's title picture)",
+   "tier": "hero",
+   "scene": "rent_sign",
+   "anchor": "stamp-thud",
+   "nth": 0,
+   "replace": [
+    "whoosh-air",
+    "drum-impact-subtle",
+    "metal-tap-pin"
+   ],
+   "window": [
+    -0.1,
+    0.1
+   ],
+   "layers": [
+    {
+     "sound": "whoosh-air",
+     "role": "swell",
+     "at": -0.05,
+     "db": -9
+    },
+    {
+     "sound": "wood-hard-hit",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "metal-tap-pin",
+     "role": "transient",
+     "at": 0.014,
+     "db": -5
+    },
+    {
+     "sound": "stamp-thud",
+     "role": "body",
+     "at": 0,
+     "db": -2
+    },
+    {
+     "sound": "paper-flick",
+     "role": "tail",
+     "at": 0.15,
+     "db": -10
+    }
+   ],
+   "note": "dry (no reverb): a board slapped on a wall and its pins; the rattle tail is the sign settling"
+  },
+  {
+   "id": "truck_bump",
+   "what": "the delivery truck backs into the loading dock and bumps it in the pause after \"Enter the landlords.\"",
+   "tier": "feature",
+   "scene": "truck",
+   "anchor": "body-fall-heavy",
+   "nth": 0,
+   "replace": [
+    "metal-plate-drop",
+    "drum-impact-subtle",
+    "body-fall-heavy"
+   ],
+   "window": [
+    -0.05,
+    0.1
+   ],
+   "dip_db": -8,
+   "layers": [
+    {
+     "sound": "body-fall-heavy",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "door-hard-shut",
+     "role": "body",
+     "at": 0,
+     "db": -2
+    },
+    {
+     "sound": "metal-plate-drop",
+     "role": "tail",
+     "at": 0.1,
+     "db": -12
+    }
+   ],
+   "db": 2,
+   "note": "28 Nov: metal-plate-drop was the 'transient' but has a 64 ms attack (measured as texture), so nothing marked the contact; now body-fall-heavy (8 ms attack) is the contact, door-hard-shut (low/mid, plays on phones) the weight, the plate a quiet rattle tail; dip -8 against the raised server-hall bed"
+  },
+  {
+   "id": "padlock",
+   "what": "a trustee's hand clicks the padlock shut on the boardroom door in the pause after \"Long-Term Benefit Trust.\"",
+   "tier": "feature",
+   "scene": "lock",
+   "anchor": "safe-lock",
+   "nth": 0,
+   "replace": [
+    "drum-impact-subtle"
+   ],
+   "window": [
+    -0.05,
+    0.1
+   ],
+   "dip_db": -6,
+   "db": 2,
+   "layers": [
+    {
+     "sound": "safe-lock",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "keys-lock-door",
+     "role": "tail",
+     "at": 0.08,
+     "db": -12
+    }
+   ],
+   "note": "Part 1's padlock stack (same lock, same sound); the two tugs after it stay as the block's lock-tap events"
+  },
+  {
+   "id": "lawsuit_thud",
+   "what": "a music-publisher lawyer heaves a fat lawsuit onto the mixing desk: THUD, in the pause after \"October brings trouble.\"",
+   "tier": "hero",
+   "scene": "studio_wide",
+   "anchor": "wood-hard-hit",
+   "nth": 0,
+   "replace": [
+    "quick-swoosh-accent",
+    "impact-blow",
+    "paper-flick"
+   ],
+   "window": [
+    -0.1,
+    0.06
+   ],
+   "post": 0.25,
+   "layers": [
+    {
+     "sound": "quick-swoosh-accent",
+     "role": "swell",
+     "at": -0.06,
+     "db": -9
+    },
+    {
+     "sound": "wood-hard-hit",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "gavel-wood",
+     "role": "transient",
+     "at": 0.012,
+     "db": -4
+    },
+    {
+     "sound": "stamp-thud",
+     "role": "body",
+     "at": 0,
+     "db": -2
+    },
+    {
+     "sound": "impact-blow",
+     "role": "body",
+     "at": 0,
+     "db": -9
+    },
+    {
+     "sound": "paper-flick",
+     "role": "tail",
+     "at": 0.12,
+     "db": -10
+    }
+   ],
+   "note": "post 0.25 s (not 0.6): the LAWSUIT stamp lands 0.24 s after the thud and must still be heard; 28 Nov: impact-blow (84 % sub, 70 ms attack) was the loudest layer, so the hit read late (+70 ms) and thin on phones (3 dB); the weight is now stamp-thud (low/mid) with impact-blow kept 9 dB down as sub only, plus a second wood crack 12 ms after the first; db 6 = the hero default (+4) plus 2 dB: mix.py treats a moment's db as its whole level over the voice, replacing the tier's +4",
+   "db": 6
+  },
+  {
+   "id": "eighteen_billion",
+   "what": "the counter's new number $18,000,000,000 gets circled with a cash-register ding in the pause after \"about eighteen billion.\"",
+   "tier": "feature",
+   "scene": "value_18",
+   "anchor": "gold-coin-prize",
+   "nth": 0,
+   "replace": [
+    "drum-impact-subtle",
+    "marker-line"
+   ],
+   "window": [
+    -0.1,
+    0.05
+   ],
+   "dip_db": -6,
+   "db": 3,
+   "layers": [
+    {
+     "sound": "marker-line",
+     "role": "swell",
+     "at": -0.05,
+     "db": -12
+    },
+    {
+     "sound": "service-bell",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "coin-bag-touch",
+     "role": "transient",
+     "at": 0.015,
+     "db": -5
+    },
+    {
+     "sound": "gold-coin-prize",
+     "role": "swell",
+     "at": 0.05,
+     "db": -4
+    },
+    {
+     "sound": "coins-clink",
+     "role": "tail",
+     "at": 0.14,
+     "db": -10
+    }
+   ],
+   "note": "Part 2's first_number stack: every new counter value should sound the same; the circle's marker stroke is folded in as a quiet swell just before the ding (28 Nov: as a loose event it was louder than the ding and pulled the onset 75 ms early)"
+  },
+  {
+   "id": "rent_coin",
+   "what": "on the clue page the cloud doodle flips a coin into the RENT DUE sign's slot in the pause after \"sell Anthropic its computing\"",
+   "tier": "feature",
+   "scene": "cloud_doodle",
+   "anchor": "coin-ding",
+   "nth": 0,
+   "replace": [
+    "coins-clink"
+   ],
+   "window": [
+    -0.05,
+    0.1
+   ],
+   "dip_db": -5,
+   "db": -4,
+   "layers": [
+    {
+     "sound": "metal-tap-pin",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "coin-ding",
+     "role": "transient",
+     "at": 0.005,
+     "db": -2
+    },
+    {
+     "sound": "coin-bag-touch",
+     "role": "transient",
+     "at": 0.012,
+     "db": -5
+    },
+    {
+     "sound": "coins-clink",
+     "role": "tail",
+     "at": 0.1,
+     "db": -10
+    }
+   ],
+   "note": "Part 2's bag_lands levels (db -4 / dip -5, after the owner's 'too loud' note); 28 Nov: coin-ding has an 85 ms attack (no click at the contact) and 'computing' runs right up to the coin, so a short metal tick now marks the coin entering the slot; stack level unchanged"
+  }
+ ]
+}

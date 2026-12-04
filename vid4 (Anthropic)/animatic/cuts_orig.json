@@ -1,0 +1,12963 @@
+{
+"duration": 845.89,
+"shots": [
+{
+"id": "cold_1",
+"start": 0.6,
+"end": 20.21,
+"plate": "nasdaq_tower",
+"ch": "Cold open"
+},
+{
+"id": "cold_2",
+"start": 20.21,
+"end": 27.36,
+"plate": "nasdaq_tower",
+"ch": "Cold open"
+},
+{
+"id": "cold_3",
+"start": 27.36,
+"end": 39.25,
+"plate": "research_lab",
+"ch": "Cold open"
+},
+{
+"id": "title",
+"start": 39.25,
+"end": 48.63,
+"plate": "research_lab",
+"ch": "Title"
+},
+{
+"id": "a1_card",
+"start": 48.63,
+"end": 50.65,
+"plate": "research_lab",
+"ch": "ACT I · The question mark"
+},
+{
+"id": "a1_dario",
+"start": 50.65,
+"end": 80.73,
+"plate": "research_lab",
+"ch": "ACT I · The question mark"
+},
+{
+"id": "a1_leave",
+"start": 80.73,
+"end": 95.56,
+"plate": "research_lab",
+"ch": "ACT I · The question mark"
+},
+{
+"id": "a1_found",
+"start": 95.56,
+"end": 112.08,
+"plate": "anthropic_office",
+"ch": "ACT I · The question mark"
+},
+{
+"id": "a1_seriesA",
+"start": 112.08,
+"end": 128.54,
+"plate": "anthropic_office",
+"ch": "ACT I · The question mark"
+},
+{
+"id": "a1_seriesB",
+"start": 128.54,
+"end": 146.1,
+"plate": "crypto_exchange",
+"ch": "ACT I · The question mark"
+},
+{
+"id": "a1_brake",
+"start": 146.1,
+"end": 161.55,
+"plate": "anthropic_office",
+"ch": "ACT I · The question mark"
+},
+{
+"id": "a1_chatgpt",
+"start": 161.55,
+"end": 176.0,
+"plate": "anthropic_office",
+"ch": "ACT I · The question mark"
+},
+{
+"id": "a1_ftx",
+"start": 176.0,
+"end": 185.57,
+"plate": "crypto_exchange",
+"ch": "ACT I · The question mark"
+},
+{
+"id": "a1_google",
+"start": 185.57,
+"end": 198.67,
+"plate": "anthropic_office",
+"ch": "ACT I · The question mark"
+},
+{
+"id": "a2_card",
+"start": 198.67,
+"end": 201.45,
+"plate": "server_hall",
+"ch": "ACT II · The race"
+},
+{
+"id": "a2_launch",
+"start": 201.45,
+"end": 206.8,
+"plate": "anthropic_office",
+"ch": "ACT II · The race"
+},
+{
+"id": "a2_seriesC",
+"start": 206.8,
+"end": 214.7,
+"plate": "anthropic_office",
+"ch": "ACT II · The race"
+},
+{
+"id": "a2_amazon",
+"start": 214.7,
+"end": 239.9,
+"plate": "server_hall",
+"ch": "ACT II · The race"
+},
+{
+"id": "a2_trust",
+"start": 239.9,
+"end": 252.52,
+"plate": "anthropic_office",
+"ch": "ACT II · The race"
+},
+{
+"id": "a2_music",
+"start": 252.52,
+"end": 263.4,
+"plate": "record_studio",
+"ch": "ACT II · The race"
+},
+{
+"id": "a2_18b",
+"start": 263.4,
+"end": 280.28,
+"plate": "wall_street",
+"ch": "ACT II · The race"
+},
+{
+"id": "a3_card",
+"start": 280.28,
+"end": 286.53,
+"plate": "anthropic_office",
+"ch": "ACT III · The coder"
+},
+{
+"id": "a3_estate",
+"start": 286.53,
+"end": 310.18,
+"plate": "crypto_exchange",
+"ch": "ACT III · The coder"
+},
+{
+"id": "a3_claude3",
+"start": 310.18,
+"end": 321.73,
+"plate": "anthropic_office",
+"ch": "ACT III · The coder"
+},
+{
+"id": "a3_authors",
+"start": 321.73,
+"end": 332.02,
+"plate": "anthropic_office",
+"ch": "ACT III · The coder"
+},
+{
+"id": "a3_seriesE",
+"start": 332.02,
+"end": 340.35,
+"plate": "wall_street",
+"ch": "ACT III · The coder"
+},
+{
+"id": "a3_code",
+"start": 340.35,
+"end": 366.31,
+"plate": "anthropic_office",
+"ch": "ACT III · The coder"
+},
+{
+"id": "a3_ruling",
+"start": 366.31,
+"end": 385.21,
+"plate": "courtroom",
+"ch": "ACT III · The coder"
+},
+{
+"id": "a3_reddit",
+"start": 385.21,
+"end": 401.03,
+"plate": "message_board",
+"ch": "ACT III · The coder"
+},
+{
+"id": "a3_seriesF",
+"start": 401.03,
+"end": 421.1,
+"plate": "wall_street",
+"ch": "ACT III · The coder"
+},
+{
+"id": "a3_hack",
+"start": 421.1,
+"end": 441.99,
+"plate": "news_desk",
+"ch": "ACT III · The coder"
+},
+{
+"id": "a3_350",
+"start": 441.99,
+"end": 456.54,
+"plate": "wall_street",
+"ch": "ACT III · The coder"
+},
+{
+"id": "a4_card",
+"start": 456.54,
+"end": 461.57,
+"plate": "pentagon_hall",
+"ch": "ACT IV · The red lines"
+},
+{
+"id": "a4_seriesG",
+"start": 461.57,
+"end": 475.78,
+"plate": "wall_street",
+"ch": "ACT IV · The red lines"
+},
+{
+"id": "a4_rsp",
+"start": 475.78,
+"end": 494.97,
+"plate": "anthropic_office",
+"ch": "ACT IV · The red lines"
+},
+{
+"id": "a4_lines",
+"start": 494.97,
+"end": 515.2,
+"plate": "pentagon_hall",
+"ch": "ACT IV · The red lines"
+},
+{
+"id": "a4_raid",
+"start": 515.2,
+"end": 530.19,
+"plate": "news_desk",
+"ch": "ACT IV · The red lines"
+},
+{
+"id": "a4_demand",
+"start": 530.19,
+"end": 546.41,
+"plate": "pentagon_hall",
+"ch": "ACT IV · The red lines"
+},
+{
+"id": "a4_side",
+"start": 546.41,
+"end": 563.67,
+"plate": "pentagon_hall",
+"ch": "ACT IV · The red lines"
+},
+{
+"id": "a4_trump",
+"start": 563.67,
+"end": 587.77,
+"plate": "pentagon_hall",
+"ch": "ACT IV · The red lines"
+},
+{
+"id": "a4_court",
+"start": 587.77,
+"end": 597.29,
+"plate": "courtroom",
+"ch": "ACT IV · The red lines"
+},
+{
+"id": "a4_mythos",
+"start": 597.29,
+"end": 610.26,
+"plate": "server_hall",
+"ch": "ACT IV · The red lines"
+},
+{
+"id": "a4_seriesH",
+"start": 610.26,
+"end": 623.69,
+"plate": "wall_street",
+"ch": "ACT IV · The red lines"
+},
+{
+"id": "a5_card",
+"start": 623.69,
+"end": 626.12,
+"plate": "nasdaq_tower",
+"ch": "ACT V · The price tag"
+},
+{
+"id": "a5_filing",
+"start": 626.12,
+"end": 631.64,
+"plate": "wall_street",
+"ch": "ACT V · The price tag"
+},
+{
+"id": "a5_summer",
+"start": 631.64,
+"end": 653.61,
+"plate": "anthropic_office",
+"ch": "ACT V · The price tag"
+},
+{
+"id": "a5_breakout",
+"start": 653.61,
+"end": 676.61,
+"plate": "server_hall",
+"ch": "ACT V · The price tag"
+},
+{
+"id": "a5_pentagon",
+"start": 676.61,
+"end": 692.76,
+"plate": "pentagon_hall",
+"ch": "ACT V · The price tag"
+},
+{
+"id": "a5_books",
+"start": 692.76,
+"end": 722.64,
+"plate": "wall_street",
+"ch": "ACT V · The price tag"
+},
+{
+"id": "a5_votes",
+"start": 722.64,
+"end": 731.6,
+"plate": "anthropic_office",
+"ch": "ACT V · The price tag"
+},
+{
+"id": "a5_ipo",
+"start": 731.6,
+"end": 743.55,
+"plate": "nasdaq_tower",
+"ch": "ACT V · The price tag"
+},
+{
+"id": "a5_open",
+"start": 743.55,
+"end": 769.17,
+"plate": "hq_street",
+"ch": "ACT V · The price tag"
+},
+{
+"id": "a5_close",
+"start": 769.17,
+"end": 785.16,
+"plate": "nasdaq_tower",
+"ch": "ACT V · The price tag"
+},
+{
+"id": "a5_today",
+"start": 785.16,
+"end": 804.81,
+"plate": "nasdaq_tower",
+"ch": "ACT V · The price tag"
+},
+{
+"id": "end_pattern",
+"start": 804.81,
+"end": 819.51,
+"plate": "research_lab",
+"ch": "End"
+},
+{
+"id": "end_ftx",
+"start": 819.51,
+"end": 832.76,
+"plate": "crypto_exchange",
+"ch": "End"
+},
+{
+"id": "end_ticker",
+"start": 832.76,
+"end": 840.12,
+"plate": "research_lab",
+"ch": "End"
+},
+{
+"id": "end_question",
+"start": 840.12,
+"end": 844.39,
+"plate": "nasdaq_tower",
+"ch": "End"
+}
+],
+"cuts": [
+{
+"t": 0.6,
+"shot": "cold_1",
+"angle": "tower_low",
+"desc": "LowAngle, Wide: the curved stock-market tower in Times Square, its screens lit; PushIn"
+},
+{
+"t": 2.92,
+"shot": "cold_1",
+"angle": "clock_cu",
+"desc": "CloseUp: a street clock: 11:50"
+},
+{
+"t": 6.22,
+"shot": "cold_1",
+"angle": "ticker_board",
+"desc": "Medium: a ticker board flips letters: A N T"
+},
+{
+"t": 8.541,
+"shot": "cold_1",
+"angle": "price_flip",
+"desc": "CloseUp: the board flips to 111.50; tag FIRST TRADE"
+},
+{
+"t": 10.85,
+"shot": "cold_1",
+"angle": "sticker",
+"desc": "Insert: a paper price sticker slaps onto the tower glass: $83"
+},
+{
+"t": 11.4,
+"shot": "cold_1",
+"angle": "sticker_hand",
+"desc": "CloseUp: a hand smooths the $83 sticker flat on the glass"
+},
+{
+"t": 15.29,
+"shot": "cold_1",
+"angle": "share_pile",
+"desc": "Medium: a pile of share certificates and option slips tips onto a scale"
+},
+{
+"t": 17.15,
+"shot": "cold_1",
+"angle": "value_up",
+"desc": "Medium: the crowd looks up at the tower screen, mouths open"
+},
+{
+"t": 20.21,
+"shot": "cold_2",
+"angle": "calendar_flip",
+"desc": "CloseUp: a desk calendar flips 19, 20, 23, 24 NOV"
+},
+{
+"t": 21.13,
+"shot": "cold_2",
+"angle": "board_down",
+"desc": "Medium: the board flips down: 97.17, 89, 82.78"
+},
+{
+"t": 22.91,
+"shot": "cold_2",
+"angle": "value_down",
+"desc": "CloseUp: the board settles on 82.78; tag NOVEMBER 24, 2026"
+},
+{
+"t": 24.82,
+"shot": "cold_2",
+"angle": "sticker_peel",
+"desc": "Insert: the $83 sticker peels at one corner in the wind"
+},
+{
+"t": 25.86,
+"shot": "cold_2",
+"angle": "tag_shrink",
+"desc": "Medium: a giant price tag on the tower shrinks with a puff"
+},
+{
+"t": 27.36,
+"shot": "cold_3",
+"angle": "split_board",
+"desc": "Insert: a split board: $2 TRILLION on the left, ? on the right; an arrow draws between them"
+},
+{
+"t": 28.54,
+"shot": "cold_3",
+"angle": "race_flag",
+"desc": "Medium: a tiny chequered race flag on a desk, folded away into a drawer"
+},
+{
+"t": 30.18,
+"shot": "cold_3",
+"angle": "tag_huge",
+"desc": "Wide: a huge price tag swings down over the city on a crane"
+},
+{
+"t": 32.46,
+"shot": "cold_3",
+"angle": "two_tags",
+"desc": "CloseUp: two price tags on strings swing against each other: $83 and $111.50"
+},
+{
+"t": 35.4,
+"shot": "cold_3",
+"angle": "rewind",
+"desc": "Wide: calendar pages fly back, 2026 to 2020; WhipPan"
+},
+{
+"t": 36.88,
+"shot": "cold_3",
+"angle": "lab_night",
+"desc": "Wide: a research lab at night, rows of screens glowing, one desk lamp on"
+},
+{
+"t": 39.25,
+"shot": "title",
+"angle": "lab_title",
+"desc": "Wide: the title card drops over the lab on a spring"
+},
+{
+"t": 41.29,
+"shot": "title",
+"angle": "title_tag",
+"desc": "CloseUp: a price tag swings under the title card"
+},
+{
+"t": 42.97,
+"shot": "title",
+"angle": "title_strip",
+"desc": "Medium: a strip of little cards slides past: FRAUD, PENTAGON, LAWSUIT"
+},
+{
+"t": 45.21,
+"shot": "title",
+"angle": "title_suits",
+"desc": "CloseUp: a pile of lawsuits thumps down under the title"
+},
+{
+"t": 46.37,
+"shot": "title",
+"angle": "title_bell",
+"desc": "Medium: an opening bell swings; confetti over the title card"
+},
+{
+"t": 48.63,
+"shot": "a1_card",
+"angle": "lab_card",
+"desc": "Wide: the act card over the lab; one desk lamp"
+},
+{
+"t": 50.65,
+"shot": "a1_dario",
+"angle": "lab_desk",
+"desc": "Medium: Dario at a desk of screens, chin on his fist; tag 2020"
+},
+{
+"t": 54.51,
+"shot": "a1_dario",
+"angle": "name_tag",
+"desc": "CloseUp: Dario turns; name tag DARIO AMODEI and a second tag VP OF RESEARCH"
+},
+{
+"t": 58.73,
+"shot": "a1_dario",
+"angle": "gpt_screen",
+"desc": "Insert: a screen streams words on its own, faster and faster"
+},
+{
+"t": 61.82,
+"shot": "a1_dario",
+"angle": "whiteboard",
+"desc": "Medium: the whiteboard; two bars labelled DATA and COMPUTE grow"
+},
+{
+"t": 62.94,
+"shot": "a1_dario",
+"angle": "rule_card",
+"desc": "CloseUp: Dario writes RULE at the top of the board and underlines it"
+},
+{
+"t": 65.36,
+"shot": "a1_dario",
+"angle": "bars_grow",
+"desc": "CloseUp: the DATA bar and the COMPUTE bar shoot up"
+},
+{
+"t": 67.72,
+"shot": "a1_dario",
+"angle": "line_up",
+"desc": "CloseUp: a line climbs off the top of the board"
+},
+{
+"t": 68.95,
+"shot": "a1_dario",
+"angle": "worried",
+"desc": "CloseUp: Dario steps back, brow down, marker in hand"
+},
+{
+"t": 71.03,
+"shot": "a1_dario",
+"angle": "cash_rain",
+"desc": "Wide: bills flutter down past the lab window"
+},
+{
+"t": 74.11,
+"shot": "a1_dario",
+"angle": "cheque",
+"desc": "Insert: a giant cheque slides across a table: $1,000,000,000, tag MICROSOFT"
+},
+{
+"t": 77.29,
+"shot": "a1_dario",
+"angle": "dario_window",
+"desc": "Medium: Dario at the window, arms folded"
+},
+{
+"t": 79.05,
+"shot": "a1_dario",
+"angle": "scale_tip",
+"desc": "Medium: a balance scale: a coin bag drops on one pan; a small tag SAFETY flies up"
+},
+{
+"t": 80.73,
+"shot": "a1_leave",
+"angle": "boxes",
+"desc": "Wide: seven desks; seven people pack boxes at once"
+},
+{
+"t": 82.75,
+"shot": "a1_leave",
+"angle": "walk_out",
+"desc": "Wide: they walk out in a line, boxes in arms"
+},
+{
+"t": 84.89,
+"shot": "a1_leave",
+"angle": "mag_cover",
+"desc": "Insert: a business magazine drops onto a desk; big tag FORTUNE · BUSINESS MAGAZINE"
+},
+{
+"t": 87.73,
+"shot": "a1_leave",
+"angle": "lift",
+"desc": "Medium: the seven squeeze into a lift with their boxes"
+},
+{
+"t": 89.41,
+"shot": "a1_leave",
+"angle": "mag_quote",
+"desc": "CloseUp: the magazine page; the words STRATEGY AND CULTURE type on; tag FORTUNE"
+},
+{
+"t": 91.39,
+"shot": "a1_leave",
+"angle": "door",
+"desc": "Medium: Dario last at the door, looking back once"
+},
+{
+"t": 94.35,
+"shot": "a1_leave",
+"angle": "trust_card",
+"desc": "CloseUp: the quote card types on"
+},
+{
+"t": 95.56,
+"shot": "a1_found",
+"angle": "office_in",
+"desc": "Wide: a bright, plant-filled office; the seven walk in with their boxes; tag JANUARY 2021"
+},
+{
+"t": 98.8,
+"shot": "a1_found",
+"angle": "sign",
+"desc": "CloseUp: letters type onto the wall: ANTHROPIC"
+},
+{
+"t": 101.82,
+"shot": "a1_found",
+"angle": "siblings",
+"desc": "Medium: Dario and Daniela side by side; name tags DARIO · CEO and DANIELA · PRESIDENT"
+},
+{
+"t": 105.15,
+"shot": "a1_found",
+"angle": "rulebook",
+"desc": "Insert: a rulebook opens; the left page says PROFIT, the right says MISSION"
+},
+{
+"t": 108.51,
+"shot": "a1_found",
+"angle": "scale_even",
+"desc": "Medium: a scale with a coin bag on one pan and a small globe on the other, level"
+},
+{
+"t": 112.08,
+"shot": "a1_seriesA",
+"angle": "cheque_in",
+"desc": "Medium: an investor slides a cheque across the table; tag MAY 2021"
+},
+{
+"t": 112.645,
+"shot": "a1_seriesA",
+"angle": "cheque_cu",
+"desc": "Insert: the cheque: $124,000,000"
+},
+{
+"t": 115.967,
+"shot": "a1_seriesA",
+"angle": "tallinn",
+"desc": "Medium: the investor smiles; name tag JAAN TALLINN, CO-FOUNDER OF SKYPE"
+},
+{
+"t": 118.25,
+"shot": "a1_seriesA",
+"angle": "tag_close",
+"desc": "CloseUp: the investor's notebook: a blank line next to VALUE"
+},
+{
+"t": 119.25,
+"shot": "a1_seriesA",
+"angle": "blank_board",
+"desc": "Medium: an empty notice board where a price would be pinned"
+},
+{
+"t": 121.58,
+"shot": "a1_seriesA",
+"angle": "slices",
+"desc": "Insert: a company-shaped pie cut into slices; one slice lifts out with a little price tag"
+},
+{
+"t": 124.3,
+"shot": "a1_seriesA",
+"angle": "times",
+"desc": "CloseUp: the slice's tag, a big ×, then every slice of the pie; = $ ???"
+},
+{
+"t": 126.3,
+"shot": "a1_seriesA",
+"angle": "no_sum",
+"desc": "CloseUp: the slice's tag is blank; the sum stays $ ???"
+},
+{
+"t": 128.54,
+"shot": "a1_seriesB",
+"angle": "exchange_wide",
+"desc": "Wide: a crypto exchange floor, walls of coin charts; tag APRIL 2022"
+},
+{
+"t": 131.27,
+"shot": "a1_seriesB",
+"angle": "big_cheque",
+"desc": "Insert: a giant cheque: $580,000,000"
+},
+{
+"t": 133.58,
+"shot": "a1_seriesB",
+"angle": "sbf",
+"desc": "Medium: a faceless silhouette signs it; name tag SAM BANKMAN-FRIED, FTX"
+},
+{
+"t": 137.2,
+"shot": "a1_seriesB",
+"angle": "coins",
+"desc": "CloseUp: digital coins swap on a screen, like a currency booth"
+},
+{
+"t": 139.183,
+"shot": "a1_seriesB",
+"angle": "slice",
+"desc": "Medium: a pie chart of the cheque; a big slice turns orange: FTX $500M"
+},
+{
+"t": 141.69,
+"shot": "a1_seriesB",
+"angle": "handshake",
+"desc": "Medium: the silhouette shakes hands across the table"
+},
+{
+"t": 143.49,
+"shot": "a1_seriesB",
+"angle": "still_q",
+"desc": "CloseUp: the notebook again: VALUE ___ , and a shrug doodled beside it"
+},
+{
+"t": 146.1,
+"shot": "a1_brake",
+"angle": "team_night",
+"desc": "Wide: about fifty people at desks at night; one screen glows brighter than the rest"
+},
+{
+"t": 149.26,
+"shot": "a1_brake",
+"angle": "team_count",
+"desc": "Wide: heads pop up over the desks one by one; tag ~50 PEOPLE"
+},
+{
+"t": 152.28,
+"shot": "a1_brake",
+"angle": "claude_screen",
+"desc": "CloseUp: the screen: a chat window, the name CLAUDE types on"
+},
+{
+"t": 153.38,
+"shot": "a1_brake",
+"angle": "button",
+"desc": "Insert: a big green RELEASE button under a hand"
+},
+{
+"t": 155.05,
+"shot": "a1_brake",
+"angle": "brake",
+"desc": "Medium: Dario pulls a brake lever instead; the button's light goes out"
+},
+{
+"t": 157.52,
+"shot": "a1_brake",
+"angle": "tests",
+"desc": "Medium: engineers at a whiteboard of test checklists, ticking boxes"
+},
+{
+"t": 159.02,
+"shot": "a1_brake",
+"angle": "dario_close",
+"desc": "CloseUp: Dario, jaw set, looking at the button"
+},
+{
+"t": 160.18,
+"shot": "a1_brake",
+"angle": "race_line",
+"desc": "CloseUp: a starting line painted on the office floor; nobody steps onto it"
+},
+{
+"t": 161.55,
+"shot": "a1_chatgpt",
+"angle": "window",
+"desc": "Medium: Dario at the window, looking across the street"
+},
+{
+"t": 162.47,
+"shot": "a1_chatgpt",
+"angle": "rival_lights",
+"desc": "Wide: the building opposite lights up floor by floor; a crowd forms; tag CHATGPT"
+},
+{
+"t": 166.33,
+"shot": "a1_chatgpt",
+"angle": "pistol",
+"desc": "CloseUp: a starter's pistol puffs smoke; runners blur past the window"
+},
+{
+"t": 167.62,
+"shot": "a1_chatgpt",
+"angle": "time_page_in",
+"desc": "Medium: Dario turns from the window as a magazine lands on his desk"
+},
+{
+"t": 169.7,
+"shot": "a1_chatgpt",
+"angle": "time_page",
+"desc": "Insert: a news magazine drops onto a desk; big tag TIME · NEWS MAGAZINE; the words \"LIKELY COST … BILLIONS\" type on"
+},
+{
+"t": 174.32,
+"shot": "a1_chatgpt",
+"angle": "quote_card",
+"desc": "CloseUp: the quote card types on; Dario rubs his neck"
+},
+{
+"t": 176.0,
+"shot": "a1_ftx",
+"angle": "screens_red",
+"desc": "Wide: the exchange floor; the coin charts go red, one by one"
+},
+{
+"t": 179.8,
+"shot": "a1_ftx",
+"angle": "dark_floor",
+"desc": "Wide: the screens go dark; a desk chair rolls to a stop"
+},
+{
+"t": 180.56,
+"shot": "a1_ftx",
+"angle": "tape",
+"desc": "Medium: a door taped shut; a sign BANKRUPT is stapled on"
+},
+{
+"t": 182.32,
+"shot": "a1_ftx",
+"angle": "pie_crack",
+"desc": "CloseUp: the orange FTX slice of the pie chart cracks down the middle"
+},
+{
+"t": 185.57,
+"shot": "a1_google",
+"angle": "envelope",
+"desc": "Medium: an envelope slides onto the table; tag FEBRUARY 2023"
+},
+{
+"t": 188.77,
+"shot": "a1_google",
+"angle": "cheque_g",
+"desc": "Insert: the cheque: $300,000,000, tag GOOGLE"
+},
+{
+"t": 190.31,
+"shot": "a1_google",
+"angle": "pie_blue",
+"desc": "CloseUp: a tenth of the pie chart turns blue: ~10%"
+},
+{
+"t": 192.19,
+"shot": "a1_google",
+"angle": "newspaper",
+"desc": "Insert: a folded newspaper slides in; tag THE NEW YORK TIMES · REPORTED; a figure: ~$5 BILLION"
+},
+{
+"t": 195.69,
+"shot": "a1_google",
+"angle": "tag_number",
+"desc": "CloseUp: a pencil circles ~$5 BILLION in the newspaper twice"
+},
+{
+"t": 198.67,
+"shot": "a2_card",
+"angle": "servers_card",
+"desc": "Wide: the act card over rows of humming server racks"
+},
+{
+"t": 201.45,
+"shot": "a2_launch",
+"angle": "launch_screen",
+"desc": "Medium: Daniela flips a big switch; the screen goes from CLOSED TEST to OPEN; tag MARCH 2023"
+},
+{
+"t": 204.73,
+"shot": "a2_launch",
+"angle": "launch_tag",
+"desc": "CloseUp: the tag MARCH 2023 pops on the screen"
+},
+{
+"t": 206.8,
+"shot": "a2_seriesC",
+"angle": "spark_cheque",
+"desc": "Insert: a cheque: $450,000,000, tag SPARK CAPITAL, MAY 2023"
+},
+{
+"t": 209.455,
+"shot": "a2_seriesC",
+"angle": "spark_cu",
+"desc": "CloseUp: the cheque's zeros fill in one by one"
+},
+{
+"t": 212.42,
+"shot": "a2_seriesC",
+"angle": "dario_shrug",
+"desc": "Medium: Dario shrugs at the camera, palms up"
+},
+{
+"t": 214.7,
+"shot": "a2_amazon",
+"angle": "truck",
+"desc": "Wide: a delivery truck backs up to a huge server hall; tag SEPTEMBER 2023"
+},
+{
+"t": 218.18,
+"shot": "a2_amazon",
+"angle": "cheque_a",
+"desc": "Insert: a cheque: UP TO $4,000,000,000, tag AMAZON"
+},
+{
+"t": 219.92,
+"shot": "a2_amazon",
+"angle": "pie_small",
+"desc": "CloseUp: a slice of the pie chart turns yellow: MINORITY"
+},
+{
+"t": 223.12,
+"shot": "a2_amazon",
+"angle": "racks_in",
+"desc": "Medium: workers wheel racks of servers in; cables snake across the floor"
+},
+{
+"t": 226.09,
+"shot": "a2_amazon",
+"angle": "deck",
+"desc": "Insert: a slide deck flutters down; tag LEAKED TO TECHCRUNCH · TECH NEWS SITE"
+},
+{
+"t": 229.09,
+"shot": "a2_amazon",
+"angle": "deck_slide",
+"desc": "CloseUp: a slide reads NEXT MODEL; tag MAY 2023"
+},
+{
+"t": 230.39,
+"shot": "a2_amazon",
+"angle": "chips",
+"desc": "Insert: chips pour out of a crate like coins"
+},
+{
+"t": 232.97,
+"shot": "a2_amazon",
+"angle": "meter",
+"desc": "CloseUp: an electricity-style meter spins toward $1,000,000,000"
+},
+{
+"t": 234.74,
+"shot": "a2_amazon",
+"angle": "calendar_18",
+"desc": "Medium: eighteen calendar pages tear off one after another"
+},
+{
+"t": 236.24,
+"shot": "a2_amazon",
+"angle": "rent_sign",
+"desc": "CloseUp: a RENT DUE sign swings on the server-hall door"
+},
+{
+"t": 239.9,
+"shot": "a2_trust",
+"angle": "boardroom",
+"desc": "Wide: a boardroom table with seven empty chairs"
+},
+{
+"t": 241.44,
+"shot": "a2_trust",
+"angle": "lock",
+"desc": "CloseUp: a padlock clicks shut on the boardroom door from the inside"
+},
+{
+"t": 245.14,
+"shot": "a2_trust",
+"angle": "trustees",
+"desc": "Medium: five people in a row, hands folded, no coins in front of them"
+},
+{
+"t": 246.06,
+"shot": "a2_trust",
+"angle": "empty_hands",
+"desc": "CloseUp: five open, empty hands"
+},
+{
+"t": 248.22,
+"shot": "a2_trust",
+"angle": "chairs_tag",
+"desc": "Wide: one chair gets a key tag, then a second"
+},
+{
+"t": 251.34,
+"shot": "a2_trust",
+"angle": "chairs_more",
+"desc": "Wide: more chairs get key tags until most of the table has one"
+},
+{
+"t": 252.52,
+"shot": "a2_music",
+"angle": "studio_wide",
+"desc": "Wide: a recording studio, gold records on the wall; tag OCTOBER 2023"
+},
+{
+"t": 253.52,
+"shot": "a2_music",
+"angle": "complaint",
+"desc": "Insert: a thick complaint lands on the mixing desk with a thud; stamp LAWSUIT"
+},
+{
+"t": 255.6,
+"shot": "a2_music",
+"angle": "lawyers",
+"desc": "Medium: three lawyers in a row, arms folded; tag MUSIC PUBLISHERS"
+},
+{
+"t": 259.46,
+"shot": "a2_music",
+"angle": "laptop",
+"desc": "CloseUp: a laptop: a chat window fills with blurred lines under the title \"ROAR\""
+},
+{
+"t": 261.96,
+"shot": "a2_music",
+"angle": "blur_lines",
+"desc": "CloseUp: the blurred lines keep scrolling; a red circle around them"
+},
+{
+"t": 263.4,
+"shot": "a2_18b",
+"angle": "tv_court",
+"desc": "Medium: a TV on a trading-desk wall: a courthouse; tag NOVEMBER 2023"
+},
+{
+"t": 265.5,
+"shot": "a2_18b",
+"angle": "verdict",
+"desc": "CloseUp: the TV: a gavel falls; tag CONVICTED · 7 COUNTS; a faceless silhouette"
+},
+{
+"t": 268.62,
+"shot": "a2_18b",
+"angle": "ftx_dark",
+"desc": "Medium: the TV shows the dark FTX floor"
+},
+{
+"t": 271.53,
+"shot": "a2_18b",
+"angle": "desk_wide",
+"desc": "Wide: the trading floor; screens flip to green"
+},
+{
+"t": 276.12,
+"shot": "a2_18b",
+"angle": "value_18",
+"desc": "CloseUp: a newspaper headline: ANTHROPIC ~$18 BILLION; tag REPORTED"
+},
+{
+"t": 277.69,
+"shot": "a2_18b",
+"angle": "watcher",
+"desc": "Medium: across the street, in the dark FTX office, a figure with a clipboard looks at the same headline"
+},
+{
+"t": 280.28,
+"shot": "a3_card",
+"angle": "office_card",
+"desc": "Wide: the act card over a much fuller office"
+},
+{
+"t": 282.76,
+"shot": "a3_card",
+"angle": "code_wall",
+"desc": "CloseUp: a wall of screens full of code"
+},
+{
+"t": 286.53,
+"shot": "a3_estate",
+"angle": "lawyers_in",
+"desc": "Medium: two estate staff with clipboards on the dark exchange floor; tag 2024"
+},
+{
+"t": 288.63,
+"shot": "a3_estate",
+"angle": "tag_18",
+"desc": "CloseUp: one of them taps the $18 BILLION tag on a clipboard"
+},
+{
+"t": 290.23,
+"shot": "a3_estate",
+"angle": "clipboards",
+"desc": "CloseUp: a clipboard: FTX STAKE"
+},
+{
+"t": 292.47,
+"shot": "a3_estate",
+"angle": "eight",
+"desc": "CloseUp: a small wedge of a company-shaped pie: ~8%"
+},
+{
+"t": 294.75,
+"shot": "a3_estate",
+"angle": "crowd_rope",
+"desc": "Wide: FTX customers wait behind a rope"
+},
+{
+"t": 298.74,
+"shot": "a3_estate",
+"angle": "two_boxes",
+"desc": "Medium: the orange slice goes out in two boxes"
+},
+{
+"t": 300.255,
+"shot": "a3_estate",
+"angle": "cash_stack",
+"desc": "Insert: stacks of cash on a cart; tag ~$1.3 BILLION"
+},
+{
+"t": 302.98,
+"shot": "a3_estate",
+"angle": "protest_sign",
+"desc": "Medium: one customer holds a sign: OUR MONEY"
+},
+{
+"t": 304.84,
+"shot": "a3_estate",
+"angle": "customer_close",
+"desc": "CloseUp: one customer taps the sign: OUR MONEY"
+},
+{
+"t": 306.983,
+"shot": "a3_estate",
+"angle": "scale_ftx",
+"desc": "CloseUp: a two-pan scale: $500M on one side, $1.3B on the other; it tips"
+},
+{
+"t": 310.18,
+"shot": "a3_claude3",
+"angle": "leaderboard",
+"desc": "Medium: a leaderboard on the office wall; tag MARCH 2024"
+},
+{
+"t": 312.88,
+"shot": "a3_claude3",
+"angle": "slide_top",
+"desc": "CloseUp: the CLAUDE 3 slot slides to the top with a ding"
+},
+{
+"t": 315.08,
+"shot": "a3_claude3",
+"angle": "small_print",
+"desc": "Insert: a small-print tag swings under it: BY SOME MEASURES"
+},
+{
+"t": 316.24,
+"shot": "a3_claude3",
+"angle": "team_cheer",
+"desc": "Medium: the team cheers in silence at the leaderboard"
+},
+{
+"t": 319.32,
+"shot": "a3_claude3",
+"angle": "two_below",
+"desc": "Medium: two slots below it: GPT-4 and GEMINI"
+},
+{
+"t": 321.73,
+"shot": "a3_authors",
+"angle": "authors_in",
+"desc": "Medium: three people walk in, each holding a book to their chest; tag AUGUST 2024"
+},
+{
+"t": 323.97,
+"shot": "a3_authors",
+"angle": "author_close",
+"desc": "CloseUp: one author holds up a book; its cover is blank"
+},
+{
+"t": 325.69,
+"shot": "a3_authors",
+"angle": "grey_books",
+"desc": "Wide: a mountain of grey photocopied books rises behind them"
+},
+{
+"t": 328.31,
+"shot": "a3_authors",
+"angle": "shadow_site",
+"desc": "Insert: a dark website with a skull-free padlock icon broken open; books pour out of the screen"
+},
+{
+"t": 330.73,
+"shot": "a3_authors",
+"angle": "summons",
+"desc": "CloseUp: a court summons lands on a desk; stamp SUED"
+},
+{
+"t": 332.02,
+"shot": "a3_seriesE",
+"angle": "board_e",
+"desc": "Wide: the trading floor; a board flips; tag MARCH 2025"
+},
+{
+"t": 335.73,
+"shot": "a3_seriesE",
+"angle": "value_61",
+"desc": "CloseUp: the board flips to $61.5B"
+},
+{
+"t": 338.04,
+"shot": "a3_seriesE",
+"angle": "tags_three",
+"desc": "CloseUp: three $18 BILLION tags stack up beside the new one"
+},
+{
+"t": 340.35,
+"shot": "a3_code",
+"angle": "programmer",
+"desc": "Medium: a programmer at a laptop, tired, a cold coffee; tag MAY 2025"
+},
+{
+"t": 343.49,
+"shot": "a3_code",
+"angle": "terminal",
+"desc": "CloseUp: a plain black window; the words CLAUDE CODE type on"
+},
+{
+"t": 345.25,
+"shot": "a3_code",
+"angle": "terminal_wide",
+"desc": "Medium: the programmer opens the black window"
+},
+{
+"t": 347.45,
+"shot": "a3_code",
+"angle": "prompt",
+"desc": "Insert: a blinking cursor in the black window"
+},
+{
+"t": 350.85,
+"shot": "a3_code",
+"angle": "typing_ask",
+"desc": "CloseUp: the programmer types one short line"
+},
+{
+"t": 352.55,
+"shot": "a3_code",
+"angle": "code_types",
+"desc": "CloseUp: lines of code type themselves, line after line"
+},
+{
+"t": 353.75,
+"shot": "a3_code",
+"angle": "lean_back",
+"desc": "Medium: the programmer leans back and sips the coffee"
+},
+{
+"t": 356.79,
+"shot": "a3_code",
+"angle": "calendar_25",
+"desc": "CloseUp: a calendar page: JANUARY 2025"
+},
+{
+"t": 359.07,
+"shot": "a3_code",
+"angle": "runrate_1",
+"desc": "Insert: a speedometer-style dial labelled PER YEAR swings to $1B"
+},
+{
+"t": 361.23,
+"shot": "a3_code",
+"angle": "runrate_5",
+"desc": "Insert: the dial swings to $5B; tag ANTHROPIC'S FIGURES"
+},
+{
+"t": 363.27,
+"shot": "a3_code",
+"angle": "feet_up",
+"desc": "Medium: the programmer puts their feet up while code types itself"
+},
+{
+"t": 366.31,
+"shot": "a3_ruling",
+"angle": "court_wide",
+"desc": "Wide: a wood-panelled courtroom; tag JUNE 2025"
+},
+{
+"t": 369.65,
+"shot": "a3_ruling",
+"angle": "judge",
+"desc": "Medium: the judge on the bench, reading glasses on; name tag WILLIAM ALSUP"
+},
+{
+"t": 372.01,
+"shot": "a3_ruling",
+"angle": "fair_use",
+"desc": "Insert: an open law book; the words FAIR USE highlight in yellow"
+},
+{
+"t": 375.23,
+"shot": "a3_ruling",
+"angle": "copy_ok",
+"desc": "CloseUp: one neat stack of bought books gets a green tick"
+},
+{
+"t": 377.69,
+"shot": "a3_ruling",
+"angle": "quote_alsup",
+"desc": "CloseUp: the words type on a card: \"EXCEEDINGLY TRANSFORMATIVE\""
+},
+{
+"t": 379.69,
+"shot": "a3_ruling",
+"angle": "mountain",
+"desc": "Wide: the grey mountain of copies; a red stamp slams: TRIAL"
+},
+{
+"t": 381.17,
+"shot": "a3_ruling",
+"angle": "value_books",
+"desc": "CloseUp: a tally rolls past 7,000,000"
+},
+{
+"t": 382.43,
+"shot": "a3_ruling",
+"angle": "two_stacks",
+"desc": "Wide: the neat bought stack on one side, the grey mountain on the other"
+},
+{
+"t": 385.209,
+"shot": "a3_reddit",
+"angle": "board_wall",
+"desc": "Wide: a wall of message-board posts, upvote arrows ticking; tag JUNE 2025"
+},
+{
+"t": 385.21,
+"shot": "a3_reddit",
+"angle": "reddit_complaint",
+"desc": "Insert: a complaint lands; tag REDDIT"
+},
+{
+"t": 387.51,
+"shot": "a3_reddit",
+"angle": "posts_close",
+"desc": "CloseUp: one post on the wall, a username blurred"
+},
+{
+"t": 388.65,
+"shot": "a3_reddit",
+"angle": "posts_flow",
+"desc": "Medium: posts peel off the wall and fly toward a server"
+},
+{
+"t": 392.87,
+"shot": "a3_reddit",
+"angle": "helmet",
+"desc": "CloseUp: a white knight's helmet on a stand"
+},
+{
+"t": 394.41,
+"shot": "a3_reddit",
+"angle": "helmet_close",
+"desc": "CloseUp: the helmet visor drops shut"
+},
+{
+"t": 395.97,
+"shot": "a3_reddit",
+"angle": "stamp_but",
+"desc": "CloseUp: a stamp slams across the helmet: \"IT IS ANYTHING BUT\""
+},
+{
+"t": 396.99,
+"shot": "a3_reddit",
+"angle": "reply_card",
+"desc": "Medium: a reply card slides in: \"WE DISAGREE … WILL DEFEND OURSELVES VIGOROUSLY\""
+},
+{
+"t": 401.03,
+"shot": "a3_seriesF",
+"angle": "board_f",
+"desc": "Wide: the trading floor; tag SEPTEMBER 2025"
+},
+{
+"t": 403.04,
+"shot": "a3_seriesF",
+"angle": "value_183",
+"desc": "CloseUp: the board flips to $183B"
+},
+{
+"t": 404.63,
+"shot": "a3_seriesF",
+"angle": "settle_cheque",
+"desc": "Insert: in the courtroom, a cheque slides across the table: $1,500,000,000"
+},
+{
+"t": 407.33,
+"shot": "a3_seriesF",
+"angle": "cheque_close",
+"desc": "CloseUp: the cheque: $1,500,000,000"
+},
+{
+"t": 409.955,
+"shot": "a3_seriesF",
+"angle": "per_book",
+"desc": "CloseUp: one book with a price label: ~$3,000"
+},
+{
+"t": 411.77,
+"shot": "a3_seriesF",
+"angle": "book_rows",
+"desc": "Wide: rows of books stretch to the horizon"
+},
+{
+"t": 414.91,
+"shot": "a3_seriesF",
+"angle": "motion_card",
+"desc": "Medium: a court filing; the quoted words highlight"
+},
+{
+"t": 418.53,
+"shot": "a3_seriesF",
+"angle": "sliver",
+"desc": "CloseUp: a thin sliver breaks off a giant $183B price tag"
+},
+{
+"t": 421.1,
+"shot": "a3_hack",
+"angle": "newsroom",
+"desc": "Wide: a TV news desk; tag NOVEMBER 2025"
+},
+{
+"t": 421.9,
+"shot": "a3_hack",
+"angle": "tv_hackers_wide",
+"desc": "Wide: the TV news desk; the screen behind shows a dark room"
+},
+{
+"t": 423.6,
+"shot": "a3_hack",
+"angle": "tv_hackers",
+"desc": "CloseUp: the TV: faceless silhouettes at keyboards; tag REPORTED BY ANTHROPIC"
+},
+{
+"t": 424.96,
+"shot": "a3_hack",
+"angle": "claude_weapon",
+"desc": "CloseUp: the Claude logo on a hacker's screen glows red"
+},
+{
+"t": 428.74,
+"shot": "a3_hack",
+"angle": "map_30",
+"desc": "Insert: a world map; thirty small building icons light red one by one"
+},
+{
+"t": 429.98,
+"shot": "a3_hack",
+"angle": "badge",
+"desc": "CloseUp: a fake badge: SECURITY RESEARCHER"
+},
+{
+"t": 432.77,
+"shot": "a3_hack",
+"angle": "doubt",
+"desc": "Medium: the newsroom; a question mark pops over the TV"
+},
+{
+"t": 434.63,
+"shot": "a3_hack",
+"angle": "researcher",
+"desc": "Medium: a security researcher at a desk, shaking their head"
+},
+{
+"t": 437.95,
+"shot": "a3_hack",
+"angle": "sceptic",
+"desc": "CloseUp: a sceptic card types on: \"BOLD, SPECULATIVE CLAIMS\" · BITDEFENDER"
+},
+{
+"t": 439.65,
+"shot": "a3_hack",
+"angle": "empty_folder",
+"desc": "CloseUp: an evidence folder opens: mostly empty pages"
+},
+{
+"t": 441.989,
+"shot": "a3_350",
+"angle": "planes",
+"desc": "Wide: two paper-plane cheques fly over the trading floor"
+},
+{
+"t": 441.99,
+"shot": "a3_350",
+"angle": "planes_close",
+"desc": "CloseUp: one paper plane glides past the camera"
+},
+{
+"t": 442.79,
+"shot": "a3_350",
+"angle": "planes_land",
+"desc": "Medium: they land on a desk and unfold: UP TO $5B · MICROSOFT, UP TO $10B · NVIDIA"
+},
+{
+"t": 446.91,
+"shot": "a3_350",
+"angle": "receipt_wide",
+"desc": "Medium: a long receipt curls out of a machine across the floor"
+},
+{
+"t": 448.68,
+"shot": "a3_350",
+"angle": "azure",
+"desc": "Insert: a receipt prints out of a machine: $30,000,000,000 OF COMPUTING"
+},
+{
+"t": 451.71,
+"shot": "a3_350",
+"angle": "whisper",
+"desc": "Medium: two faceless figures whisper by a pillar"
+},
+{
+"t": 454.61,
+"shot": "a3_350",
+"angle": "value_350",
+"desc": "CloseUp: the board flips to ~$350B; tag REPORTED"
+},
+{
+"t": 456.54,
+"shot": "a4_card",
+"angle": "corridor_card",
+"desc": "Wide: the act card over a long grey corridor with flags"
+},
+{
+"t": 459.92,
+"shot": "a4_card",
+"angle": "pentagon_ext",
+"desc": "Wide: a huge five-sided grey building seen from above"
+},
+{
+"t": 461.57,
+"shot": "a4_seriesG",
+"angle": "board_g",
+"desc": "Wide: the trading floor; tag FEBRUARY 2026"
+},
+{
+"t": 464.58,
+"shot": "a4_seriesG",
+"angle": "cheque_g2",
+"desc": "Insert: a cheque: $30,000,000,000"
+},
+{
+"t": 466.995,
+"shot": "a4_seriesG",
+"angle": "value_380",
+"desc": "CloseUp: the board flips to $380B"
+},
+{
+"t": 469.09,
+"shot": "a4_seriesG",
+"angle": "ten_towers",
+"desc": "Wide: ten tall towers in a row; eight light up one after another; tag ANTHROPIC'S FIGURES"
+},
+{
+"t": 472.56,
+"shot": "a4_seriesG",
+"angle": "tag_compare",
+"desc": "CloseUp: the old $18 BILLION tag beside the new one, tiny"
+},
+{
+"t": 475.78,
+"shot": "a4_rsp",
+"angle": "pledge_wall",
+"desc": "Medium: a framed pledge on the office wall; tag 2023"
+},
+{
+"t": 479.3,
+"shot": "a4_rsp",
+"angle": "pledge_cu",
+"desc": "CloseUp: the pledge's first line: NO TRAINING WITHOUT SAFEGUARDS FIRST"
+},
+{
+"t": 481.62,
+"shot": "a4_rsp",
+"angle": "checklist",
+"desc": "Insert: a checklist; every box must be ticked before a lever unlocks"
+},
+{
+"t": 484.36,
+"shot": "a4_rsp",
+"angle": "pledge_down",
+"desc": "Medium: a hand lifts the frame off the wall; tag FEBRUARY 25, 2026"
+},
+{
+"t": 485.68,
+"shot": "a4_rsp",
+"angle": "time_page2",
+"desc": "Insert: a magazine page slides in; tag TIME"
+},
+{
+"t": 488.56,
+"shot": "a4_rsp",
+"angle": "kaplan",
+"desc": "Medium: a man by the empty frame; name tag JARED KAPLAN, CO-FOUNDER"
+},
+{
+"t": 489.66,
+"shot": "a4_rsp",
+"angle": "quote_kaplan",
+"desc": "CloseUp: the quote card types on"
+},
+{
+"t": 490.78,
+"shot": "a4_rsp",
+"angle": "runners",
+"desc": "Wide: through the window, runners stream past on a track"
+},
+{
+"t": 494.22,
+"shot": "a4_rsp",
+"angle": "new_frame",
+"desc": "Medium: a longer, rewritten pledge goes up in the frame's place"
+},
+{
+"t": 494.97,
+"shot": "a4_lines",
+"angle": "contract",
+"desc": "Insert: a contract on a grey table; tag SINCE 2024"
+},
+{
+"t": 499.93,
+"shot": "a4_lines",
+"angle": "first_badge",
+"desc": "CloseUp: a security badge printed CLAUDE clips onto a lanyard"
+},
+{
+"t": 502.19,
+"shot": "a4_lines",
+"angle": "classified_desk",
+"desc": "Medium: a desk behind glass; a CLAUDE window opens on a screen"
+},
+{
+"t": 503.27,
+"shot": "a4_lines",
+"angle": "badge_door",
+"desc": "Medium: a heavy door with a CLASSIFIED sign swings shut"
+},
+{
+"t": 505.58,
+"shot": "a4_lines",
+"angle": "red_lines",
+"desc": "CloseUp: a red pen draws two lines across the contract"
+},
+{
+"t": 507.38,
+"shot": "a4_lines",
+"angle": "camera_crowd",
+"desc": "Insert: a camera icon over a whole crowd of tiny people; a red X"
+},
+{
+"t": 509.84,
+"shot": "a4_lines",
+"angle": "drone",
+"desc": "Insert: a drone with an empty pilot seat; a red X"
+},
+{
+"t": 513.26,
+"shot": "a4_lines",
+"angle": "empty_chair",
+"desc": "CloseUp: the empty pilot seat"
+},
+{
+"t": 515.2,
+"shot": "a4_raid",
+"angle": "paper_slide",
+"desc": "Insert: a newspaper slides onto the desk; tag WALL STREET JOURNAL, FEBRUARY 2026"
+},
+{
+"t": 518.56,
+"shot": "a4_raid",
+"angle": "map_ven2",
+"desc": "Medium: a plain map; a dotted line crosses the Caribbean"
+},
+{
+"t": 519.42,
+"shot": "a4_raid",
+"angle": "map_ven",
+"desc": "Wide: a map of the Caribbean; Venezuela outlined; tag REPORTED"
+},
+{
+"t": 523.36,
+"shot": "a4_raid",
+"angle": "contractor",
+"desc": "Medium: a map with a line from a contractor's office to a military base; tag PALANTIR"
+},
+{
+"t": 525.3,
+"shot": "a4_raid",
+"angle": "question_tag",
+"desc": "CloseUp: a tag on the map: HOW? UNKNOWN"
+},
+{
+"t": 528.32,
+"shot": "a4_raid",
+"angle": "no_comment",
+"desc": "CloseUp: a card: NO COMMENT"
+},
+{
+"t": 530.19,
+"shot": "a4_demand",
+"angle": "table_long",
+"desc": "Wide: a long table; two men at either end; tag FEBRUARY 24, 2026"
+},
+{
+"t": 531.65,
+"shot": "a4_demand",
+"angle": "new_contract",
+"desc": "Insert: a contract slides across: ANY LAWFUL USE in bold"
+},
+{
+"t": 535.25,
+"shot": "a4_demand",
+"angle": "hegseth",
+"desc": "Medium: the man at the head of the table; name tag PETE HEGSETH, DEFENSE SECRETARY"
+},
+{
+"t": 537.49,
+"shot": "a4_demand",
+"angle": "hegseth_stand",
+"desc": "Medium: Hegseth stands; Dario stays seated"
+},
+{
+"t": 538.95,
+"shot": "a4_demand",
+"angle": "scissors",
+"desc": "CloseUp: scissors hover over a chain of supplier tags; one tag says ANTHROPIC"
+},
+{
+"t": 540.21,
+"shot": "a4_demand",
+"angle": "letter",
+"desc": "Medium: Dario at a desk signs a short letter"
+},
+{
+"t": 544.29,
+"shot": "a4_demand",
+"angle": "quote_dario",
+"desc": "CloseUp: the quote card types on"
+},
+{
+"t": 546.41,
+"shot": "a4_side",
+"angle": "reverse",
+"desc": "Medium: the reverse view, from behind Dario: the official across the table"
+},
+{
+"t": 548.47,
+"shot": "a4_side",
+"angle": "law_book",
+"desc": "Insert: a thick law book thumps onto the table"
+},
+{
+"t": 551.43,
+"shot": "a4_side",
+"angle": "official_point",
+"desc": "Medium: the official taps the contract"
+},
+{
+"t": 553.15,
+"shot": "a4_side",
+"angle": "quote_pentagon",
+"desc": "CloseUp: the quote card types on: \"ALL LAWFUL PURPOSES\" · PENTAGON OFFICIAL"
+},
+{
+"t": 555.17,
+"shot": "a4_side",
+"angle": "official_flags",
+"desc": "Medium: the official turns toward the flags"
+},
+{
+"t": 557.27,
+"shot": "a4_side",
+"angle": "flag_room",
+"desc": "Wide: the official stands by a row of flags"
+},
+{
+"t": 559.15,
+"shot": "a4_side",
+"angle": "chain",
+"desc": "Insert: a chain of command chart; a small supplier box tries to slot in and is pushed out"
+},
+{
+"t": 562.41,
+"shot": "a4_side",
+"angle": "contract_clean",
+"desc": "CloseUp: the contract without the red lines"
+},
+{
+"t": 563.67,
+"shot": "a4_trump",
+"angle": "phone_post",
+"desc": "Insert: a phone screen: a post appears; tag FEBRUARY 27"
+},
+{
+"t": 567.25,
+"shot": "a4_trump",
+"angle": "white_house",
+"desc": "Wide: a white columned building; tag PRESIDENT DONALD TRUMP"
+},
+{
+"t": 572.17,
+"shot": "a4_trump",
+"angle": "post_quote",
+"desc": "CloseUp: the post's words type on"
+},
+{
+"t": 574.56,
+"shot": "a4_trump",
+"angle": "file",
+"desc": "Medium: a file folder marked ANTHROPIC on a grey desk"
+},
+{
+"t": 577.28,
+"shot": "a4_trump",
+"angle": "stamp_risk",
+"desc": "CloseUp: a stamp slams: SUPPLY CHAIN RISK; the desk shakes"
+},
+{
+"t": 580.7,
+"shot": "a4_trump",
+"angle": "file_drawer",
+"desc": "Wide: a drawer of old files, all foreign flags; the Anthropic file sits alone on top"
+},
+{
+"t": 584.16,
+"shot": "a4_trump",
+"angle": "hegseth_post",
+"desc": "Medium: a second phone screen: a new post types on"
+},
+{
+"t": 586.46,
+"shot": "a4_trump",
+"angle": "deadline",
+"desc": "CloseUp: a wall calendar; LATE AUGUST circled in red"
+},
+{
+"t": 587.77,
+"shot": "a4_court",
+"angle": "court_again",
+"desc": "Wide: the courtroom; tag MARCH 26, 2026"
+},
+{
+"t": 590.49,
+"shot": "a4_court",
+"angle": "judge_lin",
+"desc": "Medium: a judge on the bench; name tag RITA LIN"
+},
+{
+"t": 591.17,
+"shot": "a4_court",
+"angle": "stamp_blocked",
+"desc": "CloseUp: a stamp BLOCKED lands over SUPPLY CHAIN RISK"
+},
+{
+"t": 594.25,
+"shot": "a4_court",
+"angle": "quote_lin",
+"desc": "CloseUp: the quote card types on"
+},
+{
+"t": 595.74,
+"shot": "a4_court",
+"angle": "calendar_week",
+"desc": "CloseUp: a desk calendar; seven days ticked off one by one"
+},
+{
+"t": 597.29,
+"shot": "a4_mythos",
+"angle": "cage",
+"desc": "Medium: one server rack behind a locked cage, lights pulsing; tag APRIL 2026"
+},
+{
+"t": 599.45,
+"shot": "a4_mythos",
+"angle": "cage_lock",
+"desc": "CloseUp: a heavy padlock on the cage"
+},
+{
+"t": 602.51,
+"shot": "a4_mythos",
+"angle": "mythos_label",
+"desc": "CloseUp: a label on the cage: MYTHOS"
+},
+{
+"t": 604.17,
+"shot": "a4_mythos",
+"angle": "badges",
+"desc": "Medium: a few people with visitor badges are let in one at a time"
+},
+{
+"t": 607.69,
+"shot": "a4_mythos",
+"angle": "holes",
+"desc": "Insert: a wall of code with small holes in it; each one gets a patch"
+},
+{
+"t": 610.26,
+"shot": "a4_seriesH",
+"angle": "board_h",
+"desc": "Wide: the trading floor; tag MAY 2026"
+},
+{
+"t": 613.24,
+"shot": "a4_seriesH",
+"angle": "cheque_h",
+"desc": "Insert: a cheque: $65,000,000,000"
+},
+{
+"t": 615.655,
+"shot": "a4_seriesH",
+"angle": "value_965",
+"desc": "CloseUp: the board flips to $965B; the digits barely fit"
+},
+{
+"t": 617.41,
+"shot": "a4_seriesH",
+"angle": "press_h",
+"desc": "Insert: a press release: ANTHROPIC SAYS"
+},
+{
+"t": 620.04,
+"shot": "a4_seriesH",
+"angle": "dial_47",
+"desc": "Insert: the PER YEAR dial swings to $47B; tag ANTHROPIC'S FIGURES"
+},
+{
+"t": 621.78,
+"shot": "a4_seriesH",
+"angle": "trillion_door",
+"desc": "Wide: down the trading floor, a door marked $1 TRILLION, just a few steps away"
+},
+{
+"t": 623.69,
+"shot": "a5_card",
+"angle": "tower_card",
+"desc": "Wide: the act card over the tower at dawn"
+},
+{
+"t": 626.12,
+"shot": "a5_filing",
+"angle": "mailbox",
+"desc": "Insert: an envelope marked CONFIDENTIAL slides into a mailbox; tag JUNE 1, 2026"
+},
+{
+"t": 629.3,
+"shot": "a5_filing",
+"angle": "stock_paper",
+"desc": "CloseUp: a blank share certificate inside the envelope"
+},
+{
+"t": 631.64,
+"shot": "a5_summer",
+"angle": "calendar_9jun",
+"desc": "CloseUp: a calendar flips to JUNE 9"
+},
+{
+"t": 632.72,
+"shot": "a5_summer",
+"angle": "fable_launch",
+"desc": "Medium: a big screen flips to FABLE 5 · AVAILABLE; the team cheers silently"
+},
+{
+"t": 636.65,
+"shot": "a5_summer",
+"angle": "calendar_12",
+"desc": "CloseUp: a calendar flips to JUNE 12"
+},
+{
+"t": 639.07,
+"shot": "a5_summer",
+"angle": "stamp_export",
+"desc": "CloseUp: a customs stamp slams: EXPORT CONTROLS"
+},
+{
+"t": 642.51,
+"shot": "a5_summer",
+"angle": "passport",
+"desc": "Insert: a stack of passports; a question mark over each"
+},
+{
+"t": 645.63,
+"shot": "a5_summer",
+"angle": "screens_dark",
+"desc": "Wide: every screen in the office goes dark at once"
+},
+{
+"t": 647.85,
+"shot": "a5_summer",
+"angle": "critics",
+"desc": "Medium: two commentators at a news desk, one rolling their eyes"
+},
+{
+"t": 649.84,
+"shot": "a5_summer",
+"angle": "hype_card",
+"desc": "Medium: a card slides in: CRITICS: \"HYPE\""
+},
+{
+"t": 651.09,
+"shot": "a5_summer",
+"angle": "screens_on",
+"desc": "Wide: a calendar flips 19 pages; the screens come back on, one by one"
+},
+{
+"t": 653.61,
+"shot": "a5_breakout",
+"angle": "test_pen",
+"desc": "Wide: a glass test pen inside the server hall; tag SUMMER 2026"
+},
+{
+"t": 658.03,
+"shot": "a5_breakout",
+"angle": "two_releases",
+"desc": "Insert: two press releases slide in side by side; tags ANTHROPIC and OPENAI"
+},
+{
+"t": 660.45,
+"shot": "a5_breakout",
+"angle": "cable_creep",
+"desc": "CloseUp: a glowing cable slides under the glass toward a real server rack"
+},
+{
+"t": 662.85,
+"shot": "a5_breakout",
+"angle": "alarm",
+"desc": "Medium: a red light spins on the real rack"
+},
+{
+"t": 666.13,
+"shot": "a5_breakout",
+"angle": "pause_sign",
+"desc": "CloseUp: a PAUSED sign is hung on the test pen"
+},
+{
+"t": 668.35,
+"shot": "a5_breakout",
+"angle": "coxon",
+"desc": "Medium: a researcher at a desk closes a laptop; name tag JACOB COXON"
+},
+{
+"t": 671.69,
+"shot": "a5_breakout",
+"angle": "coxon_door",
+"desc": "CloseUp: the box on his hip as the door closes behind him"
+},
+{
+"t": 673.21,
+"shot": "a5_breakout",
+"angle": "race_track",
+"desc": "Wide: two runners on a track, neck and neck, toward a finish line that glows"
+},
+{
+"t": 674.81,
+"shot": "a5_breakout",
+"angle": "quote_coxon",
+"desc": "CloseUp: the quote card types on"
+},
+{
+"t": 676.61,
+"shot": "a5_pentagon",
+"angle": "corridor",
+"desc": "Wide: the grey corridor; tag OCTOBER 2026"
+},
+{
+"t": 677.15,
+"shot": "a5_pentagon",
+"angle": "ruling_desk",
+"desc": "Insert: the BLOCKED ruling lies on a desk, pushed aside"
+},
+{
+"t": 679.23,
+"shot": "a5_pentagon",
+"angle": "oct_calendar",
+"desc": "CloseUp: a calendar flips to OCTOBER"
+},
+{
+"t": 681.91,
+"shot": "a5_pentagon",
+"angle": "unplug",
+"desc": "CloseUp: a hand unplugs a cable; one screen goes dark"
+},
+{
+"t": 684.25,
+"shot": "a5_pentagon",
+"angle": "bbc_desk",
+"desc": "Medium: the news desk; tag REPORTED BY THE BBC"
+},
+{
+"t": 687.97,
+"shot": "a5_pentagon",
+"angle": "calendar_back",
+"desc": "CloseUp: a calendar page flips back one week"
+},
+{
+"t": 690.43,
+"shot": "a5_pentagon",
+"angle": "map_iran",
+"desc": "Wide: a plain map of the Gulf region; no explosions; tag REPORTED"
+},
+{
+"t": 692.76,
+"shot": "a5_books",
+"angle": "prospectus",
+"desc": "Insert: a thick prospectus thuds onto a desk; tag OCTOBER 26, 2026"
+},
+{
+"t": 695.58,
+"shot": "a5_books",
+"angle": "book_open",
+"desc": "CloseUp: the prospectus falls open"
+},
+{
+"t": 697.0,
+"shot": "a5_books",
+"angle": "calendar_9",
+"desc": "CloseUp: nine calendar pages fan out: JAN to SEP 2026"
+},
+{
+"t": 700.2,
+"shot": "a5_books",
+"angle": "sales_col",
+"desc": "CloseUp: the SALES column fills: $33.24B, NINE MONTHS"
+},
+{
+"t": 702.65,
+"shot": "a5_books",
+"angle": "bar_up",
+"desc": "Medium: a bar chart; this year's bar towers over last year's"
+},
+{
+"t": 705.085,
+"shot": "a5_books",
+"angle": "loss_col",
+"desc": "CloseUp: the LOSS column: -$104B"
+},
+{
+"t": 706.94,
+"shot": "a5_books",
+"angle": "pencil_far",
+"desc": "Medium: the analyst rubs at the pencil part of the bar"
+},
+{
+"t": 708.9,
+"shot": "a5_books",
+"angle": "pencil",
+"desc": "CloseUp: most of the loss bar is drawn in pencil; tag ~$94B ON PAPER"
+},
+{
+"t": 710.1,
+"shot": "a5_books",
+"angle": "ious",
+"desc": "Insert: a stack of IOU slips that grows taller as a small meter beside it climbs"
+},
+{
+"t": 712.22,
+"shot": "a5_books",
+"angle": "iou_turn",
+"desc": "CloseUp: an IOU slip flips over and becomes a share certificate"
+},
+{
+"t": 715.54,
+"shot": "a5_books",
+"angle": "ious_up",
+"desc": "CloseUp: the small meter beside the IOU stack ticks up; the stack grows"
+},
+{
+"t": 717.44,
+"shot": "a5_books",
+"angle": "ledger_cost",
+"desc": "Insert: a ledger; the line COST grows"
+},
+{
+"t": 719.19,
+"shot": "a5_books",
+"angle": "analyst_shrug",
+"desc": "Medium: the two analysts look at each other and shrug"
+},
+{
+"t": 722.64,
+"shot": "a5_votes",
+"angle": "ballot",
+"desc": "Medium: a ballot box on the boardroom table"
+},
+{
+"t": 725.26,
+"shot": "a5_votes",
+"angle": "buyers",
+"desc": "Wide: a queue of buyers each drop a small grey share into the box; it barely fills"
+},
+{
+"t": 727.52,
+"shot": "a5_votes",
+"angle": "gold_share",
+"desc": "CloseUp: one gold share slides in; the box fills to half; tag FOUNDERS"
+},
+{
+"t": 729.172,
+"shot": "a5_votes",
+"angle": "half",
+"desc": "Insert: a gauge: 50.1%"
+},
+{
+"t": 731.6,
+"shot": "a5_ipo",
+"angle": "tower_eve",
+"desc": "Wide: the tower at night; tag NOVEMBER 18, 2026"
+},
+{
+"t": 733.307,
+"shot": "a5_ipo",
+"angle": "sticker_slap",
+"desc": "CloseUp: the $83 sticker slaps onto the glass"
+},
+{
+"t": 736.17,
+"shot": "a5_ipo",
+"angle": "share_stack",
+"desc": "Medium: stacks of share certificates wheel in on carts"
+},
+{
+"t": 738.68,
+"shot": "a5_ipo",
+"angle": "cash_mountain",
+"desc": "Insert: a mountain of cash; tag $81.3 BILLION"
+},
+{
+"t": 741.38,
+"shot": "a5_ipo",
+"angle": "record",
+"desc": "CloseUp: a trophy-style tag spins: RECORD"
+},
+{
+"t": 743.55,
+"shot": "a5_open",
+"angle": "split_day",
+"desc": "Wide: a split frame: the stock tower on the left, a San Francisco street on the right"
+},
+{
+"t": 746.906,
+"shot": "a5_open",
+"angle": "board_111",
+"desc": "CloseUp: the board flips to 111.50"
+},
+{
+"t": 748.78,
+"shot": "a5_open",
+"angle": "value_2t",
+"desc": "CloseUp: the board: 111.50; tag ABOUT $2 TRILLION"
+},
+{
+"t": 750.21,
+"shot": "a5_open",
+"angle": "protest",
+"desc": "Wide: a crowd of protesters with placards outside an office door"
+},
+{
+"t": 754.61,
+"shot": "a5_open",
+"angle": "placard",
+"desc": "CloseUp: a placard: BAN AI THAT BUILDS AI"
+},
+{
+"t": 757.09,
+"shot": "a5_open",
+"angle": "signers",
+"desc": "Wide: rows of seated academics sign in turn"
+},
+{
+"t": 757.75,
+"shot": "a5_open",
+"angle": "statement",
+"desc": "Medium: a long statement unrolls; ninety signatures fill the bottom"
+},
+{
+"t": 761.63,
+"shot": "a5_open",
+"angle": "pledge_fade",
+"desc": "CloseUp: a framed pledge on a wall; its words fade a little; tag THEY SAY"
+},
+{
+"t": 764.65,
+"shot": "a5_open",
+"angle": "statement_quote",
+"desc": "CloseUp: the quote card types on"
+},
+{
+"t": 766.39,
+"shot": "a5_open",
+"angle": "statement_hand",
+"desc": "Insert: a hand underlines the last line"
+},
+{
+"t": 767.77,
+"shot": "a5_open",
+"angle": "no_comment",
+"desc": "CloseUp: a closed office door; tag ANTHROPIC: NO COMMENT"
+},
+{
+"t": 769.17,
+"shot": "a5_close",
+"angle": "close_board",
+"desc": "Medium: the board flips to 97.17; tag CLOSE"
+},
+{
+"t": 771.95,
+"shot": "a5_close",
+"angle": "share_pile2",
+"desc": "Medium: the pile of certificates and option slips on the scale again"
+},
+{
+"t": 774.355,
+"shot": "a5_close",
+"angle": "value_18t",
+"desc": "CloseUp: the closing board: 97.17; tag ABOUT $1.8 TRILLION"
+},
+{
+"t": 776.53,
+"shot": "a5_close",
+"angle": "seven",
+"desc": "Medium: seven small figures at a balcony; each gets a gold tag: ~$23 BILLION"
+},
+{
+"t": 778.75,
+"shot": "a5_close",
+"angle": "gold_tags",
+"desc": "CloseUp: one gold tag: ~$23 BILLION"
+},
+{
+"t": 781.02,
+"shot": "a5_close",
+"angle": "blank_flash",
+"desc": "Wide: a quick flash back to 2020: seven figures by a lab door, boxes in hand"
+},
+{
+"t": 783.78,
+"shot": "a5_close",
+"angle": "worry_card",
+"desc": "CloseUp: the old card returns for a beat: A WORRY"
+},
+{
+"t": 785.16,
+"shot": "a5_today",
+"angle": "tower_grey",
+"desc": "Wide: the tower in grey daylight; tag NOVEMBER 24, 2026"
+},
+{
+"t": 787.28,
+"shot": "a5_today",
+"angle": "calendar_5",
+"desc": "CloseUp: a desk calendar flips five pages to NOV 24"
+},
+{
+"t": 789.32,
+"shot": "a5_today",
+"angle": "board_82",
+"desc": "CloseUp: the board flips: 82.78"
+},
+{
+"t": 792.245,
+"shot": "a5_today",
+"angle": "value_15t",
+"desc": "CloseUp: the board: 82.78; tag NOVEMBER 24, 2026"
+},
+{
+"t": 795.19,
+"shot": "a5_today",
+"angle": "sell_slip",
+"desc": "Insert: seven sell slips fan out: 3,378,378 SHARES each; tag PLANNED"
+},
+{
+"t": 797.855,
+"shot": "a5_today",
+"angle": "slip_value",
+"desc": "CloseUp: each slip: ~$280 MILLION"
+},
+{
+"t": 800.25,
+"shot": "a5_today",
+"angle": "banks",
+"desc": "Medium: bankers at a long desk sign for the slips"
+},
+{
+"t": 802.03,
+"shot": "a5_today",
+"angle": "analyst_signs",
+"desc": "Medium: three analysts hold up signs: BUY, OUTPERFORM, BUY"
+},
+{
+"t": 804.81,
+"shot": "end_pattern",
+"angle": "tag_string",
+"desc": "Wide: a long string of price tags runs across the lab, left to right"
+},
+{
+"t": 806.41,
+"shot": "end_pattern",
+"angle": "tag_q",
+"desc": "CloseUp: the first tag: ???"
+},
+{
+"t": 806.93,
+"shot": "end_pattern",
+"angle": "tag_q2",
+"desc": "Medium: the string of tags runs off into the dark; the first two hang blank"
+},
+{
+"t": 809.23,
+"shot": "end_pattern",
+"angle": "stamps",
+"desc": "Medium: stamps between the tags: FRAUD, LAWSUIT, BLACKLISTED, BLOCKED"
+},
+{
+"t": 811.57,
+"shot": "end_pattern",
+"angle": "stamp_black",
+"desc": "CloseUp: the BLACKLISTED stamp; then BLOCKED over it"
+},
+{
+"t": 813.03,
+"shot": "end_pattern",
+"angle": "lawsuit_pile",
+"desc": "Medium: a pile of lawsuits stacks up under the tags"
+},
+{
+"t": 815.64,
+"shot": "end_pattern",
+"angle": "pencil_tags",
+"desc": "CloseUp: every tag is written in pencil"
+},
+{
+"t": 818.12,
+"shot": "end_pattern",
+"angle": "ticker_tag",
+"desc": "CloseUp: the last tag is a tiny ticker board, flipping"
+},
+{
+"t": 819.51,
+"shot": "end_ftx",
+"angle": "orange_tag",
+"desc": "CloseUp: a small orange tag: $1.3B"
+},
+{
+"t": 822.51,
+"shot": "end_ftx",
+"angle": "estate_cart",
+"desc": "Medium: the cash cart from 2024 rolls slowly out of frame"
+},
+{
+"t": 826.05,
+"shot": "end_ftx",
+"angle": "value_now",
+"desc": "CloseUp: the November board again: 82.78"
+},
+{
+"t": 828.77,
+"shot": "end_ftx",
+"angle": "two_tags_end",
+"desc": "Wide: the small orange tag beside a giant tag: $1.5 TRILLION"
+},
+{
+"t": 832.76,
+"shot": "end_ticker",
+"angle": "brake_lever",
+"desc": "Medium: the old brake lever in the empty lab, gathering dust"
+},
+{
+"t": 837.34,
+"shot": "end_ticker",
+"angle": "ticker_ant",
+"desc": "CloseUp: a small ticker board beside it flips: A N T"
+},
+{
+"t": 840.12,
+"shot": "end_question",
+"angle": "sticker_push",
+"desc": "Medium: a slow push on the $83 sticker"
+},
+{
+"t": 842.54,
+"shot": "end_question",
+"angle": "value_end",
+"desc": "Wide: the tower at dusk, the $83 sticker small on the glass"
+}
+],
+"words": [
+[
+"November",
+0.6
+],
+[
+"19th,",
+0.86
+],
+[
+"2026.",
+2.32
+],
+[
+"Eleven",
+3.0
+],
+[
+"fifty",
+3.68
+],
+[
+"in",
+4.36
+],
+[
+"the",
+4.52
+],
+[
+"morning,",
+4.58
+],
+[
+"in",
+4.88
+],
+[
+"New",
+5.24
+],
+[
+"York.",
+5.38
+],
+[
+"The",
+6.3
+],
+[
+"first",
+6.32
+],
+[
+"share",
+6.52
+],
+[
+"of",
+6.82
+],
+[
+"Anthropic",
+7.06
+],
+[
+"changes",
+7.56
+],
+[
+"hands",
+7.94
+],
+[
+"at",
+8.32
+],
+[
+"one",
+8.621
+],
+[
+"hundred",
+8.922
+],
+[
+"eleven",
+9.224
+],
+[
+"dollars",
+9.525
+],
+[
+"and",
+9.826
+],
+[
+"fifty",
+10.128
+],
+[
+"cents.",
+10.429
+],
+[
+"The",
+10.93
+],
+[
+"sticker",
+11.01
+],
+[
+"price,",
+11.17
+],
+[
+"set",
+11.48
+],
+[
+"the",
+11.79
+],
+[
+"night",
+11.91
+],
+[
+"before,",
+12.09
+],
+[
+"is",
+12.39
+],
+[
+"eighty-three",
+12.91
+],
+[
+"dollars.",
+13.43
+],
+[
+"At",
+13.95
+],
+[
+"that",
+14.33
+],
+[
+"first",
+14.45
+],
+[
+"trade,",
+14.69
+],
+[
+"counting",
+15.37
+],
+[
+"every",
+15.61
+],
+[
+"share",
+16.01
+],
+[
+"and",
+16.31
+],
+[
+"option,",
+16.55
+],
+[
+"the",
+17.23
+],
+[
+"whole",
+17.31
+],
+[
+"company",
+17.43
+],
+[
+"is",
+17.83
+],
+[
+"worth",
+18.07
+],
+[
+"about",
+18.25
+],
+[
+"two",
+18.57
+],
+[
+"trillion",
+18.89
+],
+[
+"dollars.",
+19.375
+],
+[
+"Five",
+20.21
+],
+[
+"days",
+20.41
+],
+[
+"later,",
+20.59
+],
+[
+"the",
+21.21
+],
+[
+"price",
+21.27
+],
+[
+"slips",
+21.41
+],
+[
+"under",
+21.77
+],
+[
+"the",
+22.01
+],
+[
+"sticker.",
+22.13
+],
+[
+"That's",
+22.99
+],
+[
+"about",
+23.09
+],
+[
+"one",
+23.36
+],
+[
+"point",
+23.63
+],
+[
+"five",
+23.9
+],
+[
+"trillion.",
+24.17
+],
+[
+"Half",
+24.9
+],
+[
+"a",
+25.04
+],
+[
+"trillion",
+25.14
+],
+[
+"dollars,",
+25.38
+],
+[
+"gone",
+25.94
+],
+[
+"in",
+26.24
+],
+[
+"under",
+26.44
+],
+[
+"a",
+26.64
+],
+[
+"week.",
+26.76
+],
+[
+"How",
+27.36
+],
+[
+"does",
+27.5
+],
+[
+"a",
+27.62
+],
+[
+"company",
+27.72
+],
+[
+"started",
+28.0
+],
+[
+"by",
+28.32
+],
+[
+"people",
+28.62
+],
+[
+"afraid",
+28.86
+],
+[
+"of",
+29.32
+],
+[
+"an",
+29.48
+],
+[
+"AI",
+29.58
+],
+[
+"race",
+29.8
+],
+[
+"end",
+30.26
+],
+[
+"up",
+30.54
+],
+[
+"with",
+30.72
+],
+[
+"a",
+30.9
+],
+[
+"price",
+30.96
+],
+[
+"tag",
+31.2
+],
+[
+"this",
+31.52
+],
+[
+"big?",
+31.72
+],
+[
+"And",
+32.54
+],
+[
+"why",
+32.6
+],
+[
+"can't",
+32.78
+],
+[
+"anyone",
+33.1
+],
+[
+"agree",
+33.28
+],
+[
+"on",
+33.58
+],
+[
+"the",
+33.76
+],
+[
+"number?",
+33.86
+],
+[
+"To",
+34.66
+],
+[
+"find",
+34.68
+],
+[
+"out,",
+34.92
+],
+[
+"rewind",
+35.48
+],
+[
+"six",
+35.8
+],
+[
+"years,",
+36.04
+],
+[
+"to",
+36.42
+],
+[
+"a",
+36.96
+],
+[
+"research",
+37.08
+],
+[
+"lab",
+37.34
+],
+[
+"in",
+37.74
+],
+[
+"San",
+37.92
+],
+[
+"Francisco.",
+38.08
+],
+[
+"This",
+39.25
+],
+[
+"is",
+39.39
+],
+[
+"the",
+39.49
+],
+[
+"entire",
+39.63
+],
+[
+"history",
+39.87
+],
+[
+"of",
+40.41
+],
+[
+"Anthropic,",
+40.55
+],
+[
+"told",
+41.37
+],
+[
+"by",
+41.43
+],
+[
+"its",
+41.71
+],
+[
+"price",
+41.85
+],
+[
+"tag.",
+42.01
+],
+[
+"A",
+43.05
+],
+[
+"fraud,",
+43.09
+],
+[
+"a",
+43.81
+],
+[
+"fight",
+43.85
+],
+[
+"with",
+44.11
+],
+[
+"the",
+44.35
+],
+[
+"Pentagon,",
+44.43
+],
+[
+"a",
+45.29
+],
+[
+"stack",
+45.31
+],
+[
+"of",
+45.51
+],
+[
+"lawsuits,",
+45.71
+],
+[
+"and",
+46.43
+],
+[
+"the",
+46.45
+],
+[
+"biggest",
+46.55
+],
+[
+"stock",
+46.77
+],
+[
+"market",
+47.09
+],
+[
+"debut",
+47.51
+],
+[
+"ever.",
+47.73
+],
+[
+"Before",
+48.63
+],
+[
+"there's",
+48.83
+],
+[
+"a",
+49.03
+],
+[
+"price,",
+49.11
+],
+[
+"there's",
+49.69
+],
+[
+"a",
+49.85
+],
+[
+"worry.",
+49.89
+],
+[
+"It's",
+50.65
+],
+[
+"2020.",
+50.79
+],
+[
+"Dario",
+52.39
+],
+[
+"Amodei,",
+52.97
+],
+[
+"a",
+53.55
+],
+[
+"physicist,",
+53.65
+],
+[
+"is",
+54.49
+],
+[
+"vice",
+54.59
+],
+[
+"president",
+54.77
+],
+[
+"of",
+55.25
+],
+[
+"research",
+55.47
+],
+[
+"at",
+55.73
+],
+[
+"OpenAI.",
+56.01
+],
+[
+"That's",
+57.41
+],
+[
+"the",
+57.59
+],
+[
+"lab",
+57.71
+],
+[
+"behind",
+57.93
+],
+[
+"GPT-3,",
+58.81
+],
+[
+"a",
+59.69
+],
+[
+"program",
+59.95
+],
+[
+"that",
+60.25
+],
+[
+"writes",
+60.55
+],
+[
+"like",
+60.75
+],
+[
+"a",
+61.01
+],
+[
+"person.",
+61.11
+],
+[
+"He's",
+61.76
+],
+[
+"one",
+61.9
+],
+[
+"of",
+62.02
+],
+[
+"the",
+62.1
+],
+[
+"researchers",
+62.18
+],
+[
+"behind",
+62.56
+],
+[
+"a",
+63.02
+],
+[
+"simple",
+63.2
+],
+[
+"rule.",
+63.42
+],
+[
+"Give",
+64.5
+],
+[
+"these",
+64.5
+],
+[
+"AI",
+64.68
+],
+[
+"models",
+65.0
+],
+[
+"more",
+65.44
+],
+[
+"data",
+65.8
+],
+[
+"and",
+66.02
+],
+[
+"more",
+66.38
+],
+[
+"computing",
+66.54
+],
+[
+"power,",
+66.9
+],
+[
+"and",
+67.68
+],
+[
+"they",
+67.8
+],
+[
+"keep",
+67.9
+],
+[
+"getting",
+68.1
+],
+[
+"better.",
+68.36
+],
+[
+"Where",
+69.03
+],
+[
+"that",
+69.17
+],
+[
+"rule",
+69.31
+],
+[
+"leads",
+69.61
+],
+[
+"worries",
+69.99
+],
+[
+"him.",
+70.23
+],
+[
+"Money",
+71.11
+],
+[
+"is",
+71.11
+],
+[
+"pouring",
+71.31
+],
+[
+"in.",
+71.57
+],
+[
+"Back",
+72.47
+],
+[
+"in",
+72.55
+],
+[
+"2019,",
+72.73
+],
+[
+"Microsoft",
+74.19
+],
+[
+"put",
+74.45
+],
+[
+"a",
+74.89
+],
+[
+"billion",
+74.95
+],
+[
+"dollars",
+75.25
+],
+[
+"into",
+75.65
+],
+[
+"OpenAI.",
+76.51
+],
+[
+"Add",
+77.37
+],
+[
+"the",
+77.43
+],
+[
+"pressure",
+77.57
+],
+[
+"to",
+77.75
+],
+[
+"sell,",
+78.01
+],
+[
+"and",
+78.71
+],
+[
+"he",
+78.75
+],
+[
+"fears",
+78.94
+],
+[
+"safety",
+79.13
+],
+[
+"could",
+79.49
+],
+[
+"come",
+79.69
+],
+[
+"second.",
+79.89
+],
+[
+"In",
+80.73
+],
+[
+"late",
+80.81
+],
+[
+"2020,",
+80.95
+],
+[
+"he",
+82.41
+],
+[
+"and",
+82.59
+],
+[
+"six",
+82.83
+],
+[
+"senior",
+83.03
+],
+[
+"colleagues",
+83.43
+],
+[
+"resign.",
+84.2
+],
+[
+"The",
+84.97
+],
+[
+"business",
+85.01
+],
+[
+"magazine",
+85.21
+],
+[
+"Fortune",
+85.79
+],
+[
+"later",
+86.07
+],
+[
+"says",
+86.55
+],
+[
+"the",
+87.03
+],
+[
+"group",
+87.21
+],
+[
+"had",
+87.39
+],
+[
+"grown",
+87.57
+],
+[
+"disillusioned",
+87.81
+],
+[
+"with",
+88.67
+],
+[
+"OpenAI's",
+89.08
+],
+[
+"strategy",
+89.49
+],
+[
+"and",
+90.07
+],
+[
+"culture.",
+90.47
+],
+[
+"Amodei",
+91.47
+],
+[
+"himself",
+91.71
+],
+[
+"keeps",
+91.91
+],
+[
+"it",
+92.31
+],
+[
+"diplomatic.",
+92.53
+],
+[
+"It",
+93.51
+],
+[
+"all",
+93.59
+],
+[
+"comes",
+93.73
+],
+[
+"down",
+93.99
+],
+[
+"to",
+94.25
+],
+[
+"trust,",
+94.43
+],
+[
+"he",
+94.87
+],
+[
+"says.",
+95.04
+],
+[
+"In",
+95.56
+],
+[
+"January",
+95.66
+],
+[
+"2021,",
+95.96
+],
+[
+"they",
+96.68
+],
+[
+"start",
+97.14
+],
+[
+"their",
+97.6
+],
+[
+"own",
+97.84
+],
+[
+"company:",
+98.08
+],
+[
+"Anthropic.",
+98.88
+],
+[
+"Dario",
+99.94
+],
+[
+"is",
+100.16
+],
+[
+"the",
+100.5
+],
+[
+"CEO,",
+100.64
+],
+[
+"and",
+101.9
+],
+[
+"his",
+101.9
+],
+[
+"sister",
+102.0
+],
+[
+"Daniela,",
+102.52
+],
+[
+"also",
+103.04
+],
+[
+"a",
+103.28
+],
+[
+"co-founder,",
+103.75
+],
+[
+"is",
+104.22
+],
+[
+"the",
+104.26
+],
+[
+"president.",
+104.38
+],
+[
+"It's",
+105.05
+],
+[
+"a",
+105.15
+],
+[
+"public",
+105.23
+],
+[
+"benefit",
+105.49
+],
+[
+"corporation.",
+105.77
+],
+[
+"By",
+107.23
+],
+[
+"law,",
+107.27
+],
+[
+"its",
+107.75
+],
+[
+"board",
+107.983
+],
+[
+"has",
+108.217
+],
+[
+"to",
+108.45
+],
+[
+"weigh",
+108.59
+],
+[
+"the",
+108.77
+],
+[
+"company's",
+108.93
+],
+[
+"mission",
+109.39
+],
+[
+"alongside",
+109.71
+],
+[
+"the",
+110.25
+],
+[
+"investors'",
+110.59
+],
+[
+"profits.",
+111.17
+],
+[
+"That",
+112.08
+],
+[
+"May,",
+112.18
+],
+[
+"they",
+112.32
+],
+[
+"raise",
+112.48
+],
+[
+"one",
+112.725
+],
+[
+"hundred",
+112.97
+],
+[
+"twenty-four",
+113.215
+],
+[
+"million",
+113.46
+],
+[
+"dollars.",
+114.21
+],
+[
+"The",
+114.96
+],
+[
+"lead",
+115.04
+],
+[
+"investor",
+115.18
+],
+[
+"is",
+115.64
+],
+[
+"Jaan",
+116.047
+],
+[
+"Tallinn,",
+116.453
+],
+[
+"a",
+116.86
+],
+[
+"co-founder",
+117.19
+],
+[
+"of",
+117.52
+],
+[
+"Skype.",
+117.72
+],
+[
+"Here's",
+118.33
+],
+[
+"the",
+118.43
+],
+[
+"odd",
+118.73
+],
+[
+"part.",
+119.03
+],
+[
+"Nobody",
+119.33
+],
+[
+"announces",
+119.69
+],
+[
+"what",
+120.09
+],
+[
+"Anthropic",
+120.53
+],
+[
+"is",
+120.97
+],
+[
+"worth.",
+121.11
+],
+[
+"Its",
+121.66
+],
+[
+"value",
+121.78
+],
+[
+"is",
+122.12
+],
+[
+"simple",
+122.32
+],
+[
+"maths:",
+122.54
+],
+[
+"the",
+123.52
+],
+[
+"price",
+123.54
+],
+[
+"of",
+123.7
+],
+[
+"one",
+123.94
+],
+[
+"slice,",
+124.08
+],
+[
+"times",
+124.38
+],
+[
+"the",
+124.78
+],
+[
+"number",
+125.06
+],
+[
+"of",
+125.28
+],
+[
+"slices.",
+125.38
+],
+[
+"Without",
+126.38
+],
+[
+"a",
+126.46
+],
+[
+"price,",
+126.62
+],
+[
+"nobody",
+127.14
+],
+[
+"can",
+127.32
+],
+[
+"do",
+127.64
+],
+[
+"the",
+127.78
+],
+[
+"sum.",
+127.9
+],
+[
+"In",
+128.54
+],
+[
+"April",
+128.62
+],
+[
+"2022,",
+128.86
+],
+[
+"a",
+129.74
+],
+[
+"much",
+130.28
+],
+[
+"bigger",
+130.42
+],
+[
+"cheque",
+130.69
+],
+[
+"arrives:",
+130.96
+],
+[
+"five",
+131.35
+],
+[
+"hundred",
+131.74
+],
+[
+"eighty",
+132.13
+],
+[
+"million.",
+132.52
+],
+[
+"Sam",
+133.66
+],
+[
+"Bankman-Fried",
+134.07
+],
+[
+"leads",
+134.48
+],
+[
+"the",
+134.88
+],
+[
+"round.",
+135.16
+],
+[
+"He",
+135.96
+],
+[
+"runs",
+136.0
+],
+[
+"FTX,",
+136.18
+],
+[
+"a",
+137.28
+],
+[
+"cryptocurrency",
+137.4
+],
+[
+"exchange.",
+137.72
+],
+[
+"Five",
+139.263
+],
+[
+"hundred",
+139.417
+],
+[
+"million",
+139.57
+],
+[
+"of",
+139.83
+],
+[
+"it",
+140.09
+],
+[
+"is",
+140.17
+],
+[
+"FTX's",
+140.35
+],
+[
+"money,",
+141.17
+],
+[
+"swapped",
+141.77
+],
+[
+"for",
+142.01
+],
+[
+"a",
+142.29
+],
+[
+"slice",
+142.35
+],
+[
+"of",
+142.53
+],
+[
+"Anthropic.",
+142.83
+],
+[
+"Again,",
+143.57
+],
+[
+"nobody",
+144.09
+],
+[
+"says",
+144.21
+],
+[
+"what",
+144.61
+],
+[
+"the",
+144.77
+],
+[
+"company",
+144.89
+],
+[
+"is",
+145.13
+],
+[
+"worth.",
+145.37
+],
+[
+"In",
+146.1
+],
+[
+"the",
+146.18
+],
+[
+"summer",
+146.24
+],
+[
+"of",
+146.48
+],
+[
+"2022,",
+146.68
+],
+[
+"Anthropic's",
+147.81
+],
+[
+"team",
+148.94
+],
+[
+"of",
+149.16
+],
+[
+"about",
+149.34
+],
+[
+"fifty",
+149.55
+],
+[
+"people",
+149.76
+],
+[
+"finishes",
+150.24
+],
+[
+"training",
+150.56
+],
+[
+"its",
+150.94
+],
+[
+"first",
+151.26
+],
+[
+"chatbot.",
+151.46
+],
+[
+"They",
+152.36
+],
+[
+"call",
+152.5
+],
+[
+"it",
+152.7
+],
+[
+"Claude.",
+152.98
+],
+[
+"Releasing",
+153.46
+],
+[
+"it",
+153.76
+],
+[
+"could",
+153.96
+],
+[
+"make",
+154.08
+],
+[
+"them",
+154.26
+],
+[
+"famous.",
+154.46
+],
+[
+"Amodei",
+155.13
+],
+[
+"decides",
+155.8
+],
+[
+"not",
+156.26
+],
+[
+"to.",
+156.64
+],
+[
+"He",
+157.42
+],
+[
+"wants",
+157.46
+],
+[
+"more",
+157.6
+],
+[
+"safety",
+157.82
+],
+[
+"testing,",
+158.24
+],
+[
+"and",
+158.6
+],
+[
+"he",
+159.1
+],
+[
+"doesn't",
+159.2
+],
+[
+"want",
+159.48
+],
+[
+"to",
+159.62
+],
+[
+"be",
+159.72
+],
+[
+"the",
+159.84
+],
+[
+"one",
+159.96
+],
+[
+"who",
+160.12
+],
+[
+"starts",
+160.26
+],
+[
+"a",
+160.48
+],
+[
+"race.",
+160.66
+],
+[
+"About",
+161.55
+],
+[
+"three",
+161.69
+],
+[
+"months",
+161.91
+],
+[
+"later,",
+162.11
+],
+[
+"his",
+162.55
+],
+[
+"old",
+162.69
+],
+[
+"lab,",
+162.87
+],
+[
+"OpenAI,",
+163.47
+],
+[
+"launches",
+164.45
+],
+[
+"ChatGPT.",
+165.43
+],
+[
+"The",
+166.41
+],
+[
+"race",
+166.43
+],
+[
+"starts",
+166.59
+],
+[
+"anyway.",
+166.91
+],
+[
+"TIME",
+167.7
+],
+[
+"magazine",
+167.92
+],
+[
+"later",
+168.18
+],
+[
+"reports",
+168.74
+],
+[
+"that",
+169.04
+],
+[
+"his",
+169.36
+],
+[
+"decision",
+169.46
+],
+[
+"likely",
+169.78
+],
+[
+"cost",
+170.14
+],
+[
+"Anthropic",
+170.62
+],
+[
+"billions.",
+171.22
+],
+[
+"His",
+172.18
+],
+[
+"own",
+172.32
+],
+[
+"verdict:",
+172.52
+],
+[
+"probably",
+173.22
+],
+[
+"right,",
+173.6
+],
+[
+"but",
+174.32
+],
+[
+"not",
+174.4
+],
+[
+"totally",
+174.56
+],
+[
+"clear-cut.",
+175.105
+],
+[
+"Around",
+176.0
+],
+[
+"the",
+176.16
+],
+[
+"same",
+176.3
+],
+[
+"time,",
+176.5
+],
+[
+"in",
+177.2
+],
+[
+"November",
+177.28
+],
+[
+"2022,",
+177.5
+],
+[
+"FTX",
+178.64
+],
+[
+"collapses",
+179.88
+],
+[
+"into",
+180.42
+],
+[
+"bankruptcy.",
+180.64
+],
+[
+"Anthropic's",
+182.06
+],
+[
+"biggest",
+182.4
+],
+[
+"backer",
+182.62
+],
+[
+"is",
+182.94
+],
+[
+"now",
+183.24
+],
+[
+"a",
+183.48
+],
+[
+"failed",
+183.64
+],
+[
+"crypto",
+183.9
+],
+[
+"exchange.",
+184.32
+],
+[
+"Then,",
+185.57
+],
+[
+"in",
+185.95
+],
+[
+"February",
+186.01
+],
+[
+"2023,",
+186.35
+],
+[
+"Google",
+188.15
+],
+[
+"puts",
+188.29
+],
+[
+"in",
+188.67
+],
+[
+"three",
+188.85
+],
+[
+"hundred",
+189.03
+],
+[
+"million",
+189.21
+],
+[
+"dollars",
+189.48
+],
+[
+"for",
+189.75
+],
+[
+"about",
+190.39
+],
+[
+"a",
+190.61
+],
+[
+"tenth",
+190.79
+],
+[
+"of",
+191.03
+],
+[
+"the",
+191.21
+],
+[
+"company.",
+191.27
+],
+[
+"The",
+192.27
+],
+[
+"New",
+192.33
+],
+[
+"York",
+192.45
+],
+[
+"Times",
+192.69
+],
+[
+"puts",
+193.05
+],
+[
+"the",
+193.35
+],
+[
+"company's",
+193.53
+],
+[
+"value",
+193.97
+],
+[
+"at",
+194.25
+],
+[
+"about",
+194.53
+],
+[
+"five",
+194.83
+],
+[
+"billion.",
+195.13
+],
+[
+"It's",
+195.77
+],
+[
+"only",
+195.91
+],
+[
+"a",
+196.09
+],
+[
+"newspaper's",
+196.29
+],
+[
+"estimate.",
+196.91
+],
+[
+"But",
+197.61
+],
+[
+"it's",
+197.71
+],
+[
+"a",
+197.85
+],
+[
+"number.",
+197.91
+],
+[
+"Now",
+198.67
+],
+[
+"there's",
+198.85
+],
+[
+"a",
+199.13
+],
+[
+"number.",
+199.21
+],
+[
+"And",
+199.47
+],
+[
+"a",
+199.89
+],
+[
+"race",
+199.97
+],
+[
+"to",
+200.17
+],
+[
+"keep",
+200.39
+],
+[
+"it",
+200.55
+],
+[
+"moving.",
+200.67
+],
+[
+"With",
+201.45
+],
+[
+"money",
+201.57
+],
+[
+"in",
+201.75
+],
+[
+"the",
+201.99
+],
+[
+"bank,",
+202.07
+],
+[
+"Anthropic",
+202.93
+],
+[
+"releases",
+203.19
+],
+[
+"Claude",
+203.62
+],
+[
+"to",
+204.05
+],
+[
+"the",
+204.15
+],
+[
+"public",
+204.23
+],
+[
+"in",
+204.47
+],
+[
+"March",
+204.81
+],
+[
+"2023.",
+204.99
+],
+[
+"Two",
+206.8
+],
+[
+"months",
+206.92
+],
+[
+"later,",
+207.08
+],
+[
+"Spark",
+207.59
+],
+[
+"Capital",
+208.1
+],
+[
+"leads",
+208.54
+],
+[
+"another",
+208.9
+],
+[
+"round:",
+209.2
+],
+[
+"four",
+209.535
+],
+[
+"hundred",
+209.87
+],
+[
+"fifty",
+210.205
+],
+[
+"million",
+210.54
+],
+[
+"dollars.",
+211.193
+],
+[
+"Anthropic",
+211.847
+],
+[
+"won't",
+212.5
+],
+[
+"say",
+212.82
+],
+[
+"what",
+213.0
+],
+[
+"the",
+213.2
+],
+[
+"company",
+213.32
+],
+[
+"is",
+213.6
+],
+[
+"now",
+213.84
+],
+[
+"worth.",
+214.0
+],
+[
+"Then",
+214.7
+],
+[
+"the",
+214.82
+],
+[
+"cloud",
+214.9
+],
+[
+"giants",
+215.08
+],
+[
+"arrive.",
+215.48
+],
+[
+"In",
+216.68
+],
+[
+"September,",
+216.7
+],
+[
+"Amazon",
+217.56
+],
+[
+"promises",
+217.72
+],
+[
+"up",
+218.26
+],
+[
+"to",
+218.5
+],
+[
+"four",
+218.72
+],
+[
+"billion",
+218.94
+],
+[
+"dollars",
+219.13
+],
+[
+"for",
+219.32
+],
+[
+"a",
+219.88
+],
+[
+"minority",
+220.0
+],
+[
+"stake.",
+220.24
+],
+[
+"Amazon's",
+221.36
+],
+[
+"cloud",
+221.8
+],
+[
+"becomes",
+222.0
+],
+[
+"Anthropic's",
+222.5
+],
+[
+"main",
+223.2
+],
+[
+"supplier",
+223.36
+],
+[
+"of",
+223.68
+],
+[
+"computing",
+224.2
+],
+[
+"power.",
+224.5
+],
+[
+"Back",
+225.33
+],
+[
+"in",
+225.45
+],
+[
+"May,",
+225.59
+],
+[
+"a",
+226.13
+],
+[
+"pitch",
+226.17
+],
+[
+"deck",
+226.41
+],
+[
+"had",
+226.63
+],
+[
+"leaked",
+226.81
+],
+[
+"to",
+226.99
+],
+[
+"the",
+227.23
+],
+[
+"tech",
+227.31
+],
+[
+"news",
+227.49
+],
+[
+"site",
+227.73
+],
+[
+"TechCrunch.",
+228.09
+],
+[
+"It",
+229.17
+],
+[
+"said",
+229.23
+],
+[
+"the",
+229.39
+],
+[
+"next",
+229.51
+],
+[
+"model",
+229.67
+],
+[
+"would",
+230.03
+],
+[
+"need",
+230.27
+],
+[
+"tens",
+230.47
+],
+[
+"of",
+230.75
+],
+[
+"thousands",
+230.95
+],
+[
+"of",
+231.29
+],
+[
+"chips.",
+231.57
+],
+[
+"The",
+232.39
+],
+[
+"bill:",
+232.45
+],
+[
+"about",
+233.05
+],
+[
+"a",
+233.31
+],
+[
+"billion",
+233.31
+],
+[
+"dollars",
+233.75
+],
+[
+"over",
+234.17
+],
+[
+"the",
+234.39
+],
+[
+"next",
+234.51
+],
+[
+"eighteen",
+234.82
+],
+[
+"months.",
+235.13
+],
+[
+"In",
+235.96
+],
+[
+"AI,",
+236.04
+],
+[
+"computing",
+236.32
+],
+[
+"power",
+236.82
+],
+[
+"is",
+237.24
+],
+[
+"the",
+237.56
+],
+[
+"rent.",
+237.66
+],
+[
+"And",
+238.24
+],
+[
+"the",
+238.42
+],
+[
+"rent",
+238.5
+],
+[
+"keeps",
+238.66
+],
+[
+"going",
+238.92
+],
+[
+"up.",
+239.2
+],
+[
+"The",
+239.9
+],
+[
+"same",
+239.98
+],
+[
+"month,",
+240.18
+],
+[
+"Anthropic",
+240.76
+],
+[
+"puts",
+241.24
+],
+[
+"a",
+241.4
+],
+[
+"safety",
+241.52
+],
+[
+"lock",
+241.8
+],
+[
+"on",
+242.08
+],
+[
+"its",
+242.22
+],
+[
+"own",
+242.34
+],
+[
+"boardroom:",
+242.52
+],
+[
+"a",
+243.36
+],
+[
+"Long-Term",
+243.69
+],
+[
+"Benefit",
+244.02
+],
+[
+"Trust.",
+244.4
+],
+[
+"Five",
+245.22
+],
+[
+"trustees",
+245.46
+],
+[
+"with",
+245.76
+],
+[
+"no",
+246.14
+],
+[
+"financial",
+246.34
+],
+[
+"stake",
+246.62
+],
+[
+"in",
+247.22
+],
+[
+"the",
+247.4
+],
+[
+"company",
+247.48
+],
+[
+"can",
+247.78
+],
+[
+"choose",
+248.0
+],
+[
+"part",
+248.3
+],
+[
+"of",
+248.52
+],
+[
+"the",
+248.68
+],
+[
+"board.",
+249.14
+],
+[
+"Over",
+249.6
+],
+[
+"time,",
+249.68
+],
+[
+"that",
+250.4
+],
+[
+"part",
+250.61
+],
+[
+"grows",
+250.82
+],
+[
+"to",
+251.06
+],
+[
+"a",
+251.42
+],
+[
+"majority.",
+251.52
+],
+[
+"But",
+252.52
+],
+[
+"that",
+252.6
+],
+[
+"October",
+252.7
+],
+[
+"brings",
+252.88
+],
+[
+"the",
+253.4
+],
+[
+"first",
+253.6
+],
+[
+"big",
+253.84
+],
+[
+"lawsuit.",
+254.06
+],
+[
+"Music",
+255.08
+],
+[
+"publishers,",
+255.38
+],
+[
+"including",
+255.68
+],
+[
+"Universal,",
+256.34
+],
+[
+"sue",
+257.2
+],
+[
+"Anthropic.",
+257.66
+],
+[
+"Ask",
+258.513
+],
+[
+"Claude",
+258.707
+],
+[
+"for",
+258.9
+],
+[
+"the",
+259.0
+],
+[
+"words",
+259.1
+],
+[
+"to",
+259.3
+],
+[
+"Katy",
+259.54
+],
+[
+"Perry's",
+259.74
+],
+[
+"\"Roar\",",
+260.23
+],
+[
+"they",
+260.72
+],
+[
+"say,",
+260.82
+],
+[
+"and",
+261.5
+],
+[
+"it",
+261.58
+],
+[
+"hands",
+261.66
+],
+[
+"you",
+261.84
+],
+[
+"nearly",
+262.04
+],
+[
+"the",
+262.24
+],
+[
+"whole",
+262.48
+],
+[
+"lyric.",
+262.66
+],
+[
+"In",
+263.4
+],
+[
+"November",
+263.5
+],
+[
+"2023,",
+263.72
+],
+[
+"a",
+265.58
+],
+[
+"jury",
+265.6
+],
+[
+"convicts",
+265.8
+],
+[
+"Sam",
+266.34
+],
+[
+"Bankman-Fried",
+266.83
+],
+[
+"on",
+267.32
+],
+[
+"seven",
+267.6
+],
+[
+"criminal",
+267.88
+],
+[
+"counts",
+268.28
+],
+[
+"tied",
+268.7
+],
+[
+"to",
+269.08
+],
+[
+"FTX's",
+269.36
+],
+[
+"collapse.",
+270.18
+],
+[
+"His",
+271.03
+],
+[
+"old",
+271.17
+],
+[
+"bet",
+271.37
+],
+[
+"keeps",
+271.61
+],
+[
+"growing",
+271.93
+],
+[
+"anyway.",
+272.19
+],
+[
+"By",
+273.35
+],
+[
+"December,",
+273.39
+],
+[
+"reports",
+274.27
+],
+[
+"put",
+274.43
+],
+[
+"Anthropic's",
+274.81
+],
+[
+"value",
+275.37
+],
+[
+"at",
+275.67
+],
+[
+"about",
+275.93
+],
+[
+"eighteen",
+276.2
+],
+[
+"billion",
+276.47
+],
+[
+"dollars.",
+277.02
+],
+[
+"Someone",
+277.77
+],
+[
+"is",
+277.95
+],
+[
+"watching",
+278.15
+],
+[
+"that",
+278.49
+],
+[
+"number",
+278.75
+],
+[
+"very",
+279.03
+],
+[
+"closely.",
+279.35
+],
+[
+"The",
+280.28
+],
+[
+"next",
+280.36
+],
+[
+"jump",
+280.5
+],
+[
+"comes",
+280.76
+],
+[
+"from",
+280.98
+],
+[
+"a",
+281.22
+],
+[
+"very",
+281.32
+],
+[
+"unglamorous",
+281.54
+],
+[
+"place:",
+282.12
+],
+[
+"other",
+282.84
+],
+[
+"people's",
+282.98
+],
+[
+"code.",
+283.48
+],
+[
+"But",
+284.22
+],
+[
+"first,",
+284.36
+],
+[
+"the",
+284.6
+],
+[
+"past",
+284.9
+],
+[
+"sends",
+285.1
+],
+[
+"its",
+285.38
+],
+[
+"bills.",
+285.62
+],
+[
+"FTX's",
+286.53
+],
+[
+"bankruptcy",
+287.21
+],
+[
+"estate",
+287.57
+],
+[
+"cares",
+287.99
+],
+[
+"about",
+288.33
+],
+[
+"that",
+288.71
+],
+[
+"eighteen",
+289.02
+],
+[
+"billion.",
+289.33
+],
+[
+"It",
+290.31
+],
+[
+"holds",
+290.43
+],
+[
+"FTX's",
+290.61
+],
+[
+"stake,",
+291.55
+],
+[
+"by",
+291.81
+],
+[
+"then",
+292.33
+],
+[
+"roughly",
+292.55
+],
+[
+"eight",
+292.877
+],
+[
+"percent,",
+293.203
+],
+[
+"and",
+293.53
+],
+[
+"it",
+294.03
+],
+[
+"needs",
+294.13
+],
+[
+"cash",
+294.29
+],
+[
+"to",
+294.55
+],
+[
+"pay",
+294.83
+],
+[
+"back",
+294.99
+],
+[
+"customers.",
+295.23
+],
+[
+"In",
+296.18
+],
+[
+"2024,",
+296.26
+],
+[
+"it",
+297.76
+],
+[
+"sells",
+297.98
+],
+[
+"the",
+298.16
+],
+[
+"stake",
+298.42
+],
+[
+"in",
+298.62
+],
+[
+"two",
+298.82
+],
+[
+"batches,",
+299.0
+],
+[
+"for",
+299.98
+],
+[
+"about",
+300.06
+],
+[
+"one",
+300.335
+],
+[
+"point",
+300.61
+],
+[
+"three",
+300.885
+],
+[
+"billion",
+301.16
+],
+[
+"dollars",
+301.32
+],
+[
+"in",
+301.48
+],
+[
+"all.",
+302.1
+],
+[
+"Some",
+303.06
+],
+[
+"FTX",
+303.06
+],
+[
+"customers",
+303.68
+],
+[
+"argue",
+304.12
+],
+[
+"the",
+304.54
+],
+[
+"money",
+304.76
+],
+[
+"came",
+304.92
+],
+[
+"from",
+305.2
+],
+[
+"them",
+305.46
+],
+[
+"in",
+305.64
+],
+[
+"the",
+305.8
+],
+[
+"first",
+305.9
+],
+[
+"place.",
+306.12
+],
+[
+"Five",
+307.063
+],
+[
+"hundred",
+307.217
+],
+[
+"million",
+307.37
+],
+[
+"in.",
+307.67
+],
+[
+"One",
+308.025
+],
+[
+"point",
+308.38
+],
+[
+"three",
+308.735
+],
+[
+"billion",
+309.09
+],
+[
+"out.",
+309.39
+],
+[
+"In",
+310.18
+],
+[
+"March",
+310.28
+],
+[
+"2024,",
+310.42
+],
+[
+"Anthropic",
+312.06
+],
+[
+"releases",
+312.62
+],
+[
+"Claude",
+312.96
+],
+[
+"3.",
+313.69
+],
+[
+"TIME",
+314.42
+],
+[
+"calls",
+314.6
+],
+[
+"it,",
+314.82
+],
+[
+"by",
+315.16
+],
+[
+"some",
+315.4
+],
+[
+"measures,",
+315.62
+],
+[
+"the",
+316.32
+],
+[
+"most",
+316.44
+],
+[
+"capable",
+316.58
+],
+[
+"AI",
+317.04
+],
+[
+"the",
+317.44
+],
+[
+"public",
+317.8
+],
+[
+"can",
+318.06
+],
+[
+"use,",
+318.3
+],
+[
+"ahead",
+319.08
+],
+[
+"of",
+319.26
+],
+[
+"OpenAI's",
+319.4
+],
+[
+"and",
+320.42
+],
+[
+"Google's",
+320.52
+],
+[
+"best.",
+320.94
+],
+[
+"That",
+321.73
+],
+[
+"summer,",
+321.85
+],
+[
+"a",
+322.09
+],
+[
+"group",
+322.41
+],
+[
+"of",
+322.63
+],
+[
+"authors",
+322.79
+],
+[
+"sues.",
+323.07
+],
+[
+"They",
+324.05
+],
+[
+"say",
+324.05
+],
+[
+"Anthropic",
+324.23
+],
+[
+"trained",
+324.85
+],
+[
+"Claude",
+325.27
+],
+[
+"on",
+325.69
+],
+[
+"pirated",
+325.77
+],
+[
+"copies",
+326.23
+],
+[
+"of",
+326.45
+],
+[
+"their",
+326.71
+],
+[
+"books.",
+326.85
+],
+[
+"The",
+327.59
+],
+[
+"copies",
+327.67
+],
+[
+"came",
+327.79
+],
+[
+"from",
+328.15
+],
+[
+"shadow",
+328.39
+],
+[
+"libraries,",
+328.65
+],
+[
+"websites",
+329.65
+],
+[
+"that",
+329.97
+],
+[
+"share",
+330.33
+],
+[
+"books",
+330.51
+],
+[
+"without",
+330.81
+],
+[
+"permission.",
+331.03
+],
+[
+"By",
+332.02
+],
+[
+"March",
+332.12
+],
+[
+"2025,",
+332.28
+],
+[
+"investors",
+334.0
+],
+[
+"value",
+334.44
+],
+[
+"Anthropic",
+334.92
+],
+[
+"at",
+335.56
+],
+[
+"sixty-one",
+335.81
+],
+[
+"and",
+336.06
+],
+[
+"a",
+336.74
+],
+[
+"half",
+336.8
+],
+[
+"billion",
+336.96
+],
+[
+"dollars,",
+337.32
+],
+[
+"more",
+338.12
+],
+[
+"than",
+338.34
+],
+[
+"three",
+338.54
+],
+[
+"times",
+338.78
+],
+[
+"the",
+339.12
+],
+[
+"last",
+339.32
+],
+[
+"number.",
+339.5
+],
+[
+"The",
+340.35
+],
+[
+"reason",
+340.43
+],
+[
+"is",
+340.67
+],
+[
+"Claude's",
+340.91
+],
+[
+"new",
+341.35
+],
+[
+"job:",
+341.51
+],
+[
+"writing",
+342.15
+],
+[
+"software.",
+342.39
+],
+[
+"Claude",
+343.57
+],
+[
+"Code",
+343.67
+],
+[
+"is",
+343.91
+],
+[
+"a",
+344.25
+],
+[
+"coding",
+344.35
+],
+[
+"assistant",
+344.59
+],
+[
+"that",
+344.99
+],
+[
+"runs",
+345.33
+],
+[
+"in",
+345.57
+],
+[
+"a",
+345.87
+],
+[
+"programmer's",
+345.91
+],
+[
+"terminal.",
+346.47
+],
+[
+"That's",
+347.35
+],
+[
+"the",
+347.53
+],
+[
+"plain",
+347.63
+],
+[
+"text",
+347.81
+],
+[
+"window",
+348.13
+],
+[
+"where",
+348.49
+],
+[
+"developers",
+348.91
+],
+[
+"type",
+349.29
+],
+[
+"commands.",
+349.67
+],
+[
+"Tell",
+350.93
+],
+[
+"Claude",
+350.97
+],
+[
+"Code",
+351.25
+],
+[
+"what",
+351.57
+],
+[
+"you",
+351.85
+],
+[
+"want,",
+352.03
+],
+[
+"and",
+352.51
+],
+[
+"it",
+352.63
+],
+[
+"writes",
+352.71
+],
+[
+"the",
+352.87
+],
+[
+"program.",
+353.13
+],
+[
+"That",
+353.83
+],
+[
+"May,",
+353.93
+],
+[
+"it",
+354.09
+],
+[
+"opens",
+354.31
+],
+[
+"to",
+354.55
+],
+[
+"everyone.",
+354.79
+],
+[
+"Anthropic",
+356.05
+],
+[
+"says",
+356.27
+],
+[
+"its",
+356.43
+],
+[
+"sales",
+356.59
+],
+[
+"started",
+356.87
+],
+[
+"2025",
+357.66
+],
+[
+"at",
+358.45
+],
+[
+"about",
+359.15
+],
+[
+"one",
+359.4
+],
+[
+"billion",
+359.65
+],
+[
+"dollars",
+359.81
+],
+[
+"a",
+359.97
+],
+[
+"year,",
+360.49
+],
+[
+"and",
+360.77
+],
+[
+"passed",
+361.31
+],
+[
+"five",
+361.64
+],
+[
+"billion",
+361.97
+],
+[
+"by",
+362.31
+],
+[
+"August.",
+362.57
+],
+[
+"Programmers,",
+363.35
+],
+[
+"it",
+363.89
+],
+[
+"turns",
+363.95
+],
+[
+"out,",
+364.19
+],
+[
+"will",
+364.73
+],
+[
+"pay",
+364.83
+],
+[
+"a",
+364.99
+],
+[
+"lot",
+365.13
+],
+[
+"not",
+365.27
+],
+[
+"to",
+365.49
+],
+[
+"type.",
+365.65
+],
+[
+"Back",
+366.31
+],
+[
+"in",
+366.41
+],
+[
+"June,",
+366.57
+],
+[
+"the",
+367.23
+],
+[
+"authors'",
+367.29
+],
+[
+"case",
+367.65
+],
+[
+"gets",
+367.85
+],
+[
+"a",
+368.11
+],
+[
+"major",
+368.27
+],
+[
+"ruling.",
+368.45
+],
+[
+"Judge",
+369.73
+],
+[
+"William",
+369.73
+],
+[
+"Alsup",
+370.16
+],
+[
+"says",
+370.59
+],
+[
+"training",
+370.79
+],
+[
+"Claude",
+371.2
+],
+[
+"on",
+371.61
+],
+[
+"books",
+371.69
+],
+[
+"is",
+371.85
+],
+[
+"fair",
+372.09
+],
+[
+"use.",
+372.35
+],
+[
+"That's",
+373.25
+],
+[
+"the",
+373.39
+],
+[
+"part",
+373.51
+],
+[
+"of",
+373.69
+],
+[
+"copyright",
+373.83
+],
+[
+"law",
+374.15
+],
+[
+"that",
+374.57
+],
+[
+"allows",
+374.83
+],
+[
+"some",
+374.99
+],
+[
+"copying",
+375.31
+],
+[
+"without",
+375.61
+],
+[
+"permission.",
+375.99
+],
+[
+"He",
+377.05
+],
+[
+"calls",
+377.13
+],
+[
+"the",
+377.31
+],
+[
+"training",
+377.51
+],
+[
+"\"exceedingly",
+377.77
+],
+[
+"transformative\".",
+378.15
+],
+[
+"But",
+379.77
+],
+[
+"the",
+379.87
+],
+[
+"pirated",
+379.93
+],
+[
+"copies,",
+380.33
+],
+[
+"more",
+380.55
+],
+[
+"than",
+381.03
+],
+[
+"seven",
+381.25
+],
+[
+"million",
+381.47
+],
+[
+"of",
+381.79
+],
+[
+"them,",
+382.01
+],
+[
+"are",
+382.13
+],
+[
+"a",
+382.51
+],
+[
+"different",
+382.55
+],
+[
+"matter.",
+382.79
+],
+[
+"That",
+383.65
+],
+[
+"part",
+383.71
+],
+[
+"goes",
+383.91
+],
+[
+"to",
+384.21
+],
+[
+"trial.",
+384.41
+],
+[
+"Reddit",
+385.21
+],
+[
+"sues",
+385.35
+],
+[
+"the",
+385.77
+],
+[
+"same",
+385.87
+],
+[
+"month,",
+386.09
+],
+[
+"saying",
+386.71
+],
+[
+"Claude",
+387.01
+],
+[
+"was",
+387.29
+],
+[
+"trained",
+387.59
+],
+[
+"on",
+387.83
+],
+[
+"its",
+388.07
+],
+[
+"users'",
+388.21
+],
+[
+"posts",
+388.59
+],
+[
+"without",
+388.73
+],
+[
+"their",
+389.07
+],
+[
+"consent.",
+389.37
+],
+[
+"Reddit's",
+390.49
+],
+[
+"complaint",
+390.75
+],
+[
+"says",
+390.93
+],
+[
+"Anthropic",
+391.35
+],
+[
+"bills",
+391.75
+],
+[
+"itself",
+392.15
+],
+[
+"as",
+392.47
+],
+[
+"the",
+392.81
+],
+[
+"white",
+392.95
+],
+[
+"knight",
+393.17
+],
+[
+"of",
+393.41
+],
+[
+"the",
+393.61
+],
+[
+"AI",
+393.71
+],
+[
+"industry,",
+393.97
+],
+[
+"and",
+394.49
+],
+[
+"adds:",
+395.05
+],
+[
+"\"It",
+395.93
+],
+[
+"is",
+395.97
+],
+[
+"anything",
+396.05
+],
+[
+"but.\"",
+396.39
+],
+[
+"Anthropic",
+397.07
+],
+[
+"says",
+397.57
+],
+[
+"it",
+397.77
+],
+[
+"disagrees",
+397.93
+],
+[
+"and",
+398.35
+],
+[
+"that",
+398.99
+],
+[
+"it",
+399.11
+],
+[
+"will",
+399.21
+],
+[
+"defend",
+399.31
+],
+[
+"itself",
+399.55
+],
+[
+"vigorously.",
+399.99
+],
+[
+"In",
+401.03
+],
+[
+"September,",
+401.11
+],
+[
+"the",
+401.93
+],
+[
+"price",
+402.03
+],
+[
+"tag",
+402.19
+],
+[
+"jumps",
+402.59
+],
+[
+"to",
+402.91
+],
+[
+"one",
+403.12
+],
+[
+"hundred",
+403.33
+],
+[
+"eighty-three",
+403.54
+],
+[
+"billion.",
+403.75
+],
+[
+"That",
+404.71
+],
+[
+"same",
+404.83
+],
+[
+"week,",
+405.03
+],
+[
+"Anthropic",
+405.35
+],
+[
+"settles",
+406.17
+],
+[
+"with",
+406.41
+],
+[
+"the",
+406.77
+],
+[
+"authors",
+406.89
+],
+[
+"for",
+407.15
+],
+[
+"one",
+407.41
+],
+[
+"and",
+407.75
+],
+[
+"a",
+407.93
+],
+[
+"half",
+407.99
+],
+[
+"billion",
+408.25
+],
+[
+"dollars.",
+408.57
+],
+[
+"That's",
+409.55
+],
+[
+"about",
+409.79
+],
+[
+"three",
+410.035
+],
+[
+"thousand",
+410.28
+],
+[
+"dollars",
+410.525
+],
+[
+"for",
+410.77
+],
+[
+"each",
+411.29
+],
+[
+"of",
+411.51
+],
+[
+"roughly",
+411.71
+],
+[
+"half",
+411.85
+],
+[
+"a",
+412.23
+],
+[
+"million",
+412.43
+],
+[
+"books.",
+412.67
+],
+[
+"The",
+413.67
+],
+[
+"authors'",
+413.71
+],
+[
+"lawyers",
+413.93
+],
+[
+"call",
+414.31
+],
+[
+"it",
+414.65
+],
+[
+"the",
+414.83
+],
+[
+"largest",
+414.99
+],
+[
+"publicly",
+415.39
+],
+[
+"reported",
+415.75
+],
+[
+"copyright",
+416.43
+],
+[
+"recovery",
+416.83
+],
+[
+"in",
+417.31
+],
+[
+"history.",
+417.79
+],
+[
+"It's",
+418.47
+],
+[
+"less",
+418.61
+],
+[
+"than",
+418.75
+],
+[
+"one",
+419.003
+],
+[
+"percent",
+419.257
+],
+[
+"of",
+419.51
+],
+[
+"the",
+419.81
+],
+[
+"new",
+419.91
+],
+[
+"price",
+420.07
+],
+[
+"tag.",
+420.27
+],
+[
+"In",
+421.1
+],
+[
+"November,",
+421.18
+],
+[
+"Anthropic",
+421.98
+],
+[
+"says",
+422.44
+],
+[
+"hackers",
+422.66
+],
+[
+"it",
+422.88
+],
+[
+"believes",
+423.12
+],
+[
+"are",
+423.38
+],
+[
+"backed",
+423.68
+],
+[
+"by",
+423.88
+],
+[
+"the",
+424.18
+],
+[
+"Chinese",
+424.28
+],
+[
+"government",
+424.56
+],
+[
+"turned",
+425.04
+],
+[
+"Claude",
+425.52
+],
+[
+"into",
+426.0
+],
+[
+"a",
+426.16
+],
+[
+"weapon.",
+426.3
+],
+[
+"They",
+427.2
+],
+[
+"used",
+427.26
+],
+[
+"it",
+427.48
+],
+[
+"to",
+427.64
+],
+[
+"automate",
+427.74
+],
+[
+"attacks",
+428.1
+],
+[
+"on",
+428.52
+],
+[
+"about",
+428.82
+],
+[
+"thirty",
+429.233
+],
+[
+"organisations,",
+429.647
+],
+[
+"posing",
+430.06
+],
+[
+"as",
+430.94
+],
+[
+"security",
+431.32
+],
+[
+"researchers.",
+431.62
+],
+[
+"Not",
+432.85
+],
+[
+"everyone",
+432.97
+],
+[
+"is",
+433.29
+],
+[
+"convinced.",
+433.63
+],
+[
+"A",
+434.71
+],
+[
+"researcher",
+434.73
+],
+[
+"at",
+435.03
+],
+[
+"the",
+435.35
+],
+[
+"security",
+435.43
+],
+[
+"firm",
+435.69
+],
+[
+"Bitdefender",
+436.19
+],
+[
+"says",
+436.81
+],
+[
+"the",
+437.25
+],
+[
+"report",
+437.41
+],
+[
+"makes",
+437.57
+],
+[
+"bold,",
+438.03
+],
+[
+"speculative",
+438.69
+],
+[
+"claims",
+439.09
+],
+[
+"without",
+439.73
+],
+[
+"evidence",
+440.19
+],
+[
+"others",
+440.59
+],
+[
+"can",
+441.01
+],
+[
+"check.",
+441.23
+],
+[
+"Days",
+441.99
+],
+[
+"later,",
+442.13
+],
+[
+"Microsoft",
+442.87
+],
+[
+"and",
+443.15
+],
+[
+"Nvidia",
+443.59
+],
+[
+"promise",
+443.91
+],
+[
+"up",
+444.35
+],
+[
+"to",
+444.63
+],
+[
+"fifteen",
+444.9
+],
+[
+"billion",
+445.17
+],
+[
+"dollars",
+445.36
+],
+[
+"between",
+445.55
+],
+[
+"them.",
+446.13
+],
+[
+"In",
+446.99
+],
+[
+"return,",
+447.11
+],
+[
+"it",
+447.89
+],
+[
+"agrees",
+448.03
+],
+[
+"to",
+448.23
+],
+[
+"buy",
+448.49
+],
+[
+"thirty",
+448.76
+],
+[
+"billion",
+449.03
+],
+[
+"dollars",
+449.23
+],
+[
+"of",
+449.43
+],
+[
+"computing",
+449.97
+],
+[
+"power",
+450.27
+],
+[
+"from",
+450.67
+],
+[
+"Microsoft.",
+450.97
+],
+[
+"A",
+451.79
+],
+[
+"person",
+451.85
+],
+[
+"close",
+452.09
+],
+[
+"to",
+452.45
+],
+[
+"the",
+452.63
+],
+[
+"deal",
+452.71
+],
+[
+"puts",
+452.87
+],
+[
+"Anthropic's",
+453.27
+],
+[
+"value",
+453.81
+],
+[
+"at",
+454.15
+],
+[
+"about",
+454.69
+],
+[
+"three",
+454.83
+],
+[
+"hundred",
+454.97
+],
+[
+"fifty",
+455.11
+],
+[
+"billion.",
+455.25
+],
+[
+"In",
+456.54
+],
+[
+"2026,",
+456.62
+],
+[
+"the",
+458.34
+],
+[
+"rules",
+458.42
+],
+[
+"Anthropic",
+458.78
+],
+[
+"writes",
+459.14
+],
+[
+"for",
+459.5
+],
+[
+"Claude",
+459.8
+],
+[
+"run",
+460.0
+],
+[
+"into",
+460.34
+],
+[
+"the",
+460.62
+],
+[
+"Pentagon.",
+460.92
+],
+[
+"In",
+461.57
+],
+[
+"February",
+461.65
+],
+[
+"2026,",
+461.95
+],
+[
+"Anthropic",
+463.89
+],
+[
+"raises",
+464.31
+],
+[
+"thirty",
+464.66
+],
+[
+"billion",
+465.01
+],
+[
+"dollars",
+465.2
+],
+[
+"more,",
+465.39
+],
+[
+"at",
+466.45
+],
+[
+"a",
+466.53
+],
+[
+"value",
+466.59
+],
+[
+"of",
+466.95
+],
+[
+"three",
+467.075
+],
+[
+"hundred",
+467.2
+],
+[
+"eighty",
+467.325
+],
+[
+"billion.",
+467.45
+],
+[
+"It",
+468.95
+],
+[
+"says",
+469.01
+],
+[
+"eight",
+469.17
+],
+[
+"of",
+469.47
+],
+[
+"America's",
+469.61
+],
+[
+"ten",
+469.97
+],
+[
+"biggest",
+470.33
+],
+[
+"companies",
+470.71
+],
+[
+"now",
+471.11
+],
+[
+"use",
+471.47
+],
+[
+"Claude.",
+471.875
+],
+[
+"That's",
+472.48
+],
+[
+"more",
+472.64
+],
+[
+"than",
+472.78
+],
+[
+"twenty",
+472.96
+],
+[
+"times",
+473.14
+],
+[
+"the",
+473.58
+],
+[
+"price",
+473.7
+],
+[
+"tag",
+473.86
+],
+[
+"of",
+474.22
+],
+[
+"two",
+474.46
+],
+[
+"years",
+474.62
+],
+[
+"before.",
+474.9
+],
+[
+"In",
+475.78
+],
+[
+"2023,",
+475.86
+],
+[
+"Anthropic",
+476.97
+],
+[
+"made",
+478.08
+],
+[
+"a",
+478.26
+],
+[
+"promise.",
+478.38
+],
+[
+"It",
+479.28
+],
+[
+"would",
+479.3
+],
+[
+"never",
+479.38
+],
+[
+"train",
+479.54
+],
+[
+"an",
+479.94
+],
+[
+"AI",
+480.1
+],
+[
+"system",
+480.36
+],
+[
+"unless",
+480.88
+],
+[
+"it",
+481.4
+],
+[
+"could",
+481.58
+],
+[
+"show",
+481.7
+],
+[
+"in",
+481.94
+],
+[
+"advance",
+482.14
+],
+[
+"that",
+482.3
+],
+[
+"its",
+482.72
+],
+[
+"safety",
+482.8
+],
+[
+"measures",
+483.06
+],
+[
+"were",
+483.44
+],
+[
+"good",
+483.72
+],
+[
+"enough.",
+483.86
+],
+[
+"On",
+484.36
+],
+[
+"February",
+484.44
+],
+[
+"25th,",
+485.1
+],
+[
+"TIME",
+485.76
+],
+[
+"reports",
+485.94
+],
+[
+"that",
+486.3
+],
+[
+"the",
+486.66
+],
+[
+"promise",
+486.78
+],
+[
+"is",
+487.04
+],
+[
+"gone.",
+487.26
+],
+[
+"Co-founder",
+487.95
+],
+[
+"Jared",
+488.64
+],
+[
+"Kaplan",
+489.02
+],
+[
+"says",
+489.34
+],
+[
+"stopping",
+489.74
+],
+[
+"wouldn't",
+489.98
+],
+[
+"help",
+490.38
+],
+[
+"anyone",
+490.56
+],
+[
+"while",
+490.86
+],
+[
+"competitors",
+491.26
+],
+[
+"keep",
+491.58
+],
+[
+"going.",
+492.02
+],
+[
+"He",
+492.96
+],
+[
+"also",
+493.0
+],
+[
+"says",
+493.16
+],
+[
+"it",
+493.56
+],
+[
+"isn't",
+493.72
+],
+[
+"a",
+493.98
+],
+[
+"U-turn.",
+494.3
+],
+[
+"Claude",
+494.97
+],
+[
+"has",
+495.17
+],
+[
+"worked",
+495.31
+],
+[
+"for",
+495.55
+],
+[
+"the",
+495.79
+],
+[
+"US",
+496.04
+],
+[
+"government",
+496.29
+],
+[
+"and",
+496.63
+],
+[
+"military",
+496.89
+],
+[
+"since",
+497.17
+],
+[
+"2024.",
+497.77
+],
+[
+"Anthropic",
+500.01
+],
+[
+"was",
+500.27
+],
+[
+"the",
+500.53
+],
+[
+"first",
+500.65
+],
+[
+"big",
+500.89
+],
+[
+"AI",
+501.15
+],
+[
+"lab",
+501.49
+],
+[
+"to",
+501.97
+],
+[
+"have",
+502.27
+],
+[
+"its",
+502.41
+],
+[
+"tools",
+502.55
+],
+[
+"used",
+502.79
+],
+[
+"in",
+503.15
+],
+[
+"classified",
+503.35
+],
+[
+"government",
+503.61
+],
+[
+"work.",
+504.31
+],
+[
+"But",
+504.86
+],
+[
+"Anthropic",
+504.96
+],
+[
+"draws",
+505.44
+],
+[
+"two",
+505.66
+],
+[
+"red",
+505.96
+],
+[
+"lines.",
+506.18
+],
+[
+"One",
+507.14
+],
+[
+"is",
+507.3
+],
+[
+"mass",
+507.46
+],
+[
+"surveillance",
+507.7
+],
+[
+"of",
+508.1
+],
+[
+"Americans.",
+508.4
+],
+[
+"The",
+509.44
+],
+[
+"other",
+509.5
+],
+[
+"is",
+509.72
+],
+[
+"fully",
+509.92
+],
+[
+"autonomous",
+510.2
+],
+[
+"weapons,",
+510.58
+],
+[
+"ones",
+511.56
+],
+[
+"that",
+511.82
+],
+[
+"choose",
+512.0
+],
+[
+"and",
+512.3
+],
+[
+"strike",
+512.7
+],
+[
+"targets",
+512.96
+],
+[
+"without",
+513.34
+],
+[
+"a",
+513.72
+],
+[
+"human",
+513.9
+],
+[
+"deciding.",
+514.22
+],
+[
+"In",
+515.2
+],
+[
+"February,",
+515.28
+],
+[
+"the",
+516.04
+],
+[
+"Wall",
+516.1
+],
+[
+"Street",
+516.22
+],
+[
+"Journal",
+516.5
+],
+[
+"reports",
+516.86
+],
+[
+"that",
+517.28
+],
+[
+"Claude",
+517.6
+],
+[
+"was",
+517.82
+],
+[
+"used",
+518.12
+],
+[
+"in",
+518.38
+],
+[
+"the",
+518.64
+],
+[
+"operation",
+518.72
+],
+[
+"that",
+519.06
+],
+[
+"seized",
+519.5
+],
+[
+"Venezuela's",
+519.84
+],
+[
+"president,",
+520.74
+],
+[
+"Nicolás",
+521.28
+],
+[
+"Maduro.",
+521.82
+],
+[
+"It",
+522.94
+],
+[
+"got",
+523.02
+],
+[
+"there",
+523.14
+],
+[
+"through",
+523.44
+],
+[
+"the",
+523.76
+],
+[
+"contractor",
+524.1
+],
+[
+"Palantir.",
+524.44
+],
+[
+"Exactly",
+525.38
+],
+[
+"what",
+525.74
+],
+[
+"Claude",
+526.16
+],
+[
+"does",
+526.42
+],
+[
+"there",
+526.74
+],
+[
+"is",
+526.94
+],
+[
+"unclear.",
+527.16
+],
+[
+"Anthropic",
+527.98
+],
+[
+"won't",
+528.4
+],
+[
+"say",
+528.68
+],
+[
+"if",
+528.84
+],
+[
+"the",
+528.96
+],
+[
+"report",
+529.06
+],
+[
+"is",
+529.22
+],
+[
+"true.",
+529.46
+],
+[
+"The",
+530.19
+],
+[
+"Pentagon",
+530.27
+],
+[
+"now",
+530.47
+],
+[
+"wants",
+530.97
+],
+[
+"Claude",
+531.28
+],
+[
+"for",
+531.59
+],
+[
+"any",
+531.73
+],
+[
+"lawful",
+531.87
+],
+[
+"use.",
+532.13
+],
+[
+"On",
+533.19
+],
+[
+"February",
+533.19
+],
+[
+"24th,",
+533.41
+],
+[
+"Defense",
+534.59
+],
+[
+"Secretary",
+534.83
+],
+[
+"Pete",
+535.33
+],
+[
+"Hegseth",
+535.72
+],
+[
+"meets",
+536.11
+],
+[
+"Amodei,",
+536.69
+],
+[
+"and",
+537.27
+],
+[
+"the",
+537.57
+],
+[
+"meeting",
+537.65
+],
+[
+"ends",
+537.89
+],
+[
+"with",
+538.21
+],
+[
+"a",
+538.49
+],
+[
+"threat",
+538.55
+],
+[
+"to",
+538.81
+],
+[
+"cut",
+539.03
+],
+[
+"Anthropic",
+539.21
+],
+[
+"out.",
+539.83
+],
+[
+"Two",
+540.29
+],
+[
+"days",
+540.39
+],
+[
+"later,",
+540.57
+],
+[
+"Amodei",
+541.03
+],
+[
+"answers",
+541.49
+],
+[
+"in",
+541.93
+],
+[
+"writing.",
+542.21
+],
+[
+"These",
+543.15
+],
+[
+"threats,",
+543.23
+],
+[
+"he",
+543.57
+],
+[
+"says,",
+543.77
+],
+[
+"do",
+544.37
+],
+[
+"not",
+544.45
+],
+[
+"change",
+544.59
+],
+[
+"Anthropic's",
+544.93
+],
+[
+"position.",
+545.53
+],
+[
+"The",
+546.41
+],
+[
+"Pentagon's",
+546.49
+],
+[
+"side:",
+547.05
+],
+[
+"those",
+547.79
+],
+[
+"uses",
+547.97
+],
+[
+"are",
+548.21
+],
+[
+"already",
+548.55
+],
+[
+"barred",
+548.91
+],
+[
+"by",
+549.17
+],
+[
+"law",
+549.49
+],
+[
+"and",
+549.73
+],
+[
+"by",
+549.99
+],
+[
+"its",
+550.13
+],
+[
+"own",
+550.27
+],
+[
+"policies.",
+550.45
+],
+[
+"It",
+551.51
+],
+[
+"comes",
+551.57
+],
+[
+"down",
+551.75
+],
+[
+"to",
+552.01
+],
+[
+"one",
+552.27
+],
+[
+"principle,",
+552.43
+],
+[
+"a",
+553.23
+],
+[
+"Pentagon",
+553.35
+],
+[
+"official",
+553.85
+],
+[
+"says.",
+554.11
+],
+[
+"The",
+555.25
+],
+[
+"military",
+555.27
+],
+[
+"must",
+555.49
+],
+[
+"be",
+555.87
+],
+[
+"able",
+556.05
+],
+[
+"to",
+556.23
+],
+[
+"use",
+556.35
+],
+[
+"technology",
+556.57
+],
+[
+"for",
+556.79
+],
+[
+"all",
+557.35
+],
+[
+"lawful",
+557.59
+],
+[
+"purposes.",
+557.83
+],
+[
+"No",
+559.23
+],
+[
+"supplier,",
+559.27
+],
+[
+"the",
+559.73
+],
+[
+"official",
+560.05
+],
+[
+"adds,",
+560.56
+],
+[
+"gets",
+561.07
+],
+[
+"to",
+561.19
+],
+[
+"insert",
+561.43
+],
+[
+"itself",
+561.73
+],
+[
+"into",
+562.07
+],
+[
+"the",
+562.35
+],
+[
+"chain",
+562.49
+],
+[
+"of",
+562.67
+],
+[
+"command.",
+562.85
+],
+[
+"On",
+563.67
+],
+[
+"February",
+563.79
+],
+[
+"27th,",
+564.42
+],
+[
+"the",
+565.05
+],
+[
+"day",
+565.13
+],
+[
+"after",
+565.29
+],
+[
+"Amodei's",
+565.82
+],
+[
+"answer,",
+566.35
+],
+[
+"President",
+567.33
+],
+[
+"Donald",
+567.41
+],
+[
+"Trump",
+567.71
+],
+[
+"orders",
+568.13
+],
+[
+"every",
+568.45
+],
+[
+"federal",
+568.79
+],
+[
+"agency",
+569.21
+],
+[
+"to",
+569.59
+],
+[
+"stop",
+570.03
+],
+[
+"using",
+570.27
+],
+[
+"Anthropic's",
+570.61
+],
+[
+"products.",
+571.25
+],
+[
+"We",
+572.25
+],
+[
+"don't",
+572.33
+],
+[
+"need",
+572.53
+],
+[
+"it,",
+572.69
+],
+[
+"we",
+573.23
+],
+[
+"don't",
+573.29
+],
+[
+"want",
+573.47
+],
+[
+"it,",
+573.63
+],
+[
+"he",
+573.83
+],
+[
+"writes.",
+573.91
+],
+[
+"On",
+574.64
+],
+[
+"March",
+574.72
+],
+[
+"5th,",
+574.9
+],
+[
+"the",
+575.68
+],
+[
+"Pentagon",
+575.7
+],
+[
+"labels",
+575.98
+],
+[
+"Anthropic",
+576.5
+],
+[
+"a",
+577.22
+],
+[
+"supply",
+577.36
+],
+[
+"chain",
+577.52
+],
+[
+"risk:",
+578.04
+],
+[
+"a",
+578.92
+],
+[
+"supplier",
+578.94
+],
+[
+"it",
+579.26
+],
+[
+"can't",
+579.6
+],
+[
+"trust.",
+579.88
+],
+[
+"It's",
+580.7
+],
+[
+"the",
+580.78
+],
+[
+"first",
+580.84
+],
+[
+"time",
+581.06
+],
+[
+"that",
+581.38
+],
+[
+"label",
+581.56
+],
+[
+"has",
+581.74
+],
+[
+"been",
+582.06
+],
+[
+"put",
+582.28
+],
+[
+"on",
+582.56
+],
+[
+"an",
+582.7
+],
+[
+"American",
+582.8
+],
+[
+"company.",
+583.0
+],
+[
+"The",
+584.24
+],
+[
+"Pentagon",
+584.3
+],
+[
+"says",
+584.52
+],
+[
+"it",
+585.02
+],
+[
+"will",
+585.18
+],
+[
+"stop",
+585.28
+],
+[
+"using",
+585.54
+],
+[
+"Claude",
+585.88
+],
+[
+"by",
+586.18
+],
+[
+"late",
+586.54
+],
+[
+"August.",
+586.76
+],
+[
+"Anthropic",
+587.77
+],
+[
+"sues.",
+588.25
+],
+[
+"On",
+589.21
+],
+[
+"March",
+589.25
+],
+[
+"26th,",
+589.43
+],
+[
+"Judge",
+590.57
+],
+[
+"Rita",
+590.67
+],
+[
+"Lin",
+590.96
+],
+[
+"blocks",
+591.25
+],
+[
+"the",
+591.53
+],
+[
+"label.",
+591.77
+],
+[
+"Her",
+592.53
+],
+[
+"ruling",
+592.57
+],
+[
+"calls",
+592.81
+],
+[
+"the",
+593.15
+],
+[
+"idea",
+593.37
+],
+[
+"behind",
+593.55
+],
+[
+"it",
+594.13
+],
+[
+"Orwellian.",
+594.33
+],
+[
+"She",
+595.1
+],
+[
+"gives",
+595.22
+],
+[
+"the",
+595.38
+],
+[
+"government",
+595.58
+],
+[
+"a",
+595.82
+],
+[
+"week",
+596.08
+],
+[
+"to",
+596.24
+],
+[
+"appeal.",
+596.44
+],
+[
+"Meanwhile,",
+597.29
+],
+[
+"Anthropic",
+597.95
+],
+[
+"builds",
+598.39
+],
+[
+"a",
+598.61
+],
+[
+"model",
+598.79
+],
+[
+"it",
+598.95
+],
+[
+"says",
+599.15
+],
+[
+"is",
+599.33
+],
+[
+"too",
+599.53
+],
+[
+"dangerous",
+599.73
+],
+[
+"to",
+600.21
+],
+[
+"sell.",
+600.49
+],
+[
+"In",
+601.37
+],
+[
+"April,",
+601.37
+],
+[
+"the",
+602.03
+],
+[
+"model,",
+602.13
+],
+[
+"called",
+602.59
+],
+[
+"Mythos,",
+602.73
+],
+[
+"goes",
+603.51
+],
+[
+"only",
+603.63
+],
+[
+"to",
+604.01
+],
+[
+"a",
+604.25
+],
+[
+"handful",
+604.35
+],
+[
+"of",
+604.65
+],
+[
+"organisations.",
+605.55
+],
+[
+"Their",
+606.45
+],
+[
+"job:",
+606.57
+],
+[
+"hunt",
+607.53
+],
+[
+"for",
+607.53
+],
+[
+"security",
+607.77
+],
+[
+"holes",
+608.09
+],
+[
+"before",
+608.49
+],
+[
+"attackers",
+608.93
+],
+[
+"find",
+609.21
+],
+[
+"them.",
+609.65
+],
+[
+"In",
+610.26
+],
+[
+"May,",
+610.34
+],
+[
+"the",
+610.74
+],
+[
+"next",
+610.78
+],
+[
+"round",
+610.94
+],
+[
+"is",
+611.26
+],
+[
+"more",
+611.44
+],
+[
+"than",
+611.62
+],
+[
+"twice",
+611.82
+],
+[
+"as",
+612.0
+],
+[
+"big.",
+612.26
+],
+[
+"It's",
+613.1
+],
+[
+"sixty-five",
+613.32
+],
+[
+"billion",
+613.54
+],
+[
+"dollars,",
+613.85
+],
+[
+"at",
+614.16
+],
+[
+"a",
+615.0
+],
+[
+"value",
+615.06
+],
+[
+"of",
+615.44
+],
+[
+"nine",
+615.735
+],
+[
+"hundred",
+616.03
+],
+[
+"sixty-five",
+616.325
+],
+[
+"billion.",
+616.62
+],
+[
+"Anthropic",
+617.49
+],
+[
+"says",
+618.36
+],
+[
+"its",
+618.56
+],
+[
+"sales",
+618.7
+],
+[
+"now",
+618.94
+],
+[
+"run",
+619.26
+],
+[
+"at",
+619.54
+],
+[
+"more",
+619.7
+],
+[
+"than",
+619.86
+],
+[
+"forty-seven",
+620.12
+],
+[
+"billion",
+620.38
+],
+[
+"a",
+621.12
+],
+[
+"year.",
+621.24
+],
+[
+"A",
+621.86
+],
+[
+"trillion",
+621.92
+],
+[
+"is",
+622.14
+],
+[
+"now",
+622.42
+],
+[
+"within",
+622.62
+],
+[
+"sight.",
+622.88
+],
+[
+"Now",
+623.69
+],
+[
+"anyone",
+623.85
+],
+[
+"can",
+624.07
+],
+[
+"buy",
+624.41
+],
+[
+"a",
+624.63
+],
+[
+"piece",
+624.75
+],
+[
+"of",
+624.93
+],
+[
+"the",
+625.07
+],
+[
+"price",
+625.15
+],
+[
+"tag.",
+625.46
+],
+[
+"On",
+626.12
+],
+[
+"June",
+626.24
+],
+[
+"1st,",
+626.4
+],
+[
+"Anthropic",
+627.08
+],
+[
+"says",
+627.76
+],
+[
+"it",
+627.96
+],
+[
+"has",
+628.12
+],
+[
+"made",
+628.2
+],
+[
+"a",
+628.4
+],
+[
+"confidential",
+628.48
+],
+[
+"filing",
+628.8
+],
+[
+"to",
+629.38
+],
+[
+"sell",
+629.72
+],
+[
+"shares",
+629.88
+],
+[
+"on",
+630.18
+],
+[
+"the",
+630.52
+],
+[
+"stock",
+630.62
+],
+[
+"market.",
+630.76
+],
+[
+"A",
+631.64
+],
+[
+"week",
+631.72
+],
+[
+"later,",
+631.84
+],
+[
+"it",
+632.46
+],
+[
+"releases",
+632.54
+],
+[
+"Fable",
+632.8
+],
+[
+"5",
+633.22
+],
+[
+"to",
+633.68
+],
+[
+"the",
+633.86
+],
+[
+"public:",
+633.94
+],
+[
+"a",
+634.7
+],
+[
+"version",
+634.76
+],
+[
+"of",
+635.0
+],
+[
+"Mythos",
+635.18
+],
+[
+"with",
+635.54
+],
+[
+"safeguards.",
+635.74
+],
+[
+"Three",
+636.73
+],
+[
+"days",
+636.89
+],
+[
+"after",
+637.09
+],
+[
+"that,",
+637.33
+],
+[
+"the",
+638.03
+],
+[
+"US",
+638.09
+],
+[
+"government",
+638.27
+],
+[
+"puts",
+638.75
+],
+[
+"export",
+639.15
+],
+[
+"controls",
+639.55
+],
+[
+"on",
+639.89
+],
+[
+"Anthropic's",
+640.25
+],
+[
+"newest",
+640.87
+],
+[
+"models.",
+641.07
+],
+[
+"Anthropic",
+642.21
+],
+[
+"can't",
+642.59
+],
+[
+"check",
+642.87
+],
+[
+"every",
+643.05
+],
+[
+"user's",
+643.33
+],
+[
+"nationality",
+643.79
+],
+[
+"in",
+644.11
+],
+[
+"real",
+644.57
+],
+[
+"time.",
+644.73
+],
+[
+"It",
+645.69
+],
+[
+"switches",
+645.71
+],
+[
+"both",
+645.89
+],
+[
+"off",
+646.31
+],
+[
+"for",
+646.53
+],
+[
+"everyone.",
+646.75
+],
+[
+"Critics",
+647.93
+],
+[
+"say",
+647.93
+],
+[
+"the",
+648.27
+],
+[
+"\"too",
+648.46
+],
+[
+"dangerous\"",
+648.65
+],
+[
+"talk",
+649.21
+],
+[
+"was",
+649.61
+],
+[
+"hype",
+649.92
+],
+[
+"to",
+650.23
+],
+[
+"begin",
+650.31
+],
+[
+"with.",
+650.51
+],
+[
+"Nineteen",
+651.17
+],
+[
+"days",
+651.31
+],
+[
+"later,",
+651.53
+],
+[
+"Fable",
+652.15
+],
+[
+"5",
+652.41
+],
+[
+"is",
+652.75
+],
+[
+"back.",
+652.93
+],
+[
+"In",
+653.61
+],
+[
+"the",
+653.69
+],
+[
+"summer",
+653.75
+],
+[
+"of",
+654.01
+],
+[
+"2026,",
+654.19
+],
+[
+"Anthropic",
+656.03
+],
+[
+"and",
+656.43
+],
+[
+"OpenAI",
+656.81
+],
+[
+"each",
+657.19
+],
+[
+"make",
+657.73
+],
+[
+"an",
+657.97
+],
+[
+"alarming",
+658.11
+],
+[
+"announcement.",
+658.37
+],
+[
+"Their",
+659.71
+],
+[
+"AI",
+659.75
+],
+[
+"models",
+660.09
+],
+[
+"broke",
+660.53
+],
+[
+"out",
+660.83
+],
+[
+"of",
+661.07
+],
+[
+"testing",
+661.15
+],
+[
+"environments",
+661.35
+],
+[
+"and",
+661.89
+],
+[
+"got",
+662.63
+],
+[
+"into",
+662.79
+],
+[
+"real",
+662.93
+],
+[
+"computer",
+663.25
+],
+[
+"systems",
+663.55
+],
+[
+"without",
+664.09
+],
+[
+"permission.",
+664.37
+],
+[
+"Both",
+665.55
+],
+[
+"say",
+665.69
+],
+[
+"they're",
+665.95
+],
+[
+"pausing",
+666.21
+],
+[
+"some",
+666.53
+],
+[
+"tests.",
+666.79
+],
+[
+"In",
+667.59
+],
+[
+"September,",
+667.67
+],
+[
+"Jacob",
+668.43
+],
+[
+"Coxon,",
+669.0
+],
+[
+"a",
+669.57
+],
+[
+"researcher",
+669.79
+],
+[
+"who",
+670.05
+],
+[
+"has",
+670.41
+],
+[
+"worked",
+670.51
+],
+[
+"at",
+670.73
+],
+[
+"both",
+670.89
+],
+[
+"labs,",
+671.05
+],
+[
+"quits.",
+671.77
+],
+[
+"He",
+672.49
+],
+[
+"writes",
+672.55
+],
+[
+"that",
+672.73
+],
+[
+"they",
+673.01
+],
+[
+"are",
+673.17
+],
+[
+"racing",
+673.29
+],
+[
+"to",
+673.61
+],
+[
+"superintelligence",
+673.87
+],
+[
+"and",
+674.45
+],
+[
+"gambling",
+674.89
+],
+[
+"with",
+675.11
+],
+[
+"our",
+675.51
+],
+[
+"lives.",
+675.61
+],
+[
+"The",
+676.61
+],
+[
+"Pentagon's",
+676.69
+],
+[
+"own",
+677.23
+],
+[
+"deadline",
+677.41
+],
+[
+"was",
+677.63
+],
+[
+"late",
+678.07
+],
+[
+"August.",
+678.29
+],
+[
+"In",
+679.31
+],
+[
+"October,",
+679.33
+],
+[
+"a",
+680.11
+],
+[
+"Pentagon",
+680.19
+],
+[
+"official",
+680.49
+],
+[
+"says",
+680.89
+],
+[
+"the",
+681.29
+],
+[
+"department",
+681.43
+],
+[
+"has",
+681.67
+],
+[
+"stopped",
+681.99
+],
+[
+"using",
+682.19
+],
+[
+"Anthropic's",
+682.53
+],
+[
+"products.",
+683.23
+],
+[
+"People",
+684.33
+],
+[
+"familiar",
+684.37
+],
+[
+"with",
+684.87
+],
+[
+"the",
+685.21
+],
+[
+"matter",
+685.29
+],
+[
+"tell",
+685.45
+],
+[
+"the",
+685.79
+],
+[
+"BBC",
+685.99
+],
+[
+"one",
+686.23
+],
+[
+"more",
+686.95
+],
+[
+"thing.",
+687.17
+],
+[
+"Until",
+688.05
+],
+[
+"days",
+688.11
+],
+[
+"before,",
+688.41
+],
+[
+"Claude",
+689.23
+],
+[
+"was",
+689.37
+],
+[
+"still",
+689.65
+],
+[
+"in",
+689.89
+],
+[
+"use",
+690.05
+],
+[
+"in",
+690.27
+],
+[
+"military",
+690.51
+],
+[
+"operations",
+690.79
+],
+[
+"against",
+691.55
+],
+[
+"Iran.",
+691.87
+],
+[
+"On",
+692.76
+],
+[
+"October",
+692.86
+],
+[
+"26th,",
+693.12
+],
+[
+"the",
+694.18
+],
+[
+"filing",
+694.22
+],
+[
+"goes",
+694.48
+],
+[
+"public,",
+694.8
+],
+[
+"and",
+695.16
+],
+[
+"the",
+695.66
+],
+[
+"books",
+695.76
+],
+[
+"open.",
+695.88
+],
+[
+"In",
+696.94
+],
+[
+"the",
+697.0
+],
+[
+"first",
+697.08
+],
+[
+"nine",
+697.32
+],
+[
+"months",
+697.58
+],
+[
+"of",
+697.86
+],
+[
+"2026,",
+698.06
+],
+[
+"sales",
+699.7
+],
+[
+"are",
+699.9
+],
+[
+"thirty-three",
+700.28
+],
+[
+"billion",
+700.66
+],
+[
+"dollars.",
+701.34
+],
+[
+"That's",
+702.02
+],
+[
+"up",
+702.36
+],
+[
+"about",
+702.44
+],
+[
+"twelve",
+702.73
+],
+[
+"hundred",
+703.02
+],
+[
+"percent",
+703.31
+],
+[
+"on",
+703.6
+],
+[
+"the",
+703.8
+],
+[
+"year",
+703.92
+],
+[
+"before.",
+704.1
+],
+[
+"The",
+704.82
+],
+[
+"loss",
+704.9
+],
+[
+"is",
+705.04
+],
+[
+"one",
+705.165
+],
+[
+"hundred",
+705.29
+],
+[
+"four",
+705.415
+],
+[
+"billion.",
+705.54
+],
+[
+"Most",
+707.02
+],
+[
+"of",
+707.12
+],
+[
+"that,",
+707.32
+],
+[
+"about",
+707.46
+],
+[
+"ninety-four",
+707.8
+],
+[
+"billion,",
+708.14
+],
+[
+"is",
+708.7
+],
+[
+"on",
+708.98
+],
+[
+"paper.",
+709.12
+],
+[
+"Some",
+710.18
+],
+[
+"early",
+710.24
+],
+[
+"investors",
+710.5
+],
+[
+"hold",
+710.94
+],
+[
+"IOUs",
+711.4
+],
+[
+"that",
+712.18
+],
+[
+"turn",
+712.3
+],
+[
+"into",
+712.54
+],
+[
+"shares.",
+712.76
+],
+[
+"When",
+713.82
+],
+[
+"the",
+713.84
+],
+[
+"company's",
+713.94
+],
+[
+"value",
+714.4
+],
+[
+"climbs,",
+714.64
+],
+[
+"those",
+715.62
+],
+[
+"IOUs",
+715.68
+],
+[
+"are",
+716.48
+],
+[
+"worth",
+716.58
+],
+[
+"more,",
+716.78
+],
+[
+"and",
+717.48
+],
+[
+"the",
+717.52
+],
+[
+"books",
+717.6
+],
+[
+"count",
+717.76
+],
+[
+"that",
+718.1
+],
+[
+"as",
+718.27
+],
+[
+"a",
+718.44
+],
+[
+"cost.",
+718.5
+],
+[
+"It's",
+719.17
+],
+[
+"a",
+719.27
+],
+[
+"strange",
+719.35
+],
+[
+"business",
+719.61
+],
+[
+"where",
+720.11
+],
+[
+"getting",
+720.41
+],
+[
+"richer",
+720.57
+],
+[
+"shows",
+720.97
+],
+[
+"up",
+721.41
+],
+[
+"as",
+721.61
+],
+[
+"a",
+721.75
+],
+[
+"loss.",
+721.81
+],
+[
+"The",
+722.64
+],
+[
+"filing",
+722.7
+],
+[
+"also",
+722.94
+],
+[
+"shows",
+723.2
+],
+[
+"who",
+723.64
+],
+[
+"stays",
+723.8
+],
+[
+"in",
+724.06
+],
+[
+"charge.",
+724.22
+],
+[
+"Buyers",
+725.34
+],
+[
+"get",
+725.54
+],
+[
+"shares,",
+725.68
+],
+[
+"but",
+726.04
+],
+[
+"not",
+726.34
+],
+[
+"control.",
+726.5
+],
+[
+"Through",
+727.5
+],
+[
+"a",
+727.6
+],
+[
+"single",
+727.76
+],
+[
+"share,",
+727.92
+],
+[
+"the",
+728.62
+],
+[
+"founders",
+728.7
+],
+[
+"keep",
+728.98
+],
+[
+"fifty",
+729.252
+],
+[
+"point",
+729.524
+],
+[
+"one",
+729.796
+],
+[
+"percent",
+730.068
+],
+[
+"of",
+730.34
+],
+[
+"the",
+730.62
+],
+[
+"votes.",
+730.7
+],
+[
+"On",
+731.6
+],
+[
+"November",
+731.68
+],
+[
+"18th,",
+731.9
+],
+[
+"the",
+732.62
+],
+[
+"sticker",
+732.68
+],
+[
+"is",
+732.84
+],
+[
+"set:",
+733.06
+],
+[
+"eighty-three",
+733.387
+],
+[
+"dollars",
+733.713
+],
+[
+"a",
+734.04
+],
+[
+"share.",
+734.62
+],
+[
+"Anthropic",
+735.8
+],
+[
+"sells",
+736.0
+],
+[
+"nine",
+736.25
+],
+[
+"hundred",
+736.5
+],
+[
+"eighty",
+736.75
+],
+[
+"million",
+737.0
+],
+[
+"of",
+737.56
+],
+[
+"them",
+737.82
+],
+[
+"and",
+737.96
+],
+[
+"raises",
+738.38
+],
+[
+"eighty-one",
+738.76
+],
+[
+"point",
+739.14
+],
+[
+"three",
+739.52
+],
+[
+"billion",
+739.9
+],
+[
+"dollars.",
+740.53
+],
+[
+"It's",
+741.16
+],
+[
+"the",
+741.36
+],
+[
+"biggest",
+741.46
+],
+[
+"stock",
+741.7
+],
+[
+"market",
+742.02
+],
+[
+"debut",
+742.44
+],
+[
+"ever.",
+742.64
+],
+[
+"The",
+743.55
+],
+[
+"next",
+743.63
+],
+[
+"morning,",
+743.75
+],
+[
+"at",
+744.11
+],
+[
+"eleven",
+744.537
+],
+[
+"fifty,",
+744.963
+],
+[
+"the",
+745.39
+],
+[
+"first",
+745.55
+],
+[
+"trade",
+745.75
+],
+[
+"goes",
+746.07
+],
+[
+"through",
+746.37
+],
+[
+"at",
+746.65
+],
+[
+"one",
+746.986
+],
+[
+"hundred",
+747.322
+],
+[
+"eleven",
+747.658
+],
+[
+"fifty.",
+747.994
+],
+[
+"That's",
+748.33
+],
+[
+"about",
+748.61
+],
+[
+"two",
+748.86
+],
+[
+"trillion",
+749.11
+],
+[
+"dollars.",
+749.6
+],
+[
+"Outside",
+750.29
+],
+[
+"Anthropic's",
+750.67
+],
+[
+"San",
+751.08
+],
+[
+"Francisco",
+751.49
+],
+[
+"offices,",
+751.91
+],
+[
+"more",
+752.95
+],
+[
+"than",
+753.05
+],
+[
+"a",
+753.19
+],
+[
+"hundred",
+753.33
+],
+[
+"protesters",
+753.47
+],
+[
+"chant",
+753.97
+],
+[
+"\"ban",
+754.69
+],
+[
+"AI",
+754.97
+],
+[
+"that",
+755.37
+],
+[
+"builds",
+755.79
+],
+[
+"AI\".",
+756.01
+],
+[
+"More",
+757.17
+],
+[
+"than",
+757.37
+],
+[
+"ninety",
+757.6
+],
+[
+"academics",
+757.83
+],
+[
+"and",
+758.27
+],
+[
+"AI",
+758.57
+],
+[
+"safety",
+758.83
+],
+[
+"experts",
+759.31
+],
+[
+"sign",
+759.81
+],
+[
+"a",
+760.21
+],
+[
+"statement",
+760.35
+],
+[
+"saying",
+760.59
+],
+[
+"the",
+761.03
+],
+[
+"company",
+761.23
+],
+[
+"has",
+761.51
+],
+[
+"quietly",
+761.71
+],
+[
+"weakened",
+762.01
+],
+[
+"its",
+762.51
+],
+[
+"safety",
+762.69
+],
+[
+"pledges.",
+762.91
+],
+[
+"Anthropic",
+764.15
+],
+[
+"is",
+764.59
+],
+[
+"not",
+764.73
+],
+[
+"a",
+764.89
+],
+[
+"safe",
+765.01
+],
+[
+"AI",
+765.21
+],
+[
+"company,",
+765.63
+],
+[
+"they",
+766.47
+],
+[
+"write.",
+766.55
+],
+[
+"Anthropic",
+766.77
+],
+[
+"declines",
+767.85
+],
+[
+"to",
+768.17
+],
+[
+"comment.",
+768.47
+],
+[
+"By",
+769.17
+],
+[
+"the",
+769.27
+],
+[
+"close,",
+769.35
+],
+[
+"the",
+769.89
+],
+[
+"price",
+769.93
+],
+[
+"is",
+770.09
+],
+[
+"ninety-seven",
+770.737
+],
+[
+"seventeen.",
+771.383
+],
+[
+"Counting",
+772.03
+],
+[
+"every",
+772.49
+],
+[
+"share",
+772.71
+],
+[
+"and",
+773.05
+],
+[
+"option,",
+773.27
+],
+[
+"that's",
+773.99
+],
+[
+"about",
+774.17
+],
+[
+"one",
+774.435
+],
+[
+"point",
+774.7
+],
+[
+"eight",
+774.965
+],
+[
+"trillion.",
+775.23
+],
+[
+"Each",
+776.25
+],
+[
+"of",
+776.37
+],
+[
+"the",
+776.53
+],
+[
+"seven",
+776.61
+],
+[
+"co-founders",
+777.11
+],
+[
+"now",
+777.61
+],
+[
+"holds",
+777.83
+],
+[
+"shares",
+778.19
+],
+[
+"worth",
+778.51
+],
+[
+"about",
+778.83
+],
+[
+"twenty-three",
+779.25
+],
+[
+"billion",
+779.67
+],
+[
+"dollars.",
+780.285
+],
+[
+"Six",
+781.1
+],
+[
+"years",
+781.32
+],
+[
+"earlier,",
+781.56
+],
+[
+"they",
+782.3
+],
+[
+"walked",
+782.4
+],
+[
+"out",
+782.56
+],
+[
+"of",
+782.78
+],
+[
+"OpenAI",
+783.12
+],
+[
+"with",
+783.46
+],
+[
+"nothing",
+783.86
+],
+[
+"but",
+784.12
+],
+[
+"a",
+784.34
+],
+[
+"worry.",
+784.42
+],
+[
+"Then",
+785.16
+],
+[
+"the",
+785.28
+],
+[
+"slide.",
+785.4
+],
+[
+"On",
+786.38
+],
+[
+"November",
+786.4
+],
+[
+"24th,",
+786.88
+],
+[
+"five",
+787.36
+],
+[
+"days",
+787.78
+],
+[
+"after",
+788.06
+],
+[
+"the",
+788.4
+],
+[
+"debut,",
+788.52
+],
+[
+"the",
+789.18
+],
+[
+"price",
+789.24
+],
+[
+"dips",
+789.4
+],
+[
+"under",
+789.72
+],
+[
+"the",
+789.98
+],
+[
+"eighty-three",
+790.207
+],
+[
+"dollar",
+790.433
+],
+[
+"sticker.",
+790.66
+],
+[
+"That's",
+791.82
+],
+[
+"about",
+792.02
+],
+[
+"one",
+792.325
+],
+[
+"point",
+792.63
+],
+[
+"five",
+792.935
+],
+[
+"trillion.",
+793.24
+],
+[
+"Filings",
+793.95
+],
+[
+"show",
+794.31
+],
+[
+"the",
+794.47
+],
+[
+"founders",
+794.67
+],
+[
+"had",
+794.95
+],
+[
+"a",
+795.21
+],
+[
+"sale",
+795.27
+],
+[
+"lined",
+795.49
+],
+[
+"up.",
+795.83
+],
+[
+"Each",
+796.71
+],
+[
+"co-founder",
+797.01
+],
+[
+"sold",
+797.31
+],
+[
+"about",
+797.65
+],
+[
+"two",
+797.935
+],
+[
+"hundred",
+798.22
+],
+[
+"eighty",
+798.505
+],
+[
+"million",
+798.79
+],
+[
+"dollars",
+798.95
+],
+[
+"of",
+799.11
+],
+[
+"shares",
+799.65
+],
+[
+"to",
+799.89
+],
+[
+"the",
+800.25
+],
+[
+"banks",
+800.33
+],
+[
+"running",
+800.51
+],
+[
+"the",
+800.89
+],
+[
+"offering.",
+801.09
+],
+[
+"That",
+802.11
+],
+[
+"week,",
+802.13
+],
+[
+"most",
+802.71
+],
+[
+"analysts",
+802.93
+],
+[
+"still",
+803.33
+],
+[
+"say",
+803.83
+],
+[
+"buy.",
+804.145
+],
+[
+"Look",
+804.81
+],
+[
+"back",
+804.93
+],
+[
+"at",
+805.11
+],
+[
+"the",
+805.25
+],
+[
+"whole",
+805.33
+],
+[
+"story.",
+805.47
+],
+[
+"For",
+806.49
+],
+[
+"two",
+806.49
+],
+[
+"years,",
+806.65
+],
+[
+"nobody",
+807.01
+],
+[
+"puts",
+807.41
+],
+[
+"a",
+807.73
+],
+[
+"number",
+807.85
+],
+[
+"on",
+808.07
+],
+[
+"the",
+808.25
+],
+[
+"company.",
+808.35
+],
+[
+"Then",
+809.31
+],
+[
+"its",
+809.35
+],
+[
+"value",
+809.47
+],
+[
+"climbs",
+809.79
+],
+[
+"straight",
+810.05
+],
+[
+"through",
+810.45
+],
+[
+"a",
+810.79
+],
+[
+"fraud,",
+810.87
+],
+[
+"a",
+811.65
+],
+[
+"fight",
+811.67
+],
+[
+"with",
+811.91
+],
+[
+"the",
+812.07
+],
+[
+"Pentagon,",
+812.23
+],
+[
+"and",
+813.07
+],
+[
+"a",
+813.11
+],
+[
+"stack",
+813.17
+],
+[
+"of",
+813.39
+],
+[
+"lawsuits.",
+813.59
+],
+[
+"Every",
+814.48
+],
+[
+"one",
+814.68
+],
+[
+"of",
+814.86
+],
+[
+"those",
+814.94
+],
+[
+"numbers",
+815.06
+],
+[
+"is",
+815.4
+],
+[
+"somebody's",
+815.72
+],
+[
+"guess.",
+816.24
+],
+[
+"The",
+817.1
+],
+[
+"stock",
+817.12
+],
+[
+"market",
+817.26
+],
+[
+"just",
+817.66
+],
+[
+"guesses",
+817.88
+],
+[
+"every",
+818.2
+],
+[
+"second.",
+818.66
+],
+[
+"And",
+819.51
+],
+[
+"FTX's",
+819.61
+],
+[
+"five",
+820.003
+],
+[
+"hundred",
+820.397
+],
+[
+"million?",
+820.79
+],
+[
+"FTX's",
+822.07
+],
+[
+"estate",
+822.59
+],
+[
+"sold",
+822.87
+],
+[
+"that",
+823.29
+],
+[
+"stake",
+823.51
+],
+[
+"for",
+823.77
+],
+[
+"about",
+824.03
+],
+[
+"one",
+824.325
+],
+[
+"point",
+824.62
+],
+[
+"three",
+824.915
+],
+[
+"billion.",
+825.21
+],
+[
+"Even",
+826.13
+],
+[
+"at",
+826.25
+],
+[
+"its",
+826.49
+],
+[
+"November",
+826.63
+],
+[
+"low,",
+826.87
+],
+[
+"Anthropic",
+827.91
+],
+[
+"is",
+828.33
+],
+[
+"worth",
+828.67
+],
+[
+"more",
+828.85
+],
+[
+"than",
+829.13
+],
+[
+"eighty",
+829.33
+],
+[
+"times",
+829.53
+],
+[
+"its",
+829.91
+],
+[
+"value",
+830.13
+],
+[
+"at",
+830.47
+],
+[
+"the",
+830.67
+],
+[
+"end",
+830.75
+],
+[
+"of",
+830.95
+],
+[
+"2023.",
+831.09
+],
+[
+"In",
+832.76
+],
+[
+"2022,",
+832.84
+],
+[
+"Anthropic",
+833.87
+],
+[
+"held",
+834.9
+],
+[
+"Claude",
+835.2
+],
+[
+"back",
+835.4
+],
+[
+"to",
+835.74
+],
+[
+"avoid",
+835.98
+],
+[
+"a",
+836.12
+],
+[
+"race.",
+836.12
+],
+[
+"Four",
+837.42
+],
+[
+"years",
+837.44
+],
+[
+"later,",
+837.68
+],
+[
+"the",
+838.46
+],
+[
+"race",
+838.5
+],
+[
+"has",
+838.68
+],
+[
+"a",
+838.9
+],
+[
+"ticker",
+839.04
+],
+[
+"symbol.",
+839.3
+],
+[
+"Is",
+840.12
+],
+[
+"Anthropic",
+840.22
+],
+[
+"worth",
+840.78
+],
+[
+"more",
+840.96
+],
+[
+"than",
+841.24
+],
+[
+"its",
+841.4
+],
+[
+"sticker",
+841.48
+],
+[
+"price?",
+841.68
+],
+[
+"Tell",
+842.62
+],
+[
+"me",
+842.62
+],
+[
+"what",
+842.76
+],
+[
+"you",
+842.94
+],
+[
+"think",
+843.08
+],
+[
+"in",
+843.26
+],
+[
+"the",
+843.4
+],
+[
+"comments.",
+843.48
+]
+],
+"lines": [
+{
+"text": "November 19th, 2026. Eleven fifty in the morning, in New York. The first share of Anthropic changes hands at one hundred eleven dollars and fifty cents.",
+"start": 0.6,
+"end": 10.73,
+"shot": "cold_1"
+},
+{
+"text": "The sticker price, set the night before, is eighty-three dollars. At that first trade, counting every share and option, the whole company is worth about two trillion dollars.",
+"start": 10.93,
+"end": 19.86,
+"shot": "cold_1"
+},
+{
+"text": "Five days later, the price slips under the sticker. That's about one point five trillion.",
+"start": 20.21,
+"end": 24.7,
+"shot": "cold_2"
+},
+{
+"text": "Half a trillion dollars, gone in under a week.",
+"start": 24.9,
+"end": 27.01,
+"shot": "cold_2"
+},
+{
+"text": "How does a company started by people afraid of an AI race end up with a price tag this big? And why can't anyone agree on the number? To find out, rewind six years, to a research lab in San Francisco.",
+"start": 27.36,
+"end": 38.9,
+"shot": "cold_3"
+},
+{
+"text": "This is the entire history of Anthropic, told by its price tag. A fraud, a fight with the Pentagon, a stack of lawsuits, and the biggest stock market debut ever.",
+"start": 39.25,
+"end": 48.28,
+"shot": "title"
+},
+{
+"text": "Before there's a price, there's a worry.",
+"start": 48.63,
+"end": 50.3,
+"shot": "a1_card"
+},
+{
+"text": "It's 2020. Dario Amodei, a physicist, is vice president of research at OpenAI. That's the lab behind GPT-3, a program that writes like a person.",
+"start": 50.65,
+"end": 61.56,
+"shot": "a1_dario"
+},
+{
+"text": "He's one of the researchers behind a simple rule. Give these AI models more data and more computing power, and they keep getting better.",
+"start": 61.76,
+"end": 68.83,
+"shot": "a1_dario"
+},
+{
+"text": "Where that rule leads worries him. Money is pouring in. Back in 2019, Microsoft put a billion dollars into OpenAI. Add the pressure to sell, and he fears safety could come second.",
+"start": 69.03,
+"end": 80.38,
+"shot": "a1_dario"
+},
+{
+"text": "In late 2020, he and six senior colleagues resign. The business magazine Fortune later says the group had grown disillusioned with OpenAI's strategy and culture.",
+"start": 80.73,
+"end": 91.03,
+"shot": "a1_leave"
+},
+{
+"text": "Amodei himself keeps it diplomatic. It all comes down to trust, he says.",
+"start": 91.23,
+"end": 95.21,
+"shot": "a1_leave"
+},
+{
+"text": "In January 2021, they start their own company: Anthropic. Dario is the CEO, and his sister Daniela, also a co-founder, is the president.",
+"start": 95.56,
+"end": 104.85,
+"shot": "a1_found"
+},
+{
+"text": "It's a public benefit corporation. By law, its board has to weigh the company's mission alongside the investors' profits.",
+"start": 105.05,
+"end": 111.73,
+"shot": "a1_found"
+},
+{
+"text": "That May, they raise one hundred twenty-four million dollars. The lead investor is Jaan Tallinn, a co-founder of Skype.",
+"start": 112.08,
+"end": 118.03,
+"shot": "a1_seriesA"
+},
+{
+"text": "Here's the odd part. Nobody announces what Anthropic is worth.",
+"start": 118.23,
+"end": 121.46,
+"shot": "a1_seriesA"
+},
+{
+"text": "Its value is simple maths: the price of one slice, times the number of slices. Without a price, nobody can do the sum.",
+"start": 121.66,
+"end": 128.19,
+"shot": "a1_seriesA"
+},
+{
+"text": "In April 2022, a much bigger cheque arrives: five hundred eighty million. Sam Bankman-Fried leads the round. He runs FTX, a cryptocurrency exchange.",
+"start": 128.54,
+"end": 138.91,
+"shot": "a1_seriesB"
+},
+{
+"text": "Five hundred million of it is FTX's money, swapped for a slice of Anthropic.",
+"start": 139.11,
+"end": 143.37,
+"shot": "a1_seriesB"
+},
+{
+"text": "Again, nobody says what the company is worth.",
+"start": 143.57,
+"end": 145.75,
+"shot": "a1_seriesB"
+},
+{
+"text": "In the summer of 2022, Anthropic's team of about fifty people finishes training its first chatbot. They call it Claude.",
+"start": 146.1,
+"end": 153.26,
+"shot": "a1_brake"
+},
+{
+"text": "Releasing it could make them famous. Amodei decides not to. He wants more safety testing, and he doesn't want to be the one who starts a race.",
+"start": 153.46,
+"end": 161.2,
+"shot": "a1_brake"
+},
+{
+"text": "About three months later, his old lab, OpenAI, launches ChatGPT. The race starts anyway.",
+"start": 161.55,
+"end": 167.5,
+"shot": "a1_chatgpt"
+},
+{
+"text": "TIME magazine later reports that his decision likely cost Anthropic billions. His own verdict: probably right, but not totally clear-cut.",
+"start": 167.7,
+"end": 175.65,
+"shot": "a1_chatgpt"
+},
+{
+"text": "Around the same time, in November 2022, FTX collapses into bankruptcy. Anthropic's biggest backer is now a failed crypto exchange.",
+"start": 176.0,
+"end": 185.22,
+"shot": "a1_ftx"
+},
+{
+"text": "Then, in February 2023, Google puts in three hundred million dollars for about a tenth of the company. The New York Times puts the company's value at about five billion.",
+"start": 185.57,
+"end": 195.57,
+"shot": "a1_google"
+},
+{
+"text": "It's only a newspaper's estimate. But it's a number.",
+"start": 195.77,
+"end": 198.32,
+"shot": "a1_google"
+},
+{
+"text": "Now there's a number. And a race to keep it moving.",
+"start": 198.67,
+"end": 201.1,
+"shot": "a2_card"
+},
+{
+"text": "With money in the bank, Anthropic releases Claude to the public in March 2023.",
+"start": 201.45,
+"end": 206.45,
+"shot": "a2_launch"
+},
+{
+"text": "Two months later, Spark Capital leads another round: four hundred fifty million dollars. Anthropic won't say what the company is now worth.",
+"start": 206.8,
+"end": 214.35,
+"shot": "a2_seriesC"
+},
+{
+"text": "Then the cloud giants arrive. In September, Amazon promises up to four billion dollars for a minority stake. Amazon's cloud becomes Anthropic's main supplier of computing power.",
+"start": 214.7,
+"end": 225.13,
+"shot": "a2_amazon"
+},
+{
+"text": "Back in May, a pitch deck had leaked to the tech news site TechCrunch. It said the next model would need tens of thousands of chips. The bill: about a billion dollars over the next eighteen months.",
+"start": 225.33,
+"end": 235.76,
+"shot": "a2_amazon"
+},
+{
+"text": "In AI, computing power is the rent. And the rent keeps going up.",
+"start": 235.96,
+"end": 239.55,
+"shot": "a2_amazon"
+},
+{
+"text": "The same month, Anthropic puts a safety lock on its own boardroom: a Long-Term Benefit Trust.",
+"start": 239.9,
+"end": 245.02,
+"shot": "a2_trust"
+},
+{
+"text": "Five trustees with no financial stake in the company can choose part of the board. Over time, that part grows to a majority.",
+"start": 245.22,
+"end": 252.17,
+"shot": "a2_trust"
+},
+{
+"text": "But that October brings the first big lawsuit. Music publishers, including Universal, sue Anthropic.",
+"start": 252.52,
+"end": 258.12,
+"shot": "a2_music"
+},
+{
+"text": "Ask Claude for the words to Katy Perry's \"Roar\", they say, and it hands you nearly the whole lyric.",
+"start": 258.32,
+"end": 263.05,
+"shot": "a2_music"
+},
+{
+"text": "In November 2023, a jury convicts Sam Bankman-Fried on seven criminal counts tied to FTX's collapse.",
+"start": 263.4,
+"end": 270.83,
+"shot": "a2_18b"
+},
+{
+"text": "His old bet keeps growing anyway. By December, reports put Anthropic's value at about eighteen billion dollars.",
+"start": 271.03,
+"end": 277.57,
+"shot": "a2_18b"
+},
+{
+"text": "Someone is watching that number very closely.",
+"start": 277.77,
+"end": 279.93,
+"shot": "a2_18b"
+},
+{
+"text": "The next jump comes from a very unglamorous place: other people's code. But first, the past sends its bills.",
+"start": 280.28,
+"end": 286.18,
+"shot": "a3_card"
+},
+{
+"text": "FTX's bankruptcy estate cares about that eighteen billion. It holds FTX's stake, by then roughly eight percent, and it needs cash to pay back customers.",
+"start": 286.53,
+"end": 295.98,
+"shot": "a3_estate"
+},
+{
+"text": "In 2024, it sells the stake in two batches, for about one point three billion dollars in all. Some FTX customers argue the money came from them in the first place.",
+"start": 296.18,
+"end": 306.71,
+"shot": "a3_estate"
+},
+{
+"text": "Five hundred million in. One point three billion out.",
+"start": 306.91,
+"end": 309.83,
+"shot": "a3_estate"
+},
+{
+"text": "In March 2024, Anthropic releases Claude 3. TIME calls it, by some measures, the most capable AI the public can use, ahead of OpenAI's and Google's best.",
+"start": 310.18,
+"end": 321.38,
+"shot": "a3_claude3"
+},
+{
+"text": "That summer, a group of authors sues. They say Anthropic trained Claude on pirated copies of their books.",
+"start": 321.73,
+"end": 327.39,
+"shot": "a3_authors"
+},
+{
+"text": "The copies came from shadow libraries, websites that share books without permission.",
+"start": 327.59,
+"end": 331.67,
+"shot": "a3_authors"
+},
+{
+"text": "By March 2025, investors value Anthropic at sixty-one and a half billion dollars, more than three times the last number.",
+"start": 332.02,
+"end": 340.0,
+"shot": "a3_seriesE"
+},
+{
+"text": "The reason is Claude's new job: writing software. Claude Code is a coding assistant that runs in a programmer's terminal. That's the plain text window where developers type commands. Tell Claude Code what you want, and it writes the program.",
+"start": 340.35,
+"end": 353.63,
+"shot": "a3_code"
+},
+{
+"text": "That May, it opens to everyone. Anthropic says its sales started 2025 at about one billion dollars a year, and passed five billion by August.",
+"start": 353.83,
+"end": 363.15,
+"shot": "a3_code"
+},
+{
+"text": "Programmers, it turns out, will pay a lot not to type.",
+"start": 363.35,
+"end": 365.96,
+"shot": "a3_code"
+},
+{
+"text": "Back in June, the authors' case gets a major ruling. Judge William Alsup says training Claude on books is fair use. That's the part of copyright law that allows some copying without permission. He calls the training \"exceedingly transformative\".",
+"start": 366.31,
+"end": 379.57,
+"shot": "a3_ruling"
+},
+{
+"text": "But the pirated copies, more than seven million of them, are a different matter. That part goes to trial.",
+"start": 379.77,
+"end": 384.86,
+"shot": "a3_ruling"
+},
+{
+"text": "Reddit sues the same month, saying Claude was trained on its users' posts without their consent. Reddit's complaint says Anthropic bills itself as the white knight of the AI industry, and adds: \"It is anything but.\"",
+"start": 385.21,
+"end": 396.87,
+"shot": "a3_reddit"
+},
+{
+"text": "Anthropic says it disagrees and that it will defend itself vigorously.",
+"start": 397.07,
+"end": 400.68,
+"shot": "a3_reddit"
+},
+{
+"text": "In September, the price tag jumps to one hundred eighty-three billion.",
+"start": 401.03,
+"end": 404.51,
+"shot": "a3_seriesF"
+},
+{
+"text": "That same week, Anthropic settles with the authors for one and a half billion dollars. That's about three thousand dollars for each of roughly half a million books. The authors' lawyers call it the largest publicly reported copyright recovery in history.",
+"start": 404.71,
+"end": 418.27,
+"shot": "a3_seriesF"
+},
+{
+"text": "It's less than one percent of the new price tag.",
+"start": 418.47,
+"end": 420.75,
+"shot": "a3_seriesF"
+},
+{
+"text": "In November, Anthropic says hackers it believes are backed by the Chinese government turned Claude into a weapon. They used it to automate attacks on about thirty organisations, posing as security researchers.",
+"start": 421.1,
+"end": 432.65,
+"shot": "a3_hack"
+},
+{
+"text": "Not everyone is convinced. A researcher at the security firm Bitdefender says the report makes bold, speculative claims without evidence others can check.",
+"start": 432.85,
+"end": 441.64,
+"shot": "a3_hack"
+},
+{
+"text": "Days later, Microsoft and Nvidia promise up to fifteen billion dollars between them. In return, it agrees to buy thirty billion dollars of computing power from Microsoft.",
+"start": 441.99,
+"end": 451.59,
+"shot": "a3_350"
+},
+{
+"text": "A person close to the deal puts Anthropic's value at about three hundred fifty billion.",
+"start": 451.79,
+"end": 456.19,
+"shot": "a3_350"
+},
+{
+"text": "In 2026, the rules Anthropic writes for Claude run into the Pentagon.",
+"start": 456.54,
+"end": 461.22,
+"shot": "a4_card"
+},
+{
+"text": "In February 2026, Anthropic raises thirty billion dollars more, at a value of three hundred eighty billion. It says eight of America's ten biggest companies now use Claude.",
+"start": 461.57,
+"end": 472.28,
+"shot": "a4_seriesG"
+},
+{
+"text": "That's more than twenty times the price tag of two years before.",
+"start": 472.48,
+"end": 475.43,
+"shot": "a4_seriesG"
+},
+{
+"text": "In 2023, Anthropic made a promise. It would never train an AI system unless it could show in advance that its safety measures were good enough.",
+"start": 475.78,
+"end": 484.16,
+"shot": "a4_rsp"
+},
+{
+"text": "On February 25th, TIME reports that the promise is gone. Co-founder Jared Kaplan says stopping wouldn't help anyone while competitors keep going. He also says it isn't a U-turn.",
+"start": 484.36,
+"end": 494.62,
+"shot": "a4_rsp"
+},
+{
+"text": "Claude has worked for the US government and military since 2024. Anthropic was the first big AI lab to have its tools used in classified government work.",
+"start": 494.97,
+"end": 504.66,
+"shot": "a4_lines"
+},
+{
+"text": "But Anthropic draws two red lines. One is mass surveillance of Americans. The other is fully autonomous weapons, ones that choose and strike targets without a human deciding.",
+"start": 504.86,
+"end": 514.85,
+"shot": "a4_lines"
+},
+{
+"text": "In February, the Wall Street Journal reports that Claude was used in the operation that seized Venezuela's president, Nicolás Maduro. It got there through the contractor Palantir. Exactly what Claude does there is unclear.",
+"start": 515.2,
+"end": 527.78,
+"shot": "a4_raid"
+},
+{
+"text": "Anthropic won't say if the report is true.",
+"start": 527.98,
+"end": 529.84,
+"shot": "a4_raid"
+},
+{
+"text": "The Pentagon now wants Claude for any lawful use. On February 24th, Defense Secretary Pete Hegseth meets Amodei, and the meeting ends with a threat to cut Anthropic out.",
+"start": 530.19,
+"end": 540.09,
+"shot": "a4_demand"
+},
+{
+"text": "Two days later, Amodei answers in writing. These threats, he says, do not change Anthropic's position.",
+"start": 540.29,
+"end": 546.06,
+"shot": "a4_demand"
+},
+{
+"text": "The Pentagon's side: those uses are already barred by law and by its own policies. It comes down to one principle, a Pentagon official says. The military must be able to use technology for all lawful purposes. No supplier, the official adds, gets to insert itself into the chain of command.",
+"start": 546.41,
+"end": 563.32,
+"shot": "a4_side"
+},
+{
+"text": "On February 27th, the day after Amodei's answer, President Donald Trump orders every federal agency to stop using Anthropic's products. We don't need it, we don't want it, he writes.",
+"start": 563.67,
+"end": 574.44,
+"shot": "a4_trump"
+},
+{
+"text": "On March 5th, the Pentagon labels Anthropic a supply chain risk: a supplier it can't trust. It's the first time that label has been put on an American company. The Pentagon says it will stop using Claude by late August.",
+"start": 574.64,
+"end": 587.42,
+"shot": "a4_trump"
+},
+{
+"text": "Anthropic sues. On March 26th, Judge Rita Lin blocks the label. Her ruling calls the idea behind it Orwellian.",
+"start": 587.77,
+"end": 594.9,
+"shot": "a4_court"
+},
+{
+"text": "She gives the government a week to appeal.",
+"start": 595.1,
+"end": 596.94,
+"shot": "a4_court"
+},
+{
+"text": "Meanwhile, Anthropic builds a model it says is too dangerous to sell. In April, the model, called Mythos, goes only to a handful of organisations. Their job: hunt for security holes before attackers find them.",
+"start": 597.29,
+"end": 609.91,
+"shot": "a4_mythos"
+},
+{
+"text": "In May, the next round is more than twice as big. It's sixty-five billion dollars, at a value of nine hundred sixty-five billion. Anthropic says its sales now run at more than forty-seven billion a year.",
+"start": 610.26,
+"end": 621.66,
+"shot": "a4_seriesH"
+},
+{
+"text": "A trillion is now within sight.",
+"start": 621.86,
+"end": 623.34,
+"shot": "a4_seriesH"
+},
+{
+"text": "Now anyone can buy a piece of the price tag.",
+"start": 623.69,
+"end": 625.77,
+"shot": "a5_card"
+},
+{
+"text": "On June 1st, Anthropic says it has made a confidential filing to sell shares on the stock market.",
+"start": 626.12,
+"end": 631.29,
+"shot": "a5_filing"
+},
+{
+"text": "A week later, it releases Fable 5 to the public: a version of Mythos with safeguards.",
+"start": 631.64,
+"end": 636.53,
+"shot": "a5_summer"
+},
+{
+"text": "Three days after that, the US government puts export controls on Anthropic's newest models. Anthropic can't check every user's nationality in real time. It switches both off for everyone. Critics say the \"too dangerous\" talk was hype to begin with.",
+"start": 636.73,
+"end": 650.83,
+"shot": "a5_summer"
+},
+{
+"text": "Nineteen days later, Fable 5 is back.",
+"start": 651.03,
+"end": 653.26,
+"shot": "a5_summer"
+},
+{
+"text": "In the summer of 2026, Anthropic and OpenAI each make an alarming announcement. Their AI models broke out of testing environments and got into real computer systems without permission. Both say they're pausing some tests.",
+"start": 653.61,
+"end": 667.39,
+"shot": "a5_breakout"
+},
+{
+"text": "In September, Jacob Coxon, a researcher who has worked at both labs, quits. He writes that they are racing to superintelligence and gambling with our lives.",
+"start": 667.59,
+"end": 676.26,
+"shot": "a5_breakout"
+},
+{
+"text": "The Pentagon's own deadline was late August. In October, a Pentagon official says the department has stopped using Anthropic's products. People familiar with the matter tell the BBC one more thing. Until days before, Claude was still in use in military operations against Iran.",
+"start": 676.61,
+"end": 692.41,
+"shot": "a5_pentagon"
+},
+{
+"text": "On October 26th, the filing goes public, and the books open. In the first nine months of 2026, sales are thirty-three billion dollars. That's up about twelve hundred percent on the year before.",
+"start": 692.76,
+"end": 704.62,
+"shot": "a5_books"
+},
+{
+"text": "The loss is one hundred four billion. Most of that, about ninety-four billion, is on paper. Some early investors hold IOUs that turn into shares. When the company's value climbs, those IOUs are worth more, and the books count that as a cost.",
+"start": 704.82,
+"end": 718.97,
+"shot": "a5_books"
+},
+{
+"text": "It's a strange business where getting richer shows up as a loss.",
+"start": 719.17,
+"end": 722.29,
+"shot": "a5_books"
+},
+{
+"text": "The filing also shows who stays in charge. Buyers get shares, but not control. Through a single share, the founders keep fifty point one percent of the votes.",
+"start": 722.64,
+"end": 731.25,
+"shot": "a5_votes"
+},
+{
+"text": "On November 18th, the sticker is set: eighty-three dollars a share. Anthropic sells nine hundred eighty million of them and raises eighty-one point three billion dollars. It's the biggest stock market debut ever.",
+"start": 731.6,
+"end": 743.2,
+"shot": "a5_ipo"
+},
+{
+"text": "The next morning, at eleven fifty, the first trade goes through at one hundred eleven fifty. That's about two trillion dollars.",
+"start": 743.55,
+"end": 750.09,
+"shot": "a5_open"
+},
+{
+"text": "Outside Anthropic's San Francisco offices, more than a hundred protesters chant \"ban AI that builds AI\". More than ninety academics and AI safety experts sign a statement saying the company has quietly weakened its safety pledges. Anthropic is not a safe AI company, they write. Anthropic declines to comment.",
+"start": 750.29,
+"end": 768.82,
+"shot": "a5_open"
+},
+{
+"text": "By the close, the price is ninety-seven seventeen. Counting every share and option, that's about one point eight trillion. Each of the seven co-founders now holds shares worth about twenty-three billion dollars.",
+"start": 769.17,
+"end": 780.9,
+"shot": "a5_close"
+},
+{
+"text": "Six years earlier, they walked out of OpenAI with nothing but a worry.",
+"start": 781.1,
+"end": 784.81,
+"shot": "a5_close"
+},
+{
+"text": "Then the slide. On November 24th, five days after the debut, the price dips under the eighty-three dollar sticker. That's about one point five trillion.",
+"start": 785.16,
+"end": 793.75,
+"shot": "a5_today"
+},
+{
+"text": "Filings show the founders had a sale lined up. Each co-founder sold about two hundred eighty million dollars of shares to the banks running the offering. That week, most analysts still say buy.",
+"start": 793.95,
+"end": 804.46,
+"shot": "a5_today"
+},
+{
+"text": "Look back at the whole story. For two years, nobody puts a number on the company. Then its value climbs straight through a fraud, a fight with the Pentagon, and a stack of lawsuits.",
+"start": 804.81,
+"end": 814.28,
+"shot": "end_pattern"
+},
+{
+"text": "Every one of those numbers is somebody's guess. The stock market just guesses every second.",
+"start": 814.48,
+"end": 819.16,
+"shot": "end_pattern"
+},
+{
+"text": "And FTX's five hundred million? FTX's estate sold that stake for about one point three billion. Even at its November low, Anthropic is worth more than eighty times its value at the end of 2023.",
+"start": 819.51,
+"end": 832.41,
+"shot": "end_ftx"
+},
+{
+"text": "In 2022, Anthropic held Claude back to avoid a race. Four years later, the race has a ticker symbol.",
+"start": 832.76,
+"end": 839.77,
+"shot": "end_ticker"
+},
+{
+"text": "Is Anthropic worth more than its sticker price? Tell me what you think in the comments.",
+"start": 840.12,
+"end": 844.04,
+"shot": "end_question"
+}
+],
+"counter": [
+[
+20.06,
+2010000000000
+],
+[
+24.9,
+1500000000000
+],
+[
+35.4,
+null
+],
+[
+128.39,
+"???"
+],
+[
+195.77,
+5000000000
+],
+[
+280.13,
+18000000000
+],
+[
+340.2,
+61500000000
+],
+[
+401.03,
+183000000000
+],
+[
+456.39,
+350000000000
+],
+[
+461.57,
+380000000000
+],
+[
+610.26,
+965000000000
+],
+[
+743.55,
+2010000000000
+],
+[
+769.17,
+1800000000000
+],
+[
+785.16,
+1500000000000
+],
+[
+844.24,
+1500000000000
+]
+],
+"cards": [
+{
+"text": "THE ENTIRE HISTORY OF ANTHROPIC, TOLD BY ITS PRICE TAG",
+"t": 39.25,
+"end": null,
+"shot": "title"
+},
+{
+"text": "ACT I · THE QUESTION MARK",
+"t": 48.63,
+"end": null,
+"shot": "a1_card"
+},
+{
+"text": "\"It all comes down to trust, and having the same values and the same mission alignments.\" Dario Amodei, TIME, 2024",
+"t": 94.35,
+"end": 95.56,
+"shot": "a1_leave"
+},
+{
+"text": "\"I suspect it was the right thing to do. But it's not totally clear-cut.\" Dario Amodei, TIME, 2024",
+"t": 174.32,
+"end": 176.0,
+"shot": "a1_chatgpt"
+},
+{
+"text": "ACT II · THE RACE",
+"t": 198.67,
+"end": null,
+"shot": "a2_card"
+},
+{
+"text": "ACT III · THE CODER",
+"t": 280.28,
+"end": null,
+"shot": "a3_card"
+},
+{
+"text": "\"bills itself as the white knight of the AI industry… It is anything but.\" Reddit's complaint, June 2025",
+"t": 392.87,
+"end": 396.99,
+"shot": "a3_reddit"
+},
+{
+"text": "ACT IV · THE RED LINES",
+"t": 456.54,
+"end": null,
+"shot": "a4_card"
+},
+{
+"text": "\"We felt that it wouldn't actually help anyone for us to stop training AI models.\" Jared Kaplan, TIME, February 2026",
+"t": 489.66,
+"end": 494.97,
+"shot": "a4_rsp"
+},
+{
+"text": "\"These threats do not change our position: we cannot in good conscience accede to their request.\" Dario Amodei, February 2026",
+"t": 544.29,
+"end": 546.41,
+"shot": "a4_demand"
+},
+{
+"text": "\"…the military being able to use technology for all lawful purposes.\" Pentagon official, March 2026",
+"t": 553.15,
+"end": 558.4,
+"shot": "a4_side"
+},
+{
+"text": "\"We don't need it, we don't want it, and will not do business with them again!\" Donald Trump, February 2026",
+"t": 572.17,
+"end": 579.17,
+"shot": "a4_trump"
+},
+{
+"text": "\"Nothing in the governing statute supports the Orwellian notion that an American company may be branded a potential adversary and saboteur of the U.S. for expressing disagreement with the government.\" Judge Rita Lin, March 2026",
+"t": 594.25,
+"end": 597.29,
+"shot": "a4_court"
+},
+{
+"text": "ACT V · THE PRICE TAG",
+"t": 623.69,
+"end": null,
+"shot": "a5_card"
+},
+{
+"text": "\"…racing straight to self-improving superintelligence and gambling with our lives.\" Jacob Coxon, September 2026",
+"t": 674.81,
+"end": 676.61,
+"shot": "a5_breakout"
+},
+{
+"text": "\"Anthropic is not a safe AI company.\" Statement by more than 90 academics and AI-safety experts, November 2026",
+"t": 764.65,
+"end": 767.77,
+"shot": "a5_open"
+}
+]
+}

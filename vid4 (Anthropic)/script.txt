@@ -1,6 +1,6 @@
 # The Entire History of Anthropic: host-led script v2.1 (26 Nov 2026; v2.0 rewritten for the owner's note: feel it, chain the beats by cause, rule H8). Rewritten from the approved narrator script v1.2 (backup: script_v1.2_narrator.txt) into the host format of ../PIPELINE_HOST.md §3, story shape 6 "The puzzle" (owner, 26 Nov).
 # THE PUZZLE: in 2022 Anthropic pulls the brake to avoid an AI race; four years later it has the biggest stock market debut ever. How? Each chapter is one clue, written on the host's clue page. The answer returns to the opening image: the brake lever, now standing beside a ticker board.
-# Opening type: paradox (vid1-3 all opened on a stakes number). Ending type: the host's verdict on the puzzle + a comment question (not an open question). Sign-off: placeholder, very end only.
+# Opening type: paradox (vid1-3 all opened on a stakes number). Ending type: the host's verdict on the puzzle + a comment question (not an open question). Sign-off: "Keep counting. See you next time." (owner, 27 Nov), very end only.
 # Not copied from Crayon Capital's Anthropic video (Oct 2026): no childhood scenes, no future-valuation opening (the IPO numbers are only told in their place in Act VI), no open-question ending.
 # Only HOST speaks. HOST (emotion, pose) = on screen; HOST (emotion) = voice over a story shot. Real people act in silence, mouths never talk; sourced quotes are on-screen cards the host may read.
 # @host: set | off | popin-right | popin-left | guide <x> | note ; @act "phrase": who emotion pose ; @mark "phrase": a write-on ; @counter "phrase": old -> new | host: reaction ; @gag "phrase": name plant|pay ; @turn "phrase": chapter title.
@@ -16,7 +16,7 @@
 # NARRATOR: Billion Counter = the channel's host, the guy from the channel avatar, who presents every video from his sketchbook page
 # PERSONA: chatty, curious puzzle-solver; quick asides; plain about money; strictly even-handed | lens: the puzzle, one clue a chapter | moves: margin doodles, the clue page, reacting to the ledger with his face | never: takes a side in a lawsuit or in the Pentagon fight; jokes about the raid, the fraud's victims or the protesters; praises or blames the company
 # CAST: Dario Amodei=a physicist, OpenAI's vice president of research, then Anthropic's co-founder and CEO | Daniela=his sister, co-founder and president | Jaan Tallinn=co-founder of Skype, the first lead investor | Sam Bankman-Fried=runs FTX, a crypto exchange | William Alsup=judge in the authors' case | Jared Kaplan=co-founder | Pete Hegseth=Defense Secretary | Donald Trump=President | Rita Lin=judge | Nicolas Maduro=Venezuela's president | Jacob Coxon=a researcher who has worked at both labs
-# NAMES: Amodei, Bankman-Fried, Trump, Canaccord Genuity, Canaccord, Genuity, Founder LLC, Billion Counter, Anthropic, OpenAI, Claude, Claude 3, Claude Code, Mythos, Fable 5, ChatGPT, GPT-3, FTX, Skype, Google, Amazon, Microsoft, Nvidia, Spark Capital, Universal, Reddit, Palantir, Pentagon, Nasdaq, Wall Street Journal, TIME, Fortune, BBC, TechCrunch, Bitdefender, Long-Term Benefit Trust, San Francisco, New York, Venezuela, Iran, America, Americans, Chinese, Katy Perry, Roar, Orwellian, ANT, US, January, February, March, April, May, June, July, August, September, October, November, December, Billion, Counter, San, Francisco, New, York, Times, Wall, Street, Journal, Jaan, Tallinn, Sam, Bankman, Fried, Spark, Capital, Long, Term, Benefit, Trust, Katy, Perry, William, Alsup, Jared, Kaplan, Pete, Hegseth, Donald, Rita, Lin, Nicolás, Maduro, Jacob, Coxon, Daniela, Dario, Code, Fable, Judge, Defense, Secretary, President, American, China
+# NAMES: Amodei, SEC, Fox News, Fox, The Batch, Batch, Menlo Ventures, Menlo, Ventures, Financial Times, Financial, Bankman-Fried, Trump, Canaccord Genuity, Canaccord, Genuity, Founder LLC, Billion Counter, Anthropic, OpenAI, Claude, Claude 3, Claude Code, Mythos, Fable 5, ChatGPT, GPT-3, FTX, Skype, Google, Amazon, Microsoft, Nvidia, Spark Capital, Universal, Reddit, Palantir, Pentagon, Nasdaq, Wall Street Journal, TIME, Fortune, BBC, TechCrunch, Bitdefender, Long-Term Benefit Trust, San Francisco, New York, Venezuela, Iran, America, Americans, Chinese, Katy Perry, Roar, Orwellian, ANT, US, January, February, March, April, May, June, July, August, September, October, November, December, Billion, Counter, San, Francisco, New, York, Times, Wall, Street, Journal, Jaan, Tallinn, Sam, Bankman, Fried, Spark, Capital, Long, Term, Benefit, Trust, Katy, Perry, William, Alsup, Jared, Kaplan, Pete, Hegseth, Donald, Rita, Lin, Nicolás, Maduro, Jacob, Coxon, Daniela, Dario, Code, Fable, Judge, Defense, Secretary, President, American, China
 # TARGET: 780-900
 
 # CHAPTER: Cold open
@@ -192,6 +192,8 @@ HOST (thinking): And they write the mission into its rules. It's a public benefi
 @mark "one slice": circle one slice; tag "PRICE?"
 @cut "times the number": [times] CloseUp: the slice's blank tag, a big ×, then every slice of the pie
 @mark "times the number": write "× ALL SLICES = $ ???"
+@cut "get a slice": [slice_hand] CloseUp: the investor's hand lifts one slice out of a paper pie of the company
+@cut "doesn't share the price": [tag_flip] CloseUp: the slice's price tag flips face down
 {intro: Jaan Tallinn}
 {fact: F05}
 {persona: plain about money}
@@ -199,9 +201,11 @@ HOST (thinking): And they write the mission into its rules. It's a public benefi
 {i_ok: the host talks as himself (owner, 25 Nov)}
 {aim: laugh}
 HOST (excited): Now they need money. That May, Skype co-founder Jaan Tallinn leads a funding round of one hundred twenty-four million dollars.
+HOST (smirk, present): In return, the investors get a slice of the company.
 HOST (confused, shrug): But here's the odd part. Nobody announces what Anthropic is worth.
 {joke: dry}
 HOST (smirk, present): A company's value is simple math: the price of one slice, times the number of slices.
+HOST (confused, shrug): And Anthropic doesn't share the price of its slices.
 
 = a1_seriesB | crypto_exchange | WIDE | 5 | the crypto money
 @host: off
@@ -223,7 +227,7 @@ HOST (smirk, present): A company's value is simple math: the price of one slice,
 {setup: ftx}
 {aim: intrigue}
 HOST (excited): In April 2022, a much bigger cheque: five hundred eighty million. Sam Bankman-Fried leads the round, and he runs a cryptocurrency exchange called FTX.
-HOST (thinking): Most of it is FTX's own money. For a young startup, FTX looks like a dream investor.
+HOST (thinking): Most of it comes from FTX itself. For a young startup, FTX looks like a dream investor.
 {joke: deadpan}
 HOST (fedup, crossed): And again, nobody says what the company is worth.
 
@@ -300,11 +304,16 @@ HOST (thinking): How much does the brake cost? TIME magazine later reports it li
 @cut "bankruptcy": [tape] Medium: a door taped shut; a sign BANKRUPT is stapled on
 @cut "biggest cheque yet": [pie_crack] CloseUp: the orange FTX slice of the pie chart cracks down the middle
 @mark "biggest cheque yet": scribble-out the orange FTX slice
+@cut "customers' money is missing": [empty_vault] Medium: an open vault behind the exchange floor, empty; tag CUSTOMERS' MONEY
+@cut "more than eight billion": [eight_b] Insert: a tag slaps on the vault: $8,000,000,000+ MISSING; tag US REGULATOR ESTIMATE
+@cut "Prosecutors say": [to_firm] Medium: a faceless silhouette wheels cash from the vault toward a door marked TRADING FIRM; tag PROSECUTORS SAY
 {serious}
 {fact: F08}
 {why: the money behind the company turns out to be a disaster}
 {aim: dread}
 HOST (sympathetic): And it gets worse. That November, FTX collapses into bankruptcy.
+{fact: F42}
+HOST (sympathetic): Its customers' money is missing: more than eight billion dollars, a US regulator estimates. Prosecutors say those deposits went to pay debts at Bankman-Fried's own trading firm.
 HOST (sympathetic): Anthropic's biggest cheque yet came from an exchange that just failed.
 
 = a2_google | anthropic_office | MED | 5 | the first number
@@ -315,19 +324,24 @@ HOST (sympathetic): Anthropic's biggest cheque yet came from an exchange that ju
 @cut "three hundred million": [cheque_g] Insert: the cheque: $300,000,000, tag GOOGLE
 @cut "about a tenth": [pie_blue] CloseUp: a tenth of the pie chart turns blue: ~10%
 @mark "about a tenth": tag "~10%" on the blue slice
+@cut "Financial Times reports": [ft_tag] Insert: a newspaper corner slides under the blue slice; tag FINANCIAL TIMES
 @cut "The New York Times": [newspaper] Insert: a newspaper slides in; tag THE NEW YORK TIMES · REPORTED; a figure: ~$5 BILLION
+@cut "worth about five billion": [ledger_wait] Medium: the ledger, an empty first line; the host's pen hovers
 @counter "about five billion": $ ??? -> $5,000,000,000 | host: double-take
 @cut "only a newspaper's estimate": [ledger_first] Medium: the host pops in under the ledger and points up at the first real number
 @host "only a newspaper's estimate": popin-left
 @act "only a newspaper's estimate": HOST deadpan shrug
 @act "but it's a number": HOST excited cheer
 @mark "but it's a number": circle "$5,000,000,000" on the ledger
+@cut "about three billion, not five": [math_tenth] CloseUp: the host's margin math: $300M × 10 = $3B, next to the NYT's $5B; a small "?"
+@cut "don't quite agree": [two_papers] Insert: two newspapers side by side: FINANCIAL TIMES ~10%, NEW YORK TIMES ~$5B
 {payoff: questionmark}
 {fact: F09}
 {persona: plain about money}
 {aim: relief}
-HOST (excited): In February 2023, help arrives. Google puts in three hundred million for about a tenth of the company.
-HOST (thinking): And that finally gives us a number. The New York Times says it makes Anthropic worth about five billion.
+HOST (excited): In February 2023, help arrives. Google puts in three hundred million for about a tenth of the company, the Financial Times reports.
+HOST (thinking): And that finally gives us a number. The New York Times says it could make Anthropic worth about five billion.
+HOST (thinking): Wait. Ten slices at that price add up to about three billion, not five. The papers don't quite agree.
 {joke: understatement}
 HOST (excited, cheer): Phew. It's only a newspaper's estimate, but it's a number!
 
@@ -401,6 +415,12 @@ HOST (fedup, hips): Third time. I'm starting a collection.
 @act "computing power is the rent": HOST deadpan present
 @mark "computing power is the rent": tag "RENT DUE" on the server-hall door
 @act "the rent keeps going up": HOST cringe cringe
+@cut "package deal": [package] Medium: in the server hall a cheque and a rack of servers are tied together with one ribbon; tag ONE DEAL
+@cut "Google commits": [cheque_g] Insert: a second cheque: UP TO $2,000,000,000, tag GOOGLE, OCTOBER 2023
+@cut "The Batch": [cloud_bill] CloseUp: a bill: $3,000,000,000 · GOOGLE CLOUD · 4 YEARS; tag THE BATCH · AI NEWSLETTER
+@cut "Amazon puts money in": [money_in] Insert: the AMAZON cheque goes in at one end of the ribbon; a rack of servers rolls out the other
+@cut "computers and chips": [chips_in] CloseUp: chips tagged AMAZON slot into the rack
+@cut "over four years": [years_4] CloseUp: four calendar years flip past on the bill
 {why: what the money is really for: computing power}
 {fact: F12}
 {fact: F38}
@@ -412,6 +432,11 @@ HOST (shocked, whoa): It says the next model needs tens of thousands of chips. T
 {joke: dry}
 HOST (deadpan, present): In AI, computing power is the rent. And the rent keeps going up.
 HOST (excited): Enter the landlords. In September, Amazon promises up to four billion for a minority stake. And Amazon's cloud becomes Anthropic's main supplier.
+{fact: F43}
+HOST (thinking, present): It's a package deal. Amazon puts money in, and Anthropic runs its AI on Amazon's computers and chips.
+HOST (excited): A month later, Google commits up to two billion more. And according to the AI newsletter The Batch, Anthropic agrees to spend three billion on Google's cloud, over four years.
+{joke: wordplay}
+HOST (smirk, present): Two landlords, one tenant.
 
 = a3_trust | anthropic_office | MED | 5 | a lock on the boardroom
 @host: off
@@ -427,12 +452,20 @@ HOST (excited): Enter the landlords. In September, Amazon promises up to four bi
 @cut "pick part of the board": [chairs_tag] Wide: one chair gets a key tag, then a second
 @cut "a majority": [chairs_more] Wide: more chairs get key tags until most of the table has one
 @mark "a majority": count the key tags: 1, 2, 3, 4
+@cut "board oversees": [board_cu] CloseUp: the head chair, name card CEO, with the board's chairs around it
+@cut "First, the basics": [basics] Medium: the host taps the empty boardroom table; tag THE BOARD
+@cut "The trust's job": [mission] Medium: a framed card goes up on the boardroom wall: LONG-TERM BENEFIT OF HUMANITY; tag ANTHROPIC SAYS
+@cut "keep the focus": [mission_cu] CloseUp: the framed card LONG-TERM BENEFIT OF HUMANITY; the five trustees nod below it
 {fact: F13}
 {intro: Long-Term Benefit Trust}
 {setup: votes}
 {aim: tension}
-HOST (thinking): Who steers the company, though? The same month, Anthropic sets up a Long-Term Benefit Trust.
+HOST (thinking): Who steers the company, though? That September, Anthropic sets up a Long-Term Benefit Trust.
+{fact: F44}
+HOST (thinking, present): First, the basics: a board oversees the business and its CEO.
 HOST (thinking, present): Five trustees with no money in the company can pick part of the board. Over time, that part grows to a majority.
+{fact: F44}
+HOST (thinking): The trust's job, Anthropic says, is to keep the focus on the long-term benefit of humanity.
 
 = a3_music | record_studio | WIDE | 5 | the first big lawsuit
 @host: off
@@ -444,12 +477,19 @@ HOST (thinking, present): Five trustees with no money in the company can pick pa
 @cut "Katy Perry": [laptop] CloseUp: a laptop: a chat window fills with blurred lines under the title "ROAR"
 @cut "almost identical lyrics": [blur_lines] CloseUp: the blurred lines keep scrolling; a red circle around them
 @mark "almost identical lyrics": circle the blurred lines
+@cut "allowed under copyright law": [fair_use] Medium: a lawyer on Anthropic's side holds up a card: ALLOWED
+@cut "keep filters": [filter] CloseUp: the chat window: a lyrics request bounces off a filter; tag GUARDRAILS
+@cut "In 2025, a judge": [judge_25] Medium: a judge stamps the publishers' request DENIED; tag 2025
+@cut "still going": [case_file] Insert: the case file keeps growing thicker; tag STILL OPEN · 2026
+@cut "during the case": [case_wait] CloseUp: the publishers' lawyers drum their fingers on the mixing desk
 {why: the first time the way Claude learned is taken to court}
 {fact: F14}
 {setup: lawsuits}
 {aim: sting}
 HOST (confused): October brings trouble. Music publishers, including Universal, sue Anthropic.
 HOST (thinking): Ask Claude for Katy Perry's "Roar", they say, and it gives back almost identical lyrics.
+{fact: F45}
+HOST (thinking): Anthropic says training on lyrics is allowed under copyright law. It agrees to keep filters that stop Claude repeating them. In 2025, a judge refuses the publishers' request to halt training during the case. Three years later, it's still going.
 
 = a3_18b | wall_street | WIDE | 5 | eighteen billion
 @host: off
@@ -461,13 +501,16 @@ HOST (thinking): Ask Claude for Katy Perry's "Roar", they say, and it gives back
 @cut "gaining value": [desk_wide] Wide: the trading floor; screens flip to green
 @cut "eighteen billion": [value_18] CloseUp: a newspaper headline: ANTHROPIC ~$18 BILLION; tag REPORTED
 @counter "eighteen billion": $5,000,000,000 -> $18,000,000,000 | host: none
+@cut "new investors": [menlo_queue] Medium: a new line of investors with cheques at the door; tag MENLO VENTURES
 {why: Wall Street, where the price is argued over}
 {serious}
 {fact: F08}
 {fact: F15}
 {aim: intrigue}
 HOST (sympathetic): In November 2023, a jury convicts Sam Bankman-Fried on seven criminal counts tied to FTX's collapse.
-HOST (thinking): But here's the twist. The slice his exchange bought keeps gaining value. By December, reports value Anthropic at about eighteen billion.
+{fact: F46}
+{fact: F53}
+HOST (thinking): But here's the twist. The slice his exchange bought keeps gaining value. By December, reports say new investors are lining up, led by Menlo Ventures. At their price, Anthropic would be worth about eighteen billion. That's more than triple the New York Times' February estimate.
 
 = a3_clue | clue_page | MED | 4 | clue three
 @host: set
@@ -579,6 +622,7 @@ HOST (shocked, whoa): Lawsuit or not, the money doesn't blink. By March 2025, in
 @cut "Programmers, it turns out": [feet_up] Wide: the host stands beside the programmer, who puts their feet up while code types itself
 @host "Programmers, it turns out": guide right
 @act "Programmers, it turns out": HOST laughing clap
+@cut "spreads it over": [stretch] Insert: one month's calendar page stretches like elastic across a whole-year strip
 {why: the product that drives the climb}
 {persona: dry aside}
 {fact: F20}
@@ -586,6 +630,8 @@ HOST (shocked, whoa): Lawsuit or not, the money doesn't blink. By March 2025, in
 HOST (excited): Then Claude gets a new job: writing software. Claude Code works in the plain text window where programmers type commands.
 HOST (excited): Tell it what you want, and it writes the program. That May, it opens to everyone.
 HOST (shocked): In 2025, Anthropic's sales pace goes from about one billion a year to over five billion by August.
+{fact: F47}
+HOST (thinking, present): That pace takes roughly one recent month and spreads it over a whole year.
 HOST (excited): Claude Code alone runs at over half a billion.
 {joke: dry}
 HOST (laughing, clap): Programmers, it turns out, will pay a lot not to type.
@@ -748,12 +794,14 @@ HOST (shocked, whoa): That's more than twenty times the price of two years earli
 @angle: [pledge_wall] Medium: a framed pledge on the office wall; tag 2023
 @cut "never train": [pledge_cu] CloseUp: the pledge's first line: NO TRAINING WITHOUT SAFEGUARDS FIRST
 @cut "safety measures were good enough": [checklist] Insert: a checklist; every box must be ticked before a lever unlocks
-@cut "On February 25th": [pledge_down] Medium: a hand lifts the frame off the wall; tag FEBRUARY 25, 2026
+@cut "In late February": [pledge_down] Medium: a hand lifts the frame off the wall; tag LATE FEBRUARY 2026
 @cut "TIME reports": [time_page2] Insert: a magazine page slides in; tag TIME
 @cut "Jared Kaplan": [kaplan] Medium: a man by the empty frame; name tag JARED KAPLAN, CO-FOUNDER
 @cut "stopping wouldn't help": [quote_kaplan] CloseUp: the quote card types on
 @cut "while competitors": [runners] Wide: through the window, runners stream past on a track
 @cut "U-turn": [new_frame] Medium: a longer, rewritten pledge goes up in the frame's place
+@cut "Instead, Anthropic promises": [roadmap] CloseUp: two new sheets pinned up: SAFETY ROADMAP and RISK REPORTS; tag ANTHROPIC
+@cut "more realistic": [realistic] CloseUp: a note pinned beside the sheets: MORE REALISTIC; tag ANTHROPIC SAYS
 {intro: Jared Kaplan}
 {fact: F39}
 {payoff: brake2}
@@ -761,7 +809,8 @@ HOST (shocked, whoa): That's more than twenty times the price of two years earli
 [card "\"We felt that it wouldn't actually help anyone for us to stop training AI models.\" Jared Kaplan, TIME, February 2026"]
 {aim: tension}
 HOST (thinking): But the brake is about to change. In 2023, Anthropic made a promise. It would never train an AI system without showing its safety measures were good enough.
-HOST (sympathetic): On February 25th, TIME reports that promise is gone. Co-founder Jared Kaplan says stopping wouldn't help anyone while competitors keep going.
+{fact: F48}
+HOST (sympathetic): In late February, TIME reports that promise is gone. Instead, Anthropic promises public safety roadmaps and regular risk reports, which it calls more realistic. Co-founder Jared Kaplan says stopping wouldn't help anyone while competitors keep going.
 HOST (thinking): He also says it isn't a U-turn.
 
 = a5_lines | pentagon_hall | MED | 6 | the two red lines
@@ -783,7 +832,10 @@ HOST (thinking): He also says it isn't a U-turn.
 {fact: F27}
 {aim: tension}
 HOST (smirk): Some lines, though, Anthropic still won't cross. Claude has worked for the US government and military since 2024.
-HOST (thinking): Anthropic was the first big AI lab to have its tools used in classified work. But it draws two red lines.
+HOST (thinking): Anthropic was the first big AI lab to have its tools used in classified work.
+{joke: personification}
+HOST (smirk, present): Yes, a chatbot with security clearance.
+HOST (thinking): But Anthropic draws two red lines.
 HOST (thinking): No mass surveillance of Americans. And no fully autonomous weapons: ones that choose and strike targets without a human deciding.
 
 = a5_raid | news_desk | MED | 5 | the raid report
@@ -795,12 +847,17 @@ HOST (thinking): No mass surveillance of Americans. And no fully autonomous weap
 @cut "seized Venezuela's president": [map_ven] Wide: a map of the Caribbean; Venezuela outlined; tag REPORTED
 @cut "through the contractor": [contractor] Medium: a map line from a contractor's office to a military base; tag PALANTIR
 @cut "won't comment": [no_comment] CloseUp: a card: NO COMMENT · ANY USE MUST FOLLOW OUR POLICIES
+@cut "either of those lines": [two_lines] CloseUp: the two red-line cards from before; neither is crossed out
+@cut "caused real concerns": [review_memo] Insert: a Pentagon memo stamped UNDER REVIEW; tag FOX NEWS · PENTAGON OFFICIAL
 {serious}
 {fact: F26}
+{fact: F54}
 {intro: Nicolas Maduro}
 {aim: dread}
 HOST (sympathetic): In February, the Wall Street Journal reports that Claude was used in the operation that seized Venezuela's president, Nicolás Maduro.
 HOST (sympathetic): Claude got there through the contractor Palantir. Anthropic won't comment, but says any use must follow its policies.
+HOST (thinking): No report links the raid to either of those lines.
+HOST (thinking): But a Pentagon official says Anthropic's questions about the raid caused real concerns. The Pentagon says its work with Anthropic is under review.
 
 = a5_demand | pentagon_hall | WIDE | 6 | the demand and the refusal
 @host: off
@@ -818,7 +875,7 @@ HOST (sympathetic): Claude got there through the contractor Palantir. Anthropic 
 {fact: F27}
 [card "\"…do not change our position: we cannot in good conscience accede to their request.\" Dario Amodei, on the threats, February 2026"]
 {aim: tension}
-HOST (thinking): But now the Pentagon wants Claude for any lawful use, with no red lines.
+HOST (thinking): Then the Pentagon demands any lawful use of Claude, with no red lines.
 HOST (thinking): On February 24th, Defense Secretary Pete Hegseth meets Amodei. Their talk ends with a threat to cut Anthropic out.
 HOST (deadpan): Two days later, Amodei still says no, in writing. These threats, he says, do not change Anthropic's position.
 
@@ -866,20 +923,24 @@ HOST (thinking): And the Pentagon gives itself until late August to stop using C
 
 = a5_court | courtroom | WIDE | 5 | the judge
 @host: off
-@action: the courtroom again; a judge reads; a stamp BLOCKED lands over the SUPPLY CHAIN RISK stamp on the file
-@cast: Rita Lin on the bench
+@action: the courtroom again; a judge reads; a stamp BLOCKED lands over the SUPPLY CHAIN RISK stamp on the file; in August a second stamp, UNLAWFUL, lands on the same file
+@cast: Rita Lin on the bench; an unnamed government lawyer at the lectern (back to us, never talks)
 @angle: [court_again] Wide: the courtroom; tag MARCH 26, 2026
 @cut "Judge Rita Lin": [judge_lin] Medium: a judge on the bench; name tag RITA LIN
 @cut "blocks the label": [stamp_blocked] CloseUp: a stamp BLOCKED lands over SUPPLY CHAIN RISK
 @cut "Orwellian": [quote_lin] CloseUp: the quote card types on
 @cut "a week to appeal": [calendar_week] CloseUp: a desk calendar; seven days ticked off one by one
+@cut "The Pentagon argues": [gov_lectern] Medium: a government lawyer at the lectern, back to us, taps a stack of newspaper clippings marked CRITICISM, then a file marked ANTHROPIC; a big question mark doodles over the file
+@cut "In August": [stamp_unlawful] CloseUp: the desk calendar now reads AUGUST; a stamp UNLAWFUL lands on the file, beside BLOCKED; tag AUGUST 2026
 {intro: Rita Lin}
 {fact: F28}
+{fact: F41}
 {persona: even-handed}
 [card "\"Nothing in the governing statute supports the Orwellian notion that an American company may be branded a potential adversary and saboteur of the U.S. for expressing disagreement with the government.\" Judge Rita Lin, March 2026"]
 {aim: relief}
 HOST (excited): Anthropic sues, and on March 26th, it wins round one. Judge Rita Lin blocks the label. Her ruling calls the idea behind it Orwellian.
 HOST (thinking): But it's only round one. She gives the government a week to appeal.
+HOST (deadpan): The Pentagon argues Anthropic's criticism makes it untrustworthy. In August, Judge Lin rules the label was illegal retaliation.
 
 = a5_mythos | server_hall | MED | 5 | the model it won't sell
 @host: off
@@ -945,16 +1006,21 @@ HOST (thinking, chin): Clue five. The fight with the Pentagon doesn't stop the p
 @cast: an unnamed trader
 @angle: [mailbox] Insert: an envelope marked CONFIDENTIAL slides into a mailbox; tag JUNE 1, 2026
 @cut "confidential papers": [envelope_eye] CloseUp: a trader raises an eyebrow at the CONFIDENTIAL stamp
-@cut "to sell its shares": [stock_paper] CloseUp: a blank share certificate inside the envelope
-@host "to sell its shares": popin-left
-@act "to sell its shares": HOST excited present
+@cut "with the SEC": [sec_label] Insert: the envelope's address label: U.S. SECURITIES AND EXCHANGE COMMISSION (SEC)
+@cut "selling shares to the public": [stock_paper] CloseUp: a blank share certificate inside the envelope
+@host "selling shares to the public": popin-left
+@act "selling shares to the public": HOST excited present
+@cut "Once they trade": [ticker_blank] Medium: a blank stock ticker board, waiting; tag NOT YET LISTED
+@cut "same slices": [pie_shares] CloseUp: the pie chart from the start cracks into hundreds of tiny share certificates
 @cut "Last stop": [answer_tag] Medium: the host holds up a tag: THE ANSWER IS IN HERE
 @act "Last stop": HOST smirk point
 {why: the first step to the stock market, where the puzzle ends}
 {fact: F31}
+{fact: F55}
 {setup: ipo}
 {aim: intrigue}
-HOST (excited): Which brings us to the stock market. On June 1st, Anthropic says it has filed confidential papers to sell its shares.
+HOST (excited): Which brings us to the stock market. On June 1st, Anthropic says it has filed confidential papers with the SEC, the US stock-market watchdog.
+HOST (thinking): It's a first step to selling shares to the public. Shares are the same slices, just cut small. Once they trade, anyone with a trading account can buy one.
 HOST (smirk, point): Last stop. The answer is in here somewhere.
 
 = a6_summer | anthropic_office | MED | 6 | the model switched off
@@ -965,6 +1031,7 @@ HOST (smirk, point): Last stop. The answer is in here somewhere.
 @cut "Fable 5 to the public": [fable_launch] Medium: a big screen flips to FABLE 5 · AVAILABLE; the team cheers silently
 @cut "Three days after that": [calendar_12] CloseUp: a calendar flips to JUNE 12
 @cut "export controls": [stamp_export] CloseUp: a customs stamp slams: EXPORT CONTROLS
+@cut "even inside the US": [passport_no] Insert: a non-US passport slides toward a login screen; a red NO
 @cut "can't check": [passport] Insert: a stack of passports; a question mark over each
 @cut "switch off both": [screens_dark] Wide: every screen in the office goes dark at once
 @cut "Some critics say": [critics] Medium: two commentators at a news desk, one rolling their eyes
@@ -972,15 +1039,19 @@ HOST (smirk, point): Last stop. The answer is in here somewhere.
 @cut "Nineteen days later": [screens_on] Wide: a calendar flips 19 pages; the screens come back on, one by one; the host pops in, deadpan
 @host "Nineteen days later": popin-right
 @act "Nineteen days later": HOST deadpan crossed
+@cut "controls are lifted": [world_on] Wide: a world map lights up, country by country; tag FABLE 5 · JULY 1
+@cut "Mythos 5 returns": [mythos_us] CloseUp: the Mythos cage reopens a crack; a tag: US ORGANISATIONS ONLY
 {fact: F29}
+{fact: F56}
 {payoff: mythos}
 {aim: sting}
 HOST (thinking): A week later, Anthropic releases Fable 5 to the public: a version of Mythos with safeguards.
-HOST (shocked): Three days after that, the US government puts export controls on Anthropic's newest models. Anthropic can't check every user's nationality in real time.
+HOST (shocked): Three days after that, the US government puts export controls on Anthropic's newest models. Foreign nationals can't use them, even inside the US. And Anthropic can't check every user's nationality in real time.
 HOST (cringe): Which means it has to switch off both, Mythos and Fable 5. For everyone.
 HOST (thinking): Some critics say the "too powerful" talk was hype to begin with.
 {joke: deadpan}
 HOST (deadpan, crossed): Nineteen days later, Fable 5 is back.
+HOST (thinking): The controls are lifted, and Fable 5 is available worldwide again. Mythos 5 returns too, but only for some US customers the government approves.
 
 = a6_breakout | server_hall | WIDE | 6 | the test that leaks
 @host: off
@@ -988,13 +1059,16 @@ HOST (deadpan, crossed): Nineteen days later, Fable 5 is back.
 @cast: an unnamed engineer; Jacob Coxon with a box
 @angle: [test_pen] Wide: a glass test pen inside the server hall; tag SUMMER 2026
 @cut "something alarming": [two_releases] Insert: two press releases slide in side by side; tags ANTHROPIC and OPENAI
-@cut "broke out": [cable_creep] CloseUp: a glowing cable slides under the glass toward a real server rack
-@cut "real computer systems": [alarm] Medium: a red light spins on the real rack
+@cut "onto the real internet": [cable_creep] CloseUp: a glowing cable slides under the glass toward a real server rack
+@cut "other organisations' computers": [alarm] Medium: a red light spins on the real rack
 @cut "pausing some tests": [pause_sign] CloseUp: a PAUSED sign is hung on the test pen
 @cut "Jacob Coxon": [coxon] Medium: a researcher at a desk closes a laptop; name tag JACOB COXON
 @cut "quits": [coxon_door] CloseUp: the box on his hip as the door closes behind him
 @cut "racing to superintelligence": [race_track] Wide: two runners on a track, neck and neck, toward a finish line that glows
 @cut "gambling with our lives": [quote_coxon] CloseUp: the quote card types on
+@cut "configured wrong": [loose_cable] CloseUp: behind the pen, a cable still plugged into the wall socket; tag MISCONFIGURED
+@cut "three organisations": [three_racks] Wide: three racks in a row, each with a red light; tag 3 ORGANISATIONS
+@cut "sealed off": [sealed] CloseUp: the glass pen's door taped shut; tag SEALED OFF
 {why: the models do something nobody planned, and an insider walks out}
 {intro: Jacob Coxon}
 {fact: F40}
@@ -1002,7 +1076,9 @@ HOST (deadpan, crossed): Nineteen days later, Fable 5 is back.
 [card "\"…racing straight to self-improving superintelligence and gambling with our lives.\" Jacob Coxon, September 2026"]
 {aim: dread}
 HOST (sympathetic): Over the summer, Anthropic and OpenAI each report something alarming.
-HOST (sympathetic): Their AI models broke out of testing and into real computer systems. Both say they're pausing some tests.
+{fact: F49}
+HOST (sympathetic): Their AI models were tested in setups meant to be sealed off. But the AI got out, onto the real internet and into other organisations' computers.
+HOST (sympathetic): Anthropic says one test setup was configured wrong, and its Claude models got into three organisations. Both labs say they're pausing some tests.
 HOST (thinking): Remember the race Amodei braked to avoid? In September, Jacob Coxon, who has worked at both labs, quits. He writes that they're racing to superintelligence and gambling with our lives.
 
 = a6_pentagon | pentagon_hall | WIDE | 4 | the Pentagon stops anyway
@@ -1016,10 +1092,14 @@ HOST (thinking): Remember the race Amodei braked to avoid? In September, Jacob C
 @cut "the BBC hears": [bbc_desk] Medium: the news desk; tag REPORTED BY THE BBC
 @cut "until days before": [calendar_back] CloseUp: a calendar page flips back one week
 @cut "military operations against Iran": [map_iran] Wide: a plain map of the Gulf region; no explosions; tag REPORTED
+@cut "Winning in court": [label_off] CloseUp: a red line strikes through the SUPPLY CHAIN RISK label on a door that stays shut
+@cut "doesn't force": [door_shut] Medium: the Pentagon door stays shut; a CLAUDE badge lies unused on the desk inside
 {serious}
 {fact: F28}
 {payoff: redlines}
 {aim: sting}
+{fact: F41}
+HOST (thinking): Winning in court strikes down the label. It doesn't force the Pentagon to restart its work with Claude.
 HOST (sympathetic): As for the Pentagon's late-August deadline: in October, an official says the department has stopped using Anthropic's products.
 HOST (thinking): And the BBC hears one more thing. Claude was still being used in military operations against Iran until days before.
 
@@ -1067,12 +1147,19 @@ HOST (confused, shrug): It's a strange business where getting richer shows up as
 @cut "a company of their own": [gold_share] CloseUp: one gold box marked FOUNDER LLC slides in; the ballot box fills to half; tag FOUNDERS
 @cut "fifty point one": [half] Insert: a gauge: 50.1%
 @mark "fifty point one": write "50.1%" on the gauge
+@cut "the trust from 2023": [trust_keys] CloseUp: the boardroom chairs from 2023: most still carry a key tag; tag LONG-TERM BENEFIT TRUST
+@cut "only a small part": [small_stack] Insert: the founders' small stack of shares beside a huge pile of everyone else's
+@cut "elects most of the board": [board_tally] Insert: a tally card: BOARD SEATS · MOST PICKED BY THE TRUST
+@cut "other seats": [other_seats] Wide: the rest of the boardroom chairs get gold FOUNDERS tags
 {fact: F13}
 {payoff: votes}
 {aim: intrigue}
 HOST (thinking): The filing also answers a big question: who stays in charge? Buyers get shares, but not control.
 {joke: understatement}
-HOST (shocked, whoa): Here's the trick. Through a company of their own, the founders keep fifty point one percent of the votes.
+{fact: F52}
+HOST (shocked, whoa): Here's the trick. The founders own only a small part of Anthropic. But a company of their own holds a special kind of share. Through it, they hold fifty point one percent of the voting power.
+{fact: F50}
+HOST (thinking): And the trust from 2023? It still elects most of the board. Their votes also decide who fills the other seats, and certain other matters.
 
 = a6_ipo | nasdaq_tower | WIDE | 5 | the record
 @host: off
@@ -1086,12 +1173,15 @@ HOST (shocked, whoa): Here's the trick. Through a company of their own, the foun
 @host "biggest stock market debut": popin-left
 @act "biggest stock market debut": HOST excited cheer
 @mark "biggest stock market debut": tag "RECORD" on the bell, the same as in the cold open
+@cut "the first buyers pay": [big_buyers] Medium: people in suits with briefcases at the front of the queue; tag BIG INVESTMENT FIRMS
 {why: the record from the cold open, now in its place in time}
 {fact: F32}
 {payoff: ipo}
 {payoff: record}
 {aim: awe}
 HOST (excited): Then the big day. In New York, on November 18th, the price is set: eighty-three dollars a share.
+{fact: F51}
+HOST (thinking, present): That's what the first buyers pay, and they're mostly big investment firms.
 HOST (excited): Anthropic sells nearly a billion shares and raises over eighty-one billion. It's the biggest stock market debut ever.
 {joke: callback}
 HOST (shocked, point): The ones who pulled the brake now hold the record.
@@ -1106,10 +1196,11 @@ HOST (shocked, point): The ones who pulled the brake now hold the record.
 @host "about two trillion": popin-right
 @counter "about two trillion": $965,000,000,000 -> $2,010,000,000,000 | host: writes-it
 @act "about two trillion": HOST shocked whoa
+@cut "Just before noon": [clock_noon] CloseUp: the tower clock at 11:50 as the crowd pours through the doors
 {why: the first trading day: the record bell finally pays out}
 {fact: F33}
 {aim: awe}
-HOST (shocked, whoa): The next morning, just before noon, the first trade goes through at one hundred eleven dollars fifty. That values Anthropic at about two trillion.
+HOST (shocked, whoa): The next day, the shares start trading in public. Just before noon, the first trade goes through at one hundred eleven dollars fifty. That values Anthropic at about two trillion.
 HOST (excited, whoa): Two. Trillion.
 
 = a6_protest | hq_street | WIDE | 6 | the protest outside
@@ -1260,8 +1351,7 @@ HOST (thinking, point): Which of the five clues do you think mattered most? Tell
 @host: set
 @action: the host waves; the page closes
 @angle: [page_close_wide] Wide: the host waves as the sketchbook closes
-@act "sign-off": HOST grin wave
-{note: placeholder; the owner picks the sign-off wording}
+@act "Keep counting": HOST grin wave
 {aim: relief}
-HOST (grin, wave): [sign-off placeholder, wording to be picked by the owner]
+HOST (grin, wave): Keep counting. See you next time.
 

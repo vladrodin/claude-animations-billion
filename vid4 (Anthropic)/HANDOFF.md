@@ -237,10 +237,186 @@ retakes a1_leave_3 + a2_google_2, 5 lines levelled to John's balance (`host/voic
   edge: judge in the final). Board flaps left (kit places.js, shared). Its note: record ~204.2 the host's red "!" sits over the coral billboard
   with the bell rope through it (reads; look). STILL TO DO for G: the main-chat look at out/blockcheck/p6_ipo/ sheets (standard), not done (paused).
   PAUSED HERE. Resume order: main-chat look G; fixer J (check only); then C E F I L (MUST), then D H K M N (minors), 2 fixers at a time, unwrapped.
+- 4th Part 6 chat (2 Dec, resumed: "continue part 6 with these new committed rules"): no stubs left, so no draft.py/draw helpers. Main-chat look G
+  ipo sheets PASSED. Fixers now `scene-fix` on Sonnet, 2 at a time. J: czHit moved to ~0.1-0.2 s after "seventeen." (pause impossible:
+  mid-line) so the final 7 holds >= ~0.6 s; one flap run. Running: J close, C breakout. Queue: E F I L (MUST), then D H K M N (minors).
+  Owner, 2 Dec: "you can use 4 pages to go faster" -> final render --pages 4, up to 4 fixers at a time.
+  Status: G J C F DONE (main-chat look passed). E (host sliver -> drop host in analyst_shrug), I ("100+" tag on pr4's face) 2nd pass;
+  L, D running. F: judge the small buyer queue (161.6-165.4) at the preview.
+  Later: E I D L K N DONE too (main-chat look passed). K: sell_slip -> slip_value ~1.45x push (judge at preview). N's LAST FRAME CHANGED
+  (Part 7 OPEN_OLD must follow): close camera [2.05, 672, 505] (was 2.35/630/488), no red arcs, lever shaft visible, ANT board + host + 2026.
+  H 2nd pass running (morning wide still the same on-screen size as G record); M running.
+  PAUSED BY THE OWNER (2 Dec, "pause"). State: ALL 12 fix blocks done except the last look at M. H DONE (tower_morning LEVEL.low
+  [1.4,960,620], board ~730 px vs G's ~460; 0 rows). M fixer DONE (counter clear; box3-5 one framing ~1.5) + main chat edited box2 to
+  end on box3's exact framing (was 1.9 -> 1.5 near-jump); blockcheck 0 rows. TO DO on resume: look at scratchpad-free sheet of M
+  294.9/295.1/297.7/297.85 (rerun blockcheck p6_answer.js --at those), add M's notes/CONTINUITY line for the box2 change; then chk +
+  precheck 0 rows, preview (--pages 4), 2 watchers, fixes, ONE render --pages 4, watch whole, AS BUILT, helper_tokens.py.
+  Judge at preview: F small buyer queue, K sell_slip->slip_value ~1.45x, C pan page-edge strip, J 7 hold ~0.68 s.
+- RESUMED (owner "continue"), 4th chat end (~150K, handing off): M look PASSED (box1->box2 clear change, box2->box3 exact framing;
+  notes + M row updated). Whole part: chk.js 0 failed, precheck.py CHECKS 0 rows (out/precheck_2dec.log, 12 sheets out/precheck/ NOT YET
+  LOOKED AT). Sound: render --sound-only + mix --audio-only: 14/14 moments PASS (close_9717 now 244.09), -14.1 LUFS / -2.4 dBTP;
+  quietest bed office-ambience 22.1 at -39.8 (aim -30..-38): judge by ear at the preview.
+  OWNER, 2 Dec: "Yes" = SKIP the second preview (fixes were small and checked block by block; whole part 0 rows): go straight to the
+  ONE final render. Tokens this chat: helpers 12.3M (15 Sonnet runs, 0.4-2.3M each) + MAIN 22.6M (ran to 286K, past the 150K hand-off).
+  EXACT NEXT (new chat): 1) look at the 12 precheck sheets; 2) ONE final render `render.py p6.html --pages 4` (background) + mix
+  (cmd above, without --audio-only); 3) 2 Sonnet watchers on the FINAL (WATCH_BRIEF.md, halves 0-168 / 167-end) + the judge-at-preview
+  list above; 4) scene-fix (Sonnet) per block for MUSTs, re-draw with `render.py --range`, remix; 5) AS BUILT in host/p6/CONTINUITY.md;
+  helper_tokens.py totals. Estimate given to the owner: ~1 h, ~3-5M tokens. Hand off at ~150K. Commit only at the owner's OK (host/p6 is untracked).
+  4th-chat fixers (all Sonnet): J C C2 E E2 F I I2 L D H H2 K M N = 15 runs, ~42-97K peak context each.
+- 5th chat (2 Dec): FINAL BUILT, awaiting the owner: out/anthropic_p6.mp4 5:34.67 (10040 frames, -14.1 LUFS, 14/14 moments). 1 MUST
+  (C 74 s bottom strip) fixed + --range re-draw; 4 MINORS left for the owner; details host/p6/CONTINUITY.md AS BUILT. Tokens: main 4.6M,
+  helpers 6.3M (2 watchers 5.9M, 1 fixer 0.4M). NEXT: owner review; commit only on the owner's OK; Part 7 OPEN_OLD follows N's new last frame.
 
 ## Lessons from Parts 4-5 (now built into the kit, 1 Dec)
 - Stubs draw a blank page per view (no scratch harness pages). Measured on Part 4: ~60% of helper turns were single file reads and
   ~21 were checks run one at a time -> `kit_b/scene_pack.py` + `kit_b/blockcheck.py` + the `scene-block` helper (PIPELINE_HOST §7 step 5).
+
+## 2 Dec: Part 7 (End) + film join + new watch method (owner task, 2 Dec; chat 5f57ebcc main hit ~190K during setup -> handed off)
+- Owner's task (whole text in that chat's first message): A) build Part 7 like Part 6 (draft -> scene-block CORE pack -> Sonnet scene-fix -> main
+  look; chk + precheck 0 rows; seam sheet vs Part 6's last frame; sound pass; ONE render; mix with `--design` as the full path from Animation/;
+  count frames after mix.py, remux video_only.mp4 + mix.wav with explicit -map if -shortest dropped any; record tokens per block (TOKEN TRIAL)).
+  B) join Parts 1-7 into one film (current files; Parts 1-5 still await the owner) + one sheet of every seam between parts. C) watch the whole film
+  the NEW way: write `_shared/toolkit/watch_prep.py` (shared; per range, 0 tokens: 1 fps frames at 960 px in sheets of 6 via look.py sheet; an fps=6
+  sheet around every camera move/pan and every cut from SHOTS (frame before/after each cut); a cut-time list); copy host/p6/WATCH_BRIEF.md to a
+  film-level brief with ONLY these changes: one Sonnet watcher per ~85 s, ranges overlapping ~3 s (~15 watchers, 3-4 at a time), watchers open
+  the ready sheets; quality kept: same 1 fps frames same size, same fps=6 checks on every move, look.py crop for every pixel doubt, and each
+  watcher LISTENS (extract its range's audio, judge sound vs picture in plain words, ebur128 numbers as evidence). Then MUST faults -> Sonnet
+  scene-fix per block, render --range, remix, main-chat look. Baseline: Part 6 final watch 5.9M (4.0M + 1.9M, peaks 160K / 119K, ~40 images each)
+  = ~17.6K tokens per second of video. D) report: Part 7 (picture first), watch cost (total M, K/s vs 17.6K, peak per watcher, faults), whether
+  the main-chat look caught anything the watchers missed; if quality looks weaker, rerun that range the old way. Run helper_tokens.py at the end;
+  write results here. Never touch host/p6k. Commit nothing without the owner's OK (_shared/GIT.md first). Short plain answers, numbers, picture first.
+- DONE (chat 5f57ebcc): host/voice end_question_1 / end_signoff_1 were OLD placeholder takes: replaced by voice_kai_v23's (make_voice --skip-tts
+  --only end_question,end_signoff; only those two talk curves changed; voice_edges 0 failed). `host/p7/`: part.json (lead 0.8, tail 2.4, open_turn),
+  timeline.js (END 9.29: turn 0-0.60, host_ask 0.60-4.56, page_close_wide 4.56-9.29), p7.js (= p6.js, header + counter settled at
+  $1,500,000,000,000 circled seed 6781), p7.html / chk.js / _q.js (chk.js: framings >= min(5, views)), BRIEF.md, FIX_BRIEF.md, CONTINUITY.md
+  (row A End = the plan), packs/p7_end.md (CORE, ~16K tokens), `host/p6/out/p6_last.png` (Part 6's final frame 10040, the OPEN_OLD reference).
+- draft.py got host_ask wrong (tplHostB pop-up over an undefined `enWide`: the host is ON his clue page); the draw helper was told to replace it.
+  Follow-up (not done): draft.py RULES for host/clue-page views.
+- Draw helper DONE (chat 5f57ebcc): 20 steps / peak 132K / 2.0M in / 40K out / 18 images (TOKEN TRIAL row: Part 7 A draw 2.0M vs Part 6
+  draws 1.8-5.3M). Hand-drawn both views; OPEN_OLD = Part 6's ticker page at 334.659 (crop-matched to p6_last.png on host/knob/board); clue page
+  copied from p6_answer.js; five coral loops 1.20-2.52; COMMENTS cue; cover lands 6.90 (drum-impact-subtle + body-fall-sand + papers-moving);
+  counter stays on the closed cover. blockcheck 0 rows. Its `## To fix` (notes file): 1) counter circle touches box 1's DATA/CHIPS loop
+  (try camera [1.25, 1150, 520]); 2) presenting hand hides box 3's "3." 3.22-~4.75 (palm x < 990); 3) MAIN CHAT, p7.js: Part 6's last frame
+  has a panel (+ a grey piece at its left) behind $1,500,000,000,000 that Part 7's counter lacks: likely H open's taped paper strip under the
+  counter (p6_open.js LEDGER_FX, "KEPT to the part's end"): copy it into p7.js's LEDGER_FX settled, then crop-compare p6_last.png vs p7 0.0;
+  4) minor: marker cap crosses his face outline from 0.6 (Part 6's chin pose). No point-at-the-lens pose in the kit (he presents instead):
+  judge in the main look whether "points at the lens" needs a block-local point.
+- Main chat 5f57ebcc total: 36 steps / peak 200K / 5.4M in.
+- 2nd chat (2 Dec, this file's section; started from chat 5f57ebcc): fault 3 DONE in p7.js (H's taped strip settled, seeds 6380-6382, drawn
+  before K's circle; crop vs p6_last.png matches). Fixers (Sonnet): #1 camera [1.25,1150,520], ENPRES, chin cap: 0 rows (46K tokens reported);
+  main look then caught 2 faults blockcheck passed (point hand on box 4's frame; 'open' hand = a ring at his chest) -> #2 block-local right arm
+  enRArm/enRPose/enRDEF + a real palm (0 rows, 129K) but points 2-5 folded to his chest (shoulder x 912 vs box frame x 1000: no room) ->
+  MAIN DECISION: mark CP x 840 -> ~760 -> fixer #3: CP (750, 940), COMMENTS cue x 540, computed points (fingertip x 985), palm re-angled.
+  MAIN LOOK DONE (blockcheck 0 rows; all sheets; crops of the 5 points, palm 4.0, wave 5.2): PASSED. Boxes 2-3 points keep a slight elbow
+  bend (shoulder 25-105 px from those titles) but read clearly; accepted. Block A is CLEAN.
+  TOKENS (TOKEN TRIAL, Part 7 A): draw 2.0M (chat 5f57ebcc) + fixers 0.6M / 2.4M / 1.6M = 6.6M for the block (Part 6: ~5.6-9M a block).
+  The main look caught 2 rounds of faults the fixers' 0-row checks passed (hand on a frame; ring hand; folded points).
+  Main chats: 5f57ebcc 5.4M (peak 200K) + f604f0a1 10.8M (peak 211K, past the 150K hand-off: fixer waits kept it open).
+- Built for A/B/C (untracked, not committed): `sound/moments_p7.json` (cover_shut hero at 6.90, anchor drum-impact-subtle);
+  `kit_b/join_parts.py` (concat video_only.mp4 stream copy + each mix.wav trimmed to its picture length, AAC once; writes
+  host/film/film_parts.json + seams_sheet.jpg); `_shared/toolkit/watch_prep.py` (per ~85 s range: 1 fps sheets of 6 at 960 px + full/ PNGs
+  for crops, cuts_NN.jpg before|after, move_<t>_<kind>.jpg at 6 fps for slides/turns/pans>30px/zooms>6%/shake hits, audio.wav,
+  loudness.txt, index.md with cuts/moves/sfx cues/voice starts; tested on Part 6 r03: 95 s CPU, 274 MB per range);
+  `host/film/WATCH_BRIEF.md` (p6 brief + only the owner's changes: ready sheets, crops, listening, film counter list).
+- Music for Part 7: Part 6 ran `bc4-c3-loop2` from 120 s (track 284.6 s, loops with 1 s crossfade) -> Part 7 picks up at ~@127.5.
+  mix.py fades music in 1.5 s / out 3 s per part, so every join has a music dip: the watchers judge it at the joins.
+- NEXT (new chat): p7 chk.js + precheck.py 0 rows ->
+  `render.py p7.html --sound-only` + `mix.py <p7> --audio-only --name anthropic_p7 --design "<vid4>/sound/moments_p7.json"
+  --music bc4-c3-loop2:-15@127.5` (moment PASS, beds OK) -> ONE render `bash _shared/toolkit/turn.sh .venv/bin/python
+  "2D/Billion Counter/kit_b/render.py" <p7.html> --pages 2` (background) + the same mix without --audio-only; count frames (279 at 9.29 s
+  + tail?) and remux -map if -shortest dropped any; seam sheet p6_last vs p7 0.0 -> B) join_parts.py host p1..p7 --out
+  host/film/anthropic_film.mp4 + look at seams_sheet.jpg -> C) watch_prep.py host/film/film_parts.json --out host/film/watch (background,
+  ~25 min) -> ~15 Sonnet watchers (3-4 at a time) on rNN with host/film/WATCH_BRIEF.md -> MUSTs: scene-fix per block + render --range +
+  remix + rejoin -> D) report + helper_tokens.py (chats 5f57ebcc + this one).
+
+- 3rd chat (2 Dec, A+B DONE, C running): p7 chk 0 failed + precheck 0 rows. Sound: cover_shut FAILED as hero (punch 5.7/8 dB: 'time.' ends
+  just before 6.90) -> tier feature (the 'soft shut' intent), paper-page-big 0 / wood-hard-hit -5 / db 6: PASS 5.5/5, phone 4.3/4. ONE render
+  279 frames; mix -shortest dropped 4 -> remuxed -map (279 / 9.30 s). Seam p6_last vs p7 0.0 (p7/out/seam_p6_p7.jpg + seam_counter.jpg): match.
+  join_parts.py fix: resolve() host/out (concat list had relative paths). Film host/film/anthropic_film.mp4 36388 frames 1212.93 s = parts sum;
+  seams_sheet.jpg: all 6 joins carry on (pose, page, counter). watch_prep: 14 ranges r01-r14 (3.2 GB), Sonnet watchers r01-r04 started,
+  r05-r14 next (4 at a time); notes host/film/watch/rNN.md.
+- WATCH RESULTS (r01-r12 back, r13/r14 running; notes host/film/watch/rNN.md; 3 watchers sent back once for skipped move sheets / listening:
+  r03 10 moves, r01 1, r04 3 -> later briefs say "EVERY move sheet, opened X of Y"). MUST faults (main chat confirmed each on frames):
+  1) r07 ~571.9-574.4 film = p4 `sliver` 157.92-160.39 (p4_seriesF.js sfSliverView, mv a [1.35,900,430] b [1.45,960,545]): left half
+     empty, the $183B tag cut by the top edge, the sliver lands ON the bottom frame edge, tiny. Fix: reframe (less zoom / camera lower-left)
+     so tag (with string) + floor + sliver sit inside the frame with room; sliver bigger. Look to keep: the snap on "less", <1% tag.
+  2) r08 ~658.5-675 film = p5 pledge_down / roadmap / realistic / quote_kaplan / new_frame (p5 part times ~29.3-47.6): the spot where the
+     pledge hung is a flat pale-mint rectangle, no edge, reads as a hole/render gap. Fix: a faded-wallpaper patch WITH an outline/shadow +
+     a nail (reads "something hung here"), same place in every view of that wall; new_frame drops the new pledge onto it.
+  3) r10 ~847.0-848.3 film = p5 cheque_h 216.665-219.245 (part 4.24..): cheque slides off at ~217.9 and the desk is empty ~1.3 s under
+     "a giant new round values Anthropic at". Fix: the cheque stays (settles, then a small push/press) until the cut at 219.245.
+  4) FILM SOUND (main chat, all joins): 5 of 6 joins have ~1.5-2.4 s near-silence (-40..-98 dB RMS; p4->p5 digital silence) = each part's
+     2.4 s tail (host still on his clue page) + mix.py's 3 s music fade-out / 1.5 s fade-in. Breaks "keep the bed" (no-music-cut rule).
+     Not fixed yet: needs an owner call (carry the bed across the join vs a short designed breath with a soft bed).
+  Main look false alarm: counter "$183000" was the comma tucked under the 3 at sheet size; crop at 3x shows "3,000": fine.
+  MINOR polish (many, in rNN.md): hits on words (p3/p4/p5 several), hot vox/coin/dial sfx, near-empty first frames of cheque views,
+  host head over clue rows (clue pages 2 & 4), r09 contract_clean pen slides away (reads as pushed off: ok).
+- ALL 14 WATCHERS BACK (r13/r14: no MUST; ending reads + sounds like an ending). WATCH COST (helper_tokens.py, chat 68e51ffb): 14 Sonnet
+  watchers 26.9M in (1.2-2.5M each, peaks 125-156K, 37-56 images each) = 22.2K/s of film vs Part 6's 17.6K/s: NOT cheaper (+26%).
+  Why: 85 s ranges still give ~45 images each (dense move/cut sheets), and each watcher re-reads its ~130K context every step. Quality:
+  watchers found 3 MUST + ~50 MINOR; 3 of 14 skipped required sheets in round 1 and had to be sent back. Main look caught the join
+  silences (no single watcher saw all joins). Main chat 68e51ffb: 89 steps, peak 234K (past 150K: the watcher reports alone are ~40K), 14.7M.
+- FIXERS RUNNING (Sonnet scene-fix, started from the notes files above): p4 sliver (host/p4/packs/p4_seriesF.notes.md), p5 cheque_h
+  (host/p5/packs/p5_seriesH.notes.md), p5 pledge patch (host/p5/packs/p5_rsp.notes.md). Packs built for those 3 blocks.
+- p5 cheque_h fixer DONE (blockcheck --views cheque_h 0 rows): cheque stays to the cut (settle, rock, 3% push-in); lift cues whoosh-fast +
+  paper-flick removed (the remix must pick that up). Main-chat crop at 218.8 + its sheet still TO DO. Other 2 fixers still running.
+- p4 sliver fixer DONE (--views sliver 0 rows): camera a [1.12,990,500] b [1.18,1000,520], tag SF_ST [800,20], floor 800 (~180 px
+  band), sliver 1.8x; timings unchanged. Main-chat sheet + crops (tag top, landing, empty left?) still TO DO. p5 pledge fixer DONE (blockcheck 0 rows on
+  pledge_wall/pledge_down/roadmap/realistic/quote_kaplan/new_frame): only rpPatch changed (hatched pale fill, dust outline, shadow lines,
+  nail + streak), RP_PBOX [1162,238,296,394] (was wider than the old frame); new pledge covers it. Main-chat crops TO DO (nail in
+  quote_kaplan not seen close up by the fixer). ALL 3 FIXERS DONE -> start NEXT below with the main-chat crops.
+- OWNER DECISION (2 Dec, "music carry on"): the music bed CARRIES ON under every join between parts (no fade-out/fade-in dip, no
+  near-silence at a join). Build it: mix.py per-part fades must not reach the joins (e.g. a --no-fade-in/--no-fade-out option used for
+  inner joins, with each part's @offset chosen so the bed is continuous, or join_parts.py laying one continuous film-length bed under
+  the joined voice+sfx stems); where two parts use different tracks, a ~1-2 s crossfade at the join. Then measure all 6 joins again
+  (0.25 s RMS +-4 s: no window under ~-30 dB) and have the join watchers listen.
+- NEXT (new chat): when each fixer reports, the main chat crops every fixed spot itself (lesson: fixers' 0-row checks missed faults twice)
+  + looks at the blockcheck sheets -> `render.py <pN.html> --range A B --pages 2` (turn.sh, background) for p4 sliver 157.92-160.39 and
+  p5 pledge views ~29.3-47.9 + cheque_h 216.665-219.245 -> remix p4/p5 with their own music args (p4: see host/p4/CONTINUITY.md; p5:
+  `--music bc4-c3-loop1:-15@50` + `--design sound/moments_p5.json`) -> frame count + remux -map -> rejoin (join_parts.py) -> watch_prep
+  `--only` the 3 affected ranges (r07, r08, r10) -> one Sonnet watcher each confirms "gone" -> D) owner report. ASK THE OWNER: join
+  silences (carry the music bed across part joins in join_parts/mix vs keep a short breath with a soft bed). helper_tokens.py on
+  68e51ffb + the new chat; then write the final numbers here.
+
+- 4th chat (2 Dec, chat bcf4d104): 1) MAIN LOOK at the 3 fixes (fresh blockcheck, 0 rows each + crops): cheque_h OK (stays to the cut,
+  218.8 crop clean); pledge patch OK (hatched + outline + nail/wire streak in quote_kaplan; roadmap's patch top sits under the counter);
+  sliver: reframe OK (tag inside, sliver lands on the floor) BUT after the snap the tag's top edge, hole top and string tie were clipped
+  away (string hung loose) - cause: sfCrack's clip closed with a slanted line from (-80s,-10s) to the crack top. Fixed here (p4_seriesF.js:
+  the cut runs straight up from the crack; crack ink starts at the shoulder y=20s); recheck 0 rows + crops OK.
+  2) --range renders done: p4 157.92-160.39 (6452 fr), p5 29.3-47.9 + 216.665-219.245 (7198 fr).
+  3) MUSIC ACROSS JOINS built: kit_b/mix.py --no-fade-in / --no-fade-out / --music-in NAME@POS [--xf-in S] / --music-out NAME@POS
+  [--xf-out S] (equal-power crossfade with the neighbour's track, levelled like the own bed; off unless named: old args remix
+  BIT-IDENTICAL for all 7 parts, p5 differs only 217.6-219.0 = cheque lift cues removed). Part 4's bed = bc4-c3-loop2:-15 (found by
+  signal match; now @6). Per-part args (all --audio-only, --design sound/moments[_pN].json):
+  p1 --music bc4-c3-loop1:-15 --music-out bc4-c3@44.6 | p2 --music bc4-c3:-15@44.6 --no-fade-in --no-fade-out |
+  p3 --music bc4-c4:-15 --music-in bc4-c3@143.4 --music-out bc4-c3-loop2@6 --xf-out 6 | p4 --music bc4-c3-loop2:-15@6 --no-fade-in
+  --music-out bc4-c3-loop1@50 | p5 --music bc4-c3-loop1:-15@50 --no-fade-in --music-out bc4-c3-loop2@120 --xf-out 6.5 |
+  p6 --music bc4-c3-loop2:-15@120 --no-fade-in --music-out bc4-c3-loop2@127.5 | p7 --music bc4-c3-loop2:-15@127.5 --no-fade-in.
+  (c4 and loop1 fade out by themselves over their last ~6 s, hence the 6 s crossfades at 3->4 and 5->6.) All -14.1/-14.2 LUFS, beds
+  OK, moments PASS except p3 rent_coin FAIL (punch 4.3: SAME on the unchanged old mix = pre-existing, not touched). Backups of the old
+  mixes: scratchpad only. Part mp4s remuxed -map (frames = video_only for all 7). 4) Rejoined: 36388 frames; seams_sheet all 6 carry
+  on. Joins 0.25 s RMS +-4 s: worst -31.9 / -30.9 / -30.8 / -30.2 / -27.9 / -26.7 dB (were -54.9 / -39.8 / -97.6 / -43.4 / -68.0 /
+  -33.3); the few windows just under -30 are the bed alone at its normal pause level (mid-part pauses measure the same).
+  5) watch_prep --only 2 4 5 7 8 10 11 14 (round-1 notes kept in watch/round1/); 8 Sonnet re-watchers (briefs: brief_common + per-range
+  checks), r07/r08/r10/r02 first, then r04/r05/r11/r14.
+  RE-WATCH RESULTS (rNN.md; all opened every sheet/cuts/move sheet): r07 sliver GONE (MINOR: left still emptyish, sliver thin);
+  r08 pledge patch GONE (MINOR: patch edge crisp, nail under counter in roadmap/realistic); r10 cheque GONE; joins r02/r04/r05/r11:
+  no silence, no clash, bed present. BUT r08 found a 14 ms exact-zero gap + DC step at 629.02: cause = every part's mix.wav was
+  32-800 samples off its picture (voice END vs frames/30), join_parts zero-padded/trimmed; harmless while the bed faded, a tick now.
+  FIX: mix.py --to-picture (mix = exactly the picture's frames; opt-in) + join_parts.py WARNING when a mix is >1 ms off. Remix of
+  all 7 with --to-picture + remux + rejoin started (log scratchpad rejoin2.log; joins.py now also prints exact-zero runs + biggest
+  sample step at each join). OPEN OWNER CALL: the ~2.4 s before each join (host on his clue page, no voice) is the bed alone at its
+  normal pause level (~-28..-34 dB RMS, ~12-14 dB under speech); r08 + r11 watchers call it still a dip, r02/r05 call it the normal
+  pause level. Option: lift the bed +6 dB over each part's last ~2.5 s (mix.py, joined parts only) vs keep it.
+  DONE after that: --to-picture remix of all 7 (no length WARNING, frames all match, 36388) + join_parts.py now fades 3 ms each side of
+  every inner join (the parts' waveforms never meet: the step at each join was ~0.145 at +1.3 ms, now 0.063-0.080 vs the second's 99th
+  pct 0.024-0.077; exact-zero runs 0). Film rejoined; joins min RMS -27.1..-31.7 dB; film -14.1 LUFS, true peak -0.3 dBFS (AAC).
+  NEXT: -> watch_prep --only 8 11 14 on the new film -> r14 watcher
+  (brief_r14.txt) + a short join re-listen for r08/r11 (and r02/r04/r05 joins by numbers) -> owner report. Token numbers still TO DO:
+  helper_tokens.py on 68e51ffb + bcf4d104. MINORs new this round: r02 ~84.5 strategy view starts near-empty; r04 ~301.37 truck cut
+  identical frame both sides, ~332.3 boardroom chair squeezed to a sliver for a moment.
+  TOKENS (helper_tokens.py): chat 68e51ffb main 14.7M + 14 watchers 26.9M (22.2K/s). Chat bcf4d104 (so far): main 85 steps, peak 240K,
+  14.8M; 7 re-watchers 11.3M (1.2-1.8M each, peaks 128-147K, 40-56 images) = ~18K/s for ~627 s watched. r14 not yet run.
 
 ## Exact next step
 0. Owner watches Parts 1-5 and answers the open calls in STATUS. Notes = remixes or `render.py --range` only; commit after the OK.
@@ -260,7 +436,7 @@ retakes a1_leave_3 + a2_google_2, 5 lines levelled to John's balance (`host/voic
    Then as Part 5: chk + precheck 0 rows, seam sheets, sound pass (big hits ~0.45 s after their word),
    `--preview` watched whole by 2 watch helpers (`host/p6/WATCH_BRIEF.md`), fixes (`FIX_BRIEF.md`), ONE render, watch the final whole, fix with
    --range/--from. Write AS BUILT into host/p6/CONTINUITY.md and the helpers' total tokens here (vs Part 4's ~241M).
-2. Part 7 the same way; then join the 7 parts into one film and check it whole.
+2. Part 7 + film join + film watch: IN PROGRESS, see "2 Dec: Part 7" above.
    TOKEN TRIAL (owner, 1 Dec: "Yes, build them"; tools built in the token-review-2 chat): Part 7's packs are the new CORE pack
    (`scene_pack.py`, ~15-18K tokens vs 35-40K; `--full` = the old pack), helpers fetch code with `kit_b/kitdoc.py`, blockcheck rows
    print still / crop / where, fixers may recheck `--views` (the clean round is whole), main chats hand off at ~150K (CLAUDE.md).

@@ -1,0 +1,63 @@
+{
+ "CHECK_COVER": {
+  "tag_compare": [],
+  "cage_lock": [],
+  "holes": [],
+  "value_965": []
+ },
+ "CHECK_CONTACT": {
+  "board_g": [],
+  "value_380": [],
+  "tag_compare": [],
+  "pledge_wall": [],
+  "pledge_cu": [],
+  "checklist": [],
+  "pledge_down": [],
+  "time_page2": [],
+  "roadmap": [],
+  "realistic": [],
+  "quote_kaplan": [],
+  "runners": [],
+  "new_frame": [],
+  "gov_laptop": [],
+  "badge_door": [],
+  "map_ven2": [],
+  "map_ven": [],
+  "contractor": [],
+  "table_long": [],
+  "hegseth": [],
+  "hegseth_stand": [],
+  "letter": [],
+  "reverse": [],
+  "official_point": [],
+  "official_flags": [],
+  "court_again": [],
+  "judge_lin": [],
+  "quote_lin": [],
+  "gov_lectern": [],
+  "cage": [],
+  "cage_lock": [],
+  "mythos_label": [],
+  "badges": [],
+  "holes": [
+   [
+    212,
+    [
+     "my1 touches my2 (4 cells)"
+    ]
+   ]
+  ],
+  "board_h": [],
+  "value_965": [],
+  "trillion_door": [],
+  "clue_page5": [],
+  "fight_doodle": [],
+  "fight_numbers": []
+ },
+ "CHECK_ALIVE": {
+  "alive": []
+ },
+ "CHECK_LAYOUT": {
+  "layout": []
+ }
+}

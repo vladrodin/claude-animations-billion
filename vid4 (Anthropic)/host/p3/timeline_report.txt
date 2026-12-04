@@ -1,0 +1,72 @@
+END 149.515 s, 51 views, shortest 1.85 s, median 2.6 s
+subtitle warnings: []
+views under 1.85 s: []
+dario_shrug starts 0.13 s before its word
+deck starts 0.13 s before its word
+chips cut lands 0.09 s after its word
+meter starts 0.41 s before its word
+cheque_a starts 0.23 s before its word
+package starts 0.10 s before its word
+money_in cut lands 0.57 s after its word
+basics starts 0.26 s before its word
+board_cu cut lands 0.15 s after its word
+chairs_more starts 0.45 s before its word
+case_file starts 0.60 s before its word
+tv_court cut lands 0.40 s after its word
+turn:launch_screen        0.00    0.60  0.60
+launch_screen             0.60    2.68  2.08
+launch_team               2.68    4.67  1.99
+spark_cheque              4.67    7.18  2.51
+spark_cu                  7.18   10.21  3.03
+dario_shrug              10.21   12.06  1.85
+tag_collection           12.06   15.14  3.08
+slide:hall_empty         15.14   15.38  0.24
+hall_empty               15.38   17.81  2.43
+rule_door                17.81   21.90  4.09
+deck                     21.90   23.75  1.85
+deck_slide               23.75   25.60  1.85
+chips                    25.60   28.16  2.56
+meter                    28.16   30.01  1.85
+calendar_18              30.01   32.63  2.62
+rent_sign                32.63   36.90  4.27
+truck                    36.90   40.37  3.47
+cheque_a                 40.37   42.22  1.85
+pie_small                42.22   46.04  3.82
+racks_in                 46.04   47.89  1.85
+package                  47.89   49.74  1.85
+money_in                 49.74   52.45  2.71
+chips_in                 52.45   55.38  2.93
+cheque_g                 55.38   59.32  3.94
+cloud_bill               59.32   63.26  3.94
+years_4                  63.26   67.17  3.91
+slide:boardroom          67.17   67.41  0.24
+boardroom                67.41   71.32  3.91
+lock                     71.32   73.17  1.85
+basics                   73.17   75.02  1.85
+board_cu                 75.02   77.30  2.28
+trustees                 77.30   79.90  2.60
+chairs_tag               79.90   82.85  2.95
+chairs_more              82.85   84.70  1.85
+mission                  84.70   87.18  2.48
+mission_cu               87.18   90.10  2.92
+slide:studio_wide        90.10   90.34  0.24
+studio_wide              90.34   92.59  2.25
+studio_lawyers           92.59   97.19  4.60
+laptop                   97.19   99.91  2.72
+blur_lines               99.91  103.58  3.67
+fair_use                103.58  105.74  2.16
+filter                  105.74  108.22  2.48
+judge_25                108.22  111.90  3.68
+case_wait               111.90  113.78  1.88
+case_file               113.78  115.63  1.85
+slide:tv_court          115.63  115.87  0.24
+tv_court                115.87  117.80  1.93
+verdict                 117.80  121.48  3.68
+ftx_dark                121.48  123.98  2.50
+slice_glow              123.98  127.50  3.52
+desk_wide               127.50  130.66  3.16
+menlo_queue             130.66  136.81  6.14
+value_18                136.81  141.75  4.95
+turn:clue_page3         141.75  142.35  0.60
+clue_page3              142.35  144.44  2.09
+cloud_doodle            144.44  149.51  5.07

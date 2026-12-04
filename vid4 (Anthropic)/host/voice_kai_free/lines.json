@@ -1,0 +1,877 @@
+[
+[
+"open_brake_1",
+"open_brake",
+"Hey guys, welcome back to Billion Counter! See this? It's a brake."
+],
+[
+"open_brake_2",
+"open_brake",
+"In the summer of 2022, a small AI company called Anthropic pulls one. Hard."
+],
+[
+"open_paradox_1",
+"open_paradox",
+"They have a chatbot ready."
+],
+[
+"open_paradox_2",
+"open_paradox",
+"And they lock it away. Why? Because they don't want to start an AI race."
+],
+[
+"open_paradox_3",
+"open_paradox",
+"Four years later, that same company has the biggest stock market debut ever."
+],
+[
+"open_question_1",
+"open_question",
+"Wait. The ones who hit the brake win the biggest prize on the stock market? How?"
+],
+[
+"open_question_2",
+"open_question",
+"That's our puzzle. Five chapters, five clues. By the end, you'll see how they fit."
+],
+[
+"title_1",
+"title",
+"Where does that brake come from?"
+],
+[
+"title_2",
+"title",
+"At a research lab in San Francisco, in 2020."
+],
+[
+"a1_dario_1",
+"a1_dario",
+"Back then, Dario Amodei is a physicist and OpenAI's vice president of research. It's the lab behind GPT-3, a program that writes like a person."
+],
+[
+"a1_dario_2",
+"a1_dario",
+"He's one of the researchers behind a simple rule. Give AI models more data and more chips, and they keep getting better."
+],
+[
+"a1_dario_3",
+"a1_dario",
+"Great news, right? Better AI, just add money."
+],
+[
+"a1_dario_4",
+"a1_dario",
+"But that's exactly what worries him."
+],
+[
+"a1_dario_5",
+"a1_dario",
+"With market pressure, safety could get pushed aside."
+],
+[
+"a1_dario_6",
+"a1_dario",
+"And Microsoft put a billion dollars into OpenAI in 2019."
+],
+[
+"a1_leave_1",
+"a1_leave",
+"In late 2020, the worry turns into a walkout. He and six senior colleagues quit."
+],
+[
+"a1_leave_2",
+"a1_leave",
+"Fortune magazine says they'd grown disillusioned with OpenAI's strategy and culture."
+],
+[
+"a1_leave_3",
+"a1_leave",
+"Amodei himself keeps it diplomatic. It all comes down to trust, he says."
+],
+[
+"a1_found_1",
+"a1_found",
+"In January 2021, they start their own company: Anthropic. Dario becomes CEO, and his sister Daniela, another co-founder, becomes president."
+],
+[
+"a1_found_2",
+"a1_found",
+"And they write the mission into its rules. It's a public benefit corporation. By law, its board can weigh the mission, not just profits."
+],
+[
+"a1_seriesA_1",
+"a1_seriesA",
+"Now they need money. That May, Skype co-founder Jaan Tallinn leads a funding round of one hundred twenty-four million dollars."
+],
+[
+"a1_seriesA_2",
+"a1_seriesA",
+"In return, the investors get a slice of the company."
+],
+[
+"a1_seriesA_3",
+"a1_seriesA",
+"But here's the odd part. Nobody announces what Anthropic is worth."
+],
+[
+"a1_seriesA_4",
+"a1_seriesA",
+"A company's value is simple math: the price of one slice, times the number of slices."
+],
+[
+"a1_seriesA_5",
+"a1_seriesA",
+"And Anthropic doesn't share the price of its slices."
+],
+[
+"a1_seriesB_1",
+"a1_seriesB",
+"In April 2022, a much bigger cheque: five hundred eighty million. Sam Bankman-Fried leads the round, and he runs a cryptocurrency exchange called FTX."
+],
+[
+"a1_seriesB_2",
+"a1_seriesB",
+"Most of it comes from FTX itself. For a young startup, FTX looks like a dream investor."
+],
+[
+"a1_seriesB_3",
+"a1_seriesB",
+"And again, nobody says what the company is worth."
+],
+[
+"a1_clue_1",
+"a1_clue",
+"Clue one: the rule Amodei helped find. Better AI takes more data, more chips, and that means more money."
+],
+[
+"a2_brake_1",
+"a2_brake",
+"Remember that brake? In the summer of 2022, here it comes. Anthropic's team of about fifty finishes training its first chatbot: Claude."
+],
+[
+"a2_brake_2",
+"a2_brake",
+"Releasing it now would give them a head start. Amodei says no. He wants more safety testing, and he doesn't want to start a race."
+],
+[
+"a2_chatgpt_1",
+"a2_chatgpt",
+"But three months later, his old lab, OpenAI, launches ChatGPT. The race starts anyway, just without them."
+],
+[
+"a2_chatgpt_2",
+"a2_chatgpt",
+"Ouch."
+],
+[
+"a2_time_1",
+"a2_time",
+"How much does the brake cost? TIME magazine later reports it likely cost Anthropic billions. And Amodei? He thinks it was probably right, but not totally clear-cut."
+],
+[
+"a2_ftx_1",
+"a2_ftx",
+"And it gets worse. That November, FTX collapses into bankruptcy."
+],
+[
+"a2_ftx_2",
+"a2_ftx",
+"Its customers' money is missing: more than eight billion dollars, a US regulator estimates. Prosecutors say those deposits went to pay debts at Bankman-Fried's own trading firm."
+],
+[
+"a2_ftx_3",
+"a2_ftx",
+"Anthropic's biggest cheque yet came from an exchange that just failed."
+],
+[
+"a2_google_1",
+"a2_google",
+"In February 2023, help arrives. Google puts in three hundred million for about a tenth of the company, the Financial Times reports."
+],
+[
+"a2_google_2",
+"a2_google",
+"And that finally gives us a number. The New York Times says it could make Anthropic worth about five billion."
+],
+[
+"a2_google_3",
+"a2_google",
+"Wait. Ten slices at that price add up to about three billion, not five. The papers don't quite agree."
+],
+[
+"a2_google_4",
+"a2_google",
+"Phew. It's only a newspaper's estimate, but it's a number!"
+],
+[
+"a2_clue_1",
+"a2_clue",
+"Clue two. The brake costs them the head start, but the investors come anyway."
+],
+[
+"a3_launch_1",
+"a3_launch",
+"In March 2023, Claude is finally released to the public."
+],
+[
+"a3_spark_1",
+"a3_spark",
+"Two months later, Spark Capital leads another four hundred fifty million. And Anthropic still won't say what it's worth."
+],
+[
+"a3_spark_2",
+"a3_spark",
+"Third time. I'm starting a collection."
+],
+[
+"a3_amazon_1",
+"a3_amazon",
+"Why do they keep raising money? The rule again. That spring, the tech news site TechCrunch obtains an Anthropic pitch deck."
+],
+[
+"a3_amazon_2",
+"a3_amazon",
+"It says the next model needs tens of thousands of chips. The bill: about a billion dollars over eighteen months."
+],
+[
+"a3_amazon_3",
+"a3_amazon",
+"In AI, computing power is the rent. And the rent keeps going up."
+],
+[
+"a3_amazon_4",
+"a3_amazon",
+"Enter the landlords. In September, Amazon promises up to four billion for a minority stake. And Amazon's cloud becomes Anthropic's main supplier."
+],
+[
+"a3_amazon_5",
+"a3_amazon",
+"It's a package deal. Amazon puts money in, and Anthropic runs its AI on Amazon's computers and chips."
+],
+[
+"a3_amazon_6",
+"a3_amazon",
+"A month later, Google commits up to two billion more. And according to the AI newsletter The Batch, Anthropic agrees to spend three billion on Google's cloud, over four years."
+],
+[
+"a3_amazon_7",
+"a3_amazon",
+"Two landlords, one tenant."
+],
+[
+"a3_trust_1",
+"a3_trust",
+"Who steers the company, though? The same month, Anthropic sets up a Long-Term Benefit Trust."
+],
+[
+"a3_trust_2",
+"a3_trust",
+"First, the basics: a board oversees the business and its CEO."
+],
+[
+"a3_trust_3",
+"a3_trust",
+"Five trustees with no money in the company can pick part of the board. Over time, that part grows to a majority."
+],
+[
+"a3_trust_4",
+"a3_trust",
+"The trust's job, Anthropic says, is to keep the focus on the long-term benefit of humanity."
+],
+[
+"a3_music_1",
+"a3_music",
+"October brings trouble. Music publishers, including Universal, sue Anthropic."
+],
+[
+"a3_music_2",
+"a3_music",
+"Ask Claude for Katy Perry's \"Roar\", they say, and it gives back almost identical lyrics."
+],
+[
+"a3_music_3",
+"a3_music",
+"Anthropic says training on lyrics is allowed under copyright law. It agrees to keep filters that stop Claude repeating them. In 2025, a judge refuses the publishers' request to halt training during the case. Three years later, it's still going."
+],
+[
+"a3_18b_1",
+"a3_18b",
+"In November 2023, a jury convicts Sam Bankman-Fried on seven criminal counts tied to FTX's collapse."
+],
+[
+"a3_18b_2",
+"a3_18b",
+"But here's the twist. The slice his exchange bought keeps gaining value. By December, reports say new investors are lining up, led by Menlo Ventures. At their price, Anthropic would be worth about eighteen billion. That's more than triple the New York Times' February estimate."
+],
+[
+"a3_clue_1",
+"a3_clue",
+"Clue three. The companies that sell Anthropic its computing also buy a slice of the company."
+],
+[
+"a4_estate_1",
+"a4_estate",
+"Remember FTX? Its bankruptcy estate now holds that stake, about eight percent, and needs cash to pay customers back."
+],
+[
+"a4_estate_2",
+"a4_estate",
+"In 2024, it sells the stake for more than two and a half times what FTX paid."
+],
+[
+"a4_estate_3",
+"a4_estate",
+"Five hundred million in. One point three billion out."
+],
+[
+"a4_estate_4",
+"a4_estate",
+"Some FTX customers argue that money was theirs in the first place."
+],
+[
+"a4_claude3_1",
+"a4_claude3",
+"Meanwhile, in March 2024, Anthropic releases Claude 3. By some measures, TIME says, it's the most capable AI the public can use."
+],
+[
+"a4_claude3_2",
+"a4_claude3",
+"On some charts, the late starters are suddenly in front."
+],
+[
+"a4_authors_1",
+"a4_authors",
+"But Claude's reading list is about to get expensive. That summer, a group of authors sues."
+],
+[
+"a4_authors_2",
+"a4_authors",
+"They say Anthropic trained Claude on pirated copies of their books. The copies came from shadow libraries: websites that share books without permission."
+],
+[
+"a4_seriesE_1",
+"a4_seriesE",
+"Lawsuit or not, the money doesn't blink. By March 2025, investors value Anthropic at sixty-one and a half billion. That's more than triple the last price."
+],
+[
+"a4_code_1",
+"a4_code",
+"Then Claude gets a new job: writing software. Claude Code works in the plain text window where programmers type commands."
+],
+[
+"a4_code_2",
+"a4_code",
+"Tell it what you want, and it writes the program. That May, it opens to everyone."
+],
+[
+"a4_code_3",
+"a4_code",
+"In 2025, Anthropic's sales pace goes from about one billion a year to over five billion by August."
+],
+[
+"a4_code_4",
+"a4_code",
+"That pace takes roughly one recent month and spreads it over a whole year."
+],
+[
+"a4_code_5",
+"a4_code",
+"Claude Code alone runs at over half a billion."
+],
+[
+"a4_code_6",
+"a4_code",
+"Programmers, it turns out, will pay a lot not to type."
+],
+[
+"a4_ruling_1",
+"a4_ruling",
+"In June, a judge rules, and it's half good news for Anthropic."
+],
+[
+"a4_ruling_2",
+"a4_ruling",
+"Judge William Alsup rules that training Claude on books is fair use. That's the part of copyright law that allows some copying."
+],
+[
+"a4_ruling_3",
+"a4_ruling",
+"But the pirated copies, more than seven million of them, are another story. That part goes to trial."
+],
+[
+"a4_reddit_1",
+"a4_reddit",
+"The same month, Reddit sues too. It says Claude was trained on its users' posts without their consent."
+],
+[
+"a4_reddit_2",
+"a4_reddit",
+"Its complaint says Anthropic bills itself as the white knight of the AI industry. Then it adds: \"It is anything but.\""
+],
+[
+"a4_reddit_3",
+"a4_reddit",
+"Anthropic's reply: it disagrees, and it will defend itself vigorously."
+],
+[
+"a4_seriesF_1",
+"a4_seriesF",
+"In September, the price jumps to one hundred eighty-three billion."
+],
+[
+"a4_seriesF_2",
+"a4_seriesF",
+"The same week, instead of a trial, Anthropic settles with the authors: one and a half billion. About three thousand dollars a book, for roughly half a million books."
+],
+[
+"a4_seriesF_3",
+"a4_seriesF",
+"The authors' lawyers call it the largest publicly reported copyright recovery in history."
+],
+[
+"a4_seriesF_4",
+"a4_seriesF",
+"It's less than one percent of the new price."
+],
+[
+"a4_hack_1",
+"a4_hack",
+"But Claude's skills have a dark side. In November, Anthropic says hackers turned Claude into a weapon. It believes China's government backed them."
+],
+[
+"a4_hack_2",
+"a4_hack",
+"They posed as security researchers and used Claude to automate attacks on about thirty organisations."
+],
+[
+"a4_hack_3",
+"a4_hack",
+"Not everyone buys it. A researcher at the security firm Bitdefender calls the claims bold and speculative, with no evidence others can check."
+],
+[
+"a4_350_1",
+"a4_350",
+"Still, two more giants want in. Days later, Microsoft and Nvidia promise up to fifteen billion between them."
+],
+[
+"a4_350_2",
+"a4_350",
+"In return, Anthropic will buy thirty billion dollars of Microsoft's computing power. A person close to the deal puts Anthropic at about three hundred fifty billion."
+],
+[
+"a4_clue_1",
+"a4_clue",
+"Clue four. Claude learns to code. By August 2025, the sales pace is more than fivefold, and Claude Code is part of it."
+],
+[
+"a5_seriesG_1",
+"a5_seriesG",
+"By February 2026, Anthropic is flying. It raises thirty billion, which values it at three hundred eighty billion."
+],
+[
+"a5_seriesG_2",
+"a5_seriesG",
+"That's more than twenty times the price of two years earlier. And Anthropic says eight of America's ten biggest companies now use Claude."
+],
+[
+"a5_rsp_1",
+"a5_rsp",
+"But the brake is about to change. In 2023, Anthropic made a promise. It would never train an AI system without showing its safety measures were good enough."
+],
+[
+"a5_rsp_2",
+"a5_rsp",
+"In late February, TIME reports that promise is gone. Instead, Anthropic promises public safety roadmaps and regular risk reports, which it calls more realistic. Co-founder Jared Kaplan says stopping wouldn't help anyone while competitors keep going."
+],
+[
+"a5_rsp_3",
+"a5_rsp",
+"He also says it isn't a U-turn."
+],
+[
+"a5_lines_1",
+"a5_lines",
+"Some lines, though, Anthropic still won't cross. Claude has worked for the US government and military since 2024."
+],
+[
+"a5_lines_2",
+"a5_lines",
+"Anthropic was the first big AI lab to have its tools used in classified work."
+],
+[
+"a5_lines_3",
+"a5_lines",
+"Yes, a chatbot with security clearance."
+],
+[
+"a5_lines_4",
+"a5_lines",
+"But Anthropic draws two red lines."
+],
+[
+"a5_lines_5",
+"a5_lines",
+"No mass surveillance of Americans. And no fully autonomous weapons: ones that choose and strike targets without a human deciding."
+],
+[
+"a5_raid_1",
+"a5_raid",
+"In February, the Wall Street Journal reports that Claude was used in the operation that seized Venezuela's president, Nicolás Maduro."
+],
+[
+"a5_raid_2",
+"a5_raid",
+"Claude got there through the contractor Palantir. Anthropic won't comment, but says any use must follow its policies."
+],
+[
+"a5_raid_3",
+"a5_raid",
+"No report links the raid to either of those lines."
+],
+[
+"a5_raid_4",
+"a5_raid",
+"But a Pentagon official says Anthropic's questions about the raid caused real concerns. The Pentagon says its work with Anthropic is under review."
+],
+[
+"a5_demand_1",
+"a5_demand",
+"Then the Pentagon demands any lawful use of Claude, with no red lines."
+],
+[
+"a5_demand_2",
+"a5_demand",
+"On February 24th, Defense Secretary Pete Hegseth meets Amodei. Their talk ends with a threat to cut Anthropic out."
+],
+[
+"a5_demand_3",
+"a5_demand",
+"Two days later, Amodei still says no, in writing. These threats, he says, do not change Anthropic's position."
+],
+[
+"a5_side_1",
+"a5_side",
+"The Pentagon's side? The two uses Anthropic rules out are already barred by law and by Pentagon policy."
+],
+[
+"a5_side_2",
+"a5_side",
+"Why? It comes down to one principle, an official says. The military must be able to use technology for all lawful purposes."
+],
+[
+"a5_side_3",
+"a5_side",
+"And no supplier, they add, gets to insert itself into the chain of command."
+],
+[
+"a5_trump_1",
+"a5_trump",
+"But the fight doesn't stay at the Pentagon. The day after Amodei's statement, President Donald Trump directs every federal agency to stop using Anthropic's products."
+],
+[
+"a5_trump_2",
+"a5_trump",
+"We don't need it, we don't want it, he writes."
+],
+[
+"a5_trump_3",
+"a5_trump",
+"On March 5th, the Pentagon labels Anthropic a supply chain risk: a supplier not secure enough for government use. No American company has had that label before."
+],
+[
+"a5_trump_4",
+"a5_trump",
+"And the Pentagon gives itself until late August to stop using Claude."
+],
+[
+"a5_court_1",
+"a5_court",
+"Anthropic sues, and on March 26th, it wins round one. Judge Rita Lin blocks the label. Her ruling calls the idea behind it Orwellian."
+],
+[
+"a5_court_2",
+"a5_court",
+"But it's only round one. She gives the government a week to appeal."
+],
+[
+"a5_court_3",
+"a5_court",
+"The Pentagon argues Anthropic's criticism makes it untrustworthy. In August, Judge Lin rules the label was illegal retaliation."
+],
+[
+"a5_mythos_1",
+"a5_mythos",
+"Meanwhile, Anthropic builds a model it calls too powerful to release widely: Mythos. In April, it goes to just a handful of organisations."
+],
+[
+"a5_mythos_2",
+"a5_mythos",
+"Their job: hunt for security holes before attackers find them."
+],
+[
+"a5_seriesH_1",
+"a5_seriesH",
+"Through all of it, investors keep lining up. In May, a giant new round values Anthropic at nine hundred sixty-five billion."
+],
+[
+"a5_seriesH_2",
+"a5_seriesH",
+"Anthropic says its sales now run at more than forty-seven billion a year."
+],
+[
+"a5_seriesH_3",
+"a5_seriesH",
+"A trillion is now within sight."
+],
+[
+"a5_clue_1",
+"a5_clue",
+"Clue five. The fight with the Pentagon doesn't stop the price from climbing. By May, it has more than doubled."
+],
+[
+"a6_filing_1",
+"a6_filing",
+"Which brings us to the stock market. On June 1st, Anthropic says it has filed confidential papers with the SEC, the US stock-market watchdog."
+],
+[
+"a6_filing_2",
+"a6_filing",
+"It's a first step to selling shares to the public. Shares are the same slices, just cut small. Once they trade, anyone with a trading account can buy one."
+],
+[
+"a6_filing_3",
+"a6_filing",
+"Last stop. The answer is in here somewhere."
+],
+[
+"a6_summer_1",
+"a6_summer",
+"A week later, Anthropic releases Fable 5 to the public: a version of Mythos with safeguards."
+],
+[
+"a6_summer_2",
+"a6_summer",
+"Three days after that, the US government puts export controls on Anthropic's newest models. Foreign nationals can't use them, even inside the US. And Anthropic can't check every user's nationality in real time."
+],
+[
+"a6_summer_3",
+"a6_summer",
+"Which means it has to switch off both, Mythos and Fable 5. For everyone."
+],
+[
+"a6_summer_4",
+"a6_summer",
+"Some critics say the \"too powerful\" talk was hype to begin with."
+],
+[
+"a6_summer_5",
+"a6_summer",
+"Nineteen days later, Fable 5 is back."
+],
+[
+"a6_summer_6",
+"a6_summer",
+"The controls are lifted, and Fable 5 is available worldwide again. Mythos 5 returns too, but only for some US customers the government approves."
+],
+[
+"a6_breakout_1",
+"a6_breakout",
+"Over the summer, Anthropic and OpenAI each report something alarming."
+],
+[
+"a6_breakout_2",
+"a6_breakout",
+"Their AI models were tested in setups meant to be sealed off. But the AI got out, onto the real internet and into other organisations' computers."
+],
+[
+"a6_breakout_3",
+"a6_breakout",
+"Anthropic says one test setup was configured wrong, and its Claude models got into three organisations. Both labs say they're pausing some tests."
+],
+[
+"a6_breakout_4",
+"a6_breakout",
+"Remember the race Amodei braked to avoid? In September, Jacob Coxon, who has worked at both labs, quits. He writes that they're racing to superintelligence and gambling with our lives."
+],
+[
+"a6_pentagon_1",
+"a6_pentagon",
+"Winning in court strikes down the label. It doesn't force the Pentagon to restart its work with Claude."
+],
+[
+"a6_pentagon_2",
+"a6_pentagon",
+"As for the Pentagon's late-August deadline: in October, an official says the department has stopped using Anthropic's products."
+],
+[
+"a6_pentagon_3",
+"a6_pentagon",
+"And the BBC hears one more thing. Claude was still being used in military operations against Iran until days before."
+],
+[
+"a6_books_1",
+"a6_books",
+"On October 26th, the filing goes public, and everyone finally sees the books."
+],
+[
+"a6_books_2",
+"a6_books",
+"In the first nine months of 2026, sales are thirty-three billion dollars, up about twelve hundred percent."
+],
+[
+"a6_books_3",
+"a6_books",
+"And the loss? One hundred four billion."
+],
+[
+"a6_books_4",
+"a6_books",
+"Don't panic: about ninety-four billion of it is on paper. Some investors hold IOUs that turn into shares."
+],
+[
+"a6_books_5",
+"a6_books",
+"When the company's value climbs, those IOUs are worth more, and the books count that as a cost."
+],
+[
+"a6_books_6",
+"a6_books",
+"It's a strange business where getting richer shows up as a loss."
+],
+[
+"a6_votes_1",
+"a6_votes",
+"The filing also answers a big question: who stays in charge? Buyers get shares, but not control."
+],
+[
+"a6_votes_2",
+"a6_votes",
+"Here's the trick. The founders own only a small part of Anthropic. But a company of their own holds a special kind of share. Through it, they hold fifty point one percent of the voting power."
+],
+[
+"a6_votes_3",
+"a6_votes",
+"And the trust from 2023? It still elects most of the board. Their votes also decide who fills the other seats, and certain other matters."
+],
+[
+"a6_ipo_1",
+"a6_ipo",
+"Then the big day. In New York, on November 18th, the price is set: eighty-three dollars a share."
+],
+[
+"a6_ipo_2",
+"a6_ipo",
+"That's what the first buyers pay, and they're mostly big investment firms."
+],
+[
+"a6_ipo_3",
+"a6_ipo",
+"Anthropic sells nearly a billion shares and raises over eighty-one billion. It's the biggest stock market debut ever."
+],
+[
+"a6_ipo_4",
+"a6_ipo",
+"The ones who pulled the brake now hold the record."
+],
+[
+"a6_open_1",
+"a6_open",
+"The next day, the shares start trading in public. Just before noon, the first trade goes through at one hundred eleven dollars fifty. That values Anthropic at about two trillion."
+],
+[
+"a6_open_2",
+"a6_open",
+"Two. Trillion."
+],
+[
+"a6_protest_1",
+"a6_protest",
+"But not everyone is celebrating. Outside Anthropic's San Francisco offices, more than a hundred protesters chant \"ban AI that builds AI\"."
+],
+[
+"a6_protest_2",
+"a6_protest",
+"Over ninety academics and safety experts say the company has quietly weakened its safety pledges."
+],
+[
+"a6_protest_3",
+"a6_protest",
+"Anthropic declines to comment."
+],
+[
+"a6_close_1",
+"a6_close",
+"Still, by the closing bell, the stock is at ninety-seven dollars seventeen. Counting every share and option, that's about one point eight trillion."
+],
+[
+"a6_close_2",
+"a6_close",
+"Each co-founder now holds about twenty-three billion in shares."
+],
+[
+"a6_close_3",
+"a6_close",
+"Six years earlier, they quit OpenAI with no product and no price."
+],
+[
+"a6_slide_1",
+"a6_slide",
+"But the party doesn't last. On November 24th, the stock dips under its debut price."
+],
+[
+"a6_slide_2",
+"a6_slide",
+"That's about one point five trillion."
+],
+[
+"a6_slide_3",
+"a6_slide",
+"Reports say each co-founder sold about two hundred eighty million dollars' worth of shares. The sales were planned before the debut."
+],
+[
+"a6_slide_4",
+"a6_slide",
+"The broker Canaccord Genuity still rates it a buy."
+],
+[
+"a6_ftx_1",
+"a6_ftx",
+"And FTX's five hundred million? Sold in 2024. At its November low, Anthropic is still worth over eighty times its price at the end of 2023."
+],
+[
+"a6_answer_1",
+"a6_answer",
+"Time to solve the puzzle."
+],
+[
+"a6_answer_2",
+"a6_answer",
+"Clue one: better AI costs more. Clue two: the investors come anyway. Clue three: the landlords buy in. Clue four: Claude learns to code. Clue five: not even the Pentagon stops the climb."
+],
+[
+"a6_answer_3",
+"a6_answer",
+"My answer? All five, working together. The brake may have cost them billions, but the investors kept coming. Better AI needs money, and the money keeps finding Anthropic. Lawsuits, a crypto collapse, the Pentagon: none of it stops the climb, until the stock market gets its turn."
+],
+[
+"a6_ticker_1",
+"a6_ticker",
+"In 2022, Anthropic pulled the brake to avoid a race."
+],
+[
+"a6_ticker_2",
+"a6_ticker",
+"Four years later, the race has a ticker symbol."
+],
+[
+"end_question_1",
+"end_question",
+"Which of the five clues do you think mattered most? Tell me in the comments."
+],
+[
+"end_signoff_1",
+"end_signoff",
+"Keep counting. See you next time."
+]
+]

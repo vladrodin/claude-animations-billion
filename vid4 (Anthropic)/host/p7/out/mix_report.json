@@ -1,0 +1,31 @@
+{
+ "moments": [
+  {
+   "id": "cover_shut",
+   "tier": "feature",
+   "t": 6.9,
+   "punch_db": 5.3,
+   "phone_db": 4.1,
+   "over_voice_db": null,
+   "onset_ms": 10,
+   "pass": true
+  }
+ ],
+ "moments_premaster": [
+  {
+   "id": "cover_shut",
+   "tier": "feature",
+   "t": 6.9,
+   "punch_db": 11.0,
+   "phone_db": 10.1,
+   "over_voice_db": null,
+   "onset_ms": 10,
+   "pass": true
+  }
+ ],
+ "master": {
+  "lufs": -14.2,
+  "true_peak": -2.5,
+  "gain": 4.199999999999999
+ }
+}

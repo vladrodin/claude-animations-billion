@@ -1,0 +1,512 @@
+[
+{
+"section": "Act V \u00b7 The books open (a5_books)"
+},
+{
+"bed": "crowd-talking",
+"from": "shot:a5_books",
+"to": "end:a5_books",
+"gain": -21,
+"see": "trading floor murmur behind the analysts and the desk"
+},
+{
+"at": "word:a5_books:filing+0.15",
+"sfx": "stamp-thud",
+"gain": -4,
+"see": "the thick prospectus thuds onto the desk",
+"peak": true,
+"len": 0.8
+},
+{
+"at": "word:a5_books:open-0.25",
+"sfx": "paper-page-big",
+"gain": -8,
+"see": "the prospectus cover swings open",
+"len": 0.9
+},
+{
+"at": "word:a5_books:nine-0.15",
+"sfx": "paper-flick",
+"gain": -10,
+"see": "nine calendar pages fan out",
+"len": 1.3
+},
+{
+"at": "word:a5_books:thirty-0.6",
+"sfx": "pen-writing",
+"gain": -12,
+"see": "the SALES column fills, $33.24B writes on",
+"len": 1.1
+},
+{
+"at": "word:a5_books:twelve+0.1",
+"sfx": "quick-swoosh-accent",
+"gain": -10,
+"see": "the 2026 bar shoots up on the easel",
+"len": 0.7
+},
+{
+"at": "word:a5_books:hundred#2-0.7",
+"sfx": "pen-writing",
+"gain": -12,
+"see": "the LOSS column fills, -$104B writes on",
+"len": 0.9
+},
+{
+"at": "word:a5_books:most+0.1",
+"sfx": "sweep-small",
+"gain": -12,
+"see": "the analyst rubs the pencil part of the bar with an eraser",
+"len": 1.5
+},
+{
+"at": "cut:a5_books:pencil+0.0",
+"sfx": "pen-writing",
+"gain": -14,
+"see": "a pencil sketches hatching on the loss bar",
+"len": 1.0
+},
+{
+"at": "cut:a5_books:ious+0.2",
+"sfx": "paper-flick",
+"gain": -12,
+"see": "IOU slips drop onto the growing stack",
+"len": 1.8
+},
+{
+"at": "word:a5_books:turn-0.05",
+"sfx": "paper-slide",
+"gain": -8,
+"see": "an IOU slip flips over into a share certificate",
+"len": 0.7
+},
+{
+"at": "word:a5_books:turn+0.5",
+"sfx": "sparkle-magic",
+"gain": -14,
+"see": "the new certificate glints",
+"len": 0.8
+},
+{
+"at": "word:a5_books:value-0.1",
+"sfx": "paper-slide",
+"gain": -12,
+"see": "a second IOU slip flips into a certificate",
+"len": 0.6
+},
+{
+"at": "cut:a5_books:ious_up+0.0",
+"sfx": "dial-knob-spin",
+"gain": -12,
+"see": "the meter ticks up beside the stack",
+"len": 1.6
+},
+{
+"at": "word:a5_books:count",
+"sfx": "marker-line",
+"gain": -10,
+"see": "a pen draws the COST line longer in the ledger",
+"len": 1.0
+},
+{
+"at": "word:a5_books:richer",
+"sfx": "whoosh-air",
+"gain": -14,
+"see": "the two analysts shrug",
+"len": 0.5
+},
+{
+"section": "Act V \u00b7 One share, half the votes (a5_votes)"
+},
+{
+"bed": "office-ambience",
+"from": "shot:a5_votes",
+"to": "end:a5_votes",
+"gain": -21,
+"see": "quiet boardroom"
+},
+{
+"at": "cut:a5_votes:ballot+0.0",
+"sfx": "sweep-small",
+"gain": -8,
+"see": "the ballot box slides onto the boardroom table",
+"len": 0.6
+},
+{
+"at": "cut:a5_votes:buyers+0.55",
+"sfx": "paper-flick",
+"gain": -12,
+"see": "buyer drops grey share 1 into the box slot",
+"len": 0.3
+},
+{
+"at": "cut:a5_votes:buyers+0.97",
+"sfx": "paper-flick",
+"gain": -12,
+"see": "buyer drops grey share 2 into the box slot",
+"len": 0.3
+},
+{
+"at": "cut:a5_votes:buyers+1.39",
+"sfx": "paper-flick",
+"gain": -12,
+"see": "buyer drops grey share 3 into the box slot",
+"len": 0.3
+},
+{
+"at": "cut:a5_votes:buyers+1.81",
+"sfx": "paper-flick",
+"gain": -12,
+"see": "buyer drops grey share 4 into the box slot",
+"len": 0.3
+},
+{
+"at": "word:a5_votes:single+0.25",
+"sfx": "paper-slide",
+"gain": -6,
+"see": "the gold FOUNDERS share slides into the slot",
+"len": 0.6
+},
+{
+"at": "word:a5_votes:single+0.6",
+"sfx": "sparkle-magic",
+"gain": -10,
+"see": "the box fills to half with gold",
+"len": 0.9
+},
+{
+"at": "word:a5_votes:fifty-0.1",
+"sfx": "dial-knob-spin",
+"gain": -8,
+"see": "the gauge needle sweeps to 50.1%",
+"len": 1.0
+},
+{
+"section": "Act V \u00b7 The sticker (a5_ipo)"
+},
+{
+"bed": "city-night",
+"from": "shot:a5_ipo",
+"to": "end:a5_ipo",
+"gain": -18,
+"see": "Times Square at night"
+},
+{
+"at": "cut:a5_ipo:tower_eve+0.0",
+"sfx": "footsteps-tunnel",
+"gain": -14,
+"see": "a worker walks up to the tower with the sticker",
+"len": 1.7
+},
+{
+"at": "word:a5_ipo:eightythree+0.15",
+"sfx": "stamp-thud",
+"gain": -4,
+"see": "the $83 sticker slaps onto the glass",
+"peak": true,
+"len": 0.7
+},
+{
+"at": "word:a5_ipo:eightythree+0.5",
+"sfx": "paper-slide",
+"gain": -12,
+"see": "the hand smooths the sticker flat",
+"len": 0.8
+},
+{
+"at": "cut:a5_ipo:cash_mountain+0.2",
+"sfx": "money-bag-drop",
+"gain": -8,
+"see": "bundles of cash land on the growing pile",
+"len": 1.0
+},
+{
+"at": "cut:a5_ipo:cash_mountain+1.3",
+"sfx": "money-bag-drop",
+"gain": -10,
+"see": "more bundles land on the pile",
+"len": 1.0
+},
+{
+"at": "cut:a5_ipo:record+0.0",
+"sfx": "sparkle-whoosh",
+"gain": -8,
+"see": "the trophy tag spins",
+"len": 1.2
+},
+{
+"at": "cut:a5_ipo:record+1.1",
+"sfx": "choir-shine",
+"gain": -10,
+"see": "the RECORD tag stops facing us",
+"len": 1.4
+},
+{
+"section": "Act V \u00b7 The first day (a5_open)"
+},
+{
+"bed": "road-traffic",
+"from": "shot:a5_open",
+"to": "cut:a5_open:protest",
+"gain": -20,
+"see": "street sound under the split frame and the tower board"
+},
+{
+"bed": "crowd-talking",
+"from": "cut:a5_open:protest",
+"to": "cut:a5_open:signers",
+"gain": -17,
+"see": "protest crowd outside the office"
+},
+{
+"bed": "office-ambience",
+"from": "cut:a5_open:signers",
+"to": "cut:a5_open:no_comment",
+"gain": -22,
+"see": "quiet hall of academics"
+},
+{
+"bed": "road-traffic",
+"from": "cut:a5_open:no_comment",
+"to": "end:a5_open",
+"gain": -22,
+"see": "street outside the closed door"
+},
+{
+"at": "cut:a5_open:value_2t+0.1",
+"sfx": "camera-shutter",
+"gain": -12,
+"see": "camera flashes in the crowd below the board",
+"len": 0.5
+},
+{
+"at": "cut:a5_open:value_2t+0.5",
+"sfx": "reporters-flashes",
+"gain": -16,
+"see": "more camera flashes",
+"len": 0.9
+},
+{
+"at": "cut:a5_open:signers+0.0",
+"sfx": "pen-signing",
+"gain": -10,
+"see": "academics sign in turn",
+"len": 0.66
+},
+{
+"at": "cut:a5_open:statement+0.0",
+"sfx": "paper-page-big",
+"gain": -8,
+"see": "the long statement unrolls",
+"len": 1.1
+},
+{
+"at": "word:a5_open:sign-0.6",
+"sfx": "pen-writing",
+"gain": -14,
+"see": "ninety signatures fill the bottom",
+"len": 1.6
+},
+{
+"at": "word:a5_open:quietly",
+"sfx": "short-wind-swoosh",
+"gain": -16,
+"see": "the framed pledge's words fade a little",
+"len": 1.0
+},
+{
+"at": "cut:a5_open:statement_quote+0.0",
+"sfx": "marker-line",
+"gain": -14,
+"see": "a highlighter runs along the statement lines",
+"len": 1.4
+},
+{
+"at": "word:a5_open:write-0.05",
+"sfx": "marker-line",
+"gain": -8,
+"see": "a hand underlines the last line",
+"len": 0.7
+},
+{
+"section": "Act V \u00b7 The first close (a5_close)"
+},
+{
+"bed": "road-traffic",
+"from": "shot:a5_close",
+"to": "cut:a5_close:blank_flash",
+"gain": -20,
+"see": "street sound at the tower"
+},
+{
+"at": "word:a5_close:counting",
+"sfx": "paper-flick",
+"gain": -10,
+"see": "share certificates drop onto the scale's pile",
+"len": 1.0
+},
+{
+"at": "word:a5_close:counting+0.2",
+"sfx": "metal-tap-pin",
+"gain": -12,
+"see": "the scale beam dips",
+"len": 0.4
+},
+{
+"at": "word:a5_close:option-0.2",
+"sfx": "paper-flick",
+"gain": -12,
+"see": "option slips land on the pile",
+"len": 0.8
+},
+{
+"at": "word:a5_close:cofounders",
+"sfx": "sparkle-magic",
+"gain": -12,
+"see": "gold tags drop onto the seven co-founders",
+"len": 1.2
+},
+{
+"at": "cut:a5_close:gold_tags+0.0",
+"sfx": "sparkle-whoosh",
+"gain": -10,
+"see": "one gold tag drops in and swings",
+"len": 1.0
+},
+{
+"at": "cut:a5_close:blank_flash+0.0",
+"sfx": "whoosh-transition",
+"gain": -10,
+"see": "white flash back to 2020",
+"len": 1.0
+},
+{
+"at": "cut:a5_close:blank_flash+0.3",
+"sfx": "footsteps-tunnel",
+"gain": -14,
+"see": "seven figures walk to the lab door with boxes",
+"len": 2.2
+},
+{
+"at": "cut:a5_close:worry_card+0.05",
+"sfx": "drum-impact-subtle",
+"gain": -10,
+"see": "the card A WORRY appears over the lab",
+"len": 1.0
+},
+{
+"section": "Act V \u00b7 Five days later (a5_today)"
+},
+{
+"bed": "road-traffic",
+"from": "shot:a5_today",
+"to": "cut:a5_today:sell_slip",
+"gain": -20,
+"see": "grey street at the tower"
+},
+{
+"bed": "crowd-talking",
+"from": "cut:a5_today:sell_slip",
+"to": "end:a5_today",
+"gain": -22,
+"see": "trading floor murmur"
+},
+{
+"at": "word:a5_today:five-0.15",
+"sfx": "paper-flick",
+"gain": -8,
+"see": "the desk calendar flips five pages to NOV 24",
+"len": 1.1
+},
+{
+"at": "word:a5_today:eightythree-0.1",
+"sfx": "paper-slide",
+"gain": -12,
+"see": "the $83 sticker peels further at the corner",
+"len": 0.7
+},
+{
+"at": "word:a5_today:sale-0.2",
+"sfx": "papers-moving",
+"gain": -8,
+"see": "seven sell slips fan out",
+"len": 1.0
+},
+{
+"at": "word:a5_today:two+0.05",
+"sfx": "stamp-thud",
+"gain": -6,
+"see": "stamp ~$280 MILLION lands on slip 1",
+"len": 0.5
+},
+{
+"at": "word:a5_today:two+0.33",
+"sfx": "stamp-thud",
+"gain": -6,
+"see": "stamp ~$280 MILLION lands on slip 2",
+"len": 0.5
+},
+{
+"at": "word:a5_today:two+0.61",
+"sfx": "stamp-thud",
+"gain": -6,
+"see": "stamp ~$280 MILLION lands on slip 3",
+"len": 0.5
+},
+{
+"at": "word:a5_today:banks-0.3",
+"sfx": "pen-signing",
+"gain": -10,
+"see": "bankers sign for the slips",
+"len": 1.6
+},
+{
+"at": "word:a5_today:analysts-0.20",
+"sfx": "whoosh-air",
+"gain": -14,
+"see": "analyst 1 raises a sign",
+"len": 0.4
+},
+{
+"at": "word:a5_today:analysts+0.10",
+"sfx": "whoosh-air",
+"gain": -14,
+"see": "analyst 2 raises a sign",
+"len": 0.4
+},
+{
+"at": "word:a5_today:analysts+0.40",
+"sfx": "whoosh-air",
+"gain": -14,
+"see": "analyst 3 raises a sign",
+"len": 0.4
+},
+{
+"at": "cut:a5_ipo:share_stack+0.0",
+"sfx": "rattle-shaker",
+"gain": -12,
+"see": "carts of share certificates roll in",
+"len": 2.4
+},
+{
+"at": "word:a5_open:one-0.1",
+"sfx": "rattle-shaker",
+"gain": -10,
+"see": "the split-flap board flips to 111.50",
+"len": 0.9
+},
+{
+"at": "word:a5_close:ninety-0.35",
+"sfx": "rattle-shaker",
+"gain": -10,
+"see": "the board flips to 97.17",
+"len": 1.0
+},
+{
+"at": "word:a5_today:dips-0.1",
+"sfx": "rattle-shaker",
+"gain": -10,
+"see": "the board flips to 82.78 in red",
+"len": 0.9
+}
+]

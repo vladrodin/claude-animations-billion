@@ -1,0 +1,5188 @@
+[
+{
+"i": 0,
+"shot": "cold_1",
+"angle": "tower_low",
+"t": 0.6,
+"dur": 2.32,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"NOVEMBER 19, 2026": 0.02
+}
+},
+{
+"i": 1,
+"shot": "cold_1",
+"angle": "clock_cu",
+"t": 2.92,
+"dur": 3.3,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"11:50 AM": 0.22,
+"NEW YORK": 2.42
+}
+},
+{
+"i": 2,
+"shot": "cold_1",
+"angle": "ticker_board",
+"t": 6.22,
+"dur": 2.32,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"T": 0.02,
+"4": 0.02,
+"2": 0.02,
+"A": 0.22,
+"8": 0.22,
+".": 0.22,
+"Q": 0.42,
+"N": 0.62,
+"E": 0.62
+}
+},
+{
+"i": 3,
+"shot": "cold_1",
+"angle": "price_flip",
+"t": 8.541,
+"dur": 2.31,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"T": 0.02,
+"W": 0.02,
+"4": 0.02,
+"2": 0.02,
+"1": 0.02,
+"J": 0.22,
+"7": 0.22,
+"K": 0.22,
+"B": 0.22,
+"F": 0.42,
+"Y": 0.62,
+".": 0.82,
+"P": 0.82,
+"5": 1.02,
+"0": 1.02,
+"FIRST TRADE": 1.02
+}
+},
+{
+"i": 4,
+"shot": "cold_1",
+"angle": "sticker",
+"t": 10.85,
+"dur": 0.55,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"PRICE": 0.02,
+"$83": 0.02
+}
+},
+{
+"i": 5,
+"shot": "cold_1",
+"angle": "sticker_hand",
+"t": 11.4,
+"dur": 3.89,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"PRICE": 0.02,
+"$83": 0.02
+}
+},
+{
+"i": 6,
+"shot": "cold_1",
+"angle": "share_pile",
+"t": 15.29,
+"dur": 1.86,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"PRICE": 0.02,
+"$83": 0.02,
+"SHARE": 0.02,
+"EVERY SHARE + OPTION": 0.42
+}
+},
+{
+"i": 7,
+"shot": "cold_1",
+"angle": "value_up",
+"t": 17.15,
+"dur": 3.06,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"1": 0.02,
+".": 0.02,
+"5": 0.02,
+"0": 0.02,
+"PRICE": 0.02,
+"$83": 0.02,
+"WORTH ~$2 TRILLION": 1.62
+}
+},
+{
+"i": 8,
+"shot": "cold_2",
+"angle": "calendar_flip",
+"t": 20.21,
+"dur": 0.92,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"NOV": 0.02,
+"19": 0.02,
+"20": 0.42,
+"23": 0.62,
+"24": 0.82
+}
+},
+{
+"i": 9,
+"shot": "cold_2",
+"angle": "board_down",
+"t": 21.13,
+"dur": 1.78,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"S": 0.02,
+"Y": 0.02,
+"6": 0.02,
+"U": 0.02,
+".": 0.02,
+"PRICE": 0.02,
+"$83": 0.02,
+"9": 0.22,
+"7": 0.22,
+"M": 0.22,
+"A": 0.22,
+"1": 0.42,
+"8": 0.62,
+"B": 0.62,
+"4": 0.62,
+"F": 0.62,
+"0": 0.82,
+"P": 1.02,
+"G": 1.02,
+"Q": 1.02,
+"J": 1.02,
+"2": 1.22
+}
+},
+{
+"i": 10,
+"shot": "cold_2",
+"angle": "value_down",
+"t": 22.91,
+"dur": 1.91,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"8": 0.02,
+"2": 0.02,
+".": 0.02,
+"G": 0.02,
+"F": 0.02,
+"7": 0.22,
+"NOVEMBER 24, 2026": 0.22
+}
+},
+{
+"i": 11,
+"shot": "cold_2",
+"angle": "sticker_peel",
+"t": 24.82,
+"dur": 1.04,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"PRICE": 0.02,
+"$83": 0.02
+}
+},
+{
+"i": 12,
+"shot": "cold_2",
+"angle": "tag_shrink",
+"t": 25.86,
+"dur": 1.5,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"8": 0.02,
+"2": 0.02,
+".": 0.02,
+"7": 0.02,
+"PRICE": 0.02,
+"$83": 0.02,
+"$2 TRILLION": 0.02,
+"$1.5 TRILLION": 0.42,
+"-$500 BILLION": 0.42
+}
+},
+{
+"i": 13,
+"shot": "cold_3",
+"angle": "split_board",
+"t": 27.36,
+"dur": 1.18,
+"texts": {
+"3": 0.02,
+"T": 0.02,
+"C": 0.02,
+"2": 0.02,
+"Z": 0.02,
+"J": 0.02,
+"E": 0.02,
+"M": 0.02,
+"P": 0.02,
+"$": 0.22,
+"R": 0.22,
+"I": 0.22,
+"W": 0.22,
+"O": 0.22,
+"0": 0.22,
+"G": 0.22,
+"Y": 0.22,
+"L": 0.42,
+"N": 0.42,
+"?": 0.42
+}
+},
+{
+"i": 14,
+"shot": "cold_3",
+"angle": "race_flag",
+"t": 28.54,
+"dur": 1.64,
+"texts": {}
+},
+{
+"i": 15,
+"shot": "cold_3",
+"angle": "tag_huge",
+"t": 30.18,
+"dur": 2.28,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"$2 TRILLION": 0.02
+}
+},
+{
+"i": 16,
+"shot": "cold_3",
+"angle": "two_tags",
+"t": 32.46,
+"dur": 2.94,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"$83": 0.02,
+"$111.50": 0.02,
+"IPO PRICE": 0.22,
+"FIRST TRADE": 0.42
+}
+},
+{
+"i": 17,
+"shot": "cold_3",
+"angle": "rewind",
+"t": 35.4,
+"dur": 1.48,
+"texts": {
+"YEAR": 0.02,
+"2026": 0.02,
+"2025": 0.22,
+"2024": 0.42,
+"2023": 0.62,
+"2022": 0.82,
+"2021": 1.02,
+"2020": 1.02
+}
+},
+{
+"i": 18,
+"shot": "cold_3",
+"angle": "lab_night",
+"t": 36.88,
+"dur": 2.37,
+"texts": {
+"SAN FRANCISCO, 2020": 1.22
+}
+},
+{
+"i": 19,
+"shot": "title",
+"angle": "lab_title",
+"t": 39.25,
+"dur": 2.04,
+"texts": {}
+},
+{
+"i": 20,
+"shot": "title",
+"angle": "title_tag",
+"t": 41.29,
+"dur": 1.68,
+"texts": {
+"$ ???": 0.42,
+"THE ENTIRE HISTORY OF ANTHROPIC,": 0.82,
+"TOLD BY ITS PRICE TAG": 0.82
+}
+},
+{
+"i": 21,
+"shot": "title",
+"angle": "title_strip",
+"t": 42.97,
+"dur": 2.24,
+"texts": {
+"THE ENTIRE HISTORY OF ANTHROPIC,": 0.02,
+"TOLD BY ITS PRICE TAG": 0.02,
+"$ ???": 0.02,
+"FRAUD": 0.02,
+"PENTAGON": 0.02,
+"LAWSUIT": 1.22
+}
+},
+{
+"i": 22,
+"shot": "title",
+"angle": "title_suits",
+"t": 45.21,
+"dur": 1.16,
+"texts": {
+"THE ENTIRE HISTORY OF ANTHROPIC,": 0.02,
+"TOLD BY ITS PRICE TAG": 0.02,
+"$ ???": 0.02,
+"LAWSUIT": 0.42
+}
+},
+{
+"i": 23,
+"shot": "title",
+"angle": "title_bell",
+"t": 46.37,
+"dur": 2.26,
+"texts": {
+"THE ENTIRE HISTORY OF ANTHROPIC,": 0.02,
+"TOLD BY ITS PRICE TAG": 0.02,
+"$ ???": 0.02
+}
+},
+{
+"i": 24,
+"shot": "a1_card",
+"angle": "lab_card",
+"t": 48.63,
+"dur": 2.02,
+"texts": {}
+},
+{
+"i": 25,
+"shot": "a1_dario",
+"angle": "lab_desk",
+"t": 50.65,
+"dur": 3.86,
+"texts": {
+"2020": 0.22
+}
+},
+{
+"i": 26,
+"shot": "a1_dario",
+"angle": "name_tag",
+"t": 54.51,
+"dur": 4.22,
+"texts": {
+"VP OF RESEARCH": 0.22,
+"DARIO AMODEI": 0.62
+}
+},
+{
+"i": 27,
+"shot": "a1_dario",
+"angle": "gpt_screen",
+"t": 58.73,
+"dur": 3.09,
+"texts": {
+"GPT-3": 0.02,
+"once": 0.22,
+"once upon": 0.42,
+"once upon a time a": 0.62,
+"once upon a time a small pro": 0.82,
+"once upon a time a small program read eve": 1.02,
+"once upon a time a small program read every book it": 1.22,
+"cou": 1.22,
+"could find and then": 1.42,
+"could find and then it began to write": 1.62,
+"could find and then it began to write by itself one word": 1.82,
+"af": 1.82,
+"after another sentence af": 2.02,
+"after another sentence after sentence like a perso": 2.22,
+"after another sentence after sentence like a person": 2.42,
+"would write a story a let": 2.42,
+"would write a story a letter a poem an essay a recipe": 2.62,
+"would write a story a letter a poem an essay a recipe a": 2.82,
+"joke and then more": 2.82
+}
+},
+{
+"i": 28,
+"shot": "a1_dario",
+"angle": "whiteboard",
+"t": 61.82,
+"dur": 1.12,
+"texts": {}
+},
+{
+"i": 29,
+"shot": "a1_dario",
+"angle": "rule_card",
+"t": 62.94,
+"dur": 2.42,
+"texts": {
+"RULE": 0.22
+}
+},
+{
+"i": 30,
+"shot": "a1_dario",
+"angle": "bars_grow",
+"t": 65.36,
+"dur": 2.36,
+"texts": {
+"RULE": 0.02
+}
+},
+{
+"i": 31,
+"shot": "a1_dario",
+"angle": "line_up",
+"t": 67.72,
+"dur": 1.23,
+"texts": {
+"RULE": 0.02
+}
+},
+{
+"i": 32,
+"shot": "a1_dario",
+"angle": "worried",
+"t": 68.95,
+"dur": 2.08,
+"texts": {
+"RULE": 0.02
+}
+},
+{
+"i": 33,
+"shot": "a1_dario",
+"angle": "cash_rain",
+"t": 71.03,
+"dur": 3.08,
+"texts": {
+"RULE": 0.02
+}
+},
+{
+"i": 34,
+"shot": "a1_dario",
+"angle": "cheque",
+"t": 74.11,
+"dur": 3.18,
+"texts": {
+"PAY TO: ANTHROPIC": 0.02,
+"$1,000,000,000": 0.02,
+"MICROSOFT": 0.02,
+"PAY TO: OPENAI": 0.02,
+"2019": 0.02
+}
+},
+{
+"i": 35,
+"shot": "a1_dario",
+"angle": "dario_window",
+"t": 77.29,
+"dur": 1.76,
+"texts": {
+"RULE": 0.02
+}
+},
+{
+"i": 36,
+"shot": "a1_dario",
+"angle": "scale_tip",
+"t": 79.05,
+"dur": 1.68,
+"texts": {
+"$": 0.02,
+"SAFETY": 0.02
+}
+},
+{
+"i": 37,
+"shot": "a1_leave",
+"angle": "boxes",
+"t": 80.73,
+"dur": 2.02,
+"texts": {
+"LATE 2020": 0.22
+}
+},
+{
+"i": 38,
+"shot": "a1_leave",
+"angle": "walk_out",
+"t": 82.75,
+"dur": 2.14,
+"texts": {}
+},
+{
+"i": 39,
+"shot": "a1_leave",
+"angle": "mag_cover",
+"t": 84.89,
+"dur": 2.84,
+"texts": {
+"FORTUNE": 0.02,
+"FORTUNE · BUSINESS MAGAZINE": 0.42
+}
+},
+{
+"i": 40,
+"shot": "a1_leave",
+"angle": "lift",
+"t": 87.73,
+"dur": 1.68,
+"texts": {
+"▼  G": 0.02
+}
+},
+{
+"i": 41,
+"shot": "a1_leave",
+"angle": "mag_quote",
+"t": 89.41,
+"dur": 1.98,
+"texts": {
+"S": 0.02,
+"STR": 0.22,
+"FORTUNE": 0.22,
+"STRATE": 0.42,
+"STRATEGY": 0.62,
+"STRATEGY AND": 0.82,
+"STRATEGY AND CU": 1.02,
+"STRATEGY AND CULT": 1.22,
+"STRATEGY AND CULTURE": 1.42
+}
+},
+{
+"i": 42,
+"shot": "a1_leave",
+"angle": "door",
+"t": 91.39,
+"dur": 2.96,
+"texts": {}
+},
+{
+"i": 43,
+"shot": "a1_leave",
+"angle": "trust_card",
+"t": 94.35,
+"dur": 1.21,
+"texts": {}
+},
+{
+"i": 44,
+"shot": "a1_found",
+"angle": "office_in",
+"t": 95.56,
+"dur": 3.24,
+"texts": {
+"JANUARY 2021": 0.22
+}
+},
+{
+"i": 45,
+"shot": "a1_found",
+"angle": "sign",
+"t": 98.8,
+"dur": 3.02,
+"texts": {
+"ANTHROPIC": 0.22
+}
+},
+{
+"i": 46,
+"shot": "a1_found",
+"angle": "siblings",
+"t": 101.82,
+"dur": 3.33,
+"texts": {
+"ANTHROPIC": 0.02,
+"DARIO · CEO": 0.02,
+"DANIELA · PRESIDENT": 0.82
+}
+},
+{
+"i": 47,
+"shot": "a1_found",
+"angle": "rulebook",
+"t": 105.15,
+"dur": 3.36,
+"texts": {
+"ANTHROPIC": 0.02,
+"PUBLIC": 0.02,
+"BENEFIT": 0.02,
+"CORPORATION": 0.02,
+"PROFIT": 1.02,
+"MISSION": 1.02
+}
+},
+{
+"i": 48,
+"shot": "a1_found",
+"angle": "scale_even",
+"t": 108.51,
+"dur": 3.57,
+"texts": {
+"ANTHROPIC": 0.02,
+"$": 0.02,
+"PROFITS": 0.02,
+"MISSION": 0.02
+}
+},
+{
+"i": 49,
+"shot": "a1_seriesA",
+"angle": "cheque_in",
+"t": 112.08,
+"dur": 0.56,
+"texts": {
+"ANTHROPIC": 0.02,
+"PAY TO: ANTHROPIC": 0.02,
+"$124,000,000": 0.02,
+"JAAN TALLINN": 0.02,
+"MAY 2021": 0.02
+}
+},
+{
+"i": 50,
+"shot": "a1_seriesA",
+"angle": "cheque_cu",
+"t": 112.645,
+"dur": 3.32,
+"texts": {
+"ANTHROPIC": 0.02,
+"PAY TO: ANTHROPIC": 0.02,
+"$124,000,000": 0.02,
+"JAAN TALLINN": 0.02,
+"MAY 2021": 0.02
+}
+},
+{
+"i": 51,
+"shot": "a1_seriesA",
+"angle": "tallinn",
+"t": 115.967,
+"dur": 2.28,
+"texts": {
+"ANTHROPIC": 0.02,
+"JAAN TALLINN": 0.22,
+"CO-FOUNDER OF SKYPE": 1.42
+}
+},
+{
+"i": 52,
+"shot": "a1_seriesA",
+"angle": "tag_close",
+"t": 118.25,
+"dur": 1.0,
+"texts": {
+"VALUE": 0.02
+}
+},
+{
+"i": 53,
+"shot": "a1_seriesA",
+"angle": "blank_board",
+"t": 119.25,
+"dur": 2.33,
+"texts": {
+"ANTHROPIC": 0.02,
+"PRICE": 0.02
+}
+},
+{
+"i": 54,
+"shot": "a1_seriesA",
+"angle": "slices",
+"t": 121.58,
+"dur": 2.72,
+"texts": {
+"ANTHROPIC": 0.02
+}
+},
+{
+"i": 55,
+"shot": "a1_seriesA",
+"angle": "times",
+"t": 124.3,
+"dur": 2.0,
+"texts": {
+"×": 0.22,
+"=": 1.22,
+"$ ???": 1.22
+}
+},
+{
+"i": 56,
+"shot": "a1_seriesA",
+"angle": "no_sum",
+"t": 126.3,
+"dur": 2.24,
+"texts": {
+"=": 0.02,
+"$ ???": 0.02
+}
+},
+{
+"i": 57,
+"shot": "a1_seriesB",
+"angle": "exchange_wide",
+"t": 128.54,
+"dur": 2.73,
+"texts": {
+"COIN ▲": 0.02,
+"TOKEN ▲": 0.02,
+"APRIL 2022": 0.22
+}
+},
+{
+"i": 58,
+"shot": "a1_seriesB",
+"angle": "big_cheque",
+"t": 131.27,
+"dur": 2.31,
+"texts": {
+"COIN ▲": 0.02,
+"TOKEN ▲": 0.02,
+"PAY TO: ANTHROPIC": 0.02,
+"$580,000,000": 0.02
+}
+},
+{
+"i": 59,
+"shot": "a1_seriesB",
+"angle": "sbf",
+"t": 133.58,
+"dur": 3.62,
+"texts": {
+"COIN ▲": 0.02,
+"TOKEN ▲": 0.02,
+"PAY TO: ANTHROPIC": 0.02,
+"$580,000,000": 0.02,
+"SAM BANKMAN-FRIED, FTX": 0.02
+}
+},
+{
+"i": 60,
+"shot": "a1_seriesB",
+"angle": "coins",
+"t": 137.2,
+"dur": 1.98,
+"texts": {
+"COIN ▲": 0.02,
+"TOKEN ▲": 0.02,
+"SWAP": 0.02,
+"COIN": 0.02,
+"$": 0.02
+}
+},
+{
+"i": 61,
+"shot": "a1_seriesB",
+"angle": "slice",
+"t": 139.183,
+"dur": 2.51,
+"texts": {
+"COIN ▲": 0.02,
+"TOKEN ▲": 0.02,
+"$580,000,000": 0.02,
+"FTX $500M": 1.42
+}
+},
+{
+"i": 62,
+"shot": "a1_seriesB",
+"angle": "handshake",
+"t": 141.69,
+"dur": 1.8,
+"texts": {
+"COIN ▲": 0.02,
+"TOKEN ▲": 0.02
+}
+},
+{
+"i": 63,
+"shot": "a1_seriesB",
+"angle": "still_q",
+"t": 143.49,
+"dur": 2.61,
+"texts": {
+"VALUE": 0.02
+}
+},
+{
+"i": 64,
+"shot": "a1_brake",
+"angle": "team_night",
+"t": 146.1,
+"dur": 3.16,
+"texts": {
+"SUMMER 2022": 0.02
+}
+},
+{
+"i": 65,
+"shot": "a1_brake",
+"angle": "team_count",
+"t": 149.26,
+"dur": 3.02,
+"texts": {
+"~50 PEOPLE": 0.42
+}
+},
+{
+"i": 66,
+"shot": "a1_brake",
+"angle": "claude_screen",
+"t": 152.28,
+"dur": 1.1,
+"texts": {
+"Hello! I am Claude.": 0.42,
+"CL": 0.62,
+"How can I help?": 0.62,
+"CLAUD": 0.82,
+"CLAUDE": 1.02
+}
+},
+{
+"i": 67,
+"shot": "a1_brake",
+"angle": "button",
+"t": 153.38,
+"dur": 1.67,
+"texts": {
+"RELEASE": 0.02
+}
+},
+{
+"i": 68,
+"shot": "a1_brake",
+"angle": "brake",
+"t": 155.05,
+"dur": 2.47,
+"texts": {
+"RELEASE": 0.02,
+"BRAKE": 0.02
+}
+},
+{
+"i": 69,
+"shot": "a1_brake",
+"angle": "tests",
+"t": 157.52,
+"dur": 1.5,
+"texts": {
+"SAFETY TESTS": 0.02,
+"HARMFUL ANSWERS": 0.02,
+"MAKES THINGS UP": 0.02,
+"JAILBREAKS": 0.02,
+"BIAS": 0.02,
+"DANGEROUS HELP": 0.02
+}
+},
+{
+"i": 70,
+"shot": "a1_brake",
+"angle": "dario_close",
+"t": 159.02,
+"dur": 1.16,
+"texts": {
+"RELEASE": 0.02
+}
+},
+{
+"i": 71,
+"shot": "a1_brake",
+"angle": "race_line",
+"t": 160.18,
+"dur": 1.37,
+"texts": {
+"START": 0.02
+}
+},
+{
+"i": 72,
+"shot": "a1_chatgpt",
+"angle": "window",
+"t": 161.55,
+"dur": 0.92,
+"texts": {
+"OPENAI": 0.02
+}
+},
+{
+"i": 73,
+"shot": "a1_chatgpt",
+"angle": "rival_lights",
+"t": 162.47,
+"dur": 3.86,
+"texts": {
+"OPENAI": 0.02,
+"CHATGPT": 3.02
+}
+},
+{
+"i": 74,
+"shot": "a1_chatgpt",
+"angle": "pistol",
+"t": 166.33,
+"dur": 1.29,
+"texts": {
+"OPENAI": 0.02
+}
+},
+{
+"i": 75,
+"shot": "a1_chatgpt",
+"angle": "time_page_in",
+"t": 167.62,
+"dur": 2.08,
+"texts": {
+"OPENAI": 0.02,
+"TIME": 0.42,
+"AI RACE": 0.42
+}
+},
+{
+"i": 76,
+"shot": "a1_chatgpt",
+"angle": "time_page",
+"t": 169.7,
+"dur": 4.62,
+"texts": {
+"TIME": 0.02,
+"LI": 0.22,
+"TIME · NEWS MAGAZINE": 0.42,
+"LIKEL": 0.42,
+"LIKELY C": 0.62,
+"LIKELY COST": 0.82,
+"LIKELY COST … B": 1.02,
+"LIKELY COST … BILL": 1.22,
+"LIKELY COST … BILLION": 1.42,
+"LIKELY COST … BILLIONS": 1.62
+}
+},
+{
+"i": 77,
+"shot": "a1_chatgpt",
+"angle": "quote_card",
+"t": 174.32,
+"dur": 1.68,
+"texts": {
+"OPENAI": 0.02
+}
+},
+{
+"i": 78,
+"shot": "a1_ftx",
+"angle": "screens_red",
+"t": 176.0,
+"dur": 3.8,
+"texts": {
+"COIN ▲": 0.02,
+"TOKEN ▲": 0.02,
+"COIN ▼": 1.22,
+"NOVEMBER 2022": 1.42,
+"TOKEN ▼": 1.82
+}
+},
+{
+"i": 79,
+"shot": "a1_ftx",
+"angle": "dark_floor",
+"t": 179.8,
+"dur": 0.76,
+"texts": {
+"COIN ▼": 0.02,
+"TOKEN ▼": 0.02
+}
+},
+{
+"i": 80,
+"shot": "a1_ftx",
+"angle": "tape",
+"t": 180.56,
+"dur": 1.76,
+"texts": {
+"BANKRUPT": 0.22
+}
+},
+{
+"i": 81,
+"shot": "a1_ftx",
+"angle": "pie_crack",
+"t": 182.32,
+"dur": 3.25,
+"texts": {
+"FTX": 0.02
+}
+},
+{
+"i": 82,
+"shot": "a1_google",
+"angle": "envelope",
+"t": 185.57,
+"dur": 3.2,
+"texts": {
+"FEBRUARY 2023": 0.62
+}
+},
+{
+"i": 83,
+"shot": "a1_google",
+"angle": "cheque_g",
+"t": 188.77,
+"dur": 1.54,
+"texts": {
+"PAY TO: ANTHROPIC": 0.02,
+"$300,000,000": 0.02,
+"GOOGLE": 0.42
+}
+},
+{
+"i": 84,
+"shot": "a1_google",
+"angle": "pie_blue",
+"t": 190.31,
+"dur": 1.88,
+"texts": {
+"FTX": 0.02,
+"~10%": 0.82
+}
+},
+{
+"i": 85,
+"shot": "a1_google",
+"angle": "newspaper",
+"t": 192.19,
+"dur": 3.5,
+"texts": {
+"THE NEW YORK TIMES": 0.02,
+"THE NEW YORK TIMES · REPORTED": 0.42,
+"~$5 BILLION": 2.82
+}
+},
+{
+"i": 86,
+"shot": "a1_google",
+"angle": "tag_number",
+"t": 195.69,
+"dur": 2.98,
+"texts": {
+"THE NEW YORK TIMES": 0.02,
+"~$5 BILLION": 0.02
+}
+},
+{
+"i": 87,
+"shot": "a2_card",
+"angle": "servers_card",
+"t": 198.67,
+"dur": 2.78,
+"texts": {}
+},
+{
+"i": 88,
+"shot": "a2_launch",
+"angle": "launch_screen",
+"t": 201.45,
+"dur": 3.28,
+"texts": {
+"CLAUDE": 0.02,
+"CLOSED TEST": 0.02,
+"MARCH 2023": 0.82,
+"OPEN": 2.22
+}
+},
+{
+"i": 89,
+"shot": "a2_launch",
+"angle": "launch_tag",
+"t": 204.73,
+"dur": 2.07,
+"texts": {
+"CLAUDE": 0.02,
+"OPEN": 0.02,
+"Hello.": 0.22,
+"MARCH 2023": 0.22,
+"Hi!": 0.42
+}
+},
+{
+"i": 90,
+"shot": "a2_seriesC",
+"angle": "spark_cheque",
+"t": 206.8,
+"dur": 2.66,
+"texts": {
+"PAY TO: ANTHROPIC": 0.02,
+"SPARK CAPITAL": 0.02,
+"MAY 2023": 0.22
+}
+},
+{
+"i": 91,
+"shot": "a2_seriesC",
+"angle": "spark_cu",
+"t": 209.455,
+"dur": 2.96,
+"texts": {
+"PAY TO: ANTHROPIC": 0.02,
+"SPARK CAPITAL": 0.02
+}
+},
+{
+"i": 92,
+"shot": "a2_seriesC",
+"angle": "dario_shrug",
+"t": 212.42,
+"dur": 2.28,
+"texts": {
+"PAY TO: ANTHROPIC": 0.02,
+"$450,000,000": 0.02,
+"SPARK CAPITAL": 0.02,
+"?": 0.62
+}
+},
+{
+"i": 93,
+"shot": "a2_amazon",
+"angle": "truck",
+"t": 214.7,
+"dur": 3.48,
+"texts": {
+"DELIVERY": 0.02,
+"SEPTEMBER 2023": 2.02
+}
+},
+{
+"i": 94,
+"shot": "a2_amazon",
+"angle": "cheque_a",
+"t": 218.18,
+"dur": 1.74,
+"texts": {
+"PAY TO: ANTHROPIC": 0.02,
+"UP TO $4,000,000,000": 0.02,
+"AMAZON": 0.22
+}
+},
+{
+"i": 95,
+"shot": "a2_amazon",
+"angle": "pie_small",
+"t": 219.92,
+"dur": 3.2,
+"texts": {
+"FTX": 0.02,
+"~10%": 0.02,
+"MINORITY": 0.42
+}
+},
+{
+"i": 96,
+"shot": "a2_amazon",
+"angle": "racks_in",
+"t": 223.12,
+"dur": 2.97,
+"texts": {}
+},
+{
+"i": 97,
+"shot": "a2_amazon",
+"angle": "deck",
+"t": 226.09,
+"dur": 3.0,
+"texts": {
+"PITCH DECK": 0.02,
+"LEAKED TO TECHCRUNCH · TECH NEWS SITE": 0.82
+}
+},
+{
+"i": 98,
+"shot": "a2_amazon",
+"angle": "deck_slide",
+"t": 229.09,
+"dur": 1.3,
+"texts": {
+"MAY 2023": 0.02,
+"NEXT MODEL": 0.42
+}
+},
+{
+"i": 99,
+"shot": "a2_amazon",
+"angle": "chips",
+"t": 230.39,
+"dur": 2.58,
+"texts": {
+"CHIPS": 0.02,
+"TENS OF THOUSANDS": 0.62
+}
+},
+{
+"i": 100,
+"shot": "a2_amazon",
+"angle": "meter",
+"t": 232.97,
+"dur": 1.77,
+"texts": {
+"COMPUTING POWER": 0.02,
+"$3,870,774": 0.02,
+"$122,037,566": 0.22,
+"$352,000,000": 0.42,
+"$621,631,856": 0.62,
+"$858,806,912": 0.82,
+"$991,398,948": 1.02,
+"$1,000,000,000": 1.22
+}
+},
+{
+"i": 101,
+"shot": "a2_amazon",
+"angle": "calendar_18",
+"t": 234.74,
+"dur": 1.5,
+"texts": {
+"MAY": 0.02,
+"2023": 0.02,
+"JUN": 0.22,
+"18 MONTHS": 0.22,
+"SEP": 0.42,
+"DEC": 0.62,
+"FEB": 0.82,
+"2024": 0.82,
+"AUG": 1.22,
+"NOV": 1.42
+}
+},
+{
+"i": 102,
+"shot": "a2_amazon",
+"angle": "rent_sign",
+"t": 236.24,
+"dur": 3.66,
+"texts": {
+"RENT DUE": 0.02
+}
+},
+{
+"i": 103,
+"shot": "a2_trust",
+"angle": "boardroom",
+"t": 239.9,
+"dur": 1.54,
+"texts": {}
+},
+{
+"i": 104,
+"shot": "a2_trust",
+"angle": "lock",
+"t": 241.44,
+"dur": 3.7,
+"texts": {
+"LONG-TERM BENEFIT TRUST": 2.42
+}
+},
+{
+"i": 105,
+"shot": "a2_trust",
+"angle": "trustees",
+"t": 245.14,
+"dur": 0.92,
+"texts": {
+"5 TRUSTEES": 0.02
+}
+},
+{
+"i": 106,
+"shot": "a2_trust",
+"angle": "empty_hands",
+"t": 246.06,
+"dur": 2.16,
+"texts": {
+"NO FINANCIAL STAKE": 0.42
+}
+},
+{
+"i": 107,
+"shot": "a2_trust",
+"angle": "chairs_tag",
+"t": 248.22,
+"dur": 3.12,
+"texts": {
+"CHOSEN BY THE TRUST": 0.22
+}
+},
+{
+"i": 108,
+"shot": "a2_trust",
+"angle": "chairs_more",
+"t": 251.34,
+"dur": 1.18,
+"texts": {
+"MAJORITY · 5 OF 7": 0.22
+}
+},
+{
+"i": 109,
+"shot": "a2_music",
+"angle": "studio_wide",
+"t": 252.52,
+"dur": 1.0,
+"texts": {
+"ON AIR": 0.02,
+"OCTOBER 2023": 0.02
+}
+},
+{
+"i": 110,
+"shot": "a2_music",
+"angle": "complaint",
+"t": 253.52,
+"dur": 2.08,
+"texts": {
+"COMPLAINT": 0.02,
+"LAWSUIT": 0.62
+}
+},
+{
+"i": 111,
+"shot": "a2_music",
+"angle": "lawyers",
+"t": 255.6,
+"dur": 3.86,
+"texts": {
+"MUSIC PUBLISHERS": 0.02,
+"INCLUDING UNIVERSAL": 0.82,
+"ANTHROPIC": 1.62
+}
+},
+{
+"i": 112,
+"shot": "a2_music",
+"angle": "laptop",
+"t": 259.46,
+"dur": 2.5,
+"texts": {
+"ROAR": 0.02,
+"THEY SAY": 1.42
+}
+},
+{
+"i": 113,
+"shot": "a2_music",
+"angle": "blur_lines",
+"t": 261.96,
+"dur": 1.44,
+"texts": {
+"ROAR": 0.02,
+"THEY SAY": 0.02
+}
+},
+{
+"i": 114,
+"shot": "a2_18b",
+"angle": "tv_court",
+"t": 263.4,
+"dur": 2.1,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"LIVE · COURT": 0.02,
+"NOVEMBER 2023": 0.02
+}
+},
+{
+"i": 115,
+"shot": "a2_18b",
+"angle": "verdict",
+"t": 265.5,
+"dur": 3.12,
+"texts": {
+"CONVICTED · 7 COUNTS": 0.42
+}
+},
+{
+"i": 116,
+"shot": "a2_18b",
+"angle": "ftx_dark",
+"t": 268.62,
+"dur": 2.91,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"COIN ▼": 0.02,
+"TOKEN ▼": 0.02,
+"FTX COLLAPSE": 0.02
+}
+},
+{
+"i": 117,
+"shot": "a2_18b",
+"angle": "desk_wide",
+"t": 271.53,
+"dur": 4.59,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"MARKETS": 0.02,
+"T": 0.02,
+"W": 0.02,
+"2": 0.02,
+"J": 0.42,
+"7": 0.42,
+"B": 0.42,
+"A": 0.62,
+"I": 0.62,
+"Y": 0.82,
+"▲": 1.02,
+"DECEMBER 2023": 2.02
+}
+},
+{
+"i": 118,
+"shot": "a2_18b",
+"angle": "value_18",
+"t": 276.12,
+"dur": 1.57,
+"texts": {
+"THE MORNING LEDGER": 0.02,
+"ANTHROPIC": 0.02,
+"~$18 BILLION": 0.02,
+"REPORTED": 0.22
+}
+},
+{
+"i": 119,
+"shot": "a2_18b",
+"angle": "watcher",
+"t": 277.69,
+"dur": 2.59,
+"texts": {
+"THE MORNING LEDGER": 0.02,
+"ANTHROPIC": 0.02,
+"~$18 BILLION": 0.02
+}
+},
+{
+"i": 120,
+"shot": "a3_card",
+"angle": "office_card",
+"t": 280.28,
+"dur": 2.48,
+"texts": {}
+},
+{
+"i": 121,
+"shot": "a3_card",
+"angle": "code_wall",
+"t": 282.76,
+"dur": 3.77,
+"texts": {}
+},
+{
+"i": 122,
+"shot": "a3_estate",
+"angle": "lawyers_in",
+"t": 286.53,
+"dur": 2.1,
+"texts": {
+"2024": 0.02,
+"FTX BANKRUPTCY ESTATE": 0.82
+}
+},
+{
+"i": 123,
+"shot": "a3_estate",
+"angle": "tag_18",
+"t": 288.63,
+"dur": 1.6,
+"texts": {
+"$18 BILLION": 0.02
+}
+},
+{
+"i": 124,
+"shot": "a3_estate",
+"angle": "clipboards",
+"t": 290.23,
+"dur": 2.24,
+"texts": {
+"FTX STAKE": 0.02
+}
+},
+{
+"i": 125,
+"shot": "a3_estate",
+"angle": "eight",
+"t": 292.47,
+"dur": 2.28,
+"texts": {
+"ANTHROPIC": 0.02,
+"~8%": 0.42
+}
+},
+{
+"i": 126,
+"shot": "a3_estate",
+"angle": "crowd_rope",
+"t": 294.75,
+"dur": 3.99,
+"texts": {
+"FTX CUSTOMERS": 0.62
+}
+},
+{
+"i": 127,
+"shot": "a3_estate",
+"angle": "two_boxes",
+"t": 298.74,
+"dur": 1.51,
+"texts": {
+"1": 0.02,
+"2": 0.22,
+"2 BATCHES": 0.42
+}
+},
+{
+"i": 128,
+"shot": "a3_estate",
+"angle": "cash_stack",
+"t": 300.255,
+"dur": 2.73,
+"texts": {
+"~$1.3 BILLION": 0.22
+}
+},
+{
+"i": 129,
+"shot": "a3_estate",
+"angle": "protest_sign",
+"t": 302.98,
+"dur": 1.86,
+"texts": {
+"OUR MONEY": 0.02
+}
+},
+{
+"i": 130,
+"shot": "a3_estate",
+"angle": "customer_close",
+"t": 304.84,
+"dur": 2.14,
+"texts": {
+"OUR MONEY": 0.02
+}
+},
+{
+"i": 131,
+"shot": "a3_estate",
+"angle": "scale_ftx",
+"t": 306.983,
+"dur": 3.2,
+"texts": {
+"$500M": 0.02,
+"IN": 0.82,
+"$1.3B": 1.02,
+"OUT": 2.42
+}
+},
+{
+"i": 132,
+"shot": "a3_claude3",
+"angle": "leaderboard",
+"t": 310.18,
+"dur": 2.7,
+"texts": {
+"LEADERBOARD": 0.02,
+"1": 0.02,
+"2": 0.02,
+"3": 0.02,
+"GPT-4": 0.02,
+"GEMINI": 0.02,
+"MARCH 2024": 0.02
+}
+},
+{
+"i": 133,
+"shot": "a3_claude3",
+"angle": "slide_top",
+"t": 312.88,
+"dur": 2.2,
+"texts": {
+"LEADERBOARD": 0.02,
+"1": 0.02,
+"2": 0.02,
+"3": 0.02,
+"GPT-4": 0.02,
+"GEMINI": 0.02,
+"CLAUDE 3": 0.22,
+"TIME · NEWS MAGAZINE": 1.62
+}
+},
+{
+"i": 134,
+"shot": "a3_claude3",
+"angle": "small_print",
+"t": 315.08,
+"dur": 1.16,
+"texts": {
+"LEADERBOARD": 0.02,
+"1": 0.02,
+"2": 0.02,
+"3": 0.02,
+"CLAUDE 3": 0.02,
+"GPT-4": 0.02,
+"GEMINI": 0.02,
+"TIME · NEWS MAGAZINE": 0.02,
+"BY SOME MEASURES": 0.22
+}
+},
+{
+"i": 135,
+"shot": "a3_claude3",
+"angle": "team_cheer",
+"t": 316.24,
+"dur": 3.08,
+"texts": {
+"LEADERBOARD": 0.02,
+"1": 0.02,
+"2": 0.02,
+"3": 0.02,
+"CLAUDE 3": 0.02,
+"GPT-4": 0.02,
+"GEMINI": 0.02,
+"BY SOME MEASURES": 0.02
+}
+},
+{
+"i": 136,
+"shot": "a3_claude3",
+"angle": "two_below",
+"t": 319.32,
+"dur": 2.41,
+"texts": {
+"LEADERBOARD": 0.02,
+"1": 0.02,
+"2": 0.02,
+"3": 0.02,
+"CLAUDE 3": 0.02,
+"GPT-4": 0.02,
+"GEMINI": 0.02,
+"BY SOME MEASURES": 0.02,
+"OPENAI": 0.22,
+"GOOGLE": 1.22
+}
+},
+{
+"i": 137,
+"shot": "a3_authors",
+"angle": "authors_in",
+"t": 321.73,
+"dur": 2.24,
+"texts": {
+"AUGUST 2024": 0.02
+}
+},
+{
+"i": 138,
+"shot": "a3_authors",
+"angle": "author_close",
+"t": 323.97,
+"dur": 1.72,
+"texts": {}
+},
+{
+"i": 139,
+"shot": "a3_authors",
+"angle": "grey_books",
+"t": 325.69,
+"dur": 2.62,
+"texts": {}
+},
+{
+"i": 140,
+"shot": "a3_authors",
+"angle": "shadow_site",
+"t": 328.31,
+"dur": 2.42,
+"texts": {
+"SHADOW LIBRARIES": 0.02
+}
+},
+{
+"i": 141,
+"shot": "a3_authors",
+"angle": "summons",
+"t": 330.73,
+"dur": 1.29,
+"texts": {
+"SUMMONS": 0.02,
+"DISTRICT COURT": 0.02,
+"SUED": 0.62
+}
+},
+{
+"i": 142,
+"shot": "a3_seriesE",
+"angle": "board_e",
+"t": 332.02,
+"dur": 3.71,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"NEW FUNDING ROUND": 0.02,
+"T": 0.02,
+"W": 0.02,
+"4": 0.02,
+"2": 0.02,
+"1": 0.02,
+".": 0.02,
+"K": 0.02,
+"MARCH 2025": 0.02,
+"L": 1.02,
+"Q": 1.02,
+"8": 1.02,
+"M": 1.02,
+"P": 1.02,
+"0": 1.02,
+"V": 1.02,
+"A": 1.22,
+"N": 1.22,
+"U": 1.22,
+"G": 1.22,
+"F": 1.22,
+"E": 1.22,
+"O": 1.22,
+"H": 1.62,
+"R": 1.62,
+"I": 2.02,
+"C": 2.22
+}
+},
+{
+"i": 143,
+"shot": "a3_seriesE",
+"angle": "value_61",
+"t": 335.73,
+"dur": 2.31,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"ANTHROPIC · MARCH 2025": 0.02,
+"T": 0.02,
+"W": 0.02,
+"4": 0.02,
+"2": 0.02,
+"1": 0.02,
+"$": 0.22,
+".": 0.22,
+"6": 0.42,
+"Z": 0.42,
+"J": 0.42,
+"F": 0.62,
+"E": 0.62,
+"5": 0.82,
+"B": 1.02
+}
+},
+{
+"i": 144,
+"shot": "a3_seriesE",
+"angle": "tags_three",
+"t": 338.04,
+"dur": 2.31,
+"texts": {
+"$61.5B": 0.02,
+"$18 BILLION": 0.22,
+"<": 1.42
+}
+},
+{
+"i": 145,
+"shot": "a3_code",
+"angle": "programmer",
+"t": 340.35,
+"dur": 3.14,
+"texts": {
+"MAY 2025": 0.02
+}
+},
+{
+"i": 146,
+"shot": "a3_code",
+"angle": "terminal",
+"t": 343.49,
+"dur": 1.76,
+"texts": {}
+},
+{
+"i": 147,
+"shot": "a3_code",
+"angle": "terminal_wide",
+"t": 345.25,
+"dur": 2.2,
+"texts": {
+"$": 1.22
+}
+},
+{
+"i": 148,
+"shot": "a3_code",
+"angle": "prompt",
+"t": 347.45,
+"dur": 3.4,
+"texts": {
+"THE TERMINAL": 0.42
+}
+},
+{
+"i": 149,
+"shot": "a3_code",
+"angle": "typing_ask",
+"t": 350.85,
+"dur": 1.7,
+"texts": {}
+},
+{
+"i": 150,
+"shot": "a3_code",
+"angle": "code_types",
+"t": 352.55,
+"dur": 1.2,
+"texts": {}
+},
+{
+"i": 151,
+"shot": "a3_code",
+"angle": "lean_back",
+"t": 353.75,
+"dur": 3.04,
+"texts": {
+"> build me a to-do app": 0.02,
+"reading the project...": 0.02,
+"writin": 0.02,
+"writing app.js": 0.22,
+"w": 0.22,
+"writing li": 0.42,
+"writing list.js": 0.62,
+"writi": 0.62,
+"writing style.cs": 0.82,
+"writing style.css": 1.02,
+"running the": 1.02,
+"running the tests...": 1.22,
+"te": 1.22,
+"tests pas": 1.42,
+"tests passed": 1.62,
+"do": 1.62,
+"done": 1.82
+}
+},
+{
+"i": 152,
+"shot": "a3_code",
+"angle": "calendar_25",
+"t": 356.79,
+"dur": 2.28,
+"texts": {
+"JANUARY 2025": 0.02,
+"1": 0.02,
+"2": 0.02,
+"3": 0.02,
+"4": 0.02,
+"5": 0.02,
+"6": 0.02,
+"7": 0.02,
+"8": 0.02,
+"9": 0.02,
+"10": 0.02,
+"11": 0.02,
+"12": 0.02,
+"13": 0.02,
+"14": 0.02,
+"15": 0.02,
+"16": 0.02,
+"17": 0.02,
+"18": 0.02,
+"19": 0.02,
+"20": 0.02,
+"21": 0.02,
+"22": 0.02,
+"23": 0.02,
+"24": 0.02,
+"25": 0.02,
+"26": 0.02,
+"27": 0.02,
+"28": 0.02,
+"29": 0.02,
+"30": 0.02,
+"31": 0.02,
+"DECEMBER 2024": 0.02
+}
+},
+{
+"i": 153,
+"shot": "a3_code",
+"angle": "runrate_1",
+"t": 359.07,
+"dur": 2.16,
+"texts": {
+"ANTHROPIC SALES": 0.02,
+"PER YEAR": 0.02,
+"$1B": 0.62
+}
+},
+{
+"i": 154,
+"shot": "a3_code",
+"angle": "runrate_5",
+"t": 361.23,
+"dur": 2.04,
+"texts": {
+"ANTHROPIC SALES": 0.02,
+"$1B": 0.02,
+"PER YEAR": 0.02,
+"ANTHROPIC'S FIGURES": 0.02,
+"$2B": 0.62,
+"$4B": 0.82,
+"$5B": 1.02
+}
+},
+{
+"i": 155,
+"shot": "a3_code",
+"angle": "feet_up",
+"t": 363.27,
+"dur": 3.04,
+"texts": {
+"> build me a": 0.02,
+"> build me a to-do app": 0.22,
+"w": 0.22,
+"writing": 0.42,
+"writing app.js": 0.62,
+"writing list.js": 1.02,
+"writing s": 1.22,
+"writing style.css": 1.42,
+"r": 1.42,
+"running the": 1.62,
+"running the tests...": 1.82,
+"t": 1.82,
+"tests p": 2.02,
+"tests passed": 2.22,
+"writing more...": 2.62
+}
+},
+{
+"i": 156,
+"shot": "a3_ruling",
+"angle": "court_wide",
+"t": 366.31,
+"dur": 3.34,
+"texts": {
+"⚖": 0.02,
+"JUNE 2025": 0.02
+}
+},
+{
+"i": 157,
+"shot": "a3_ruling",
+"angle": "judge",
+"t": 369.65,
+"dur": 2.36,
+"texts": {
+"⚖": 0.02,
+"WILLIAM ALSUP": 0.22
+}
+},
+{
+"i": 158,
+"shot": "a3_ruling",
+"angle": "fair_use",
+"t": 372.01,
+"dur": 3.22,
+"texts": {
+"COPYRIGHT LAW": 0.02,
+"FAIR USE": 0.02
+}
+},
+{
+"i": 159,
+"shot": "a3_ruling",
+"angle": "copy_ok",
+"t": 375.23,
+"dur": 2.46,
+"texts": {
+"⚖": 0.02
+}
+},
+{
+"i": 160,
+"shot": "a3_ruling",
+"angle": "quote_alsup",
+"t": 377.69,
+"dur": 2.0,
+"texts": {
+"⚖": 0.02,
+"JUDGE WILLIAM ALSUP · JUNE 2025": 0.02,
+"\"E": 0.22,
+"\"EXCEEDI": 0.42,
+"\"EXCEEDINGLY TR": 0.62,
+"\"EXCEEDINGLY TRANSFOR": 0.82,
+"\"EXCEEDINGLY TRANSFORMATIVE": 1.02,
+"\"EXCEEDINGLY TRANSFORMATIVE\"": 1.22
+}
+},
+{
+"i": 161,
+"shot": "a3_ruling",
+"angle": "mountain",
+"t": 379.69,
+"dur": 1.48,
+"texts": {
+"⚖": 0.02,
+"TRIAL": 0.82
+}
+},
+{
+"i": 162,
+"shot": "a3_ruling",
+"angle": "value_books",
+"t": 381.17,
+"dur": 1.26,
+"texts": {
+"PIRATED COPIES": 0.02,
+"5,973,333": 0.02,
+"6,706,666": 0.22,
+"MORE THAN · PIRATED COPIES": 0.42,
+"7,000,000+": 0.42
+}
+},
+{
+"i": 163,
+"shot": "a3_ruling",
+"angle": "two_stacks",
+"t": 382.43,
+"dur": 2.78,
+"texts": {
+"⚖": 0.02,
+"TRIAL": 0.02
+}
+},
+{
+"i": 164,
+"shot": "a3_reddit",
+"angle": "board_wall",
+"t": 385.209,
+"dur": 0.0,
+"texts": {}
+},
+{
+"i": 165,
+"shot": "a3_reddit",
+"angle": "reddit_complaint",
+"t": 385.21,
+"dur": 2.3,
+"texts": {
+"user_11": 0.02,
+"user_12": 0.02,
+"user_13": 0.02,
+"user_14": 0.02,
+"user_15": 0.02,
+"user_16": 0.02,
+"user_17": 0.02,
+"user_18": 0.02,
+"user_19": 0.02,
+"user_20": 0.02,
+"user_21": 0.02,
+"user_22": 0.02,
+"user_23": 0.02,
+"user_24": 0.02,
+"user_25": 0.02,
+"user_26": 0.02,
+"user_27": 0.02,
+"user_28": 0.02,
+"user_29": 0.02,
+"user_30": 0.02,
+"REDDIT": 0.02,
+"COMPLAINT": 0.02,
+"JUNE 2025": 0.02
+}
+},
+{
+"i": 166,
+"shot": "a3_reddit",
+"angle": "posts_close",
+"t": 387.51,
+"dur": 1.14,
+"texts": {
+"user_11": 0.02,
+"user_12": 0.02,
+"user_13": 0.02,
+"user_14": 0.02,
+"user_15": 0.02,
+"user_16": 0.02,
+"user_17": 0.02,
+"user_18": 0.02,
+"user_19": 0.02,
+"user_20": 0.02,
+"user_21": 0.02,
+"user_22": 0.02,
+"user_23": 0.02,
+"user_24": 0.02,
+"user_25": 0.02,
+"user_26": 0.02,
+"user_27": 0.02,
+"user_28": 0.02,
+"user_29": 0.02,
+"user_30": 0.02,
+"user_name_88": 0.02
+}
+},
+{
+"i": 167,
+"shot": "a3_reddit",
+"angle": "posts_flow",
+"t": 388.65,
+"dur": 4.22,
+"texts": {
+"user_11": 0.02,
+"user_12": 0.02,
+"user_13": 0.02,
+"user_14": 0.02,
+"user_15": 0.02,
+"user_16": 0.02,
+"user_17": 0.02,
+"user_18": 0.02,
+"user_19": 0.02,
+"user_20": 0.02,
+"user_21": 0.02,
+"user_22": 0.02,
+"user_23": 0.02,
+"user_24": 0.02,
+"user_25": 0.02,
+"user_26": 0.02,
+"user_27": 0.02,
+"user_28": 0.02,
+"user_29": 0.02,
+"user_30": 0.02
+}
+},
+{
+"i": 168,
+"shot": "a3_reddit",
+"angle": "helmet",
+"t": 392.87,
+"dur": 1.54,
+"texts": {
+"user_11": 0.02,
+"user_12": 0.02,
+"user_13": 0.02,
+"user_14": 0.02,
+"user_15": 0.02,
+"user_16": 0.02,
+"user_17": 0.02,
+"user_18": 0.02,
+"user_19": 0.02,
+"user_20": 0.02,
+"user_21": 0.02,
+"user_22": 0.02,
+"user_23": 0.02,
+"user_24": 0.02,
+"user_25": 0.02,
+"user_26": 0.02,
+"user_27": 0.02,
+"user_28": 0.02,
+"user_29": 0.02,
+"user_30": 0.02
+}
+},
+{
+"i": 169,
+"shot": "a3_reddit",
+"angle": "helmet_close",
+"t": 394.41,
+"dur": 1.56,
+"texts": {
+"user_11": 0.02,
+"user_12": 0.02,
+"user_13": 0.02,
+"user_14": 0.02,
+"user_15": 0.02,
+"user_16": 0.02,
+"user_17": 0.02,
+"user_18": 0.02,
+"user_19": 0.02,
+"user_20": 0.02,
+"user_21": 0.02,
+"user_22": 0.02,
+"user_23": 0.02,
+"user_24": 0.02,
+"user_25": 0.02,
+"user_26": 0.02,
+"user_27": 0.02,
+"user_28": 0.02,
+"user_29": 0.02,
+"user_30": 0.02
+}
+},
+{
+"i": 170,
+"shot": "a3_reddit",
+"angle": "stamp_but",
+"t": 395.97,
+"dur": 1.02,
+"texts": {
+"user_11": 0.02,
+"user_12": 0.02,
+"user_13": 0.02,
+"user_14": 0.02,
+"user_15": 0.02,
+"user_16": 0.02,
+"user_17": 0.02,
+"user_18": 0.02,
+"user_19": 0.02,
+"user_20": 0.02,
+"user_21": 0.02,
+"user_22": 0.02,
+"user_23": 0.02,
+"user_24": 0.02,
+"user_25": 0.02,
+"user_26": 0.02,
+"user_27": 0.02,
+"user_28": 0.02,
+"user_29": 0.02,
+"user_30": 0.02,
+"\"IT IS ANYTHING BUT\"": 0.22
+}
+},
+{
+"i": 171,
+"shot": "a3_reddit",
+"angle": "reply_card",
+"t": 396.99,
+"dur": 4.04,
+"texts": {
+"user_11": 0.02,
+"user_12": 0.02,
+"user_13": 0.02,
+"user_14": 0.02,
+"user_15": 0.02,
+"user_16": 0.02,
+"user_17": 0.02,
+"user_18": 0.02,
+"user_19": 0.02,
+"user_20": 0.02,
+"user_21": 0.02,
+"user_22": 0.02,
+"user_23": 0.02,
+"user_24": 0.02,
+"user_25": 0.02,
+"user_26": 0.02,
+"user_27": 0.02,
+"user_28": 0.02,
+"user_29": 0.02,
+"user_30": 0.02,
+"\"IT IS ANYTHING BUT\"": 0.02,
+"ANTHROPIC": 0.02,
+"\"WE DISAGREE …": 0.02,
+"WILL DEFEND OURSELVES": 0.02,
+"VIGOROUSLY\"": 0.02
+}
+},
+{
+"i": 172,
+"shot": "a3_seriesF",
+"angle": "board_f",
+"t": 401.03,
+"dur": 2.01,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"ANTHROPIC · VALUE": 0.02,
+"$": 0.02,
+"6": 0.02,
+"1": 0.02,
+".": 0.02,
+"5": 0.02,
+"B": 0.02,
+"SEPTEMBER 2025": 0.02
+}
+},
+{
+"i": 173,
+"shot": "a3_seriesF",
+"angle": "value_183",
+"t": 403.04,
+"dur": 1.59,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"ANTHROPIC · SEPTEMBER 2025": 0.02,
+"T": 0.02,
+"W": 0.02,
+"4": 0.02,
+"2": 0.02,
+"1": 0.22,
+"$": 0.42,
+".": 0.42,
+"G": 0.42,
+"8": 0.62,
+"M": 0.62,
+"A": 0.62,
+"3": 0.82,
+"B": 0.82
+}
+},
+{
+"i": 174,
+"shot": "a3_seriesF",
+"angle": "settle_cheque",
+"t": 404.63,
+"dur": 2.7,
+"texts": {
+"⚖": 0.02,
+"PAY TO: ANTHROPIC": 0.02,
+"$1,500,000,000": 0.02,
+"FROM: ANTHROPIC": 0.02,
+"PAY TO: THE AUTHORS": 0.02,
+"ANTHROPIC": 0.02,
+"THE AUTHORS": 0.22
+}
+},
+{
+"i": 175,
+"shot": "a3_seriesF",
+"angle": "cheque_close",
+"t": 407.33,
+"dur": 2.62,
+"texts": {
+"⚖": 0.02,
+"PAY TO: ANTHROPIC": 0.02,
+"$1,500,000,000": 0.02,
+"FROM: ANTHROPIC": 0.02,
+"PAY TO: THE AUTHORS": 0.02,
+"SETTLEMENT": 0.42
+}
+},
+{
+"i": 176,
+"shot": "a3_seriesF",
+"angle": "per_book",
+"t": 409.955,
+"dur": 1.81,
+"texts": {
+"~$3,000": 0.22,
+"PER BOOK": 1.42
+}
+},
+{
+"i": 177,
+"shot": "a3_seriesF",
+"angle": "book_rows",
+"t": 411.77,
+"dur": 3.14,
+"texts": {
+"~500,000 BOOKS": 0.82
+}
+},
+{
+"i": 178,
+"shot": "a3_seriesF",
+"angle": "motion_card",
+"t": 414.91,
+"dur": 3.62,
+"texts": {
+"⚖": 0.02,
+"COURT FILING": 0.02,
+"FROM THE AUTHORS' LAWYERS": 0.02,
+"\"THE LARGEST PUBLICLY": 0.02,
+"REPORTED COPYRIGHT": 0.02,
+"RECOVERY IN HISTORY\"": 0.02,
+"THEY SAY": 0.22
+}
+},
+{
+"i": 179,
+"shot": "a3_seriesF",
+"angle": "sliver",
+"t": 418.53,
+"dur": 2.57,
+"texts": {
+"$183B": 0.02,
+"LESS THAN 1%": 1.02
+}
+},
+{
+"i": 180,
+"shot": "a3_hack",
+"angle": "newsroom",
+"t": 421.1,
+"dur": 0.8,
+"texts": {
+"NEWS": 0.02,
+"NOVEMBER 2025": 0.02
+}
+},
+{
+"i": 181,
+"shot": "a3_hack",
+"angle": "tv_hackers_wide",
+"t": 421.9,
+"dur": 1.7,
+"texts": {
+"NEWS": 0.02,
+"NOVEMBER 2025": 0.02
+}
+},
+{
+"i": 182,
+"shot": "a3_hack",
+"angle": "tv_hackers",
+"t": 423.6,
+"dur": 1.36,
+"texts": {
+"REPORTED BY ANTHROPIC": 0.22
+}
+},
+{
+"i": 183,
+"shot": "a3_hack",
+"angle": "claude_weapon",
+"t": 424.96,
+"dur": 3.78,
+"texts": {
+"CLAUDE": 0.02,
+"REPORTED BY ANTHROPIC": 0.02
+}
+},
+{
+"i": 184,
+"shot": "a3_hack",
+"angle": "map_30",
+"t": 428.74,
+"dur": 1.24,
+"texts": {
+"ABOUT 30 ORGANISATIONS": 0.22
+}
+},
+{
+"i": 185,
+"shot": "a3_hack",
+"angle": "badge",
+"t": 429.98,
+"dur": 2.79,
+"texts": {
+"VISITOR": 0.02,
+"SECURITY": 0.02,
+"RESEARCHER": 0.02,
+"FAKE": 1.42
+}
+},
+{
+"i": 186,
+"shot": "a3_hack",
+"angle": "doubt",
+"t": 432.77,
+"dur": 1.86,
+"texts": {
+"?": 0.22
+}
+},
+{
+"i": 187,
+"shot": "a3_hack",
+"angle": "researcher",
+"t": 434.63,
+"dur": 3.32,
+"texts": {
+"BITDEFENDER · SECURITY FIRM": 1.62
+}
+},
+{
+"i": 188,
+"shot": "a3_hack",
+"angle": "sceptic",
+"t": 437.95,
+"dur": 1.7,
+"texts": {
+"\"BOL": 0.22,
+"\"BOLD, SPECU": 0.42,
+"\"BOLD, SPECULATIVE": 0.62,
+"\"BOLD, SPECULATIVE CLAIMS\"": 0.82,
+"— BITDEFENDER RESEARCHER": 1.02
+}
+},
+{
+"i": 189,
+"shot": "a3_hack",
+"angle": "empty_folder",
+"t": 439.65,
+"dur": 2.34,
+"texts": {
+"EVIDENCE": 0.02,
+"BITDEFENDER'S VIEW": 0.22
+}
+},
+{
+"i": 190,
+"shot": "a3_350",
+"angle": "planes",
+"t": 441.989,
+"dur": 0.0,
+"texts": {}
+},
+{
+"i": 191,
+"shot": "a3_350",
+"angle": "planes_close",
+"t": 441.99,
+"dur": 0.8,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"ANTHROPIC · VALUE": 0.02,
+"$": 0.02,
+"1": 0.02,
+"8": 0.02,
+"3": 0.02,
+"B": 0.02
+}
+},
+{
+"i": 192,
+"shot": "a3_350",
+"angle": "planes_land",
+"t": 442.79,
+"dur": 4.12,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"ANTHROPIC · VALUE": 0.02,
+"$": 0.02,
+"1": 0.02,
+"8": 0.02,
+"3": 0.02,
+"B": 0.02,
+"PAY TO: ANTHROPIC": 0.62,
+"UP TO $5B": 0.62,
+"MICROSOFT": 0.62,
+"UP TO $5B · MICROSOFT": 0.82,
+"UP TO $10B": 0.82,
+"NVIDIA": 0.82,
+"UP TO $10B · NVIDIA": 1.02,
+"UP TO $15B IN ALL": 2.22
+}
+},
+{
+"i": 193,
+"shot": "a3_350",
+"angle": "receipt_wide",
+"t": 446.91,
+"dur": 1.77,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"ANTHROPIC · VALUE": 0.02,
+"$": 0.02,
+"1": 0.02,
+"8": 0.02,
+"3": 0.02,
+"B": 0.02,
+"MICROSOFT": 0.02
+}
+},
+{
+"i": 194,
+"shot": "a3_350",
+"angle": "azure",
+"t": 448.68,
+"dur": 3.03,
+"texts": {
+"MICROSOFT": 0.02,
+"$30,000,000,000": 0.22,
+"OF COMPUTING": 0.22,
+"ANTHROPIC BUYS": 0.22
+}
+},
+{
+"i": 195,
+"shot": "a3_350",
+"angle": "whisper",
+"t": 451.71,
+"dur": 2.9,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"ANTHROPIC · VALUE": 0.02,
+"$": 0.02,
+"1": 0.02,
+"8": 0.02,
+"3": 0.02,
+"B": 0.02,
+"SOURCE CLOSE TO DEAL": 0.22
+}
+},
+{
+"i": 196,
+"shot": "a3_350",
+"angle": "value_350",
+"t": 454.61,
+"dur": 1.93,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"ANTHROPIC · NOVEMBER 2025": 0.02,
+"T": 0.02,
+"W": 0.02,
+"4": 0.02,
+"2": 0.02,
+"1": 0.02,
+"S": 0.22,
+"Y": 0.22,
+"6": 0.22,
+"U": 0.22,
+".": 0.22,
+"~": 0.42,
+"X": 0.42,
+"I": 0.42,
+"V": 0.42,
+"M": 0.42,
+"REPORTED": 0.42,
+"$": 0.62,
+"3": 0.62,
+"J": 0.62,
+"8": 0.62,
+"7": 0.62,
+"5": 0.82,
+"0": 0.82,
+"B": 1.02
+}
+},
+{
+"i": 197,
+"shot": "a4_card",
+"angle": "corridor_card",
+"t": 456.54,
+"dur": 3.38,
+"texts": {}
+},
+{
+"i": 198,
+"shot": "a4_card",
+"angle": "pentagon_ext",
+"t": 459.92,
+"dur": 1.65,
+"texts": {
+"THE PENTAGON": 0.62
+}
+},
+{
+"i": 199,
+"shot": "a4_seriesG",
+"angle": "board_g",
+"t": 461.57,
+"dur": 3.01,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"ANTHROPIC · VALUE": 0.02,
+"~": 0.02,
+"$": 0.02,
+"3": 0.02,
+"5": 0.02,
+"0": 0.02,
+"B": 0.02,
+"FEBRUARY 2026": 0.02
+}
+},
+{
+"i": 200,
+"shot": "a4_seriesG",
+"angle": "cheque_g2",
+"t": 464.58,
+"dur": 2.42,
+"texts": {
+"PAY TO: ANTHROPIC": 0.02,
+"$30,000,000,000": 0.02,
+"NEW INVESTORS": 0.02
+}
+},
+{
+"i": 201,
+"shot": "a4_seriesG",
+"angle": "value_380",
+"t": 466.995,
+"dur": 2.09,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"ANTHROPIC · FEBRUARY 2026": 0.02,
+"3": 0.02,
+"T": 0.02,
+"C": 0.02,
+"2": 0.02,
+"$": 0.22,
+"8": 0.22,
+"M": 0.22,
+".": 0.22,
+"B": 0.42,
+"4": 0.42,
+"F": 0.42,
+"0": 0.62
+}
+},
+{
+"i": 202,
+"shot": "a4_seriesG",
+"angle": "ten_towers",
+"t": 469.09,
+"dur": 3.47,
+"texts": {
+"TOP 10 US COMPANIES": 0.22,
+"ANTHROPIC'S FIGURES": 0.42,
+"8 OF 10": 2.02
+}
+},
+{
+"i": 203,
+"shot": "a4_seriesG",
+"angle": "tag_compare",
+"t": 472.56,
+"dur": 3.22,
+"texts": {
+"$380 BILLION": 0.02,
+"$18 BILLION": 0.02,
+"TWO YEARS BEFORE": 0.22,
+"MORE THAN 20 TIMES": 0.42
+}
+},
+{
+"i": 204,
+"shot": "a4_rsp",
+"angle": "pledge_wall",
+"t": 475.78,
+"dur": 3.52,
+"texts": {
+"OUR SAFETY PLEDGE": 0.02,
+"NO TRAINING WITHOUT": 0.02,
+"SAFEGUARDS FIRST": 0.02,
+"2023": 0.22
+}
+},
+{
+"i": 205,
+"shot": "a4_rsp",
+"angle": "pledge_cu",
+"t": 479.3,
+"dur": 2.32,
+"texts": {
+"OUR SAFETY PLEDGE": 0.02,
+"NO TRAINING WITHOUT": 0.02,
+"SAFEGUARDS FIRST": 0.02
+}
+},
+{
+"i": 206,
+"shot": "a4_rsp",
+"angle": "checklist",
+"t": 481.62,
+"dur": 2.74,
+"texts": {
+"BEFORE TRAINING": 0.02,
+"RISKS TESTED": 0.02,
+"SAFEGUARDS READY": 0.02,
+"SHOWN IN ADVANCE": 0.02,
+"TRAINING": 0.02
+}
+},
+{
+"i": 207,
+"shot": "a4_rsp",
+"angle": "pledge_down",
+"t": 484.36,
+"dur": 1.32,
+"texts": {
+"OUR SAFETY PLEDGE": 0.02,
+"NO TRAINING WITHOUT": 0.02,
+"SAFEGUARDS FIRST": 0.02,
+"FEBRUARY 25, 2026": 0.02
+}
+},
+{
+"i": 208,
+"shot": "a4_rsp",
+"angle": "time_page2",
+"t": 485.68,
+"dur": 2.88,
+"texts": {
+"TIME": 0.02,
+"THE SAFETY PLEDGE": 0.02,
+"NEWS MAGAZINE": 0.02
+}
+},
+{
+"i": 209,
+"shot": "a4_rsp",
+"angle": "kaplan",
+"t": 488.56,
+"dur": 1.1,
+"texts": {
+"JARED KAPLAN, CO-FOUNDER": 0.02
+}
+},
+{
+"i": 210,
+"shot": "a4_rsp",
+"angle": "quote_kaplan",
+"t": 489.66,
+"dur": 1.12,
+"texts": {}
+},
+{
+"i": 211,
+"shot": "a4_rsp",
+"angle": "runners",
+"t": 490.78,
+"dur": 3.44,
+"texts": {
+"COMPETITORS": 0.42
+}
+},
+{
+"i": 212,
+"shot": "a4_rsp",
+"angle": "new_frame",
+"t": 494.22,
+"dur": 0.75,
+"texts": {
+"OUR SAFETY POLICY": 0.02,
+"REWRITTEN": 0.02,
+"FEBRUARY 2026": 0.02
+}
+},
+{
+"i": 213,
+"shot": "a4_lines",
+"angle": "contract",
+"t": 494.97,
+"dur": 4.96,
+"texts": {
+"CONTRACT": 0.02,
+"CLAUDE · U.S. GOVERNMENT": 0.02,
+"SIGNED": 0.02,
+"SINCE 2024": 2.22
+}
+},
+{
+"i": 214,
+"shot": "a4_lines",
+"angle": "first_badge",
+"t": 499.93,
+"dur": 2.26,
+"texts": {
+"SECURITY BADGE": 0.02,
+"CLAUDE": 0.02,
+"U.S. GOVERNMENT": 0.02
+}
+},
+{
+"i": 215,
+"shot": "a4_lines",
+"angle": "classified_desk",
+"t": 502.19,
+"dur": 1.08,
+"texts": {
+"RESTRICTED": 0.02,
+"CLAUDE": 0.22,
+"Ready.": 0.62
+}
+},
+{
+"i": 216,
+"shot": "a4_lines",
+"angle": "badge_door",
+"t": 503.27,
+"dur": 2.31,
+"texts": {
+"CLASSIFIED": 0.02
+}
+},
+{
+"i": 217,
+"shot": "a4_lines",
+"angle": "red_lines",
+"t": 505.58,
+"dur": 1.8,
+"texts": {
+"CONTRACT": 0.02,
+"CLAUDE · U.S. GOVERNMENT": 0.02,
+"SIGNED": 0.02
+}
+},
+{
+"i": 218,
+"shot": "a4_lines",
+"angle": "camera_crowd",
+"t": 507.38,
+"dur": 2.46,
+"texts": {}
+},
+{
+"i": 219,
+"shot": "a4_lines",
+"angle": "drone",
+"t": 509.84,
+"dur": 3.42,
+"texts": {
+"NO PILOT": 0.62
+}
+},
+{
+"i": 220,
+"shot": "a4_lines",
+"angle": "empty_chair",
+"t": 513.26,
+"dur": 1.94,
+"texts": {
+"NO HUMAN": 0.82
+}
+},
+{
+"i": 221,
+"shot": "a4_raid",
+"angle": "paper_slide",
+"t": 515.2,
+"dur": 3.36,
+"texts": {
+"WALL STREET JOURNAL": 0.02,
+"FEBRUARY 2026": 0.22,
+"WALL STREET JOURNAL · NEWSPAPER": 1.02
+}
+},
+{
+"i": 222,
+"shot": "a4_raid",
+"angle": "map_ven2",
+"t": 518.56,
+"dur": 0.86,
+"texts": {
+"CARIBBEAN SEA": 0.02
+}
+},
+{
+"i": 223,
+"shot": "a4_raid",
+"angle": "map_ven",
+"t": 519.42,
+"dur": 3.94,
+"texts": {
+"CARIBBEAN SEA": 0.02,
+"REPORTED": 0.82,
+"VENEZUELA": 1.02
+}
+},
+{
+"i": 224,
+"shot": "a4_raid",
+"angle": "contractor",
+"t": 523.36,
+"dur": 1.94,
+"texts": {
+"CARIBBEAN SEA": 0.02,
+"PALANTIR": 1.22
+}
+},
+{
+"i": 225,
+"shot": "a4_raid",
+"angle": "question_tag",
+"t": 525.3,
+"dur": 3.02,
+"texts": {
+"CARIBBEAN SEA": 0.02,
+"HOW? UNKNOWN": 0.22
+}
+},
+{
+"i": 226,
+"shot": "a4_raid",
+"angle": "no_comment",
+"t": 528.32,
+"dur": 1.87,
+"texts": {
+"ANTHROPIC": 0.02,
+"NO COMMENT": 0.02
+}
+},
+{
+"i": 227,
+"shot": "a4_demand",
+"angle": "table_long",
+"t": 530.19,
+"dur": 1.46,
+"texts": {
+"FEBRUARY 24, 2026": 0.22
+}
+},
+{
+"i": 228,
+"shot": "a4_demand",
+"angle": "new_contract",
+"t": 531.65,
+"dur": 3.6,
+"texts": {
+"CONTRACT": 0.02,
+"CLAUDE · U.S. GOVERNMENT": 0.02,
+"ANY LAWFUL USE": 0.02,
+"SIGNED": 0.02
+}
+},
+{
+"i": 229,
+"shot": "a4_demand",
+"angle": "hegseth",
+"t": 535.25,
+"dur": 2.24,
+"texts": {
+"PETE HEGSETH": 0.22,
+"DEFENSE SECRETARY": 0.42
+}
+},
+{
+"i": 230,
+"shot": "a4_demand",
+"angle": "hegseth_stand",
+"t": 537.49,
+"dur": 1.46,
+"texts": {}
+},
+{
+"i": 231,
+"shot": "a4_demand",
+"angle": "scissors",
+"t": 538.95,
+"dur": 1.26,
+"texts": {
+"CHIPS": 0.02,
+"CLOUD": 0.02,
+"ANTHROPIC": 0.02,
+"DATA": 0.02,
+"POWER": 0.02
+}
+},
+{
+"i": 232,
+"shot": "a4_demand",
+"angle": "letter",
+"t": 540.21,
+"dur": 4.08,
+"texts": {
+"FEBRUARY 26, 2026": 0.22
+}
+},
+{
+"i": 233,
+"shot": "a4_demand",
+"angle": "quote_dario",
+"t": 544.29,
+"dur": 2.12,
+"texts": {}
+},
+{
+"i": 234,
+"shot": "a4_side",
+"angle": "reverse",
+"t": 546.41,
+"dur": 2.06,
+"texts": {
+"PENTAGON OFFICIAL": 0.22
+}
+},
+{
+"i": 235,
+"shot": "a4_side",
+"angle": "law_book",
+"t": 548.47,
+"dur": 2.96,
+"texts": {
+"CONTRACT": 0.02,
+"CLAUDE · U.S. GOVERNMENT": 0.02,
+"SIGNED": 0.02,
+"LAW": 0.82,
+"POLICIES": 1.82
+}
+},
+{
+"i": 236,
+"shot": "a4_side",
+"angle": "official_point",
+"t": 551.43,
+"dur": 1.72,
+"texts": {}
+},
+{
+"i": 237,
+"shot": "a4_side",
+"angle": "quote_pentagon",
+"t": 553.15,
+"dur": 2.02,
+"texts": {}
+},
+{
+"i": 238,
+"shot": "a4_side",
+"angle": "official_flags",
+"t": 555.17,
+"dur": 2.1,
+"texts": {}
+},
+{
+"i": 239,
+"shot": "a4_side",
+"angle": "flag_room",
+"t": 557.27,
+"dur": 1.88,
+"texts": {}
+},
+{
+"i": 240,
+"shot": "a4_side",
+"angle": "chain",
+"t": 559.15,
+"dur": 3.26,
+"texts": {
+"SUPPLIER": 0.02
+}
+},
+{
+"i": 241,
+"shot": "a4_side",
+"angle": "contract_clean",
+"t": 562.41,
+"dur": 1.26,
+"texts": {
+"CONTRACT": 0.02,
+"CLAUDE · U.S. GOVERNMENT": 0.02,
+"SIGNED": 0.02
+}
+},
+{
+"i": 242,
+"shot": "a4_trump",
+"angle": "phone_post",
+"t": 563.67,
+"dur": 3.58,
+"texts": {
+"FEBRUARY 27": 0.22
+}
+},
+{
+"i": 243,
+"shot": "a4_trump",
+"angle": "white_house",
+"t": 567.25,
+"dur": 4.92,
+"texts": {
+"PRESIDENT DONALD TRUMP": 0.02
+}
+},
+{
+"i": 244,
+"shot": "a4_trump",
+"angle": "post_quote",
+"t": 572.17,
+"dur": 2.39,
+"texts": {
+"We don": 0.22,
+"We don't need i": 0.42,
+"We don't need it, we": 0.62,
+"don'": 0.62,
+"don't want it,": 0.82,
+"don't want it, and will": 1.02,
+"not do bu": 1.22,
+"not do business wit": 1.42,
+"not do business with": 1.62,
+"them ag": 1.62,
+"them again!": 1.82
+}
+},
+{
+"i": 245,
+"shot": "a4_trump",
+"angle": "file",
+"t": 574.56,
+"dur": 2.72,
+"texts": {
+"ANTHROPIC": 0.02,
+"MARCH 5, 2026": 0.22
+}
+},
+{
+"i": 246,
+"shot": "a4_trump",
+"angle": "stamp_risk",
+"t": 577.28,
+"dur": 3.42,
+"texts": {
+"ANTHROPIC": 0.02,
+"SUPPLY CHAIN RISK": 0.82
+}
+},
+{
+"i": 247,
+"shot": "a4_trump",
+"angle": "file_drawer",
+"t": 580.7,
+"dur": 3.46,
+"texts": {
+"ANTHROPIC": 0.02,
+"SUPPLY CHAIN RISK": 0.02,
+"FIRST AMERICAN COMPANY": 2.22
+}
+},
+{
+"i": 248,
+"shot": "a4_trump",
+"angle": "hegseth_post",
+"t": 584.16,
+"dur": 2.3,
+"texts": {
+"THE PENTAGON": 0.22
+}
+},
+{
+"i": 249,
+"shot": "a4_trump",
+"angle": "deadline",
+"t": 586.46,
+"dur": 1.31,
+"texts": {
+"AUGUST 2026": 0.02,
+"1": 0.02,
+"2": 0.02,
+"3": 0.02,
+"4": 0.02,
+"5": 0.02,
+"6": 0.02,
+"7": 0.02,
+"8": 0.02,
+"9": 0.02,
+"10": 0.02,
+"11": 0.02,
+"12": 0.02,
+"13": 0.02,
+"14": 0.02,
+"15": 0.02,
+"16": 0.02,
+"17": 0.02,
+"18": 0.02,
+"19": 0.02,
+"20": 0.02,
+"21": 0.02,
+"22": 0.02,
+"23": 0.02,
+"24": 0.02,
+"25": 0.02,
+"26": 0.02,
+"27": 0.02,
+"28": 0.02,
+"29": 0.02,
+"30": 0.02,
+"31": 0.02,
+"LATE AUGUST": 0.42
+}
+},
+{
+"i": 250,
+"shot": "a4_court",
+"angle": "court_again",
+"t": 587.77,
+"dur": 2.72,
+"texts": {
+"⚖": 0.02,
+"MARCH 26, 2026": 0.22,
+"ANTHROPIC": 0.62,
+"RITA LIN": 2.02
+}
+},
+{
+"i": 251,
+"shot": "a4_court",
+"angle": "judge_lin",
+"t": 590.49,
+"dur": 0.68,
+"texts": {
+"⚖": 0.02,
+"RITA LIN": 0.02
+}
+},
+{
+"i": 252,
+"shot": "a4_court",
+"angle": "stamp_blocked",
+"t": 591.17,
+"dur": 3.08,
+"texts": {
+"ANTHROPIC": 0.02,
+"SUPPLY CHAIN RISK": 0.02,
+"BLOCKED": 0.62
+}
+},
+{
+"i": 253,
+"shot": "a4_court",
+"angle": "quote_lin",
+"t": 594.25,
+"dur": 1.49,
+"texts": {
+"⚖": 0.02
+}
+},
+{
+"i": 254,
+"shot": "a4_court",
+"angle": "calendar_week",
+"t": 595.74,
+"dur": 1.55,
+"texts": {
+"MAR": 0.02,
+"26": 0.02,
+"27": 0.22,
+"28": 0.42,
+"29": 0.62,
+"30": 0.82,
+"31": 1.02,
+"APR": 1.22,
+"1": 1.22,
+"2": 1.42
+}
+},
+{
+"i": 255,
+"shot": "a4_mythos",
+"angle": "cage",
+"t": 597.29,
+"dur": 2.16,
+"texts": {
+"MYTHOS": 0.02,
+"APRIL 2026": 0.02
+}
+},
+{
+"i": 256,
+"shot": "a4_mythos",
+"angle": "cage_lock",
+"t": 599.45,
+"dur": 3.06,
+"texts": {}
+},
+{
+"i": 257,
+"shot": "a4_mythos",
+"angle": "mythos_label",
+"t": 602.51,
+"dur": 1.66,
+"texts": {
+"MYTHOS": 0.02
+}
+},
+{
+"i": 258,
+"shot": "a4_mythos",
+"angle": "badges",
+"t": 604.17,
+"dur": 3.52,
+"texts": {
+"MYTHOS": 0.02
+}
+},
+{
+"i": 259,
+"shot": "a4_mythos",
+"angle": "holes",
+"t": 607.69,
+"dur": 2.57,
+"texts": {}
+},
+{
+"i": 260,
+"shot": "a4_seriesH",
+"angle": "board_h",
+"t": 610.26,
+"dur": 2.98,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"ANTHROPIC": 0.02,
+"$": 0.02,
+"3": 0.02,
+"8": 0.02,
+"0": 0.02,
+"B": 0.02,
+"MAY 2026": 0.22
+}
+},
+{
+"i": 261,
+"shot": "a4_seriesH",
+"angle": "cheque_h",
+"t": 613.24,
+"dur": 2.41,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"PAY TO: ANTHROPIC": 0.02,
+"$65,000,000,000": 0.02
+}
+},
+{
+"i": 262,
+"shot": "a4_seriesH",
+"angle": "value_965",
+"t": 615.655,
+"dur": 1.75,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"$": 0.02,
+"3": 0.02,
+"8": 0.02,
+"0": 0.02,
+"B": 0.02,
+"6": 0.22,
+"U": 0.22,
+".": 0.22,
+"1": 0.22,
+"9": 0.42,
+"4": 0.42,
+"F": 0.42,
+"5": 0.62,
+"E": 0.62
+}
+},
+{
+"i": 263,
+"shot": "a4_seriesH",
+"angle": "press_h",
+"t": 617.41,
+"dur": 2.63,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"ANTHROPIC": 0.02,
+"ANTHROPIC SAYS": 0.02
+}
+},
+{
+"i": 264,
+"shot": "a4_seriesH",
+"angle": "dial_47",
+"t": 620.04,
+"dur": 1.74,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"$27B": 0.02,
+"PER YEAR": 0.02,
+"$47B": 0.22,
+"ANTHROPIC'S FIGURES": 0.22
+}
+},
+{
+"i": 265,
+"shot": "a4_seriesH",
+"angle": "trillion_door",
+"t": 621.78,
+"dur": 1.91,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"ANTHROPIC": 0.02,
+"$": 0.02,
+"9": 0.02,
+"6": 0.02,
+"5": 0.02,
+"B": 0.02,
+"$1 TRILLION": 0.02
+}
+},
+{
+"i": 266,
+"shot": "a5_card",
+"angle": "tower_card",
+"t": 623.69,
+"dur": 2.43,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02
+}
+},
+{
+"i": 267,
+"shot": "a5_filing",
+"angle": "mailbox",
+"t": 626.12,
+"dur": 3.18,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"MAIL": 0.02,
+"CONFIDENTIAL": 0.02,
+"JUNE 1, 2026": 0.22
+}
+},
+{
+"i": 268,
+"shot": "a5_filing",
+"angle": "stock_paper",
+"t": 629.3,
+"dur": 2.34,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"SHARE": 0.02
+}
+},
+{
+"i": 269,
+"shot": "a5_summer",
+"angle": "calendar_9jun",
+"t": 631.64,
+"dur": 1.08,
+"texts": {
+"JUNE": 0.02,
+"1": 0.02,
+"2": 0.22,
+"6": 0.42,
+"8": 0.62,
+"9": 0.82
+}
+},
+{
+"i": 270,
+"shot": "a5_summer",
+"angle": "fable_launch",
+"t": 632.72,
+"dur": 3.93,
+"texts": {
+"S": 0.02,
+"Y": 0.02,
+"6": 0.02,
+"U": 0.02,
+".": 0.02,
+"G": 0.02,
+"E": 0.02,
+"V": 0.02,
+"Q": 0.02,
+"W": 0.02,
+"A": 0.02,
+"5": 0.02,
+"1": 0.02,
+"T": 0.02,
+"F": 0.22,
+"B": 0.22,
+"L": 0.22,
+"0": 0.22,
+"7": 0.22,
+"3": 0.22,
+"I": 0.22,
+"C": 0.22,
+"Z": 0.22,
+"·": 0.42,
+"8": 0.42,
+"R": 0.42,
+"4": 0.62
+}
+},
+{
+"i": 271,
+"shot": "a5_summer",
+"angle": "calendar_12",
+"t": 636.65,
+"dur": 2.42,
+"texts": {
+"JUNE": 0.02,
+"9": 0.02,
+"10": 0.42,
+"11": 0.62,
+"12": 0.82
+}
+},
+{
+"i": 272,
+"shot": "a5_summer",
+"angle": "stamp_export",
+"t": 639.07,
+"dur": 3.44,
+"texts": {
+"NEWEST MODELS": 0.02,
+"EXPORT CONTROLS": 0.22
+}
+},
+{
+"i": 273,
+"shot": "a5_summer",
+"angle": "passport",
+"t": 642.51,
+"dur": 3.12,
+"texts": {
+"PASSPORT": 0.02,
+"?": 0.42
+}
+},
+{
+"i": 274,
+"shot": "a5_summer",
+"angle": "screens_dark",
+"t": 645.63,
+"dur": 2.22,
+"texts": {
+"F": 0.02,
+"A": 0.02,
+"B": 0.02,
+"L": 0.02,
+"E": 0.02,
+"5": 0.02,
+"·": 0.02,
+"V": 0.02,
+"I": 0.02
+}
+},
+{
+"i": 275,
+"shot": "a5_summer",
+"angle": "critics",
+"t": 647.85,
+"dur": 1.99,
+"texts": {
+"FABLE 5": 0.02,
+"LIVE": 0.02,
+"DEBATE": 0.02
+}
+},
+{
+"i": 276,
+"shot": "a5_summer",
+"angle": "hype_card",
+"t": 649.84,
+"dur": 1.25,
+"texts": {
+"FABLE 5": 0.02,
+"LIVE": 0.02,
+"DEBATE": 0.02,
+"CRITICS: \"HYPE\"": 0.02
+}
+},
+{
+"i": 277,
+"shot": "a5_summer",
+"angle": "screens_on",
+"t": 651.09,
+"dur": 2.52,
+"texts": {
+"JUNE": 0.02,
+"12": 0.02,
+"13": 0.22,
+"17": 0.42,
+"21": 0.62,
+"26": 0.82,
+"29": 1.02,
+"JULY": 1.22,
+"1": 1.22,
+"F": 2.22,
+"A": 2.22,
+"B": 2.22,
+"L": 2.22,
+"E": 2.22,
+"5": 2.22
+}
+},
+{
+"i": 278,
+"shot": "a5_breakout",
+"angle": "test_pen",
+"t": 653.61,
+"dur": 4.42,
+"texts": {
+"SUMMER 2026": 0.22
+}
+},
+{
+"i": 279,
+"shot": "a5_breakout",
+"angle": "two_releases",
+"t": 658.03,
+"dur": 2.42,
+"texts": {
+"ANTHROPIC": 0.02,
+"ANNOUNCEMENT": 0.02,
+"OPENAI": 0.02
+}
+},
+{
+"i": 280,
+"shot": "a5_breakout",
+"angle": "cable_creep",
+"t": 660.45,
+"dur": 2.4,
+"texts": {}
+},
+{
+"i": 281,
+"shot": "a5_breakout",
+"angle": "alarm",
+"t": 662.85,
+"dur": 3.28,
+"texts": {}
+},
+{
+"i": 282,
+"shot": "a5_breakout",
+"angle": "pause_sign",
+"t": 666.13,
+"dur": 2.22,
+"texts": {
+"PAUSED": 0.02
+}
+},
+{
+"i": 283,
+"shot": "a5_breakout",
+"angle": "coxon",
+"t": 668.35,
+"dur": 3.34,
+"texts": {
+"JACOB COXON": 0.22
+}
+},
+{
+"i": 284,
+"shot": "a5_breakout",
+"angle": "coxon_door",
+"t": 671.69,
+"dur": 1.52,
+"texts": {}
+},
+{
+"i": 285,
+"shot": "a5_breakout",
+"angle": "race_track",
+"t": 673.21,
+"dur": 1.6,
+"texts": {}
+},
+{
+"i": 286,
+"shot": "a5_breakout",
+"angle": "quote_coxon",
+"t": 674.81,
+"dur": 1.8,
+"texts": {}
+},
+{
+"i": 287,
+"shot": "a5_pentagon",
+"angle": "corridor",
+"t": 676.61,
+"dur": 0.54,
+"texts": {
+"OCTOBER 2026": 0.02
+}
+},
+{
+"i": 288,
+"shot": "a5_pentagon",
+"angle": "ruling_desk",
+"t": 677.15,
+"dur": 2.08,
+"texts": {
+"SUPPLY CHAIN RISK": 0.02,
+"BLOCKED": 0.02
+}
+},
+{
+"i": 289,
+"shot": "a5_pentagon",
+"angle": "oct_calendar",
+"t": 679.23,
+"dur": 2.68,
+"texts": {
+"OCTOBER": 0.02,
+"1": 0.02,
+"2": 0.02,
+"3": 0.02,
+"4": 0.02,
+"5": 0.02,
+"6": 0.02,
+"7": 0.02,
+"8": 0.02,
+"9": 0.02,
+"10": 0.02,
+"11": 0.02,
+"12": 0.02,
+"13": 0.02,
+"14": 0.02,
+"15": 0.02,
+"16": 0.02,
+"17": 0.02,
+"18": 0.02,
+"19": 0.02,
+"20": 0.02,
+"21": 0.02,
+"22": 0.02,
+"23": 0.02,
+"24": 0.02,
+"25": 0.02,
+"26": 0.02,
+"27": 0.02,
+"28": 0.02,
+"29": 0.02,
+"30": 0.02,
+"31": 0.02,
+"SEPTEMBER": 0.02
+}
+},
+{
+"i": 290,
+"shot": "a5_pentagon",
+"angle": "unplug",
+"t": 681.91,
+"dur": 2.34,
+"texts": {
+"CLAUDE": 0.02
+}
+},
+{
+"i": 291,
+"shot": "a5_pentagon",
+"angle": "bbc_desk",
+"t": 684.25,
+"dur": 3.72,
+"texts": {
+"BBC": 0.02,
+"NEWS": 0.02,
+"REPORTED BY THE BBC": 0.42
+}
+},
+{
+"i": 292,
+"shot": "a5_pentagon",
+"angle": "calendar_back",
+"t": 687.97,
+"dur": 2.46,
+"texts": {
+"THIS WEEK": 0.02,
+"MON": 0.02,
+"TUE": 0.02,
+"WED": 0.02,
+"THU": 0.02,
+"STOPPED": 0.02,
+"FRI": 0.02,
+"SAT": 0.02,
+"SUN": 0.02,
+"THE WEEK BEFORE": 0.22,
+"IN": 0.22,
+"USE": 0.22
+}
+},
+{
+"i": 293,
+"shot": "a5_pentagon",
+"angle": "map_iran",
+"t": 690.43,
+"dur": 2.33,
+"texts": {
+"THE GULF": 0.02,
+"IRAN": 0.02,
+"REPORTED": 0.22
+}
+},
+{
+"i": 294,
+"shot": "a5_books",
+"angle": "prospectus",
+"t": 692.76,
+"dur": 2.82,
+"texts": {
+"ANTHROPIC": 0.02,
+"PROSPECTUS": 0.02,
+"IPO FILING": 0.02,
+"OCTOBER 26, 2026": 0.22
+}
+},
+{
+"i": 295,
+"shot": "a5_books",
+"angle": "book_open",
+"t": 695.58,
+"dur": 1.42,
+"texts": {
+"SALES": 0.02,
+"LOSS": 0.02,
+"ANTHROPIC": 0.02,
+"PROSPECTUS": 0.02
+}
+},
+{
+"i": 296,
+"shot": "a5_books",
+"angle": "calendar_9",
+"t": 697.0,
+"dur": 3.2,
+"texts": {
+"JAN": 0.02,
+"2026": 0.02,
+"FEB": 0.02,
+"MAR": 0.02,
+"APR": 0.02,
+"MAY": 0.02,
+"JUN": 0.02,
+"JUL": 0.02,
+"AUG": 0.02,
+"SEP": 0.02,
+"JAN TO SEP 2026": 1.22
+}
+},
+{
+"i": 297,
+"shot": "a5_books",
+"angle": "sales_col",
+"t": 700.2,
+"dur": 2.45,
+"texts": {
+"SALES": 0.02,
+"$33.24B": 0.42,
+"NINE MONTHS": 0.62
+}
+},
+{
+"i": 298,
+"shot": "a5_books",
+"angle": "bar_up",
+"t": 702.65,
+"dur": 2.44,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"I": 0.02,
+"P": 0.02,
+"O": 0.02,
+"F": 0.02,
+"L": 0.02,
+"N": 0.02,
+"G": 0.02,
+"2025": 0.02,
+"2026": 0.02,
+"~1,200%": 0.62
+}
+},
+{
+"i": 299,
+"shot": "a5_books",
+"angle": "loss_col",
+"t": 705.085,
+"dur": 1.86,
+"texts": {
+"SALES": 0.02,
+"$33.24B": 0.02,
+"NINE MONTHS": 0.02,
+"LOSS": 0.02,
+"-$104B": 0.22
+}
+},
+{
+"i": 300,
+"shot": "a5_books",
+"angle": "pencil_far",
+"t": 706.94,
+"dur": 1.96,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"I": 0.02,
+"P": 0.02,
+"O": 0.02,
+"F": 0.02,
+"L": 0.02,
+"N": 0.02,
+"G": 0.02,
+"LOSS": 0.02
+}
+},
+{
+"i": 301,
+"shot": "a5_books",
+"angle": "pencil",
+"t": 708.9,
+"dur": 1.2,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"LOSS": 0.02,
+"INK": 0.02,
+"PENCIL": 0.02,
+"~$94B ON PAPER": 0.02
+}
+},
+{
+"i": 302,
+"shot": "a5_books",
+"angle": "ious",
+"t": 710.1,
+"dur": 2.12,
+"texts": {
+"IOU": 0.02,
+"VALUE": 0.02
+}
+},
+{
+"i": 303,
+"shot": "a5_books",
+"angle": "iou_turn",
+"t": 712.22,
+"dur": 3.32,
+"texts": {
+"IOU": 0.02,
+"SHARE": 0.42
+}
+},
+{
+"i": 304,
+"shot": "a5_books",
+"angle": "ious_up",
+"t": 715.54,
+"dur": 1.9,
+"texts": {
+"IOU": 0.02,
+"VALUE": 0.02,
+"WORTH MORE": 1.02
+}
+},
+{
+"i": 305,
+"shot": "a5_books",
+"angle": "ledger_cost",
+"t": 717.44,
+"dur": 1.75,
+"texts": {
+"SALES": 0.02,
+"WAGES": 0.02,
+"COST": 0.02
+}
+},
+{
+"i": 306,
+"shot": "a5_books",
+"angle": "analyst_shrug",
+"t": 719.19,
+"dur": 3.45,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"I": 0.02,
+"P": 0.02,
+"O": 0.02,
+"F": 0.02,
+"L": 0.02,
+"N": 0.02,
+"G": 0.02
+}
+},
+{
+"i": 307,
+"shot": "a5_votes",
+"angle": "ballot",
+"t": 722.64,
+"dur": 2.62,
+"texts": {
+"VOTES": 0.02
+}
+},
+{
+"i": 308,
+"shot": "a5_votes",
+"angle": "buyers",
+"t": 725.26,
+"dur": 2.26,
+"texts": {
+"VOTES": 0.02,
+"SHARES, NOT CONTROL": 1.22
+}
+},
+{
+"i": 309,
+"shot": "a5_votes",
+"angle": "gold_share",
+"t": 727.52,
+"dur": 1.65,
+"texts": {
+"FOUNDERS": 0.02,
+"VOTES": 0.02
+}
+},
+{
+"i": 310,
+"shot": "a5_votes",
+"angle": "half",
+"t": 729.172,
+"dur": 2.43,
+"texts": {
+"2.3%": 0.02,
+"FOUNDERS' VOTES": 0.02,
+"HALF": 0.02,
+"14.0%": 0.22,
+"25.7%": 0.42,
+"37.4%": 0.62,
+"49.1%": 0.82,
+"50.1%": 1.02
+}
+},
+{
+"i": 311,
+"shot": "a5_ipo",
+"angle": "tower_eve",
+"t": 731.6,
+"dur": 1.71,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"NOVEMBER 18, 2026": 0.22
+}
+},
+{
+"i": 312,
+"shot": "a5_ipo",
+"angle": "sticker_slap",
+"t": 733.307,
+"dur": 2.86,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"PRICE": 0.02,
+"$83": 0.02
+}
+},
+{
+"i": 313,
+"shot": "a5_ipo",
+"angle": "share_stack",
+"t": 736.17,
+"dur": 2.51,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"PRICE": 0.02,
+"$83": 0.02,
+"980 MILLION SHARES": 0.02
+}
+},
+{
+"i": 314,
+"shot": "a5_ipo",
+"angle": "cash_mountain",
+"t": 738.68,
+"dur": 2.7,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"$81.3 BILLION": 0.02
+}
+},
+{
+"i": 315,
+"shot": "a5_ipo",
+"angle": "record",
+"t": 741.38,
+"dur": 2.17,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"RECORD": 0.02
+}
+},
+{
+"i": 316,
+"shot": "a5_open",
+"angle": "split_day",
+"t": 743.55,
+"dur": 3.36,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"PRICE": 0.02,
+"$83": 0.02,
+"BAN AI THAT": 0.02,
+"BUILDS AI": 0.02,
+"SAN FRANCISCO": 0.22,
+"NEW YORK, 11:50 AM": 0.82
+}
+},
+{
+"i": 317,
+"shot": "a5_open",
+"angle": "board_111",
+"t": 746.906,
+"dur": 1.87,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"T": 0.02,
+"W": 0.02,
+"4": 0.02,
+"2": 0.02,
+"1": 0.02,
+"PRICE": 0.02,
+"$83": 0.02,
+"R": 0.22,
+"M": 0.22,
+"X": 0.22,
+"I": 0.22,
+"V": 0.22,
+"8": 0.42,
+".": 0.42,
+"P": 0.42,
+"G": 0.62,
+"F": 0.62,
+"E": 0.82,
+"5": 1.02,
+"0": 1.22
+}
+},
+{
+"i": 318,
+"shot": "a5_open",
+"angle": "value_2t",
+"t": 748.78,
+"dur": 1.43,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"1": 0.02,
+".": 0.02,
+"5": 0.02,
+"0": 0.02,
+"PRICE": 0.02,
+"$83": 0.02,
+"ABOUT $2 TRILLION": 0.02
+}
+},
+{
+"i": 319,
+"shot": "a5_open",
+"angle": "protest",
+"t": 750.21,
+"dur": 4.4,
+"texts": {
+"BAN AI THAT": 0.02,
+"BUILDS AI": 0.02,
+"100+ PROTESTERS": 3.22
+}
+},
+{
+"i": 320,
+"shot": "a5_open",
+"angle": "placard",
+"t": 754.61,
+"dur": 2.48,
+"texts": {
+"BAN AI THAT": 0.02,
+"BUILDS AI": 0.02
+}
+},
+{
+"i": 321,
+"shot": "a5_open",
+"angle": "signers",
+"t": 757.09,
+"dur": 0.66,
+"texts": {}
+},
+{
+"i": 322,
+"shot": "a5_open",
+"angle": "statement",
+"t": 757.75,
+"dur": 3.88,
+"texts": {
+"STATEMENT": 0.02,
+"SIGNED:": 0.02,
+"MORE THAN 90": 0.22
+}
+},
+{
+"i": 323,
+"shot": "a5_open",
+"angle": "pledge_fade",
+"t": 761.63,
+"dur": 3.02,
+"texts": {
+"OUR SAFETY PLEDGE": 0.02,
+"NO TRAINING WITHOUT": 0.02,
+"SAFEGUARDS FIRST": 0.02,
+"THEY SAY": 0.22
+}
+},
+{
+"i": 324,
+"shot": "a5_open",
+"angle": "statement_quote",
+"t": 764.65,
+"dur": 1.74,
+"texts": {
+"STATEMENT": 0.02
+}
+},
+{
+"i": 325,
+"shot": "a5_open",
+"angle": "statement_hand",
+"t": 766.39,
+"dur": 1.38,
+"texts": {
+"ANTHROPIC IS NOT A SAFE AI COMPANY.": 0.02
+}
+},
+{
+"i": 326,
+"shot": "a5_open",
+"angle": "no_comment",
+"t": 767.77,
+"dur": 1.4,
+"texts": {
+"BAN AI THAT": 0.02,
+"BUILDS AI": 0.02,
+"ANTHROPIC: NO COMMENT": 0.02
+}
+},
+{
+"i": 327,
+"shot": "a5_close",
+"angle": "close_board",
+"t": 769.17,
+"dur": 2.78,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"1": 0.02,
+".": 0.02,
+"5": 0.02,
+"0": 0.02,
+"PRICE": 0.02,
+"$83": 0.02,
+"CLOSE": 0.22,
+"T": 1.22,
+"W": 1.22,
+"4": 1.22,
+"2": 1.22,
+"Z": 1.42,
+"X": 1.42,
+"P": 1.42,
+"G": 1.42,
+"Q": 1.42,
+"9": 1.62,
+"7": 1.62,
+"K": 1.62,
+"B": 1.62,
+"V": 1.82,
+"M": 1.82,
+"E": 2.22
+}
+},
+{
+"i": 328,
+"shot": "a5_close",
+"angle": "share_pile2",
+"t": 771.95,
+"dur": 2.4,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"SHARE": 0.02,
+"EVERY SHARE": 0.62,
+"+ OPTIONS": 1.22
+}
+},
+{
+"i": 329,
+"shot": "a5_close",
+"angle": "value_18t",
+"t": 774.355,
+"dur": 2.17,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"9": 0.02,
+"7": 0.02,
+".": 0.02,
+"1": 0.02,
+"PRICE": 0.02,
+"$83": 0.02,
+"ABOUT $1.8 TRILLION": 0.02
+}
+},
+{
+"i": 330,
+"shot": "a5_close",
+"angle": "seven",
+"t": 776.53,
+"dur": 2.22,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"~$23 BILLION": 0.42
+}
+},
+{
+"i": 331,
+"shot": "a5_close",
+"angle": "gold_tags",
+"t": 778.75,
+"dur": 2.27,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"~$23 BILLION": 0.02
+}
+},
+{
+"i": 332,
+"shot": "a5_close",
+"angle": "blank_flash",
+"t": 781.02,
+"dur": 2.76,
+"texts": {
+"2020": 0.22
+}
+},
+{
+"i": 333,
+"shot": "a5_close",
+"angle": "worry_card",
+"t": 783.78,
+"dur": 1.38,
+"texts": {
+"A WORRY": 0.02
+}
+},
+{
+"i": 334,
+"shot": "a5_today",
+"angle": "tower_grey",
+"t": 785.16,
+"dur": 2.12,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"T": 0.02,
+"W": 0.02,
+"4": 0.02,
+"2": 0.02,
+"PRICE": 0.02,
+"$83": 0.02,
+"3": 0.22,
+"C": 0.22,
+"NOVEMBER 24, 2026": 0.22,
+"L": 0.42,
+"Q": 0.42,
+"8": 0.42,
+"M": 0.42,
+"R": 0.62,
+"X": 0.62,
+"I": 0.62,
+"1": 0.62,
+"Z": 0.82,
+"P": 0.82,
+"G": 0.82
+}
+},
+{
+"i": 335,
+"shot": "a5_today",
+"angle": "calendar_5",
+"t": 787.28,
+"dur": 2.04,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"NOV": 0.02,
+"19": 0.02,
+"21": 0.42,
+"22": 0.62,
+"23": 0.82,
+"24": 1.22
+}
+},
+{
+"i": 336,
+"shot": "a5_today",
+"angle": "board_82",
+"t": 789.32,
+"dur": 2.92,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"3": 0.02,
+"T": 0.02,
+"C": 0.02,
+"2": 0.02,
+"PRICE": 0.02,
+"$83": 0.02,
+"8": 0.22,
+"X": 0.22,
+"I": 0.22,
+"1": 0.22,
+"V": 0.22,
+".": 0.42,
+"K": 0.42,
+"7": 0.62
+}
+},
+{
+"i": 337,
+"shot": "a5_today",
+"angle": "value_15t",
+"t": 792.245,
+"dur": 2.95,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"8": 0.02,
+"2": 0.02,
+".": 0.02,
+"7": 0.02,
+"PRICE": 0.02,
+"$83": 0.02,
+"NOVEMBER 24, 2026": 0.02
+}
+},
+{
+"i": 338,
+"shot": "a5_today",
+"angle": "sell_slip",
+"t": 795.19,
+"dur": 2.66,
+"texts": {
+"SELL": 0.02,
+"3,378,378": 0.02,
+"SHARES": 0.02,
+"PLANNED": 0.42,
+"EACH": 0.82
+}
+},
+{
+"i": 339,
+"shot": "a5_today",
+"angle": "slip_value",
+"t": 797.855,
+"dur": 2.39,
+"texts": {
+"SELL": 0.02,
+"3,378,378": 0.02,
+"SHARES": 0.02,
+"~$280 MILLION": 0.22
+}
+},
+{
+"i": 340,
+"shot": "a5_today",
+"angle": "banks",
+"t": 800.25,
+"dur": 1.78,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"ANT": 0.02,
+"8": 0.02,
+"2": 0.02,
+".": 0.02,
+"7": 0.02
+}
+},
+{
+"i": 341,
+"shot": "a5_today",
+"angle": "analyst_signs",
+"t": 802.03,
+"dur": 2.78,
+"texts": {
+"ANT ▲": 0.02,
+"MKT ▼": 0.02,
+"IDX ▲": 0.02,
+"TECH ▼": 0.02,
+"BOND ▲": 0.02,
+"USD ▼": 0.02,
+"ANT": 0.02,
+"8": 0.02,
+"2": 0.02,
+".": 0.02,
+"7": 0.02,
+"BUY": 0.02,
+"OUTPERFORM": 0.02
+}
+},
+{
+"i": 342,
+"shot": "end_pattern",
+"angle": "tag_string",
+"t": 804.81,
+"dur": 1.6,
+"texts": {
+"$ ???": 0.02,
+"$5B": 0.22,
+"$18B": 0.42,
+"$61.5B": 0.42,
+"$183B": 0.62,
+"$350B": 0.62,
+"$380B": 0.82,
+"$965B": 0.82,
+"$2T": 1.02,
+"$1.8T": 1.02,
+"$1.5T": 1.22
+}
+},
+{
+"i": 343,
+"shot": "end_pattern",
+"angle": "tag_q",
+"t": 806.41,
+"dur": 0.52,
+"texts": {
+"$ ???": 0.02,
+"$5B": 0.02
+}
+},
+{
+"i": 344,
+"shot": "end_pattern",
+"angle": "tag_q2",
+"t": 806.93,
+"dur": 2.3,
+"texts": {
+"$1.5T": 0.02,
+"$1.8T": 0.02,
+"$2T": 0.02,
+"$965B": 0.02,
+"$380B": 0.02,
+"$350B": 0.02,
+"$183B": 0.02,
+"$61.5B": 0.02,
+"$18B": 0.02,
+"$5B": 0.02,
+"$ ???": 0.02,
+"NO NUMBER": 1.02
+}
+},
+{
+"i": 345,
+"shot": "end_pattern",
+"angle": "stamps",
+"t": 809.23,
+"dur": 2.34,
+"texts": {
+"$5B": 0.02,
+"$18B": 0.02,
+"$61.5B": 0.02,
+"$183B": 0.02,
+"$350B": 0.02,
+"$380B": 0.02,
+"$965B": 0.02,
+"$2T": 0.02,
+"$1.8T": 0.02,
+"FRAUD": 0.22,
+"LAWSUIT": 0.42,
+"BLACKLISTED": 0.62,
+"BLOCKED": 1.02
+}
+},
+{
+"i": 346,
+"shot": "end_pattern",
+"angle": "stamp_black",
+"t": 811.57,
+"dur": 1.46,
+"texts": {
+"$ ???": 0.02,
+"$5B": 0.02,
+"$18B": 0.02,
+"$350B": 0.02,
+"$380B": 0.02,
+"$965B": 0.02,
+"FRAUD": 0.02,
+"LAWSUIT": 0.02,
+"BLACKLISTED": 0.02,
+"BLOCKED": 0.82
+}
+},
+{
+"i": 347,
+"shot": "end_pattern",
+"angle": "lawsuit_pile",
+"t": 813.03,
+"dur": 2.61,
+"texts": {
+"$ ???": 0.02,
+"$5B": 0.02,
+"$18B": 0.02,
+"$61.5B": 0.02,
+"$183B": 0.02,
+"$350B": 0.02,
+"$380B": 0.02,
+"$965B": 0.02,
+"FRAUD": 0.02,
+"LAWSUIT": 0.02,
+"BLACKLISTED": 0.02,
+"BLOCKED": 0.02
+}
+},
+{
+"i": 348,
+"shot": "end_pattern",
+"angle": "pencil_tags",
+"t": 815.64,
+"dur": 2.48,
+"texts": {
+"$965B": 0.02,
+"$2T": 0.02,
+"$1.8T": 0.02,
+"$1.8": 0.42,
+"$1": 0.62,
+"A GUESS": 0.62,
+"$1.": 1.02
+}
+},
+{
+"i": 349,
+"shot": "end_pattern",
+"angle": "ticker_tag",
+"t": 818.12,
+"dur": 1.39,
+"texts": {
+"J": 0.02,
+"7": 0.02,
+"K": 0.02,
+"B": 0.02,
+"ANT": 0.02,
+"8": 0.22,
+"3": 0.22,
+".": 0.22,
+"1": 0.22,
+"0": 0.22,
+"2": 0.62,
+"6": 0.62,
+"5": 0.62,
+"4": 1.02
+}
+},
+{
+"i": 350,
+"shot": "end_ftx",
+"angle": "orange_tag",
+"t": 819.51,
+"dur": 3.0,
+"texts": {
+"$500M": 0.02,
+"FTX'S STAKE": 0.42,
+"$1.3B": 2.82
+}
+},
+{
+"i": 351,
+"shot": "end_ftx",
+"angle": "estate_cart",
+"t": 822.51,
+"dur": 3.54,
+"texts": {
+"FTX ESTATE": 0.22,
+"~$1.3 BILLION": 1.82
+}
+},
+{
+"i": 352,
+"shot": "end_ftx",
+"angle": "value_now",
+"t": 826.05,
+"dur": 2.72,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"3": 0.02,
+"T": 0.02,
+"C": 0.02,
+"2": 0.02,
+"8": 0.22,
+"7": 0.22,
+"K": 0.22,
+"B": 0.22,
+"4": 0.22,
+".": 0.42,
+"P": 0.42,
+"0": 0.42,
+"NOVEMBER LOW": 0.62
+}
+},
+{
+"i": 353,
+"shot": "end_ftx",
+"angle": "two_tags_end",
+"t": 828.77,
+"dur": 3.99,
+"texts": {
+"$1.3B": 0.02,
+"$1.5 TRILLION": 0.02,
+"FTX ESTATE SALE": 0.42,
+"OVER 80 TIMES": 0.62,
+"$18B": 1.42,
+"END OF 2023": 2.42
+}
+},
+{
+"i": 354,
+"shot": "end_ticker",
+"angle": "brake_lever",
+"t": 832.76,
+"dur": 4.58,
+"texts": {
+"BRAKE": 0.02,
+"2022": 0.22
+}
+},
+{
+"i": 355,
+"shot": "end_ticker",
+"angle": "ticker_ant",
+"t": 837.34,
+"dur": 2.78,
+"texts": {
+"BRAKE": 0.02,
+"T": 0.02,
+"4": 0.02,
+"2": 0.02,
+"TICKER": 0.02,
+"2026": 0.22,
+"A": 1.02,
+"U": 1.02,
+"1": 1.02,
+"M": 1.22,
+"N": 1.42,
+"7": 1.42
+}
+},
+{
+"i": 356,
+"shot": "end_question",
+"angle": "sticker_push",
+"t": 840.12,
+"dur": 2.42,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"PRICE": 0.02,
+"$83": 0.02
+}
+},
+{
+"i": 357,
+"shot": "end_question",
+"angle": "value_end",
+"t": 842.54,
+"dur": 3.35,
+"texts": {
+"ANT ▲": 0.02,
+"TECH": 0.02,
+"NASDAQ": 0.02,
+"IPO": 0.02,
+"ANT": 0.02,
+"MKT ▲": 0.02,
+"8": 0.02,
+"2": 0.02,
+".": 0.02,
+"7": 0.02,
+"PRICE": 0.02,
+"$83": 0.02
+}
+}
+]

@@ -1,0 +1,13 @@
+{
+ "CHECK_COVER": {},
+ "CHECK_CONTACT": {
+  "host_ask": [],
+  "page_close_wide": []
+ },
+ "CHECK_ALIVE": {
+  "alive": []
+ },
+ "CHECK_LAYOUT": {
+  "layout": []
+ }
+}

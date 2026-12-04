@@ -17,7 +17,7 @@ const clRuleW = Math.max(clWAT('rule', clClue1), clClue1 + 1.21 + 0.6), clExp = 
 const CP = { x: 840, y: 930, H: 640 };
 // the host's clock (seconds): look to the box, step over, write, step back, arms folded on "the rule,", point + circle, finger up
 const clCK = { look: clClue1, st0: clClue1 + 0.04, st1: clClue1 + 0.27, w0: clClue1 + 0.29, w1: clClue1 + 1.17, b0: clClue1 + 1.21, b1: clRuleW - 0.03,
-  aim: clMoney - 0.03, circ: clMoney + 0.2, up: clMoney + 0.8, brow: clMoney + 1.3 };
+  aim: clMoney - 0.03, circ: clMoney + 0.2, up: clMoney + 0.8, brow: clMoney + 1.3, bob: clMoney + 1.62 };   // bob (30 Nov, Kai): a second little hop on his toes, finger still up, so the last 1.9 s are not still; settled by +0.35
 const clTXT = '1. THE RULE', clTX = 1060, clTY = 352, clTS = 54, clNIB_D = 195;              // the line in box 1; the host walks clNIB_D px left of the nib (his fist just clears his head)
 const clXW0 = 870, clPEN_L = 0.075, clHR = 0.037;                                         // where he starts writing; pen length, hand radius (x H)
 const clCIRC = [1612, 320, 112, 60];                                                  // the coral loop round the two bars
@@ -41,7 +41,7 @@ const clRotAbout = (o, p, a) => { const dx = p[0] - o.x, dy = p[1] - o.y; return
 function clHostState(c, tc) { const H = CP.H, x = clHostX(c, tc), mv = clMoving(tc), ph = (x - CP.x) / (180 * H / 400) * Math.PI;
   const tip = E((tc - (clCK.st1 - 0.12)) / 0.15) * (1 - E((tc - clCK.b0) / 0.2));     // up on his toes while he writes
   const sq = clSquash(tc, clCK.look) * clSquash(tc, clRuleW) * clSquash(tc, clCK.up), w = talkW(tc, VOICED), L = life(1, tc, w);
-  const bounce = tc >= clCK.up && tc < clCK.up + 0.35 ? -0.02 * H * Math.sin((tc - clCK.up) / 0.35 * Math.PI) : 0;
+  const bounce = [clCK.up, clCK.bob].reduce((s, b) => s + (tc >= b && tc < b + 0.35 ? -0.02 * H * Math.sin((tc - b) / 0.35 * Math.PI) : 0), 0);
   const o = { x, y: CP.y, H, f: 1, walk: mv ? ph : null, hop: (mv ? -Math.abs(Math.sin(ph)) * 0.022 * H : 0) - 0.045 * H * tip + bounce };
   const full = { ...o, rot: (o.rot || 0) + L.rot, syR: L.sy * sq };                       // what the rig will draw (hostFig adds life's sway and breath)
   // WRITE1: the fist placed so the pen's nib lands on the ink head
@@ -90,5 +90,5 @@ EVENT_BLOCKS.push((add, ev, S) => {
   add(clCK.b0 + 0.12, S.step, -22); add(clCK.b1, S.step, -22); add(clRuleW, 'quick-swoosh-accent', -22);   // steps back to his mark (feet land), turns to us, folds his arms
   add(clExp, S.pop, -14); add(clExp + 0.05, 'paper-flick', -24); add(clExp + 0.08, 'coins-clink', -18);                       // the $$$ tag pops on and swings
   add(clChips, S.write, -14); add(clChips + 0.42, 'coin-ding', -14); add(clMore2, S.write, -14); add(clMore2 + 0.42, 'coin-ding', -14);   // DATA / CHIPS bars, $ + label
-  add(clCK.aim + 0.05, 'quick-swoosh-accent', -22); add(clCK.circ, S.write, -12); add(clCK.up, 'sweep-small', -20);   // points, the circle, finger up
+  add(clCK.aim + 0.05, 'quick-swoosh-accent', -22); add(clCK.circ, S.write, -12); add(clCK.up, 'sweep-small', -20); add(clCK.bob + 0.33, S.step, -28);   // points, the circle, finger up; the bob lands
 });

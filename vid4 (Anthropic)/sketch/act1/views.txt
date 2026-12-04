@@ -1,0 +1,54 @@
+   0.60-   3.22  open_brake     page_wide      wide     page        the host's page, the host centre-left, the empty half of the page right; PushIn
+   3.22-   5.13  open_brake     lever_draw     medium   page        the host and the empty half-page; a brake lever sketches itself in
+   5.13-  10.97  open_brake     lever_pull     medium   page        the host grabs the lever with both mittens
+  10.97-  12.91  open_paradox   chat_doodle    insert   page        a chat window doodles itself in beside the lever
+  12.91-  15.39  open_paradox   lock_doodle    closeup  page        a padlock doodle snaps shut on the chat window
+  15.39-  16.87  open_paradox   race_doodle    medium   page        a doodled starting line; the host steps back from it
+  16.87-  19.35  open_paradox   page_corner    medium   page        the host flips the page corner; a calendar doodle: 2022, then 2026
+  19.35-  21.71  open_paradox   bell_doodle    closeup  page        a stock-market bell doodle rings with wobble lines
+  21.71-  22.95  open_question  host_close     closeup  page        the host leans in to the lens
+  22.95-  26.16  open_question  arrow_q        wide     page        the page: BRAKE, an arrow with a big ?, then the RECORD bell
+  26.16-  31.91  open_question  clue_boxes     medium   page        the host taps five empty boxes down the page edge
+  31.91-  34.29  title          title_page     wide     page        the title writes on across the page
+  34.29-  37.46  title          lab_peek       insert   page        the page corner lifts; under it, a research lab at night
+  37.46-  40.80  a1_dario       lab_desk       medium   lab         Dario at a desk of screens, chin on his fist; tag 2020
+  40.80-  43.26  a1_dario       name_tag       closeup  lab         Dario turns; name tags DARIO AMODEI and VP OF RESEARCH, OPENAI
+  43.26-  46.85  a1_dario       gpt_screen     insert   lab         a screen streams words on its own, faster and faster
+  46.85-  49.71  a1_dario       whiteboard     medium   lab         the whiteboard; two bars labelled DATA and COMPUTE grow
+  49.71-  51.59  a1_dario       bars_grow      closeup  lab         the DATA bar and the COMPUTE bar shoot up
+  51.59-  54.97  a1_dario       line_up        closeup  lab         a line climbs off the top of the board
+  54.97-  56.82  a1_dario       cash_rain      wide     lab         bills flutter down past the lab window
+  56.82-  58.74  a1_dario       worried        closeup  lab         Dario steps back, brow down, marker in hand
+  58.74-  61.77  a1_dario       scale_tip      medium   lab         a balance scale: a coin bag drops on one pan; a small tag SAFETY flies up
+  61.77-  65.80  a1_dario       cheque         insert   lab         a giant cheque slides across a table: $1,000,000,000, tag MICROSOFT
+  65.80-  69.08  a1_leave       boxes          wide     lab         seven desks; seven people pack boxes at once
+  69.08-  71.04  a1_leave       walk_out       wide     lab         they walk out in a line, boxes in arms
+  71.04-  74.18  a1_leave       mag_cover      insert   lab         a magazine drops onto a desk; tag FORTUNE · BUSINESS MAGAZINE
+  74.18-  76.60  a1_leave       mag_quote      closeup  lab         the page; the words STRATEGY AND CULTURE type on
+  76.60-  78.80  a1_leave       door           medium   lab         Dario last at the door, looking back once
+  78.80-  80.42  a1_leave       trust_card     closeup  lab         the quote card types on
+  80.42-  83.52  a1_found       office_in      wide     office      a bright, plant-filled office; the seven walk in with their boxes; tag JANUARY 2021
+  83.52-  86.02  a1_found       sign           closeup  office      letters write on across the wall: ANTHROPIC
+  86.02-  89.66  a1_found       siblings       medium   office      Dario and Daniela side by side; name tags DARIO · CEO and DANIELA · PRESIDENT
+  89.66-  91.52  a1_found       mission_pen    closeup  office      Dario writes MISSION into an open rulebook with his pen
+  91.52-  94.28  a1_found       rulebook       insert   office      a rulebook opens; the left page says PROFIT, the right says MISSION
+  94.28-  96.66  a1_found       scale_even     medium   office      a scale with a coin bag on one pan and a small globe on the other, level
+  96.66-  99.60  a1_seriesA     cheque_in      medium   office      an investor slides a cheque across the table; tag MAY 2021
+  99.60- 101.64  a1_seriesA     tallinn        medium   office      the investor smiles; name tag JAAN TALLINN, CO-FOUNDER OF SKYPE
+ 101.64- 104.99  a1_seriesA     cheque_cu      insert   office      the cheque: $124,000,000
+ 104.99- 106.88  a1_seriesA     slice_hand     closeup  office      the investor's hand lifts one slice out of a paper pie of the company
+ 106.88- 111.28  a1_seriesA     tag_close      closeup  office      the investor's notebook: a blank line next to VALUE
+ 111.28- 113.72  a1_seriesA     slices         wide     office      a company-shaped pie cut into slices; the host stands beside it
+ 113.72- 116.86  a1_seriesA     times          closeup  office      the slice's blank tag, a big ×, then every slice of the pie
+ 116.86- 119.07  a1_seriesA     tag_flip       closeup  office      the slice's price tag flips face down
+ 119.07- 122.01  a1_seriesB     exchange_wide  wide     exchange    a crypto exchange floor, walls of coin charts; tag APRIL 2022
+ 122.01- 123.55  a1_seriesB     big_cheque     insert   exchange    a giant cheque: $580,000,000
+ 123.55- 125.77  a1_seriesB     sbf            medium   exchange    a faceless silhouette signs it; name tag SAM BANKMAN-FRIED, FTX
+ 125.77- 128.48  a1_seriesB     coins          closeup  exchange    digital coins swap on a screen, like a currency booth
+ 128.48- 132.50  a1_seriesB     slice          medium   exchange    a pie chart of the cheque; a big slice turns orange: FTX $500M
+ 132.50- 133.98  a1_seriesB     handshake      medium   exchange    the silhouette shakes hands across the table
+ 133.98- 137.07  a1_seriesB     still_q        closeup  exchange    the notebook again: VALUE ___ , and a shrug doodled beside it
+ 137.07- 139.67  a1_clue        clue_page      medium   clue        the clue page, five boxes; the host with his marker at box 1
+ 139.67- 145.30  a1_clue        rule_doodle    closeup  clue        box 1: a doodle of the DATA and COMPUTE bars with a $ sign on each
+
+WARN open_paradox/lever_med: never on screen (the next view cuts in at once): left out

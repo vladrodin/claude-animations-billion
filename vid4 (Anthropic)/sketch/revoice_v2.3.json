@@ -1,0 +1,204 @@
+{
+ "_note": "Lines of script v2.3 (approved 30 Nov by watching the act sketches) whose words differ from the paid Kai takes in host/voice_kai/. Re-voice these on Kai drama-3 after the owner OKs the price.",
+ "bytes": 4045,
+ "lines": [
+  {
+   "id": "a1_seriesA_2",
+   "shot": "a1_seriesA",
+   "text": "In return, the investors get a slice of the company.",
+   "why": "changed"
+  },
+  {
+   "id": "a1_seriesA_5",
+   "shot": "a1_seriesA",
+   "text": "And Anthropic doesn't share the price of its slices.",
+   "why": "new"
+  },
+  {
+   "id": "a1_seriesB_2",
+   "shot": "a1_seriesB",
+   "text": "Most of it comes from FTX itself. For a young startup, FTX looks like a dream investor.",
+   "why": "changed"
+  },
+  {
+   "id": "a2_ftx_2",
+   "shot": "a2_ftx",
+   "text": "Its customers' money is missing: more than eight billion dollars, a US regulator estimates. Prosecutors say those deposits went to pay debts at Bankman-Fried's own trading firm.",
+   "why": "changed"
+  },
+  {
+   "id": "a2_google_1",
+   "shot": "a2_google",
+   "text": "In February 2023, help arrives. Google puts in three hundred million for about a tenth of the company, the Financial Times reports.",
+   "why": "changed"
+  },
+  {
+   "id": "a2_google_2",
+   "shot": "a2_google",
+   "text": "And that finally gives us a number. The New York Times says it could make Anthropic worth about five billion.",
+   "why": "changed"
+  },
+  {
+   "id": "a2_google_3",
+   "shot": "a2_google",
+   "text": "Wait. Ten slices at that price add up to about three billion, not five. The papers don't quite agree.",
+   "why": "changed"
+  },
+  {
+   "id": "a3_amazon_5",
+   "shot": "a3_amazon",
+   "text": "It's a package deal. Amazon puts money in, and Anthropic runs its AI on Amazon's computers and chips.",
+   "why": "new"
+  },
+  {
+   "id": "a3_amazon_6",
+   "shot": "a3_amazon",
+   "text": "A month later, Google commits up to two billion more. And according to the AI newsletter The Batch, Anthropic agrees to spend three billion on Google's cloud, over four years.",
+   "why": "new"
+  },
+  {
+   "id": "a3_amazon_7",
+   "shot": "a3_amazon",
+   "text": "Two landlords, one tenant.",
+   "why": "new"
+  },
+  {
+   "id": "a3_trust_2",
+   "shot": "a3_trust",
+   "text": "First, the basics: a board oversees the business and its CEO.",
+   "why": "changed"
+  },
+  {
+   "id": "a3_trust_4",
+   "shot": "a3_trust",
+   "text": "The trust's job, Anthropic says, is to keep the focus on the long-term benefit of humanity.",
+   "why": "new"
+  },
+  {
+   "id": "a3_music_3",
+   "shot": "a3_music",
+   "text": "Anthropic says training on lyrics is allowed under copyright law. It agrees to keep filters that stop Claude repeating them. In 2025, a judge refuses the publishers' request to halt training during the case. Three years later, it's still going.",
+   "why": "new"
+  },
+  {
+   "id": "a3_18b_2",
+   "shot": "a3_18b",
+   "text": "But here's the twist. The slice his exchange bought keeps gaining value. By December, reports say new investors are lining up, led by Menlo Ventures. At their price, Anthropic would be worth about eighteen billion. That's more than triple the New York Times' February estimate.",
+   "why": "changed"
+  },
+  {
+   "id": "a4_code_4",
+   "shot": "a4_code",
+   "text": "That pace takes roughly one recent month and spreads it over a whole year.",
+   "why": "changed"
+  },
+  {
+   "id": "a5_rsp_2",
+   "shot": "a5_rsp",
+   "text": "In late February, TIME reports that promise is gone. Instead, Anthropic promises public safety roadmaps and regular risk reports, which it calls more realistic. Co-founder Jared Kaplan says stopping wouldn't help anyone while competitors keep going.",
+   "why": "changed"
+  },
+  {
+   "id": "a5_lines_2",
+   "shot": "a5_lines",
+   "text": "Anthropic was the first big AI lab to have its tools used in classified work.",
+   "why": "changed"
+  },
+  {
+   "id": "a5_lines_3",
+   "shot": "a5_lines",
+   "text": "Yes, a chatbot with security clearance.",
+   "why": "changed"
+  },
+  {
+   "id": "a5_lines_4",
+   "shot": "a5_lines",
+   "text": "But Anthropic draws two red lines.",
+   "why": "new"
+  },
+  {
+   "id": "a5_raid_3",
+   "shot": "a5_raid",
+   "text": "No report links the raid to either of those lines.",
+   "why": "new"
+  },
+  {
+   "id": "a5_raid_4",
+   "shot": "a5_raid",
+   "text": "But a Pentagon official says Anthropic's questions about the raid caused real concerns. The Pentagon says its work with Anthropic is under review.",
+   "why": "new"
+  },
+  {
+   "id": "a5_demand_1",
+   "shot": "a5_demand",
+   "text": "Then the Pentagon demands any lawful use of Claude, with no red lines.",
+   "why": "changed"
+  },
+  {
+   "id": "a6_filing_1",
+   "shot": "a6_filing",
+   "text": "Which brings us to the stock market. On June 1st, Anthropic says it has filed confidential papers with the SEC, the US stock-market watchdog.",
+   "why": "changed"
+  },
+  {
+   "id": "a6_filing_2",
+   "shot": "a6_filing",
+   "text": "It's a first step to selling shares to the public. Shares are the same slices, just cut small. Once they trade, anyone with a trading account can buy one.",
+   "why": "changed"
+  },
+  {
+   "id": "a6_summer_2",
+   "shot": "a6_summer",
+   "text": "Three days after that, the US government puts export controls on Anthropic's newest models. Foreign nationals can't use them, even inside the US. And Anthropic can't check every user's nationality in real time.",
+   "why": "changed"
+  },
+  {
+   "id": "a6_summer_6",
+   "shot": "a6_summer",
+   "text": "The controls are lifted, and Fable 5 is available worldwide again. Mythos 5 returns too, but only for some US customers the government approves.",
+   "why": "new"
+  },
+  {
+   "id": "a6_breakout_2",
+   "shot": "a6_breakout",
+   "text": "Their AI models were tested in setups meant to be sealed off. But the AI got out, onto the real internet and into other organisations' computers.",
+   "why": "changed"
+  },
+  {
+   "id": "a6_breakout_3",
+   "shot": "a6_breakout",
+   "text": "Anthropic says one test setup was configured wrong, and its Claude models got into three organisations. Both labs say they're pausing some tests.",
+   "why": "changed"
+  },
+  {
+   "id": "a6_pentagon_1",
+   "shot": "a6_pentagon",
+   "text": "Winning in court strikes down the label. It doesn't force the Pentagon to restart its work with Claude.",
+   "why": "changed"
+  },
+  {
+   "id": "a6_votes_2",
+   "shot": "a6_votes",
+   "text": "Here's the trick. The founders own only a small part of Anthropic. But a company of their own holds a special kind of share. Through it, they hold fifty point one percent of the voting power.",
+   "why": "changed"
+  },
+  {
+   "id": "a6_votes_3",
+   "shot": "a6_votes",
+   "text": "And the trust from 2023? It still elects most of the board. Their votes also decide who fills the other seats, and certain other matters.",
+   "why": "new"
+  },
+  {
+   "id": "a6_ipo_2",
+   "shot": "a6_ipo",
+   "text": "That's what the first buyers pay, and they're mostly big investment firms.",
+   "why": "changed"
+  },
+  {
+   "id": "a6_open_1",
+   "shot": "a6_open",
+   "text": "The next day, the shares start trading in public. Just before noon, the first trade goes through at one hundred eleven dollars fifty. That values Anthropic at about two trillion.",
+   "why": "changed"
+  }
+ ]
+}

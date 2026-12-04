@@ -1,0 +1,56 @@
+{
+ "film": "/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid4 (Anthropic)/host/film/anthropic_film.mp4",
+ "fps": 30.0,
+ "frames": 36388,
+ "parts": [
+  {
+   "part": "p1",
+   "start": 0.0,
+   "end": 165.666667,
+   "frames": 4970,
+   "video": "/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid4 (Anthropic)/host/p1/out/video_only.mp4"
+  },
+  {
+   "part": "p2",
+   "start": 165.666667,
+   "end": 264.466667,
+   "frames": 2964,
+   "video": "/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid4 (Anthropic)/host/p2/out/video_only.mp4"
+  },
+  {
+   "part": "p3",
+   "start": 264.466667,
+   "end": 413.966667,
+   "frames": 4485,
+   "video": "/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid4 (Anthropic)/host/p3/out/video_only.mp4"
+  },
+  {
+   "part": "p4",
+   "start": 413.966667,
+   "end": 629.033333,
+   "frames": 6452,
+   "video": "/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid4 (Anthropic)/host/p4/out/video_only.mp4"
+  },
+  {
+   "part": "p5",
+   "start": 629.033333,
+   "end": 868.966667,
+   "frames": 7198,
+   "video": "/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid4 (Anthropic)/host/p5/out/video_only.mp4"
+  },
+  {
+   "part": "p6",
+   "start": 868.966667,
+   "end": 1203.633333,
+   "frames": 10040,
+   "video": "/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid4 (Anthropic)/host/p6/out/video_only.mp4"
+  },
+  {
+   "part": "p7",
+   "start": 1203.633333,
+   "end": 1212.933333,
+   "frames": 279,
+   "video": "/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid4 (Anthropic)/host/p7/out/video_only.mp4"
+  }
+ ]
+}

@@ -1,0 +1,404 @@
+[
+ {
+  "section": "Act III · The authors sue (a3_authors)"
+ },
+ {
+  "bed": "office-ambience",
+  "from": "shot:a3_authors",
+  "to": "end:a3_authors",
+  "gain": -20,
+  "see": "the bright office"
+ },
+ {
+  "at": "cut:a3_authors:authors_in+0.0",
+  "sfx": "footsteps-tunnel",
+  "gain": -14,
+  "see": "three authors walk in",
+  "len": 1.3
+ },
+ {
+  "at": "cut:a3_authors:author_close+0.05",
+  "sfx": "sweep-small",
+  "gain": -12,
+  "see": "an author lifts her blank book",
+  "len": 0.5
+ },
+ {
+  "at": "word:a3_authors:pirated+0.0",
+  "sfx": "papers-moving",
+  "gain": -10,
+  "see": "the grey mountain of copies rises row by row",
+  "len": 1.5
+ },
+ {
+  "at": "cut:a3_authors:shadow_site+0.28",
+  "sfx": "gear-metal-lock",
+  "gain": -8,
+  "see": "the padlock on the dark website breaks open",
+  "len": 0.6
+ },
+ {
+  "at": "cut:a3_authors:shadow_site+0.55",
+  "sfx": "whoosh-fast",
+  "gain": -10,
+  "see": "grey books pour out of the screen",
+  "len": 1.2
+ },
+ {
+  "at": "cut:a3_authors:summons+0.18",
+  "sfx": "paper-slide",
+  "gain": -8,
+  "see": "the summons drops onto the desk",
+  "len": 0.5
+ },
+ {
+  "at": "cut:a3_authors:summons+0.52",
+  "sfx": "stamp-thud",
+  "gain": -4,
+  "see": "SUED stamps on the summons",
+  "peak": true
+ },
+ {
+  "section": "Act III · Series E (a3_seriesE)"
+ },
+ {
+  "bed": "crowd-talking",
+  "from": "shot:a3_seriesE",
+  "to": "end:a3_seriesE",
+  "gain": -20,
+  "see": "the trading floor"
+ },
+ {
+  "at": "cut:a3_seriesE:board_e+0.0",
+  "sfx": "footsteps-tunnel",
+  "gain": -16,
+  "see": "a trader hurries onto the floor",
+  "len": 1.5
+ },
+ {
+  "at": "cut:a3_seriesE:board_e+0.9",
+  "sfx": "rattle-shaker",
+  "gain": -10,
+  "see": "the big board flips to ANTHROPIC",
+  "len": 1.3
+ },
+ {
+  "at": "cut:a3_seriesE:value_61+0.0",
+  "sfx": "rattle-shaker",
+  "gain": -8,
+  "see": "the board flips to $61.5B",
+  "len": 1.0
+ },
+ {
+  "at": "cut:a3_seriesE:value_61+0.95",
+  "sfx": "sparkle-whoosh",
+  "gain": -12,
+  "see": "the new number glows on the board",
+  "len": 1.0
+ },
+ {
+  "at": "cut:a3_seriesE:tags_three+0.3",
+  "sfx": "paper-flick",
+  "gain": -10,
+  "see": "$18 BILLION tag 1 of 3 drops into the stack",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a3_seriesE:tags_three+0.62",
+  "sfx": "paper-flick",
+  "gain": -10,
+  "see": "$18 BILLION tag 2 of 3 drops into the stack",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a3_seriesE:tags_three+0.94",
+  "sfx": "paper-flick",
+  "gain": -10,
+  "see": "$18 BILLION tag 3 of 3 drops into the stack",
+  "len": 0.4
+ },
+ {
+  "section": "Act III · Claude Code (a3_code)"
+ },
+ {
+  "bed": "office-ambience",
+  "from": "shot:a3_code",
+  "to": "end:a3_code",
+  "gain": -21,
+  "see": "the office"
+ },
+ {
+  "at": "cut:a3_code:programmer+0.0",
+  "sfx": "keyboard-typing",
+  "gain": -14,
+  "see": "the tired programmer types",
+  "len": 3.0
+ },
+ {
+  "at": "cut:a3_code:terminal+0.05",
+  "sfx": "keyboard-typing",
+  "gain": -12,
+  "see": "CLAUDE CODE types on in the black window",
+  "len": 0.6
+ },
+ {
+  "at": "cut:a3_code:terminal_wide+1.0",
+  "sfx": "lock-tap",
+  "gain": -12,
+  "see": "the programmer clicks",
+  "len": 0.3
+ },
+ {
+  "at": "cut:a3_code:terminal_wide+1.12",
+  "sfx": "pop-explainer",
+  "gain": -10,
+  "see": "the black window pops open on the laptop",
+  "len": 0.5
+ },
+ {
+  "at": "cut:a3_code:prompt+1.84",
+  "sfx": "keyboard-typing",
+  "gain": -12,
+  "see": "'ls' is typed at the prompt",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a3_code:prompt+2.2",
+  "sfx": "key-single",
+  "gain": -12,
+  "see": "enter: the command's output appears",
+  "len": 0.3
+ },
+ {
+  "at": "cut:a3_code:typing_ask+0.1",
+  "sfx": "keyboard-typing",
+  "gain": -10,
+  "see": "two hands type one short line",
+  "len": 1.4
+ },
+ {
+  "at": "cut:a3_code:code_types+0.0",
+  "sfx": "keyboard-typing",
+  "gain": -12,
+  "see": "lines of code type themselves",
+  "len": 1.1,
+  "rate": 1.3
+ },
+ {
+  "at": "cut:a3_code:lean_back+0.1",
+  "sfx": "creak-ship-hull",
+  "gain": -14,
+  "see": "the programmer leans back in his chair",
+  "len": 0.6
+ },
+ {
+  "at": "cut:a3_code:calendar_25+0.62",
+  "sfx": "paper-page-big",
+  "gain": -8,
+  "see": "the calendar flips to JANUARY 2025",
+  "len": 0.6
+ },
+ {
+  "at": "cut:a3_code:calendar_25+1.07",
+  "sfx": "marker-line",
+  "gain": -12,
+  "see": "the 1st is circled",
+  "len": 0.5
+ },
+ {
+  "at": "cut:a3_code:runrate_1+0.33",
+  "sfx": "dial-knob-spin",
+  "gain": -8,
+  "see": "the PER YEAR dial swings to $1B",
+  "len": 0.6
+ },
+ {
+  "at": "cut:a3_code:runrate_5+0.41",
+  "sfx": "dial-knob-spin",
+  "gain": -8,
+  "see": "the dial swings on to $5B",
+  "len": 0.7
+ },
+ {
+  "at": "cut:a3_code:feet_up+0.68",
+  "sfx": "wood-hard-hit",
+  "gain": -12,
+  "see": "his heels land on the desk",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a3_code:feet_up+0.3",
+  "sfx": "keyboard-typing",
+  "gain": -18,
+  "see": "code keeps typing itself on the laptop",
+  "len": 2.5
+ },
+ {
+  "section": "Act III · The fair-use ruling (a3_ruling)"
+ },
+ {
+  "bed": "crowd-talking",
+  "from": "shot:a3_ruling",
+  "to": "end:a3_ruling",
+  "gain": -25,
+  "see": "the hushed courtroom"
+ },
+ {
+  "at": "cut:a3_ruling:court_wide+0.3",
+  "sfx": "pen-writing",
+  "gain": -16,
+  "see": "a lawyer writes at her table",
+  "len": 2.0
+ },
+ {
+  "at": "cut:a3_ruling:judge+0.94",
+  "sfx": "paper-flick",
+  "gain": -14,
+  "see": "the judge looks up from his paper",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a3_ruling:fair_use+0.13",
+  "sfx": "marker-line",
+  "gain": -8,
+  "see": "FAIR USE is highlighted",
+  "len": 0.5
+ },
+ {
+  "at": "cut:a3_ruling:fair_use+1.87",
+  "sfx": "marker-line",
+  "gain": -10,
+  "see": "COPYRIGHT LAW is highlighted",
+  "len": 0.5
+ },
+ {
+  "at": "cut:a3_ruling:copy_ok+0.4",
+  "sfx": "correct-ding",
+  "gain": -8,
+  "see": "the bought stack gets a green tick",
+  "len": 0.8
+ },
+ {
+  "at": "cut:a3_ruling:quote_alsup+0.0",
+  "sfx": "paper-slide",
+  "gain": -12,
+  "see": "the quote card pops up",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a3_ruling:quote_alsup+0.15",
+  "sfx": "typewriter-soft",
+  "gain": -12,
+  "see": "EXCEEDINGLY TRANSFORMATIVE types on",
+  "len": 0.9
+ },
+ {
+  "at": "cut:a3_ruling:mountain+0.66",
+  "sfx": "stamp-thud",
+  "gain": -3,
+  "see": "TRIAL slams onto the grey mountain",
+  "peak": true
+ },
+ {
+  "at": "cut:a3_ruling:value_books+0.0",
+  "sfx": "rattle-shaker",
+  "gain": -12,
+  "see": "the copies tally rolls past 7,000,000",
+  "len": 1.2
+ },
+ {
+  "at": "cut:a3_ruling:two_stacks+1.98",
+  "sfx": "gavel-wood",
+  "gain": -4,
+  "see": "the judge's gavel falls on 'trial'",
+  "peak": true
+ },
+ {
+  "section": "Act III · Reddit sues (a3_reddit)"
+ },
+ {
+  "at": "cut:a3_reddit:reddit_complaint+0.27",
+  "sfx": "paper-page-big",
+  "gain": -8,
+  "see": "the REDDIT complaint lands",
+  "len": 0.6
+ },
+ {
+  "at": "cut:a3_reddit:posts_close+0.3",
+  "sfx": "message-pop",
+  "gain": -14,
+  "see": "the post's upvotes tick up",
+  "len": 0.3
+ },
+ {
+  "at": "cut:a3_reddit:posts_flow+0.1",
+  "sfx": "paper-flick",
+  "gain": -12,
+  "see": "a post peels off the wall and flies to the server",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a3_reddit:posts_flow+0.7",
+  "sfx": "paper-flick",
+  "gain": -12,
+  "see": "a post peels off the wall and flies to the server",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a3_reddit:posts_flow+1.3",
+  "sfx": "paper-flick",
+  "gain": -12,
+  "see": "a post peels off the wall and flies to the server",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a3_reddit:posts_flow+1.9",
+  "sfx": "paper-flick",
+  "gain": -12,
+  "see": "a post peels off the wall and flies to the server",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a3_reddit:posts_flow+2.5",
+  "sfx": "paper-flick",
+  "gain": -12,
+  "see": "a post peels off the wall and flies to the server",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a3_reddit:posts_flow+3.1",
+  "sfx": "paper-flick",
+  "gain": -12,
+  "see": "a post peels off the wall and flies to the server",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a3_reddit:helmet+0.03",
+  "sfx": "sparkle-magic",
+  "gain": -12,
+  "see": "a shine sweeps the white helmet",
+  "len": 0.8
+ },
+ {
+  "at": "cut:a3_reddit:helmet_close+0.64",
+  "sfx": "metal-plate-drop",
+  "gain": -7,
+  "see": "the visor drops shut",
+  "peak": true,
+  "len": 0.8
+ },
+ {
+  "at": "cut:a3_reddit:stamp_but+0.16",
+  "sfx": "stamp-thud",
+  "gain": -3,
+  "see": "\"IT IS ANYTHING BUT\" stamps across the helmet",
+  "peak": true
+ },
+ {
+  "at": "cut:a3_reddit:reply_card+0.1",
+  "sfx": "paper-slide",
+  "gain": -8,
+  "see": "Anthropic's reply card slides in",
+  "len": 0.6
+ }
+]

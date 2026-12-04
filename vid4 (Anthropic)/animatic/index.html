@@ -1,0 +1,279 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>@font-face{font-family:Hand;src:url(../../../../_shared/toolkit/fonts/ComicNeue-Bold.ttf)}@font-face{font-family:Anton;src:url(../../../../_shared/toolkit/fonts/Anton-Regular.ttf)}html,body{margin:0;background:#000}</style></head>
+<body><canvas id="c" width="1920" height="1080"></canvas>
+<script src="../../../Heists/kit/flat.js"></script>
+<script src="../../kit/fig.js"></script>
+<script src="cuts.js"></script>
+<script src="kit.js"></script>
+<script>
+// ANTHROPIC ANIMATIC ENGINE (24 Nov 2026): the NVIDIA engine (vid1/animatic/index.html), rendered at 1920x1080 (SC = 1.5) on the same 1280x720 layout:
+// one registry entry per script angle; the cut list (build_cuts.py) says which angle plays when.
+// def('shot:angle', draw, {push:[z0,z1], focus:[x,y], cam(c)->{x,y,z,rot}, hand, whipIn}) or def('angle', ...) shared by every shot using that angle name.
+// c = {t, tc, u, dur, start, shot, angle, desc, w(word, from), since(word, from), sh}. w('word') = time the word starts in this shot (1e9 if not found).
+const A = {}; const SC = 1.5;   // layout units -> canvas pixels
+function def(name, draw, o = {}) { A[name] = Object.assign({ draw, push: [1, 1.04], focus: [640, 360] }, o); }
+const nrm = s => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+function ctxFor(t, iF) {   // iF: draw cut iF at time t (the outgoing shot of a push transition)
+  const cuts = CUTS.cuts; let i = 0; if (iF !== undefined) i = iF; else while (i + 1 < cuts.length && cuts[i + 1].t <= t) i++;
+  const cut = cuts[i], end = i + 1 < cuts.length ? cuts[i + 1].t : CUTS.duration, sh = CUTS.shots.find(s => s.id === cut.shot);
+  const w0 = (word, from = sh.start) => { const k = nrm(word); const hit = CUTS.words.find(x => x[1] >= from - 0.3 && x[1] <= sh.end && nrm(x[0]).startsWith(k)); return hit ? hit[1] : 1e9; };
+  // a cut moved up to 0.9 s after its phrase (min view 1.85 s, owner 25 Nov): an action keyed to a word spoken in that gap plays 0.1 s into the cut, not before it
+  const w = (word, from) => { const v = w0(word, from); return cut.late && v < cut.t && v >= cut.t - cut.late - 0.35 ? cut.t + 0.1 : v; };
+  return { t, tc: t - cut.t, u: clamp((t - cut.t) / (end - cut.t)), dur: end - cut.t, start: cut.t, shot: cut.shot, angle: cut.angle, desc: cut.desc, sh, i,
+           w, since: (word, from) => t - w(word, from) };
+}
+// ---------- overlays: value counter (top right), act/title/quote cards, subtitles (bottom 110 px) ----------
+const TL = { counter: CUTS.counter };
+function money(v) { return '$' + Math.round(v).toLocaleString('en-US'); }
+// counter keys: [t, value] where value is a number, "???" (no value announced) or null (off screen: before the company exists)
+function counterAt(t) { const K = TL.counter; if (!K.length || t < K[0][0]) return null; let i = 0; while (i + 1 < K.length && K[i + 1][0] <= t) i++;
+  const [t0, v0] = K[i], prev = i ? K[i - 1][1] : null, u = ease(clamp((t - t0) / 1.4));
+  if (v0 === null) return prev === null || u >= 1 ? null : { v: prev, gone: u, moving: false };
+  if (typeof v0 !== 'number') return { q: true, moving: false, appear: prev === null ? u : 1 };
+  if (typeof prev !== 'number') return { v: v0, up: true, moving: u < 1, appear: prev === null ? u : 1 };
+  return { v: Math.exp(lerp(Math.log(prev), Math.log(v0), u)), up: v0 >= prev, moving: u < 1 && v0 !== prev }; }
+function drawCounter(t) { const c = counterAt(t); if (!c) return; const s = c.q ? '$ ???' : money(c.v); X.font = '40px Anton'; const w = Math.max(260, X.measureText(s).width + 40);
+  X.save(); X.globalAlpha = c.gone !== undefined ? 1 - c.gone : (c.appear ?? 1);
+  rr(1280 - w - 24, 22, w, 92, 12); X.fillStyle = 'rgba(12,16,22,.86)'; X.fill(); X.lineWidth = 3; X.strokeStyle = c.moving ? (c.up ? '#76b900' : '#e74c3c') : '#3a3f4a'; X.stroke();
+  txt(1280 - w / 2 - 24, 46, "ANTHROPIC'S VALUE", 18, '#9aa3ad'); txt(1280 - w / 2 - 24, 84, s, 40, c.moving ? (c.up ? '#a6e35a' : '#ff7b7b') : '#fff'); X.restore(); }
+function wrap(s, max) { const w = s.split(' '), out = []; let l = ''; for (const x of w) { if ((l + ' ' + x).trim().length > max) { out.push(l.trim()); l = x; } else l += ' ' + x; } if (l.trim()) out.push(l.trim()); return out; }
+// title/act cards hold 2.1-2.55 s and finish typing in 0.35 s (2D rulebook STAGING); a0_open's title board takes the words over at the same moment
+const CARD_HOLD = 2.4, CARD_TYPE = 0.35;
+// quote cards type at ~28 letters a second (2D rulebook); a card too short for that types faster so it finishes in the first 45% of its time
+const qTypeDur = (nch, L) => Math.min(nch / 28, Math.max(0.4, 0.45 * L));
+function drawCards(t) { for (const c of CUTS.cards) { const u = t - c.t, q = c.text.startsWith('"'), L = q ? Math.max(1.5, (c.end ?? c.t + 7) - c.t) : CARD_HOLD; if (u < 0 || u > L) continue; const a = clamp(Math.min(u / 0.3, (L - u) / 0.35));
+    X.save(); X.globalAlpha = a; if (q) { const m = c.text.match(/^(".*")\s*(.*)$/s) || [0, c.text, ''], qt = m[1], who = m[2] ? '— ' + m[2] : '';
+      const ql = wrap(qt, 58), nch = qt.length, TY = qTypeDur(nch, L), shown = Math.round(nch * clamp(u / TY)), nl = ql.length + (who ? 1 : 0);
+      const top = 600 - 34 - nl * 34 - 24; rr(130, top, 1020, 44 + nl * 34, 12); X.fillStyle = 'rgba(12,16,22,.97)'; X.fill(); X.lineWidth = 3; X.strokeStyle = 'rgba(255,216,74,.7)'; X.stroke();
+      let left = shown; ql.forEach((l, k) => { const part = l.slice(0, Math.max(0, left)); left -= l.length + 1; X.font = 'bold 28px Hand'; X.fillStyle = '#fff'; X.textAlign = 'left'; X.textBaseline = 'middle'; X.fillText(part, 640 - X.measureText(l).width / 2, top + 22 + 17 + k * 34); });
+      if (who && shown >= nch) { X.globalAlpha = a * clamp((u - TY - 0.1) / 0.3); X.font = 'bold 24px Hand'; X.fillStyle = GOLD; X.textAlign = 'right'; X.fillText(who, 1120, top + 22 + 17 + ql.length * 34); } }
+    else { X.fillStyle = 'rgba(0,0,0,.35)'; X.fillRect(0, 0, 1280, 720); actCard(c.text, u, L); } X.restore(); } }
+// act card (owner 25 Nov: centred on screen and in its box): a dark gold-edged box sized to the text, centred at (640, 360),
+// pops in with a back-ease (Finn: things arrive with a spring, never a plain fade); text centred on its real ink box, not the em box
+function cTxt(x, y, s, size, col, sw = 12) { X.font = `${size}px Anton`; const m = X.measureText(s), h = m.actualBoundingBoxAscent + m.actualBoundingBoxDescent;
+  X.textAlign = 'center'; X.textBaseline = 'alphabetic'; const by = y + h / 2 - m.actualBoundingBoxDescent; X.lineJoin = 'round'; X.lineWidth = sw; X.strokeStyle = INK; X.strokeText(s, x, by); X.fillStyle = col; X.fillText(s, x, by); return m.width; }
+// typed text centred as if the whole line were there (the box and the line do not move while the letters arrive)
+function cTxtTyped(x, y, s, n, size, col, sw = 12) { if (n >= s.length) return cTxt(x, y, s, size, col, sw); if (n <= 0) return; X.font = `${size}px Anton`; const m = X.measureText(s), h = m.actualBoundingBoxAscent + m.actualBoundingBoxDescent;
+  const p = s.slice(0, n); X.textAlign = 'left'; X.textBaseline = 'alphabetic'; const by = y + h / 2 - m.actualBoundingBoxDescent, x0 = x - m.width / 2; X.lineJoin = 'round'; X.lineWidth = sw; X.strokeStyle = INK; X.strokeText(p, x0, by); X.fillStyle = col; X.fillText(p, x0, by); }
+function actCard(text, u, L) { const typed = Math.round(text.length * clamp(u / CARD_TYPE));
+  if (text.length > 30) { const tl = wrap(text, 34); let left = typed; tl.forEach((l, k) => { cTxtTyped(640, 360 + (k - (tl.length - 1) / 2) * 72, l, left, 60, GOLD); left -= l.length + 1; }); return; }   // the title: its box is the drawn title board (a0_open), same line positions
+  const sz = text.length > 30 ? 60 : 76; X.font = `${sz}px Anton`; const w = X.measureText(text).width, bw = w + 110, bh = sz * 1.0 + 70;
+  const k = easeOutBack(clamp(u / 0.3)), s = 0.6 + 0.4 * k; X.save(); X.translate(640, 360); X.scale(s, s);
+  rr(-bw / 2, -bh / 2, bw, bh, 16); X.fillStyle = 'rgba(21,25,34,.94)'; X.fill(); X.lineWidth = 5; X.strokeStyle = '#0b0d12'; X.stroke();
+  rr(-bw / 2 + 12, -bh / 2 + 12, bw - 24, bh - 24, 11); X.lineWidth = 2; X.strokeStyle = GOLD; X.stroke(); cTxtTyped(0, 0, text, typed, sz, GOLD); X.restore(); }
+// subtitles: Style D (Bold Outline, No Box — Avenir Next Heavy 36px, max 42 chars).
+// Hard break on every sentence end (. ? !) and line end; long single sentences split into balanced chunks.
+// numerals for every spoken number (FORMAT.md Style D): runs of number words in the script become digits, e.g.
+// "one hundred twenty-four million dollars" -> "$124 million", "fifty point one percent" -> "50.1%", "ninety-seven seventeen" -> "$97.17"
+const NUMW = { zero: 0, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, thirteen: 13, fourteen: 14, fifteen: 15, sixteen: 16,
+  seventeen: 17, eighteen: 18, nineteen: 19, twenty: 20, thirty: 30, forty: 40, fifty: 50, sixty: 60, seventy: 70, eighty: 80, ninety: 90 };
+const bare = s => s.toLowerCase().replace(/[^a-z-]/g, '');
+const isNum = w => { const b = bare(w); return b.length > 0 && b.split('-').every(p => p in NUMW); };
+const numOf = w => bare(w).split('-').reduce((a, p) => a + NUMW[p], 0);
+function parseInt_(it, i) { let total = 0, cur = 0, j = i, any = false;
+  while (j < it.length) { const b = bare(it[j].tk);
+    if (isNum(it[j].tk) && (!any || /^(hundred|thousand|and)$/.test(bare(it[j - 1].tk)))) { cur += numOf(it[j].tk); any = true; j++; }
+    else if (b === 'hundred' && any) { cur *= 100; j++; }
+    else if (b === 'thousand' && any) { total += cur * 1000; cur = 0; j++; }
+    else if (b === 'and' && any && j + 1 < it.length && isNum(it[j + 1].tk) && /hundred|thousand/.test(bare(it[j - 1].tk))) { j++; }
+    else break;
+    if (/[,.;:?!]["”’')]*$/.test(it[j - 1].tk)) break; }
+  return any ? { v: total + cur, j } : null; }
+function numerify(items) { const out = []; let i = 0;
+  while (i < items.length) {
+    const startA = bare(items[i].tk) === 'a' && !(i > 0 && bare(items[i - 1].tk) === 'half') && i + 2 < items.length && /^(million|billion|trillion)$/.test(bare(items[i + 1].tk)) && /^dollars?$/.test(bare(items[i + 2].tk));
+    const r = startA ? { v: 1, j: i + 1 } : (isNum(items[i].tk) ? parseInt_(items, i) : null);
+    if (!r) { out.push(items[i]); i++; continue; }
+    let j = r.j, val = String(r.v), mag = '', dollars = false, pct = false, cents = '';
+    const endP = k => /[,.;:?!]["”’')]*$/.test(items[k - 1].tk);
+    if (!endP(j) && j < items.length && bare(items[j].tk) === 'point') { let d = '', k = j + 1; while (k < items.length && isNum(items[k].tk) && numOf(items[k].tk) < 10) { d += numOf(items[k].tk); k++; if (endP(k)) break; } if (d) { val += '.' + d; j = k; } }
+    if (!endP(j) && j + 2 < items.length && bare(items[j].tk) === 'and' && bare(items[j + 1].tk) === 'a' && bare(items[j + 2].tk) === 'half') { val += '.5'; j += 3; }
+    if (!endP(j) && j < items.length && /^(million|billion|trillion)$/.test(bare(items[j].tk))) { mag = ' ' + bare(items[j].tk); j++; }
+    if (!endP(j) && j < items.length && /^dollars?$/.test(bare(items[j].tk))) { dollars = true; j++; }
+    else if (!endP(j) && j < items.length && bare(items[j].tk) === 'percent') { pct = true; j++; }
+    if (dollars && !endP(j) && j + 2 < items.length && bare(items[j].tk) === 'and' && isNum(items[j + 1].tk) && /^cents?$/.test(bare(items[j + 2].tk))) { cents = '.' + String(numOf(items[j + 1].tk)).padStart(2, '0'); j += 3; }
+    let clock = '';
+    if (!mag && !dollars && !pct && !endP(j) && j < items.length && isNum(items[j].tk) && r.v <= 12 && (i > 0 && bare(items[i - 1].tk) === 'at' || (j + 3 < items.length && bare(items[j + 1].tk) === 'in' && bare(items[j + 3].tk).startsWith('morning')))) {
+      const r2 = parseInt_(items, j); if (r2 && r2.v >= 10 && r2.v < 60) { clock = ':' + String(r2.v).padStart(2, '0'); j = r2.j; } }   // "eleven fifty in the morning" -> 11:50
+    if (mag && !dollars && !(j + 1 < items.length && bare(items[j].tk) === 'of' && bare(items[j + 1].tk) === 'them') && !(j < items.length && /^(books|shares|people)$/.test(bare(items[j].tk)))) dollars = true;   // "five hundred eighty million" (money) -> $580 million; "seven million of them" stays
+    if (!clock && !mag && !dollars && !pct && !endP(j) && j < items.length && isNum(items[j].tk) && r.v >= 20) { const r2 = parseInt_(items, j); if (r2 && r2.v < 100) { cents = '.' + String(r2.v).padStart(2, '0'); dollars = true; j = r2.j; } }
+    const single = j - i === 1 && r.v === 1 && !startA;
+    if (single) { out.push(items[i]); i++; continue; }   // "one of the researchers" stays a word
+    let n = val; if (!mag && !val.includes('.') && r.v >= 10000) n = Number(r.v).toLocaleString('en-US'); else if (!mag && !val.includes('.') && r.v >= 1000 && (dollars || pct)) n = Number(r.v).toLocaleString('en-US');
+    const lastTk = items[j - 1].tk, punct = (lastTk.match(/[,.;:?!]["”’')]*$/) || [''])[0], poss = /'s$/.test(lastTk.replace(/[,.;:?!]+$/, '')) ? "'s" : '';
+    out.push({ tk: (dollars ? '$' : '') + n + clock + cents + (pct ? '%' : '') + mag + poss + punct, t: items[i].t }); i = j; }
+  return out; }
+const SUBS = []; (() => {
+  const MAX = 42;
+  function splitSentence(items) {
+    const full = items.map(x => x.tk).join(' ');
+    if (full.length <= MAX) return [items];
+    const n = Math.ceil(full.length / 36), out = [];
+    let start = 0;
+    for (let p = 1; p < n; p++) {
+      const target = Math.round(full.length * p / n);
+      let best = -1, bestScore = 1e9, acc = 0;
+      for (let i = start; i < items.length - 1; i++) {
+        acc += (i > start ? 1 : 0) + items[i].tk.length;
+        const leftLen = acc;
+        if (leftLen > MAX) break;
+        const absStart = items.slice(0, i + 1).map(x => x.tk).join(' ').length;
+        const punctBonus = /[,;:—]$/.test(items[i].tk) ? -14 : 0;
+        const score = Math.abs(absStart - target) + punctBonus;
+        if (score < bestScore) { bestScore = score; best = i + 1; }
+      }
+      if (best > start && best < items.length) { out.push(items.slice(start, best)); start = best; }
+    }
+    if (start < items.length) out.push(items.slice(start));
+    // safety: if any piece still > MAX, wrap greedily
+    const final = [];
+    for (const grp of out) {
+      let cur = [];
+      for (const it of grp) {
+        if (cur.length && (cur.map(x => x.tk).join(' ') + ' ' + it.tk).length > MAX) { final.push(cur); cur = []; }
+        cur.push(it);
+      }
+      if (cur.length) final.push(cur);
+    }
+    return final;
+  }
+  let wi = 0;
+  for (const ln of CUTS.lines) {
+    const toks = ln.text.split(' ');
+    let sents = [], cur = [];
+    for (const tk of toks) {
+      while (wi < CUTS.words.length && CUTS.words[wi][0] !== tk) wi++;
+      const tt = wi < CUTS.words.length ? CUTS.words[wi][1] : ln.start; wi++;
+      cur.push({ tk, t: tt });
+      if (/[.?!]["”’')]*$/.test(tk)) { sents.push(cur); cur = []; }
+    }
+    if (cur.length) sents.push(cur);
+    sents = sents.map(numerify);
+    sents.forEach((sent, si) => {
+      const pieces = splitSentence(sent);
+      pieces.forEach((pc, pi) => {
+        SUBS.push({ text: pc.map(x => x.tk).join(' '), t0: pc[0].t, t1: null,
+                    end: (si === sents.length - 1 && pi === pieces.length - 1) ? ln.end : null });
+      });
+    });
+  }
+  for (let i = 0; i < SUBS.length; i++) {
+    const nxt = i + 1 < SUBS.length ? SUBS[i + 1].t0 : CUTS.duration;
+    SUBS[i].t1 = SUBS[i].end ? Math.min(SUBS[i].end + 0.15, nxt) : nxt;
+  }
+})();
+function drawSub(t) { const s = SUBS.find(x => t >= x.t0 - 0.03 && t < x.t1 - 0.03); if (!s) return;
+  X.save(); X.font = '800 36px "Avenir Next", "Arial Black", sans-serif'; X.textAlign = 'center'; X.textBaseline = 'middle';
+  X.lineJoin = 'round'; X.lineWidth = 8; X.strokeStyle = 'rgba(0,0,0,0.92)';
+  X.shadowColor = 'rgba(0,0,0,0.75)'; X.shadowBlur = 10; X.shadowOffsetY = 3;
+  X.strokeText(s.text, 640, 662);
+  X.shadowBlur = 0; X.shadowOffsetY = 0; X.fillStyle = '#ffffff'; X.fillText(s.text, 640, 662); X.restore(); }
+// ---------- frame ----------
+const OFF = document.createElement('canvas'); OFF.width = C.width; OFF.height = C.height; const OX = OFF.getContext('2d');
+function whip(k, dir = 1) { OX.clearRect(0, 0, OFF.width, OFF.height); OX.drawImage(C, 0, 0); X.save(); X.setTransform(1, 0, 0, 1, 0, 0);
+  const d = dir * k * k * 160 * SC; X.filter = `blur(${Math.round(k * 10)}px)`; X.drawImage(OFF, -d, 0); X.filter = 'none'; for (let i = 1; i <= 5; i++) { X.globalAlpha = 0.16 * k; X.drawImage(OFF, -d * i / 5, 0); } X.restore(); }
+// ---------- transitions (2D rulebook STAGING, Finn; owner 25 Nov "yes, apply them") ----------
+// a hard cut inside a place; a PUSH (old shot slides out left, new one in from the right, 0.24 s ease-in-out) when the place changes;
+// a chapter SPLAT (an ink blob covers the screen in 0.2 s, clears in 0.2 s) at chapter breaks. The place of a cut = the first set it
+// draws (BG.*, a *Set builder or a plate); a close-up with no set of its own stays in its shot's place. Overlays never move.
+const PUSH = 0.24, SPL = 0.2; let PLACES = null, TRANS = null, PREC = null;
+for (const k of Object.keys(BG)) { const f = BG[k]; BG[k] = function (...r) { if (PREC && !PREC.k) PREC.k = 'BG.' + k + (k === 'maps' ? ':' + r[0] : ''); return f.apply(this, r); }; }
+for (const n of ['towerSet', 'cryptoSet', 'courtSet', 'pentagonSet', 'corridorSet', 'studioSet', 'forumSet', 'mapsSet']) { const f = window[n];
+  window[n] = function (...r) { if (PREC && !PREC.k) PREC.k = n + (n === 'mapsSet' ? ':' + r[0] : ''); return f.apply(this, r); }; }
+{ const f = plBg; plBg = function (name, ...r) { if (PREC && !PREC.k) PREC.k = 'pl.' + name; return f(name, ...r); }; }
+const SAME = { 'BG.tower': 'towerSet', 'BG.crypto': 'cryptoSet', 'BG.court': 'courtSet', 'BG.pentagon': 'pentagonSet', 'BG.corridor': 'corridorSet', 'BG.studio': 'studioSet', 'BG.forum': 'forumSet',
+  'BG.office': 'pl.open_office', 'BG.lab': 'pl.openai_office', 'BG.boardroom': 'pl.boardroom', 'BG.trading': 'pl.exchange_floor', 'BG.wallst': 'pl.wall_street', 'BG.servers': 'pl.server_hall', 'BG.newsdesk': 'pl.newsroom', 'BG.sfstreet': 'pl.city_crowd' };
+function placeKeys() { const cuts = CUTS.cuts, keep = REC; REC = null; PLACES = [];
+  for (let i = 0; i < cuts.length; i++) { const end = i + 1 < cuts.length ? cuts[i + 1].t : CUTS.duration; PREC = { k: null };
+    try { drawScene(ctxFor(cuts[i].t + 0.5 * (end - cuts[i].t), i)); } catch (e) {} let k = PREC.k; PREC = null;
+    if (k && k.startsWith('BG.maps')) k = 'mapsSet' + k.slice(7); k = SAME[k] || k;
+    if (!k) k = i && cuts[i - 1].shot === cuts[i].shot ? PLACES[i - 1] : 'shot:' + cuts[i].shot; PLACES.push(k); }
+  REC = keep; const ch = id => CUTS.shots.find(s => s.id === id).ch;
+  const OWN = new Set(['a5_close:blank_flash']);   // cuts with their own transition (the white flash back to 2020)
+  TRANS = cuts.map((c, i) => !i ? null : ch(cuts[i - 1].shot) !== ch(c.shot) ? 'splat' : OWN.has(c.shot + ':' + c.angle) ? null : PLACES[i] !== PLACES[i - 1] ? 'push' : null);
+  window.PLACES = PLACES; window.TRANS = TRANS; camPlan(); }
+// camera variety (2D rulebook STAGING: >= 40% of cuts move actively, never 4+ identical straight-on pushes in a row). Angles with their own
+// cam / hand / whip keep them. A plain push-in gets, in turn: the push as drawn, a slow pan (zoom raised to >= 1.05 so the view never shows
+// past the set's edge, pan sized to the zoom margin), a pull-out ending on the drawn end framing; suspense beats get a handheld drift instead. The title shot is left alone
+// (its overlay text sits on the drawn board).
+const SUSP = /\b(dark|alarm|red light|padlock|lock|locked|cage|deadline|bankrupt|taped|cracks?|summons|sued|blocked|hackers?|raid|unplug|worried|night|fake|holes|spins|gavel|convicted)\b/i;
+let CAMP = null;
+function camPlan() { const cuts = CUTS.cuts; CAMP = []; let p = 0, dir = 1;
+  for (let i = 0; i < cuts.length; i++) { const c = cuts[i], a = A[c.shot + ':' + c.angle] || A[c.angle]; CAMP.push(null);
+    if (!a || c.shot === 'title' || a.cam || a.hand || a.whipIn || typeof a.push === 'function') { p = 0; continue; }
+    const [z0, z1] = a.push, [fx, fy] = a.focus; if (z1 <= z0) { p = 0; continue; }
+    if (Math.hypot(fx - 640, fy - 360) >= 80 && z1 - z0 >= 0.03) { p = 0; continue; }            // off-centre push: already an active move
+    if (SUSP.test(c.desc)) { const bump = Math.max(0, 1.03 - z0); CAMP[i] = { mode: 'hand', hand: 2, push: [z0 + bump, z1 + bump] }; p = 0; continue; }   // zoom >= 1.03 so the drift never shows an edge
+    const m = p % 3; p++;
+    if (m === 1) { const bump = Math.max(0, 1.05 - z0), z = z0 + bump, mx = Math.min(fx - fx / z, (1280 - fx) - (1280 - fx) / z) + 10;
+      CAMP[i] = { mode: 'pan', push: [z0 + bump, z1 + bump], d: Math.min(24, 0.8 * mx) * dir }; dir = -dir; }
+    else if (m === 2) CAMP[i] = { mode: 'pull', push: [2 * z1 - z0, z1] }; }   // pull out TO the drawn end framing, never wider than the angle was drawn
+  window.CAMP = CAMP; }
+function drawScene(c) { const a = A[c.shot + ':' + c.angle] || A[c.angle];
+  X.setTransform(SC, 0, 0, SC, 0, 0); X.globalAlpha = 1; X.fillStyle = '#000'; X.fillRect(0, 0, 1280, 720);
+  if (!a) { X.fillStyle = '#222'; X.fillRect(0, 0, 1280, 720); txt(640, 300, '[' + c.angle + '] not drawn yet', 40, '#fff'); X.font = 'bold 24px Hand'; X.fillStyle = '#aaa'; X.textAlign = 'center'; X.fillText(c.desc.slice(0, 90), 640, 370); }
+  else {
+    const cp = CAMP && CAMP[c.i], [z0, z1] = cp && cp.push ? cp.push : typeof a.push === 'function' ? a.push(c) : a.push, z = lerp(z0, z1, ease(c.u)), [fx, fy] = a.focus, t = c.t;
+    const cam = a.cam ? a.cam(c) : cp && cp.mode === 'pan' ? { x: lerp(cp.d, -cp.d, ease(c.u)) } : {}, hh = a.hand || (cp && cp.hand) || 0;
+    const hx = hh * (Math.sin(t * 1.3) + 0.5 * Math.sin(t * 2.9 + 1)), hy = hh * (Math.sin(t * 1.7 + 2) + 0.5 * Math.sin(t * 3.3));
+    X.save(); X.translate(fx + hx, fy + hy); X.rotate(cam.rot || 0); X.scale(z * (cam.z || 1), z * (cam.z || 1)); X.translate(-fx + (cam.x || 0), -fy + (cam.y || 0));
+    a.draw(c); X.restore(); X.globalAlpha = 1;
+    if (a.whipIn && c.tc < 0.2 && !c.pushed) { whip(1 - c.tc / 0.2, a.whipIn); X.setTransform(SC, 0, 0, SC, 0, 0); }
+  }
+  X.setTransform(SC, 0, 0, SC, 0, 0); }
+const OF2 = document.createElement('canvas'); OF2.width = C.width; OF2.height = C.height; const O2 = OF2.getContext('2d');
+// the splat: a dark ink blob with a gold rim, grown from the centre (k = 0..1 covered)
+function splat(k, seed) { if (k <= 0) return; X.save(); X.setTransform(SC, 0, 0, SC, 0, 0); const R = 30 + 760 * ease(k), n = 18; X.beginPath();
+  for (let j = 0; j <= n * 4; j++) { const a = j / (n * 4) * Math.PI * 2, w = 1 + 0.10 * Math.sin(a * 7 + seed) + 0.07 * Math.sin(a * 11 + seed * 2.3) + 0.05 * Math.sin(a * 3 + seed * 0.7);
+    const x = 640 + Math.cos(a) * R * w * 1.15, y = 360 + Math.sin(a) * R * w; j ? X.lineTo(x, y) : X.moveTo(x, y); }
+  X.closePath(); X.fillStyle = '#151922'; X.fill(); X.lineWidth = 8; X.strokeStyle = GOLD; X.stroke(); X.restore(); }
+function draw(t) {
+  if (!PLACES) placeKeys();
+  const c = ctxFor(t), cuts = CUTS.cuts, i = c.i;
+  if (TRANS[i] === 'push' && c.tc < PUSH) {
+    c.pushed = 1; drawScene(ctxFor(t, i - 1)); O2.clearRect(0, 0, OF2.width, OF2.height); O2.drawImage(C, 0, 0);
+    drawScene(c); OX.clearRect(0, 0, OFF.width, OFF.height); OX.drawImage(C, 0, 0);
+    const k = ease(c.tc / PUSH), W = C.width; X.setTransform(1, 0, 0, 1, 0, 0); X.drawImage(OF2, -k * W, 0); X.drawImage(OFF, (1 - k) * W, 0); X.setTransform(SC, 0, 0, SC, 0, 0);
+  } else drawScene(c);
+  // chapter splat: covers in the last 0.2 s of a chapter, clears in the first 0.2 s of the next
+  if (TRANS[i + 1] === 'splat' && cuts[i + 1].t - t < SPL) splat(1 - (cuts[i + 1].t - t) / SPL, i + 1);
+  if (TRANS[i] === 'splat' && c.tc < SPL) splat(1 - c.tc / SPL, i);
+  // a fade at the very end
+  if (t > CUTS.duration - 1.5) { X.fillStyle = `rgba(0,0,0,${clamp((t - CUTS.duration + 1.5) / 1.2)})`; X.fillRect(0, 0, 1280, 720); }
+  const keepRec = REC; REC = null; drawCounter(t); drawCards(t); if (!window.NOSUB) drawSub(t); REC = keepRec;
+  return c;
+}
+window.draw = draw;
+// reading-time probe (retime.py): every tag / bigText drawn by an angle is recorded while REC is set; overlays are not recorded
+{ const _tag = tag, _big = bigText; tag = function (x, y, text, ...r) { if (REC && r[0] > 0.5) REC.s.push(String(text)); return _tag(x, y, text, ...r); };
+  bigText = function (x, y, text, ...r) { if (REC) REC.s.push(String(text)); return _big(x, y, text, ...r); }; }
+window.zprobe = (t) => { REC = { s: [], f: [], t: [] }; let out; try { const k = REC; if (typeof uiReset === 'function') uiReset(); draw(t); out = { f: k.f, t: k.t, ui: (UI.rects || []).map(r => ({ x0: r.x0 / SC, x1: r.x1 / SC, y0: r.y0 / SC, y1: r.y1 / SC, label: r.label || r.kind })) }; } finally { REC = null; } return out; };
+window.probe = (t) => { REC = { s: [], f: [], t: [] }; let out; try { const k = REC; draw(t); out = k.s; } finally { REC = null; } return out; };
+</script>
+<script src="angles/a0_open.js"></script>
+<script src="angles/a1_found.js"></script>
+<script src="angles/a1_brake.js"></script>
+<script src="angles/a2_race.js"></script>
+<script src="angles/a3_code.js"></script>
+<script src="angles/a3_money.js"></script>
+<script src="angles/a4_lines.js"></script>
+<script src="angles/a5_summer.js"></script>
+<script src="angles/a5_ipo.js"></script>
+<script>
+// live review player (owner 25 Nov: "do not re-render"): open index.html?play — plays mix.wav and draws every frame at the audio's time.
+// Only active with ?play, so render.py / probes are unchanged. Space = play/pause, arrows = -/+5 s, click the bar to seek.
+if (location.search.includes('play')) {
+  const cv = document.getElementById('c'); document.body.style.cssText = 'margin:0;background:#000;color:#ddd;font:14px system-ui;overflow:hidden';
+  cv.style.cssText = 'display:block;margin:0 auto;max-width:100vw;max-height:calc(100vh - 44px);aspect-ratio:16/9';
+  const au = new Audio('mix.wav'); au.preload = 'auto';
+  const bar = document.createElement('div'); bar.style.cssText = 'height:44px;display:flex;align-items:center;gap:12px;padding:0 14px';
+  bar.innerHTML = '<button id=pp style="font:14px system-ui;padding:6px 14px">Play</button><input id=sk type=range min=0 step=0.01 style="flex:1"><span id=tm style="min-width:230px;font-variant-numeric:tabular-nums"></span>';
+  document.body.appendChild(bar); const pp = bar.querySelector('#pp'), sk = bar.querySelector('#sk'), tm = bar.querySelector('#tm');
+  sk.max = CUTS.duration; const fmt = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+  const tog = () => au.paused ? au.play() : au.pause(); pp.onclick = tog; sk.oninput = () => { au.currentTime = +sk.value; };
+  addEventListener('keydown', e => { if (e.code === 'Space') { e.preventDefault(); tog(); } if (e.code === 'ArrowRight') au.currentTime += 5; if (e.code === 'ArrowLeft') au.currentTime -= 5; });
+  let last = -1; (function loop() { const t = au.currentTime; if (t !== last || !au.paused) { try { const c = draw(t); tm.textContent = fmt(t) + ' / ' + fmt(CUTS.duration) + '   ' + c.shot + ':' + c.angle; } catch (e) { tm.textContent = e.message; } last = t; }
+    pp.textContent = au.paused ? 'Play' : 'Pause'; sk.value = t; requestAnimationFrame(loop); })();
+}
+</script>
+</body></html>

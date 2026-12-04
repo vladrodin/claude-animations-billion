@@ -1,0 +1,305 @@
+[
+ {
+  "section": "Act I \u00b7 The lab, 2020"
+ },
+ {
+  "bed": "city-night",
+  "from": "shot:a1_card",
+  "to": "end:a1_leave",
+  "gain": -22,
+  "see": "The OpenAI lab at night: the city hums quietly beyond the big window"
+ },
+ {
+  "at": "cut:a1_dario:gpt_screen+0.1",
+  "sfx": "typewriter-soft",
+  "gain": -14,
+  "see": "Words type themselves across the screen, faster and faster",
+  "len": 2.9
+ },
+ {
+  "at": "cut:a1_dario:whiteboard+0.1",
+  "sfx": "marker-line",
+  "gain": -12,
+  "see": "The DATA and COMPUTE bars start to grow on the whiteboard",
+  "len": 0.8
+ },
+ {
+  "at": "cut:a1_dario:rule_card+0.15",
+  "sfx": "marker-line",
+  "gain": -10,
+  "see": "Dario writes RULE on the board",
+  "len": 1.1
+ },
+ {
+  "at": "cut:a1_dario:rule_card+1.35",
+  "sfx": "marker-line",
+  "gain": -10,
+  "see": "He underlines RULE",
+  "len": 0.45
+ },
+ {
+  "at": "word:a1_dario:data",
+  "sfx": "quick-swoosh-accent",
+  "gain": -12,
+  "see": "The DATA bar shoots up",
+  "len": 0.5
+ },
+ {
+  "at": "word:a1_dario:computing",
+  "sfx": "quick-swoosh-accent",
+  "gain": -12,
+  "see": "The COMPUTE bar shoots up",
+  "len": 0.5
+ },
+ {
+  "at": "cut:a1_dario:line_up+0.0",
+  "sfx": "marker-line",
+  "gain": -10,
+  "see": "A line climbs up the board and off the top",
+  "len": 1.1
+ },
+ {
+  "at": "cut:a1_dario:worried+0.1",
+  "sfx": "footsteps-tunnel",
+  "gain": -16,
+  "see": "Dario takes a step back from the board",
+  "len": 0.5
+ },
+ {
+  "at": "cut:a1_dario:cash_rain+0.1",
+  "sfx": "papers-moving",
+  "gain": -12,
+  "see": "Bills flutter down past the lab window",
+  "len": 2.8
+ },
+ {
+  "at": "word:a1_dario:microsoft",
+  "sfx": "paper-slide",
+  "gain": -6,
+  "see": "The giant $1,000,000,000 cheque slides across the table",
+  "len": 0.8
+ },
+ {
+  "at": "cut:a1_dario:scale_tip+0.28",
+  "sfx": "money-bag-drop",
+  "gain": -5,
+  "see": "The coin bag drops onto the scale's pan",
+  "peak": true
+ },
+ {
+  "at": "cut:a1_dario:scale_tip+0.42",
+  "sfx": "whoosh-air",
+  "gain": -12,
+  "see": "The little SAFETY tag flies up off the other pan",
+  "len": 0.6
+ },
+ {
+  "at": "cut:a1_leave:boxes+0.1",
+  "sfx": "papers-moving",
+  "gain": -12,
+  "see": "Seven people drop their things into boxes",
+  "len": 1.8
+ },
+ {
+  "at": "cut:a1_leave:walk_out+0.0",
+  "sfx": "footsteps-tunnel",
+  "gain": -14,
+  "see": "The seven walk out in a line, boxes in arms",
+  "len": 2.1
+ },
+ {
+  "at": "cut:a1_leave:mag_cover+0.28",
+  "sfx": "paper-page-big",
+  "gain": -6,
+  "see": "The magazine drops onto the desk",
+  "len": 0.6,
+  "peak": true
+ },
+ {
+  "at": "cut:a1_leave:lift+0.9",
+  "sfx": "metal-sliding-door",
+  "gain": -8,
+  "see": "The lift doors slide shut on the seven",
+  "len": 0.8
+ },
+ {
+  "at": "word:a1_leave:strategy-0.1",
+  "sfx": "typewriter-soft",
+  "gain": -10,
+  "see": "STRATEGY AND CULTURE types onto the magazine page",
+  "len": 1.3
+ },
+ {
+  "at": "word:a1_leave:culture+0.35",
+  "sfx": "marker-line",
+  "gain": -10,
+  "see": "A highlighter swipes across the words",
+  "len": 0.4
+ },
+ {
+  "at": "cut:a1_leave:door+2.1",
+  "sfx": "footsteps-tunnel",
+  "gain": -14,
+  "see": "Dario steps out of the door with his box",
+  "len": 0.8
+ },
+ {
+  "section": "Act I \u00b7 Anthropic's office, 2021"
+ },
+ {
+  "bed": "office-ambience",
+  "from": "shot:a1_found",
+  "to": "end:a1_seriesA",
+  "gain": -20,
+  "see": "The bright new office: soft room tone, keyboards far off"
+ },
+ {
+  "at": "cut:a1_found:office_in+0.0",
+  "sfx": "footsteps-tunnel",
+  "gain": -14,
+  "see": "The seven walk in down the aisle with their boxes",
+  "len": 2.6
+ },
+ {
+  "at": "word:a1_found:anthropic",
+  "sfx": "typewriter-soft",
+  "gain": -10,
+  "see": "ANTHROPIC types onto the wall sign letter by letter",
+  "len": 0.8
+ },
+ {
+  "at": "word:a1_found:anthropic+0.7",
+  "sfx": "sparkle-whoosh",
+  "gain": -10,
+  "see": "The sign is complete: the company is born"
+ },
+ {
+  "at": "word:a1_found:corporation+0.2",
+  "sfx": "paper-page-big",
+  "gain": -8,
+  "see": "The rulebook's cover swings open to PROFIT and MISSION",
+  "len": 0.8
+ },
+ {
+  "at": "word:a1_found:weigh",
+  "sfx": "coin-bag-touch",
+  "gain": -10,
+  "see": "The coin bag rocks the scale before it settles level",
+  "len": 0.6
+ },
+ {
+  "at": "cut:a1_seriesA:cheque_in+0.0",
+  "sfx": "paper-slide",
+  "gain": -8,
+  "see": "Jaan Tallinn slides the cheque across the table",
+  "len": 0.5
+ },
+ {
+  "at": "cut:a1_seriesA:cheque_cu+0.9",
+  "sfx": "pen-signing",
+  "gain": -8,
+  "see": "A pen signs the $124,000,000 cheque",
+  "len": 1.0
+ },
+ {
+  "at": "cut:a1_seriesA:blank_board+0.45",
+  "sfx": "metal-tap-pin",
+  "gain": -8,
+  "see": "A pin drops into the empty space on the notice board",
+  "len": 0.4
+ },
+ {
+  "at": "word:a1_seriesA:price",
+  "sfx": "pop-explainer",
+  "gain": -10,
+  "see": "One slice lifts out of the company pie",
+  "len": 0.5
+ },
+ {
+  "at": "word:a1_seriesA:times",
+  "sfx": "pop-explainer",
+  "gain": -12,
+  "see": "A big \u00d7 pops up beside the blank tag",
+  "len": 0.4
+ },
+ {
+  "at": "word:a1_seriesA:number",
+  "sfx": "pop-bubble",
+  "gain": -12,
+  "see": "The whole pie pops in",
+  "len": 0.4
+ },
+ {
+  "at": "word:a1_seriesA:without+0.1",
+  "sfx": "paper-flick",
+  "gain": -10,
+  "see": "The slice's tag turns over: blank on both sides",
+  "len": 0.5
+ },
+ {
+  "section": "Act I \u00b7 The crypto exchange, 2022"
+ },
+ {
+  "bed": "crowd-talking",
+  "from": "shot:a1_seriesB",
+  "to": "end:a1_seriesB",
+  "gain": -22,
+  "see": "The glossy crypto exchange floor: low chatter"
+ },
+ {
+  "at": "cut:a1_seriesB:exchange_wide+0.0",
+  "sfx": "keyboard-typing",
+  "gain": -16,
+  "see": "Two traders type at their desks",
+  "len": 2.6
+ },
+ {
+  "at": "word:a1_seriesB:five",
+  "sfx": "paper-slide",
+  "gain": -6,
+  "see": "The giant $580,000,000 cheque slides in",
+  "len": 0.7
+ },
+ {
+  "at": "cut:a1_seriesB:sbf+0.4",
+  "sfx": "pen-signing",
+  "gain": -8,
+  "see": "The faceless silhouette signs the cheque",
+  "len": 2.2
+ },
+ {
+  "at": "cut:a1_seriesB:coins+0.0",
+  "sfx": "coin-slide",
+  "gain": -12,
+  "see": "Two digital coins swap places on the screen",
+  "len": 0.6
+ },
+ {
+  "at": "cut:a1_seriesB:coins+0.8",
+  "sfx": "coin-slide",
+  "gain": -12,
+  "see": "Two digital coins swap places on the screen",
+  "len": 0.6
+ },
+ {
+  "at": "cut:a1_seriesB:coins+1.6",
+  "sfx": "coin-slide",
+  "gain": -12,
+  "see": "Two digital coins swap places on the screen",
+  "len": 0.6
+ },
+ {
+  "at": "word:a1_seriesB:ftx#2",
+  "sfx": "sweep-small",
+  "gain": -10,
+  "see": "The big slice of the pie turns orange: FTX $500M",
+  "len": 0.5
+ },
+ {
+  "at": "word:a1_seriesB:nobody+0.1",
+  "sfx": "pen-writing",
+  "gain": -10,
+  "see": "A little shrug is doodled beside VALUE ___",
+  "len": 0.9
+ }
+]

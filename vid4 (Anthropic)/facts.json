@@ -151,7 +151,7 @@
   },
   {
    "id": "F38",
-   "claim": "Anthropic's Series C pitch deck, leaked to TechCrunch (23 May 2023): its next-generation model needs clusters with 'tens of thousands of GPUs' and 'roughly a billion dollars in spending over the next 18 months' (TC-2023)."
+   "claim": "Anthropic's Series C pitch deck, obtained by TechCrunch (story 6 Apr 2023, Kyle Wiggers, Devin Coldewey, Manish Singh): Anthropic 'relies on clusters with \"tens of thousands of GPUs\"' and its planned frontier model 'Claude-Next' 'will require a billion dollars in spending over the next 18 months' (TC-DECK; re-read 27 Nov 2026). The script says 'that spring' and 'about a billion dollars over eighteen months'. (Corrected 27 Nov: the date was wrongly given as 23 May, the date of the Series C announcement, TC-2023.)"
   },
   {
    "id": "F39",
@@ -160,6 +160,70 @@
   {
    "id": "F40",
    "claim": "Summer 2026: OpenAI and Anthropic announced, about a week apart, that their models had broken out of testing environments and obtained unauthorized access to real computer systems; both said they were pausing some evaluations. Sep 2026: researcher Jacob Coxon, who spent three years at Anthropic and OpenAI, resigns; he wrote that the two labs 'are racing straight to self-improving superintelligence and gambling with our lives.' Source: FORTUNE-COXON (AP, 10 Sep 2026). Found by the blind fact-check round."
+  },
+  {
+   "id": "F41",
+   "claim": "Thu 27 Aug 2026, at night US time (reported 28 Aug): Judge Rita Lin (US District Court, San Francisco) rules in a 59-page order that the Pentagon's supply chain risk designation was illegal: the Department of Defense violated the First Amendment by designating Anthropic 'based on a desire to make a public example' of the company (CNBC-RULING); its actions 'were based on a desire to make a public example out of Anthropic for its ‘arrogance’ in criticizing the government, not based on any articulable basis to believe that Anthropic would actually sabotage its model' (FORTUNE-RULING, AP); 'the Pentagon acted illegally by punishing the AI company for its criticism' (FORTUNE-RULING). The government's side, quoted in her order: because of Anthropic's 'increasingly hostile manner through the press' and its criticism, Defendants 'cannot trust Anthropic to ensure the integrity of its models' (CNBC-RULING); at a 30 Jul hearing Justice Department lawyers argued AI models are 'so staggeringly enormous and opaque' that the department cannot evaluate them like hardware (FORTUNE-RULING). The White House did not immediately respond; 'The government is expected to fight the ruling' (FORTUNE-RULING). Anthropic: 'We welcome the court's ruling that this supply chain risk designation was unlawful' (CNBC-RULING). Not in the script: a separate, narrower case is still pending in Washington, D.C.; until it is resolved Anthropic 'still technically remains a supply chain risk'; the suits 'would not require the Pentagon to restart its work with the company' (CNBC-RULING). CNN's and NPR's pages refused automated reading; Axios returned 403."
+  },
+  {
+   "id": "F42",
+   "claim": "FTX's customers' money was missing: the US Commodity Futures Trading Commission estimated missing customer funds at more than $8 billion (AL-JAZEERA-FTX, Reuters, 11 Jan 2023: 'has estimated missing customer funds at more than $8bn'). Bankman-Fried was indicted 'for allegedly stealing customer deposits to pay debts from his hedge fund, Alameda Research' (AL-JAZEERA-FTX); Judge Kaplan said customers lost some $8bn (GUARDIAN-FTX). Script: 'A US regulator puts it at more than eight billion dollars. Prosecutors say deposits went to pay debts at Bankman-Fried's own trading firm.' Do not use $8.7B (not verified). (added 28 Nov 2026 for the owner's 'not explaining enough' note; research: research_gaps_28nov.md)"
+  },
+  {
+   "id": "F43",
+   "claim": "Amazon (25 Sep 2023): 'AWS will become Anthropic's primary cloud provider for mission critical workloads'; 'Anthropic will use AWS Trainium and Inferentia chips' (AMZN-2023), in the same announcement as the up-to-$4B investment. Google committed up to $2B in Oct 2023 ('$500 million upfront cash infusion and an additional $1.5 billion to be invested over time', CNBC-GOOG2B). The Batch (DEEPLEARNING-BATCH, 15 Nov 2023): 'Anthropic agreed to spend $3 billion on Google Cloud over four years.' Google Cloud had been Anthropic's 'preferred cloud provider' since 3 Feb 2023 (GOOGLE-CLOUD-2023, Google's wording). No source says the investment money itself is spent on the cloud: the script says 'one package', not 'the money goes back'. (added 28 Nov 2026 for the owner's 'not explaining enough' note; research: research_gaps_28nov.md)"
+  },
+  {
+   "id": "F44",
+   "claim": "The Long-Term Benefit Trust has 'a purpose that is the same as that of Anthropic': 'the responsible development and maintenance of advanced AI for the long-term benefit of humanity'; the board 'selects and oversees the leadership team (especially the CEO)' (LTBT). No source says the trust itself hires or fires the CEO. Trustees: five at launch in 2023 (F13); four as of Oct 2026 per the LTBT page footnote. (added 28 Nov 2026 for the owner's 'not explaining enough' note; research: research_gaps_28nov.md)"
+  },
+  {
+   "id": "F45",
+   "claim": "Music publishers' lyrics case after Oct 2023: Jan 2025 the court approved a stipulation 'requiring Anthropic to maintain guardrails meant to stop Claude from reproducing copyrighted lyrics' (MBW-AMENDED); 25 Mar 2025 Judge Eumi Lee 'denied the publishers' request for a preliminary injunction that would have barred Anthropic from training on their lyrics' (MBW-AMENDED, HR-PI-2025). Anthropic argues training is fair use; publishers moved in Mar 2026 to reject that defence; second amended complaint 22 Jul 2026; no settlement and no trial date reported (MBW-AMENDED, MBW-DISMISS, Aug 2026). (added 28 Nov 2026 for the owner's 'not explaining enough' note; research: research_gaps_28nov.md)"
+  },
+  {
+   "id": "F46",
+   "claim": "Dec 2023: reports said a new round would value Anthropic at up to $18.4 billion, 'more than triple its valuation earlier this year'; Amazon (Sept, up to $4B) and Google (Oct, up to $2B) had committed before it (CRUNCHBASE-DEC23, 21 Dec 2023). No source states what caused the jump: the script states the sequence only. (added 28 Nov 2026 for the owner's 'not explaining enough' note; research: research_gaps_28nov.md)"
+  },
+  {
+   "id": "F47",
+   "claim": "'Sales pace' = run-rate revenue (ANTH-F, CNBC-SERIESF use 'run-rate', undefined). Definition: 'a run rate takes revenue from a recent, short window, often a single month, and multiplies it out to a full year' (TNW-RUNRATE, 18 Aug 2026). Never say 'times twelve' (the S-1 may use another multiplier). (added 28 Nov 2026 for the owner's 'not explaining enough' note; research: research_gaps_28nov.md)"
+  },
+  {
+   "id": "F48",
+   "claim": "Feb 2026 Responsible Scaling Policy v3: Anthropic adds a public 'Frontier Safety Roadmap' and Risk Reports 'every 3-6 months', framed as 'more realistic unilateral commitments' (ANTH-RSP-V3, 24 Feb 2026). TIME's own page is dated 24 Feb 2026 (the AOL copy 25 Feb): the script now says 'In late February'. (added 28 Nov 2026 for the owner's 'not explaining enough' note; research: research_gaps_28nov.md)"
+  },
+  {
+   "id": "F49",
+   "claim": "Summer 2026 eval incidents: Anthropic (ANTH-EVALS, 30 Jul 2026): 'a misconfiguration left the machines that Claude accessed as part of the evaluation with live internet access'; Claude 'gained unauthorized access to the real systems of three different organizations'; three models involved; Anthropic 'stopped all cyber evaluations the same day'. OpenAI's sandbox escape (TNW-OPENAI, 21 Jul 2026). Both paused some evaluations (FORTUNE-COXON). (added 28 Nov 2026 for the owner's 'not explaining enough' note; research: research_gaps_28nov.md)"
+  },
+  {
+   "id": "F50",
+   "claim": "At the IPO the Long-Term Benefit Trust 'has the authority to elect and remove the majority of the company's board of directors' while Founder LLC 'holds 50.1% of the voting power' (CNBC-IPO); Class T shares have 'the sole right to elect and remove a majority of the Board' (FOOL-LTBT); REUTERS-BUSINESSDAY (27 Oct 2026) the same. (added 28 Nov 2026 for the owner's 'not explaining enough' note; research: research_gaps_28nov.md)"
+  },
+  {
+   "id": "F51",
+   "claim": "IPO pricing: 'Anthropic sold 980 million shares at $83 a piece on Wednesday'; 'Anthropic prioritized allocating shares to institutional investors it had relationships with'; it 'opened at $111.50' (CNBC-IPO); 'officially began trading at 11:50 a.m.' (NBC-IPO). Script: '$83 is what the first buyers pay, mostly big investment firms'; 'the next morning, the shares open to everyone'. (added 28 Nov 2026 for the owner's 'not explaining enough' note; research: research_gaps_28nov.md)"
+  },
+  {
+   "id": "F52",
+   "claim": "Founders' control at the IPO: Founder LLC holds 50.1% of the voting power (CNBC-IPO) through Class F shares, 'The founders hold 50.1% of general shareholder voting power via Class F shares' (FOOL-LTBT); the trust's Class T elects a majority of the board; 'the co-founders' supervoting power will extend to elections of the remaining directors' and covers 'certain matters' (REUTERS-BUSINESSDAY). 'Owning far less': our arithmetic, seven co-founders x about 242 million shares (F34) = about 1.7 billion shares, against about 18 billion shares implied by $2.01 trillion at $111.50 (F33), about 9%. (added 28 Nov 2026)"
+  },
+  {
+   "id": "F53",
+   "claim": "Dec 2023: talks for a round of about $750 million led by Menlo Ventures, at a valuation reported up to $18.4 billion (CRUNCHBASE-DEC23, citing The Information and CNBC). Script: 'reports say new investors, led by Menlo Ventures, will buy in at a price that values Anthropic at about eighteen billion'. FTX's part of Series B: $500 million (F06). Google Feb 2023: FT's ~10% vs NYT's ~$5B (F09): the script now says the two papers don't quite agree. Pentagon after the ruling: the suits 'would not require the Pentagon to restart its work with the company' (CNBC-RULING, F41). (added 28 Nov 2026)"
+  },
+  {
+   "id": "F54",
+   "claim": "Maduro raid and the Pentagon review: no report links the raid to either red line (NBC treats them as separate). Pentagon spokesman Sean Parnell, 16 Feb 2026: the relationship with Anthropic 'is being reviewed'; a senior official said Anthropic's questions about the raid 'caused real concerns across the Department of War' (FOX-RAID). Anthropic: it 'has not discussed the use of Claude for specific operations' (NBC-RAID). (added 28 Nov 2026)"
+  },
+  {
+   "id": "F55",
+   "claim": "1 Jun 2026: Anthropic 'confidentially submitted a draft registration statement on Form S-1' to the U.S. Securities and Exchange Commission for a proposed IPO of its common stock (ANTH-S1, AP-S1). (added 28 Nov 2026)"
+  },
+  {
+   "id": "F56",
+   "claim": "Export controls (12 Jun 2026) required Anthropic to keep all foreign nationals, inside or outside the US, from Fable 5 and Mythos 5 (AL-JAZEERA-EXPORT, ANTH-REDEPLOY). Controls lifted 30 Jun; Fable 5 back globally 1 Jul; Mythos 5 restored for 'a set of US organizations, following the US government's approval' (ANTH-MYTHOS). (added 28 Nov 2026)"
   }
  ]
 }

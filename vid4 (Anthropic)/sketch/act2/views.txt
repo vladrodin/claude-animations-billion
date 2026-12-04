@@ -1,0 +1,32 @@
+   0.60-   5.60  a2_brake       team_night     wide     office      about fifty at desks at night; one screen glows brighter than the rest
+   5.60-   7.06  a2_brake       team_count     wide     office      heads pop up over the desks one by one
+   7.06-   8.98  a2_brake       claude_screen  closeup  office      the screen: a chat window, the name CLAUDE writes on
+   8.98-  11.64  a2_brake       button         insert   office      a big green RELEASE button under a hand
+  11.64-  13.34  a2_brake       brake          medium   office      Dario pulls the brake lever from the opening; the button's light goes out
+  13.34-  15.12  a2_brake       tests          medium   office      engineers at a whiteboard of test checklists, ticking boxes
+  15.12-  16.42  a2_brake       race_line      closeup  office      a starting line on the office floor; nobody steps onto it
+  16.42-  17.72  a2_chatgpt     window         medium   office      Dario at the window, looking across the street
+  17.72-  21.16  a2_chatgpt     rival_lights   wide     office      the building opposite lights up floor by floor; a crowd forms; tag CHATGPT
+  21.16-  25.37  a2_chatgpt     pistol         closeup  office      a starter's pistol puffs smoke; runners blur past the window
+  25.37-  28.73  a2_time        time_page_in   medium   office      Dario turns from the window as a magazine lands on his desk
+  28.73-  30.75  a2_time        time_page      insert   office      the magazine; tag TIME · NEWS MAGAZINE; the words "LIKELY COST … BILLIONS" type on
+  30.75-  35.09  a2_time        quote_card     closeup  office      the quote card types on; Dario rubs his neck
+  35.09-  37.87  a2_ftx         screens_red    wide     exchange    the exchange floor; the coin charts go red, one by one
+  37.87-  38.53  a2_ftx         dark_floor     wide     exchange    the screens go dark; a desk chair rolls to a stop
+  38.53-  39.87  a2_ftx         tape           medium   exchange    a door taped shut; a sign BANKRUPT is stapled on
+  39.87-  41.55  a2_ftx         empty_vault    medium   exchange    an open vault behind the exchange floor, empty; tag CUSTOMERS' MONEY
+  41.55-  45.17  a2_ftx         eight_b        insert   exchange    a tag slaps on the vault: $8,000,000,000+ MISSING; tag US REGULATOR ESTIMATE
+  45.17-  50.22  a2_ftx         to_firm        medium   exchange    a faceless silhouette wheels cash from the vault toward a door marked TRADING FIRM; tag PR
+  50.22-  53.76  a2_ftx         pie_crack      closeup  exchange    the orange FTX slice of the pie chart cracks down the middle
+  53.76-  57.70  a2_google      envelope       medium   office      an envelope slides onto the table; tag FEBRUARY 2023
+  57.70-  58.78  a2_google      cheque_g       insert   office      the cheque: $300,000,000, tag GOOGLE
+  58.78-  60.20  a2_google      pie_blue       closeup  office      a tenth of the pie chart turns blue: ~10%
+  60.20-  63.93  a2_google      ft_tag         insert   office      a newspaper corner slides under the blue slice; tag FINANCIAL TIMES
+  63.93-  65.85  a2_google      newspaper      insert   office      a newspaper slides in; tag THE NEW YORK TIMES · REPORTED; a figure: ~$5 BILLION
+  65.85-  70.17  a2_google      ledger_wait    medium   office      the ledger, an empty first line; the host's pen hovers
+  70.17-  72.59  a2_google      math_tenth     closeup  office      the host's margin math: $300M × 10 = $3B, next to the NYT's $5B; a small "?"
+  72.59-  74.96  a2_google      two_papers     insert   office      two newspapers side by side: FINANCIAL TIMES ~10%, NEW YORK TIMES ~$5B
+  74.96-  77.74  a2_google      ledger_first   medium   office      the host pops in under the ledger and points up at the first real number
+  77.74-  80.36  a2_clue        clue_page2     medium   clue        the clue page; box 1 filled; the host at box 2
+  80.36-  83.37  a2_clue        brake_bag      closeup  clue        box 2: a brake doodle, an arrow, a money bag that keeps coming
+

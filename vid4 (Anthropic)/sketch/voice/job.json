@@ -1,0 +1,632 @@
+[
+[
+"cold_1__001",
+"am_michael",
+1.27,
+"November 19th, 2026. Eleven fifty in the morning, in New York. The first share of Anthropic changes hands at one hundred eleven dollars and fifty cents."
+],
+[
+"cold_1__002",
+"am_michael",
+1.27,
+"The sticker price, set the night before, is eighty-three dollars. At that first trade, counting every share and option, the whole company is worth about two trillion dollars."
+],
+[
+"cold_2__003",
+"am_michael",
+1.27,
+"Five days later, the price slips under the sticker. That's about one point five trillion."
+],
+[
+"cold_2__004",
+"am_michael",
+1.27,
+"Half a trillion dollars, gone in under a week."
+],
+[
+"cold_3__005",
+"am_michael",
+1.27,
+"How does a company started by people afraid of an AI race end up with a price tag this big? And why can't anyone agree on the number? To find out, rewind six years, to a research lab in San Francisco."
+],
+[
+"title__006",
+"am_michael",
+1.27,
+"This is the entire history of Anthropic, told by its price tag. A fraud, a fight with the Pentagon, a stack of lawsuits, and the biggest stock market debut ever."
+],
+[
+"a1_card__007",
+"am_michael",
+1.27,
+"Before there's a price, there's a worry."
+],
+[
+"a1_dario__008",
+"am_michael",
+1.27,
+"It's 2020. Dario Ah-mo-day, a physicist, is vice president of research at OpenAI. That's the lab behind G P T three, a program that writes like a person."
+],
+[
+"a1_dario__009",
+"am_michael",
+1.27,
+"He's one of the researchers behind a simple rule. Give these AI models more data and more computing power, and they keep getting better."
+],
+[
+"a1_dario__010",
+"am_michael",
+1.27,
+"Where that rule leads worries him. Money is pouring in. Back in 2019, Microsoft put a billion dollars into OpenAI. Add the pressure to sell, and he fears safety could come second."
+],
+[
+"a1_leave__011",
+"am_michael",
+1.27,
+"In late 2020, he and six senior colleagues resign. The business magazine Fortune later says the group had grown disillusioned with OpenAI's strategy and culture."
+],
+[
+"a1_leave__012",
+"am_michael",
+1.27,
+"Ah-mo-day himself keeps it diplomatic. It all comes down to trust, he says."
+],
+[
+"a1_found__013",
+"am_michael",
+1.27,
+"In January 2021, they start their own company: Anthropic. Dario is the C E O, and his sister Daniela, also a co-founder, is the president."
+],
+[
+"a1_found__014",
+"am_michael",
+1.27,
+"It's a public benefit corporation. By law, its board has to weigh the company's mission alongside the investors' profits."
+],
+[
+"a1_seriesA__015",
+"am_michael",
+1.27,
+"That May, they raise one hundred twenty-four million dollars. The lead investor is Yahn Tallinn, a co-founder of Skype."
+],
+[
+"a1_seriesA__016",
+"am_michael",
+1.27,
+"Here's the odd part. Nobody announces what Anthropic is worth."
+],
+[
+"a1_seriesA__017",
+"am_michael",
+1.27,
+"Its value is simple maths: the price of one slice, times the number of slices. Without a price, nobody can do the sum."
+],
+[
+"a1_seriesB__018",
+"am_michael",
+1.27,
+"In April 2022, a much bigger cheque arrives: five hundred eighty million. Sam Bankman-Fried leads the round. He runs F T X, a cryptocurrency exchange."
+],
+[
+"a1_seriesB__019",
+"am_michael",
+1.27,
+"Five hundred million of it is F T X's money, swapped for a slice of Anthropic."
+],
+[
+"a1_seriesB__020",
+"am_michael",
+1.27,
+"Again, nobody says what the company is worth."
+],
+[
+"a1_brake__021",
+"am_michael",
+1.27,
+"In the summer of 2022, Anthropic's team of about fifty people finishes training its first chatbot. They call it Claude."
+],
+[
+"a1_brake__022",
+"am_michael",
+1.27,
+"Releasing it could make them famous. Ah-mo-day decides not to. He wants more safety testing, and he doesn't want to be the one who starts a race."
+],
+[
+"a1_chatgpt__023",
+"am_michael",
+1.27,
+"About three months later, his old lab, OpenAI, launches Chat G P T. The race starts anyway."
+],
+[
+"a1_chatgpt__024",
+"am_michael",
+1.27,
+"Time magazine later reports that his decision likely cost Anthropic billions. His own verdict: probably right, but not totally clear-cut."
+],
+[
+"a1_ftx__025",
+"am_michael",
+1.27,
+"Around the same time, in November 2022, F T X collapses into bankruptcy. Anthropic's biggest backer is now a failed crypto exchange."
+],
+[
+"a1_google__026",
+"am_michael",
+1.27,
+"Then, in February 2023, Google puts in three hundred million dollars for about a tenth of the company. The New York Times puts the company's value at about five billion."
+],
+[
+"a1_google__027",
+"am_michael",
+1.27,
+"It's only a newspaper's estimate. But it's a number."
+],
+[
+"a2_card__028",
+"am_michael",
+1.27,
+"Now there's a number. And a race to keep it moving."
+],
+[
+"a2_launch__029",
+"am_michael",
+1.27,
+"With money in the bank, Anthropic releases Claude to the public in March 2023."
+],
+[
+"a2_seriesC__030",
+"am_michael",
+1.27,
+"Two months later, Spark Capital leads another round: four hundred fifty million dollars. Anthropic won't say what the company is now worth."
+],
+[
+"a2_amazon__031",
+"am_michael",
+1.27,
+"Then the cloud giants arrive. In September, Amazon promises up to four billion dollars for a minority stake. Amazon's cloud becomes Anthropic's main supplier of computing power."
+],
+[
+"a2_amazon__032",
+"am_michael",
+1.27,
+"Back in May, a pitch deck had leaked to the tech news site TechCrunch. It said the next model would need tens of thousands of chips. The bill: about a billion dollars over the next eighteen months."
+],
+[
+"a2_amazon__033",
+"am_michael",
+1.27,
+"In AI, computing power is the rent. And the rent keeps going up."
+],
+[
+"a2_trust__034",
+"am_michael",
+1.27,
+"The same month, Anthropic puts a safety lock on its own boardroom: a Long-Term Benefit Trust."
+],
+[
+"a2_trust__035",
+"am_michael",
+1.27,
+"Five trustees with no financial stake in the company can choose part of the board. Over time, that part grows to a majority."
+],
+[
+"a2_music__036",
+"am_michael",
+1.27,
+"But that October brings the first big lawsuit. Music publishers, including Universal, sue Anthropic."
+],
+[
+"a2_music__037",
+"am_michael",
+1.27,
+"Ask Claude for the words to Katy Perry's \"Roar\", they say, and it hands you nearly the whole lyric."
+],
+[
+"a2_18b__038",
+"am_michael",
+1.27,
+"In November 2023, a jury convicts Sam Bankman-Fried on seven criminal counts tied to F T X's collapse."
+],
+[
+"a2_18b__039",
+"am_michael",
+1.27,
+"His old bet keeps growing anyway. By December, reports put Anthropic's value at about eighteen billion dollars."
+],
+[
+"a2_18b__040",
+"am_michael",
+1.27,
+"Someone is watching that number very closely."
+],
+[
+"a3_card__041",
+"am_michael",
+1.27,
+"The next jump comes from a very unglamorous place: other people's code. But first, the past sends its bills."
+],
+[
+"a3_estate__042",
+"am_michael",
+1.27,
+"F T X's bankruptcy estate cares about that eighteen billion. It holds F T X's stake, by then roughly eight percent, and it needs cash to pay back customers."
+],
+[
+"a3_estate__043",
+"am_michael",
+1.27,
+"In 2024, it sells the stake in two batches, for about one point three billion dollars in all. Some F T X customers argue the money came from them in the first place."
+],
+[
+"a3_estate__044",
+"am_michael",
+1.27,
+"Five hundred million in. One point three billion out."
+],
+[
+"a3_claude3__045",
+"am_michael",
+1.27,
+"In March 2024, Anthropic releases Claude three. Time calls it, by some measures, the most capable AI the public can use, ahead of OpenAI's and Google's best."
+],
+[
+"a3_authors__046",
+"am_michael",
+1.27,
+"That summer, a group of authors sues. They say Anthropic trained Claude on pirated copies of their books."
+],
+[
+"a3_authors__047",
+"am_michael",
+1.27,
+"The copies came from shadow libraries, websites that share books without permission."
+],
+[
+"a3_seriesE__048",
+"am_michael",
+1.27,
+"By March 2025, investors value Anthropic at sixty-one and a half billion dollars, more than three times the last number."
+],
+[
+"a3_code__049",
+"am_michael",
+1.27,
+"The reason is Claude's new job: writing software. Claude Code is a coding assistant that runs in a programmer's terminal. That's the plain text window where developers type commands. Tell Claude Code what you want, and it writes the program."
+],
+[
+"a3_code__050",
+"am_michael",
+1.27,
+"That May, it opens to everyone. Anthropic says its sales started 2025 at about one billion dollars a year, and passed five billion by August."
+],
+[
+"a3_code__051",
+"am_michael",
+1.27,
+"Programmers, it turns out, will pay a lot not to type."
+],
+[
+"a3_ruling__052",
+"am_michael",
+1.27,
+"Back in June, the authors' case gets a major ruling. Judge William Alsup says training Claude on books is fair use. That's the part of copyright law that allows some copying without permission. He calls the training \"exceedingly transformative\"."
+],
+[
+"a3_ruling__053",
+"am_michael",
+1.27,
+"But the pirated copies, more than seven million of them, are a different matter. That part goes to trial."
+],
+[
+"a3_reddit__054",
+"am_michael",
+1.27,
+"Reddit sues the same month, saying Claude was trained on its users' posts without their consent. Reddit's complaint says Anthropic bills itself as the white knight of the AI industry, and adds: \"It is anything but.\""
+],
+[
+"a3_reddit__055",
+"am_michael",
+1.27,
+"Anthropic says it disagrees and that it will defend itself vigorously."
+],
+[
+"a3_seriesF__056",
+"am_michael",
+1.27,
+"In September, the price tag jumps to one hundred eighty-three billion."
+],
+[
+"a3_seriesF__057",
+"am_michael",
+1.27,
+"That same week, Anthropic settles with the authors for one and a half billion dollars. That's about three thousand dollars for each of roughly half a million books. The authors' lawyers call it the largest publicly reported copyright recovery in history."
+],
+[
+"a3_seriesF__058",
+"am_michael",
+1.27,
+"It's less than one percent of the new price tag."
+],
+[
+"a3_hack__059",
+"am_michael",
+1.27,
+"In November, Anthropic says hackers it believes are backed by the Chinese government turned Claude into a weapon. They used it to automate attacks on about thirty organisations, posing as security researchers."
+],
+[
+"a3_hack__060",
+"am_michael",
+1.27,
+"Not everyone is convinced. A researcher at the security firm Bitdefender says the report makes bold, speculative claims without evidence others can check."
+],
+[
+"a3_350__061",
+"am_michael",
+1.27,
+"Days later, Microsoft and Nvidia promise up to fifteen billion dollars between them. In return, it agrees to buy thirty billion dollars of computing power from Microsoft."
+],
+[
+"a3_350__062",
+"am_michael",
+1.27,
+"A person close to the deal puts Anthropic's value at about three hundred fifty billion."
+],
+[
+"a4_card__063",
+"am_michael",
+1.27,
+"In 2026, the rules Anthropic writes for Claude run into the Pentagon."
+],
+[
+"a4_seriesG__064",
+"am_michael",
+1.27,
+"In February 2026, Anthropic raises thirty billion dollars more, at a value of three hundred eighty billion. It says eight of America's ten biggest companies now use Claude."
+],
+[
+"a4_seriesG__065",
+"am_michael",
+1.27,
+"That's more than twenty times the price tag of two years before."
+],
+[
+"a4_rsp__066",
+"am_michael",
+1.27,
+"In 2023, Anthropic made a promise. It would never train an AI system unless it could show in advance that its safety measures were good enough."
+],
+[
+"a4_rsp__067",
+"am_michael",
+1.27,
+"On February 25th, Time reports that the promise is gone. Co-founder Jared Kaplan says stopping wouldn't help anyone while competitors keep going. He also says it isn't a U-turn."
+],
+[
+"a4_lines__068",
+"am_michael",
+1.27,
+"Claude has worked for the U S government and military since 2024. Anthropic was the first big AI lab to have its tools used in classified government work."
+],
+[
+"a4_lines__069",
+"am_michael",
+1.27,
+"But Anthropic draws two red lines. One is mass surveillance of Americans. The other is fully autonomous weapons, ones that choose and strike targets without a human deciding."
+],
+[
+"a4_raid__070",
+"am_michael",
+1.27,
+"In February, the Wall Street Journal reports that Claude was used in the operation that seized Venezuela's president, Nicolas Maduro. It got there through the contractor Palantir. Exactly what Claude does there is unclear."
+],
+[
+"a4_raid__071",
+"am_michael",
+1.27,
+"Anthropic won't say if the report is true."
+],
+[
+"a4_demand__072",
+"am_michael",
+1.27,
+"The Pentagon now wants Claude for any lawful use. On February 24th, Defense Secretary Pete Hegseth meets Ah-mo-day, and the meeting ends with a threat to cut Anthropic out."
+],
+[
+"a4_demand__073",
+"am_michael",
+1.27,
+"Two days later, Ah-mo-day answers in writing. These threats, he says, do not change Anthropic's position."
+],
+[
+"a4_side__074",
+"am_michael",
+1.27,
+"The Pentagon's side: those uses are already barred by law and by its own policies. It comes down to one principle, a Pentagon official says. The military must be able to use technology for all lawful purposes. No supplier, the official adds, gets to insert itself into the chain of command."
+],
+[
+"a4_trump__075",
+"am_michael",
+1.27,
+"On February 27th, the day after Ah-mo-day's answer, President Donald Trump orders every federal agency to stop using Anthropic's products. We don't need it, we don't want it, he writes."
+],
+[
+"a4_trump__076",
+"am_michael",
+1.27,
+"On March 5th, the Pentagon labels Anthropic a supply chain risk: a supplier it can't trust. It's the first time that label has been put on an American company. The Pentagon says it will stop using Claude by late August."
+],
+[
+"a4_court__077",
+"am_michael",
+1.27,
+"Anthropic sues. On March 26th, Judge Rita Lin blocks the label. Her ruling calls the idea behind it Orwellian."
+],
+[
+"a4_court__078",
+"am_michael",
+1.27,
+"She gives the government a week to appeal."
+],
+[
+"a4_mythos__079",
+"am_michael",
+1.27,
+"Meanwhile, Anthropic builds a model it says is too dangerous to sell. In April, the model, called Mythos, goes only to a handful of organisations. Their job: hunt for security holes before attackers find them."
+],
+[
+"a4_seriesH__080",
+"am_michael",
+1.27,
+"In May, the next round is more than twice as big. It's sixty-five billion dollars, at a value of nine hundred sixty-five billion. Anthropic says its sales now run at more than forty-seven billion a year."
+],
+[
+"a4_seriesH__081",
+"am_michael",
+1.27,
+"A trillion is now within sight."
+],
+[
+"a5_card__082",
+"am_michael",
+1.27,
+"Now anyone can buy a piece of the price tag."
+],
+[
+"a5_filing__083",
+"am_michael",
+1.27,
+"On June 1st, Anthropic says it has made a confidential filing to sell shares on the stock market."
+],
+[
+"a5_summer__084",
+"am_michael",
+1.27,
+"A week later, it releases Fable five to the public: a version of Mythos with safeguards."
+],
+[
+"a5_summer__085",
+"am_michael",
+1.27,
+"Three days after that, the U S government puts export controls on Anthropic's newest models. Anthropic can't check every user's nationality in real time. It switches both off for everyone. Critics say the \"too dangerous\" talk was hype to begin with."
+],
+[
+"a5_summer__086",
+"am_michael",
+1.27,
+"Nineteen days later, Fable five is back."
+],
+[
+"a5_breakout__087",
+"am_michael",
+1.27,
+"In the summer of 2026, Anthropic and OpenAI each make an alarming announcement. Their AI models broke out of testing environments and got into real computer systems without permission. Both say they're pausing some tests."
+],
+[
+"a5_breakout__088",
+"am_michael",
+1.27,
+"In September, Jacob Coxon, a researcher who has worked at both labs, quits. He writes that they are racing to superintelligence and gambling with our lives."
+],
+[
+"a5_pentagon__089",
+"am_michael",
+1.27,
+"The Pentagon's own deadline was late August. In October, a Pentagon official says the department has stopped using Anthropic's products. People familiar with the matter tell the B B C one more thing. Until days before, Claude was still in use in military operations against Iran."
+],
+[
+"a5_books__090",
+"am_michael",
+1.27,
+"On October 26th, the filing goes public, and the books open. In the first nine months of 2026, sales are thirty-three billion dollars. That's up about twelve hundred percent on the year before."
+],
+[
+"a5_books__091",
+"am_michael",
+1.27,
+"The loss is one hundred four billion. Most of that, about ninety-four billion, is on paper. Some early investors hold I O Use that turn into shares. When the company's value climbs, those I O Use are worth more, and the books count that as a cost."
+],
+[
+"a5_books__092",
+"am_michael",
+1.27,
+"It's a strange business where getting richer shows up as a loss."
+],
+[
+"a5_votes__093",
+"am_michael",
+1.27,
+"The filing also shows who stays in charge. Buyers get shares, but not control. Through a single share, the founders keep fifty point one percent of the votes."
+],
+[
+"a5_ipo__094",
+"am_michael",
+1.27,
+"On November 18th, the sticker is set: eighty-three dollars a share. Anthropic sells nine hundred eighty million of them and raises eighty-one point three billion dollars. It's the biggest stock market debut ever."
+],
+[
+"a5_open__095",
+"am_michael",
+1.27,
+"The next morning, at eleven fifty, the first trade goes through at one hundred eleven fifty. That's about two trillion dollars."
+],
+[
+"a5_open__096",
+"am_michael",
+1.27,
+"Outside Anthropic's San Francisco offices, more than a hundred protesters chant \"ban AI that builds AI\". More than ninety academics and AI safety experts sign a statement saying the company has quietly weakened its safety pledges. Anthropic is not a safe AI company, they write. Anthropic declines to comment."
+],
+[
+"a5_close__097",
+"am_michael",
+1.27,
+"By the close, the price is ninety-seven seventeen. Counting every share and option, that's about one point eight trillion. Each of the seven co-founders now holds shares worth about twenty-three billion dollars."
+],
+[
+"a5_close__098",
+"am_michael",
+1.27,
+"Six years earlier, they walked out of OpenAI with nothing but a worry."
+],
+[
+"a5_today__099",
+"am_michael",
+1.27,
+"Then the slide. On November 24th, five days after the debut, the price dips under the eighty-three dollar sticker. That's about one point five trillion."
+],
+[
+"a5_today__100",
+"am_michael",
+1.27,
+"Filings show the founders had a sale lined up. Each co-founder sold about two hundred eighty million dollars of shares to the banks running the offering. That week, most analysts still say buy."
+],
+[
+"end_pattern__101",
+"am_michael",
+1.27,
+"Look back at the whole story. For two years, nobody puts a number on the company. Then its value climbs straight through a fraud, a fight with the Pentagon, and a stack of lawsuits."
+],
+[
+"end_pattern__102",
+"am_michael",
+1.27,
+"Every one of those numbers is somebody's guess. The stock market just guesses every second."
+],
+[
+"end_ftx__103",
+"am_michael",
+1.27,
+"And F T X's five hundred million? F T X's estate sold that stake for about one point three billion. Even at its November low, Anthropic is worth more than eighty times its value at the end of 2023."
+],
+[
+"end_ticker__104",
+"am_michael",
+1.27,
+"In 2022, Anthropic held Claude back to avoid a race. Four years later, the race has a ticker symbol."
+],
+[
+"end_question__105",
+"am_michael",
+1.27,
+"Is Anthropic worth more than its sticker price? Tell me what you think in the comments."
+]
+]

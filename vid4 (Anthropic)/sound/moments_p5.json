@@ -1,0 +1,563 @@
+{
+ "_note": "Part 5 (Act V) designed moments, 1 Dec (Part 5 chat). Scenes = host/p5 view ids. Stamps reuse Part 4's sued_stamp stack; counter moments Part 4's sixty_one / one_eighty_three.",
+ "moments": [
+  {
+   "id": "three_eighty",
+   "what": "the board's tiles lock on $380 billion and the counter is circled",
+   "tier": "feature",
+   "scene": "value_380",
+   "anchor": "gold-coin-prize",
+   "nth": 0,
+   "window": [
+    -0.5,
+    0.1
+   ],
+   "dip_db": -8,
+   "db": 4,
+   "replace": [
+    "drum-impact-subtle",
+    "gold-coin-prize",
+    "key-single"
+   ],
+   "layers": [
+    {
+     "sound": "gear-metal-lock",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "service-bell",
+     "role": "transient",
+     "at": 0.012,
+     "db": -4
+    },
+    {
+     "sound": "drum-impact-subtle",
+     "role": "body",
+     "at": 0,
+     "db": -3
+    },
+    {
+     "sound": "gold-coin-prize",
+     "role": "swell",
+     "at": 0.04,
+     "db": -8
+    },
+    {
+     "sound": "coins-clink",
+     "role": "tail",
+     "at": 0.25,
+     "db": -12
+    }
+   ]
+  },
+  {
+   "id": "pledge_gone",
+   "what": "GONE is stamped on the magazine page: the safety promise is dropped",
+   "tier": "feature",
+   "scene": "time_page2",
+   "anchor": "wood-hard-hit",
+   "nth": 0,
+   "window": [
+    -0.12,
+    0.06
+   ],
+   "dip_db": -5,
+   "replace": [
+    "quick-swoosh-accent",
+    "stamp-thud",
+    "impact-blow",
+    "wood-hard-hit",
+    "drum-impact-subtle",
+    "paper-flick"
+   ],
+   "layers": [
+    {
+     "sound": "quick-swoosh-accent",
+     "role": "swell",
+     "at": -0.06,
+     "db": -9
+    },
+    {
+     "sound": "wood-hard-hit",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "stamp-thud",
+     "role": "body",
+     "at": 0,
+     "db": -2
+    },
+    {
+     "sound": "impact-blow",
+     "role": "body",
+     "at": 0,
+     "db": -9
+    },
+    {
+     "sound": "paper-flick",
+     "role": "tail",
+     "at": 0.14,
+     "db": -10
+    }
+   ]
+  },
+  {
+   "id": "red_lines",
+   "what": "the red pen draws the second of Anthropic's two red lines across the contract",
+   "tier": "feature",
+   "scene": "red_lines",
+   "anchor": "wood-hard-hit",
+   "nth": 0,
+   "window": [
+    -0.05,
+    0.06
+   ],
+   "dip_db": -6,
+   "replace": [
+    "wood-hard-hit",
+    "drum-impact-subtle"
+   ],
+   "layers": [
+    {
+     "sound": "wood-hard-hit",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "metal-tap-pin",
+     "role": "transient",
+     "at": 0.015,
+     "db": -8
+    },
+    {
+     "sound": "drum-impact-subtle",
+     "role": "body",
+     "at": 0,
+     "db": -3
+    }
+   ]
+  },
+  {
+   "id": "under_review",
+   "what": "UNDER REVIEW is stamped on the Pentagon memo",
+   "tier": "feature",
+   "scene": "review_memo",
+   "anchor": "stamp-thud",
+   "nth": 1,
+   "window": [
+    -0.1,
+    0.25
+   ],
+   "dip_db": -6,
+   "replace": [
+    "quick-swoosh-accent",
+    "stamp-thud",
+    "impact-blow",
+    "wood-hard-hit",
+    "drum-impact-subtle",
+    "paper-flick",
+    "whoosh-air"
+   ],
+   "layers": [
+    {
+     "sound": "quick-swoosh-accent",
+     "role": "swell",
+     "at": -0.06,
+     "db": -9
+    },
+    {
+     "sound": "wood-hard-hit",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "stamp-thud",
+     "role": "body",
+     "at": 0,
+     "db": -2
+    },
+    {
+     "sound": "impact-blow",
+     "role": "body",
+     "at": 0,
+     "db": -9
+    },
+    {
+     "sound": "paper-flick",
+     "role": "tail",
+     "at": 0.14,
+     "db": -10
+    }
+   ]
+  },
+  {
+   "id": "dario_signs",
+   "what": "Dario signs his no and sets the pen down",
+   "tier": "feature",
+   "scene": "letter",
+   "anchor": "wood-hard-hit",
+   "nth": 0,
+   "window": [
+    -0.05,
+    0.06
+   ],
+   "dip_db": -5,
+   "replace": [
+    "wood-hard-hit",
+    "drum-impact-subtle"
+   ],
+   "layers": [
+    {
+     "sound": "wood-hard-hit",
+     "role": "transient",
+     "at": 0,
+     "db": -2
+    },
+    {
+     "sound": "drum-impact-subtle",
+     "role": "body",
+     "at": 0,
+     "db": -4
+    }
+   ]
+  },
+  {
+   "id": "law_book",
+   "what": "a POLICY binder slams down on top of the law book: barred by law and by Pentagon policy",
+   "tier": "feature",
+   "scene": "law_book",
+   "anchor": "wood-hard-hit",
+   "nth": 1,
+   "window": [
+    -0.08,
+    0.08
+   ],
+   "dip_db": -5,
+   "replace": [
+    "wood-hard-hit",
+    "paper-flick"
+   ],
+   "layers": [
+    {
+     "sound": "wood-hard-hit",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "stamp-thud",
+     "role": "body",
+     "at": 0,
+     "db": -3
+    },
+    {
+     "sound": "paper-flick",
+     "role": "tail",
+     "at": 0.12,
+     "db": -12
+    }
+   ]
+  },
+  {
+   "id": "supply_risk",
+   "what": "SUPPLY CHAIN RISK slams onto Anthropic's file",
+   "tier": "hero",
+   "scene": "stamp_risk",
+   "anchor": "stamp-thud",
+   "nth": 0,
+   "window": [
+    -0.15,
+    0.06
+   ],
+   "db": 4,
+   "replace": [
+    "quick-swoosh-accent",
+    "stamp-thud",
+    "impact-blow",
+    "wood-hard-hit",
+    "drum-impact-subtle",
+    "paper-flick"
+   ],
+   "layers": [
+    {
+     "sound": "quick-swoosh-accent",
+     "role": "swell",
+     "at": -0.06,
+     "db": -9
+    },
+    {
+     "sound": "wood-hard-hit",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "stamp-thud",
+     "role": "body",
+     "at": 0,
+     "db": -2
+    },
+    {
+     "sound": "impact-blow",
+     "role": "body",
+     "at": 0,
+     "db": -9
+    },
+    {
+     "sound": "paper-flick",
+     "role": "tail",
+     "at": 0.14,
+     "db": -10
+    }
+   ]
+  },
+  {
+   "id": "blocked",
+   "what": "BLOCKED lands over SUPPLY CHAIN RISK: the judge blocks the label",
+   "tier": "hero",
+   "scene": "stamp_blocked",
+   "anchor": "stamp-thud",
+   "nth": 0,
+   "window": [
+    -0.15,
+    0.06
+   ],
+   "db": 3,
+   "replace": [
+    "quick-swoosh-accent",
+    "stamp-thud",
+    "impact-blow",
+    "wood-hard-hit",
+    "drum-impact-subtle",
+    "paper-flick"
+   ],
+   "layers": [
+    {
+     "sound": "quick-swoosh-accent",
+     "role": "swell",
+     "at": -0.06,
+     "db": -9
+    },
+    {
+     "sound": "wood-hard-hit",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "stamp-thud",
+     "role": "body",
+     "at": 0,
+     "db": -2
+    },
+    {
+     "sound": "impact-blow",
+     "role": "body",
+     "at": 0,
+     "db": -9
+    },
+    {
+     "sound": "paper-flick",
+     "role": "tail",
+     "at": 0.14,
+     "db": -10
+    }
+   ]
+  },
+  {
+   "id": "unlawful",
+   "what": "UNLAWFUL lands beside BLOCKED in August",
+   "tier": "feature",
+   "scene": "stamp_unlawful",
+   "anchor": "stamp-thud",
+   "nth": 0,
+   "window": [
+    -0.15,
+    0.06
+   ],
+   "dip_db": -6,
+   "db": 2,
+   "replace": [
+    "quick-swoosh-accent",
+    "stamp-thud",
+    "impact-blow",
+    "wood-hard-hit",
+    "drum-impact-subtle",
+    "paper-flick"
+   ],
+   "layers": [
+    {
+     "sound": "quick-swoosh-accent",
+     "role": "swell",
+     "at": -0.06,
+     "db": -9
+    },
+    {
+     "sound": "wood-hard-hit",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "stamp-thud",
+     "role": "body",
+     "at": 0,
+     "db": -2
+    },
+    {
+     "sound": "impact-blow",
+     "role": "body",
+     "at": 0,
+     "db": -9
+    },
+    {
+     "sound": "paper-flick",
+     "role": "tail",
+     "at": 0.14,
+     "db": -10
+    }
+   ]
+  },
+  {
+   "id": "arrow_breaks",
+   "what": "on the clue page the price arrow breaks through the second red line",
+   "tier": "feature",
+   "scene": "fight_doodle",
+   "anchor": "impact-blow",
+   "nth": 0,
+   "window": [
+    -0.05,
+    0.05
+   ],
+   "dip_db": -5,
+   "replace": [
+    "impact-blow",
+    "paper-flick",
+    "pop-hard"
+   ],
+   "layers": [
+    {
+     "sound": "paper-flick",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "pop-hard",
+     "role": "transient",
+     "at": 0.012,
+     "db": -6
+    },
+    {
+     "sound": "drum-impact-subtle",
+     "role": "body",
+     "at": 0,
+     "db": -5
+    }
+   ]
+  },
+  {
+   "id": "mythos_lock",
+   "what": "the guard snaps the heavy padlock shut on the Mythos cage",
+   "tier": "feature",
+   "scene": "mythos_label",
+   "anchor": "safe-lock",
+   "nth": 0,
+   "window": [
+    -0.08,
+    0.1
+   ],
+   "dip_db": -6,
+   "db": 2,
+   "replace": [
+    "safe-lock",
+    "keys-lock-door",
+    "drum-impact-subtle"
+   ],
+   "layers": [
+    {
+     "sound": "safe-lock",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "keys-lock-door",
+     "role": "tail",
+     "at": 0.03,
+     "db": -8
+    },
+    {
+     "sound": "drum-impact-subtle",
+     "role": "body",
+     "at": 0,
+     "db": -5
+    }
+   ]
+  },
+  {
+   "id": "nine_sixty_five",
+   "what": "the board locks on $965 billion and the host writes it on the counter",
+   "tier": "hero",
+   "scene": "value_965",
+   "anchor": "service-bell",
+   "nth": 0,
+   "window": [
+    -0.1,
+    0.4
+   ],
+   "db": 4,
+   "replace": [
+    "service-bell",
+    "coin-bag-touch",
+    "drum-impact-subtle",
+    "coins-clink",
+    "gold-coin-prize"
+   ],
+   "layers": [
+    {
+     "sound": "gear-metal-lock",
+     "role": "transient",
+     "at": -0.01,
+     "db": -2
+    },
+    {
+     "sound": "service-bell",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "drum-impact-subtle",
+     "role": "body",
+     "at": 0,
+     "db": -3
+    },
+    {
+     "sound": "coin-bag-touch",
+     "role": "body",
+     "at": 0.02,
+     "db": -6
+    },
+    {
+     "sound": "gold-coin-prize",
+     "role": "swell",
+     "at": 0.05,
+     "db": -8
+    },
+    {
+     "sound": "coins-clink",
+     "role": "tail",
+     "at": 0.25,
+     "db": -11
+    }
+   ]
+  }
+ ]
+}

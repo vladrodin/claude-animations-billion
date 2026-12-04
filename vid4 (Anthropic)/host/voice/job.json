@@ -1,68 +1,14 @@
 [
 [
-"a2_brake_1",
+"end_question_1",
 "am_puck",
 1.12,
-"Remember that brake? In the summer of twenty twenty-two, here it comes. Anthropic's team of about fifty finishes training its first chatbot: Claude."
+"Which of the five clues do you think mattered most? Tell me in the comments."
 ],
 [
-"a2_brake_2",
+"end_signoff_1",
 "am_puck",
 1.12,
-"Releasing it now would give them a head start. Ah-mo-day says no. He wants more safety testing, and he doesn't want to start a race."
-],
-[
-"a2_chatgpt_1",
-"am_puck",
-1.12,
-"But three months later, his old lab, OpenAI, launches Chat G P T. The race starts anyway, just without them."
-],
-[
-"a2_chatgpt_2",
-"am_puck",
-1.12,
-"Ouch."
-],
-[
-"a2_time_1",
-"am_puck",
-1.12,
-"How much does the brake cost? Time magazine later reports it likely cost Anthropic billions. And Ah-mo-day? He thinks it was probably right, but not totally clear-cut."
-],
-[
-"a2_ftx_1",
-"am_puck",
-1.12,
-"And it gets worse. That November, F T X collapses into bankruptcy."
-],
-[
-"a2_ftx_2",
-"am_puck",
-1.12,
-"Anthropic's biggest cheque yet came from an exchange that just failed."
-],
-[
-"a2_google_1",
-"am_puck",
-1.12,
-"In February twenty twenty-three, help arrives. Google puts in three hundred million for about a tenth of the company."
-],
-[
-"a2_google_2",
-"am_puck",
-1.12,
-"And that finally gives us a number. The New York Times says it makes Anthropic worth about five billion."
-],
-[
-"a2_google_3",
-"am_puck",
-1.12,
-"Phew. It's only a newspaper's estimate, but it's a number!"
-],
-[
-"a2_clue_1",
-"am_puck",
-1.12,
-"Clue two. The brake costs them the head start, but the investors come anyway."
+"Keep counting. See you next time."
 ]
 ]

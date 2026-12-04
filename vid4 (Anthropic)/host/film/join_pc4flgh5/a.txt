@@ -1,0 +1,7 @@
+file '/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid4 (Anthropic)/host/film/join_pc4flgh5/p1.wav'
+file '/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid4 (Anthropic)/host/film/join_pc4flgh5/p2.wav'
+file '/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid4 (Anthropic)/host/film/join_pc4flgh5/p3.wav'
+file '/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid4 (Anthropic)/host/film/join_pc4flgh5/p4.wav'
+file '/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid4 (Anthropic)/host/film/join_pc4flgh5/p5.wav'
+file '/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid4 (Anthropic)/host/film/join_pc4flgh5/p6.wav'
+file '/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid4 (Anthropic)/host/film/join_pc4flgh5/p7.wav'

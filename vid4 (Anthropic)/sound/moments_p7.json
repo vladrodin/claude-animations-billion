@@ -1,0 +1,55 @@
+{
+ "_note": "Part 7 (End) designed moment, 2 Dec. One big beat: the sketchbook cover lands shut at 6.90 (p7_end.js enBeat, 0.59 s after 'time.' starts, in the pause). The film's last hit: a soft book-shut, not a slam (the end is warm). Scene = host/p7 view id. Tier feature (2 Dec, sound pass): as hero it failed punch 5.7/8 dB because 'time.' ends just before the landing; the soft-shut intent is the feature tier's (5/4/-3). Layers: paper-page-big 0, wood-hard-hit -5, db 6.",
+ "moments": [
+  {
+   "id": "cover_shut",
+   "what": "the sketchbook cover swings down and lands shut: the film ends",
+   "tier": "feature",
+   "scene": "page_close_wide",
+   "anchor": "drum-impact-subtle",
+   "nth": 0,
+   "window": [
+    -0.03,
+    0.05
+   ],
+   "replace": [
+    "drum-impact-subtle",
+    "body-fall-sand",
+    "papers-moving"
+   ],
+   "layers": [
+    {
+     "sound": "paper-page-big",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "wood-hard-hit",
+     "role": "transient",
+     "at": 0.008,
+     "db": -5
+    },
+    {
+     "sound": "drum-impact-subtle",
+     "role": "body",
+     "at": 0,
+     "db": -2
+    },
+    {
+     "sound": "body-fall-sand",
+     "role": "body",
+     "at": 0.01,
+     "db": -8
+    },
+    {
+     "sound": "papers-moving",
+     "role": "tail",
+     "at": 0.06,
+     "db": -12
+    }
+   ],
+   "db": 6
+  }
+ ]
+}

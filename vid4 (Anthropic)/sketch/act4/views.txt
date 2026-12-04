@@ -1,0 +1,84 @@
+   0.60-   2.82  a4_estate      tag_18         closeup  exchange    one of them taps the $18 BILLION tag on a clipboard
+   2.82-   4.14  a4_estate      clipboards     closeup  exchange    a clipboard: FTX STAKE
+   4.14-   6.04  a4_estate      eight          closeup  exchange    a small wedge of a company-shaped pie: ~8%
+   6.04-   8.57  a4_estate      crowd_rope     wide     exchange    FTX customers wait behind a rope
+   8.57-   9.79  a4_estate      two_boxes      medium   exchange    the orange slice goes out in two boxes
+   9.79-  12.31  a4_estate      cash_stack     insert   exchange    stacks of cash on a cart; tag ~$1.3 BILLION
+  12.31-  15.59  a4_estate      scale_ftx      closeup  exchange    a two-pan scale: $500M on one side, $1.3B on the other; it tips
+  15.59-  19.90  a4_estate      protest_sign   medium   exchange    one customer holds a sign: OUR MONEY
+  19.90-  22.94  a4_claude3     leaderboard    medium   office      a leaderboard on the office wall; tag MARCH 2024
+  22.94-  24.20  a4_claude3     slide_top      closeup  office      the CLAUDE 3 slot slides to the top with a ding
+  24.20-  26.24  a4_claude3     small_print    medium   office      the host pops in and hangs a small-print tag under it: BY SOME MEASURES
+  26.24-  30.89  a4_claude3     team_cheer     medium   office      the team cheers in silence at the leaderboard
+  30.89-  32.43  a4_claude3     two_below      medium   office      two slots below it: GPT-4 and GEMINI
+  32.43-  35.11  a4_authors     claude_reads   medium   office      a Claude chat window doodle reads through a tall stack of books
+  35.11-  37.57  a4_authors     authors_in     medium   office      three people walk in, each holding a book to their chest; tag AUGUST 2024
+  37.57-  39.59  a4_authors     author_close   closeup  office      one author holds up a book; its cover is blank
+  39.59-  42.25  a4_authors     grey_books     wide     office      a mountain of grey photocopied books rises behind them
+  42.25-  44.51  a4_authors     shadow_site    insert   office      a dark website with a broken padlock icon; books pour out of the screen
+  44.51-  46.38  a4_authors     summons        closeup  office      a court summons lands on a desk; stamp SUED
+  46.38-  51.16  a4_seriesE     board_e        wide     trading     the trading floor; a board flips; tag MARCH 2025
+  51.16-  54.12  a4_seriesE     value_61       closeup  trading     the board flips to $61.5B
+  54.12-  56.17  a4_seriesE     tags_three     closeup  trading     three $18 BILLION tags stack up beside the new one
+  56.17-  57.67  a4_code        programmer     medium   office      a programmer at a laptop, tired, a cold coffee; tag MAY 2025
+  57.67-  59.07  a4_code        terminal       closeup  office      a plain black window; the words CLAUDE CODE type on
+  59.07-  60.21  a4_code        terminal_wide  medium   office      the programmer opens the black window
+  60.21-  62.78  a4_code        prompt         insert   office      a blinking cursor in the black window
+  62.78-  63.92  a4_code        typing_ask     closeup  office      the programmer types one short line
+  63.92-  65.12  a4_code        code_types     closeup  office      lines of code type themselves, line after line
+  65.12-  69.49  a4_code        lean_back      medium   office      the programmer leans back and sips the coffee
+  69.49-  70.59  a4_code        calendar_25    closeup  office      a calendar page: JANUARY 2025
+  70.59-  76.20  a4_code        runrate_5      insert   office      the dial swings to $5B; tag ANTHROPIC'S FIGURES
+  76.20-  77.94  a4_code        stretch        insert   office      one month's calendar page stretches like elastic across a whole-year strip
+  77.94-  81.11  a4_code        cc_slice       closeup  office      a thin slice of the PER YEAR dial glows: CLAUDE CODE $0.5B+
+  81.11-  84.38  a4_code        feet_up        wide     office      the host stands beside the programmer, who puts their feet up while code types itself
+  84.38-  88.16  a4_ruling      court_wide     wide     courtroom   a wood-panelled courtroom; tag JUNE 2025
+  88.16-  91.12  a4_ruling      judge          medium   courtroom   the judge on the bench, reading glasses on; name tag WILLIAM ALSUP
+  91.12-  92.34  a4_ruling      fair_use       insert   courtroom   an open law book; the words FAIR USE highlight in yellow
+  92.34-  93.58  a4_ruling      law_host       medium   courtroom   the host in the courtroom beside the open law book, finger on FAIR USE
+  93.58-  94.95  a4_ruling      copy_ok        closeup  courtroom   one neat stack of bought books gets a green tick
+  94.95-  96.81  a4_ruling      mountain       wide     courtroom   the grey mountain of copies; a red stamp slams: TRIAL
+  96.81-  97.85  a4_ruling      value_books    closeup  courtroom   a tally rolls past 7,000,000
+  97.85- 100.80  a4_ruling      two_stacks     wide     courtroom   the neat bought stack on one side, the grey mountain on the other
+ 100.80- 101.76  a4_reddit      board_wall     wide     forum       a wall of message-board posts, upvote arrows ticking; tag JUNE 2025
+ 101.76- 103.76  a4_reddit      reddit_complaint insert   forum       a complaint lands; tag REDDIT
+ 103.76- 104.94  a4_reddit      posts_close    closeup  forum       one post on the wall, a username blurred
+ 104.94- 108.81  a4_reddit      posts_flow     medium   forum       posts peel off the wall and fly toward a server
+ 108.81- 110.47  a4_reddit      helmet         closeup  forum       a white knight's helmet on a stand
+ 110.47- 111.57  a4_reddit      helmet_close   closeup  forum       the helmet visor drops shut
+ 111.57- 112.82  a4_reddit      stamp_but      closeup  forum       a stamp slams across the helmet: "IT IS ANYTHING BUT"
+ 112.82- 117.72  a4_reddit      reply_card     medium   forum       a reply card slides in: "WE DISAGREE … WILL DEFEND OURSELVES VIGOROUSLY"
+ 117.72- 119.11  a4_seriesF     board_f        wide     trading     the trading floor; tag SEPTEMBER 2025
+ 119.11- 120.98  a4_seriesF     value_183      closeup  trading     the board flips to $183B
+ 120.98- 124.88  a4_seriesF     settle_cheque  insert   courtroom   in the courtroom, a cheque slides across the table: $1,500,000,000
+ 124.88- 126.28  a4_seriesF     cheque_close   closeup  courtroom   the cheque: $1,500,000,000
+ 126.28- 128.36  a4_seriesF     per_book       closeup  courtroom   one book with a price label: ~$3,000
+ 128.36- 131.32  a4_seriesF     book_rows      wide     courtroom   rows of books stretch to the horizon
+ 131.32- 134.85  a4_seriesF     motion_card    medium   courtroom   a court filing; the quoted words highlight
+ 134.85- 137.32  a4_seriesF     sliver         closeup  trading     a thin sliver breaks off a giant $183B price tag
+ 137.32- 140.52  a4_hack        newsroom       wide     newsroom    a TV news desk; tag NOVEMBER 2025
+ 140.52- 141.52  a4_hack        tv_hackers_wide wide     newsroom    the TV news desk; the screen behind shows a dark room
+ 141.52- 143.62  a4_hack        claude_weapon  closeup  newsroom    the Claude chat window on a hacker's screen glows red
+ 143.62- 145.51  a4_hack        tv_hackers     closeup  newsroom    the TV: faceless silhouettes at keyboards; tag REPORTED BY ANTHROPIC
+ 145.51- 148.77  a4_hack        badge          closeup  newsroom    a fake badge: SECURITY RESEARCHER
+ 148.77- 150.33  a4_hack        map_30         insert   newsroom    a world map; thirty small building icons light red one by one
+ 150.33- 151.99  a4_hack        doubt          medium   newsroom    the newsroom; a question mark pops over the TV
+ 151.99- 154.77  a4_hack        researcher     medium   newsroom    a security researcher at a desk, shaking their head
+ 154.77- 156.21  a4_hack        sceptic        closeup  newsroom    a sceptic card types on: "BOLD, SPECULATIVE CLAIMS" · BITDEFENDER
+ 156.21- 158.40  a4_hack        empty_folder   closeup  newsroom    an evidence folder opens: mostly empty pages
+ 158.40- 160.52  a4_350         planes         wide     trading     two paper-plane cheques fly over the trading floor
+ 160.52- 161.48  a4_350         planes_close   closeup  trading     one paper plane glides past the camera
+ 161.48- 164.93  a4_350         planes_land    medium   trading     they land on a desk and unfold: UP TO $5B · MICROSOFT, UP TO $10B · NVIDIA
+ 164.93- 166.73  a4_350         receipt_wide   medium   trading     a long receipt curls out of a machine across the floor
+ 166.73- 169.85  a4_350         azure          insert   trading     the receipt: $30,000,000,000 OF COMPUTING
+ 169.85- 171.91  a4_350         whisper        medium   trading     two faceless figures whisper by a pillar
+ 171.91- 174.26  a4_350         value_350      closeup  trading     the board flips to ~$350B; tag REPORTED
+ 174.26- 175.40  a4_clue        clue_page4     medium   clue        the clue page; boxes 1 to 3 filled; the host at box 4
+ 175.40- 176.70  a4_clue        coder_doodle   closeup  clue        box 4: a doodled programmer with feet up; a cash register pings
+ 176.70- 180.24  a4_clue        box4_host      medium   clue        the host steps back from box 4 and taps the cash register doodle
+ 180.24- 183.18  a4_clue        box4_slice     closeup  clue        box 4: a thin slice of the cash register doodle marked CODE
+
+WARN a4_seriesE/value_61: "sixty-one and a half" timed from the text (no word times)
+WARN a4_seriesF/value_183: "one hundred eighty-three" timed from the text (no word times)
+WARN a4_estate/lawyers_in: never on screen (the next view cuts in at once): left out
+WARN a4_code/runrate_1: never on screen (the next view cuts in at once): left out

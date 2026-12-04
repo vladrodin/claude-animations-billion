@@ -237,7 +237,7 @@ Object.assign(HOSTS, {
 
 // ---------- sounds ----------
 BEDS.push(['city-night', V0('rival_lights'), V1('pistol')], ['crowd-talking', V0('rival_lights') + 0.3, V1('pistol'), bedGain('crowd-talking', -45)],
-  ['office-ambience', V0('time_page_in'), V1('quote_card')]);
+  ['office-ambience', V0('time_page_in'), V1('quote_card'), bedGain('office-ambience', -39.4)]);   // (main chat 30 Nov: at the part's -40 this stretch measured -40.3 LUFS in the final, under the -40 floor; low-pass still applies)
 EVENT_BLOCKS.push((add, ev, S) => {
   // window: NOVEMBER 2022, the floors click on (three here, three in rival_lights), his arms drop
   add(wnTDate, S.badge, -14);

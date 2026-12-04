@@ -1,0 +1,411 @@
+[
+{
+"section": "Cold open \u00b7 Times Square"
+},
+{
+"bed": "road-traffic",
+"from": "shot:cold_1",
+"to": "end:cold_2",
+"gain": -20,
+"see": "Times Square: traffic and street noise under the tower, day and dusk"
+},
+{
+"at": "word:cold_1:fifty+0.0",
+"sfx": "wall-clock-tick",
+"gain": -10,
+"see": "The street clock's minute hand clicks onto 11:50",
+"len": 0.5
+},
+{
+"at": "cut:cold_1:ticker_board+0.0",
+"sfx": "slot-machine-wheel",
+"gain": -14,
+"see": "The price board's split-flap letters flip to A N T",
+"len": 0.85
+},
+{
+"at": "word:cold_1:one+0.0",
+"sfx": "slot-machine-wheel",
+"gain": -14,
+"see": "The board's digits flip to 111.50",
+"len": 1.1
+},
+{
+"at": "word:cold_1:one+1.1",
+"sfx": "sparkle-whoosh",
+"gain": -12,
+"see": "111.50 lands and the board flashes green",
+"len": 1.0
+},
+{
+"at": "cut:cold_1:sticker+0.16",
+"sfx": "paper-flick",
+"gain": -6,
+"see": "The $83 sticker slaps onto the glass",
+"peak": true,
+"len": 0.5
+},
+{
+"at": "cut:cold_1:sticker_hand+0.2",
+"sfx": "paper-slide",
+"gain": -10,
+"see": "A hand smooths the sticker flat on the glass",
+"len": 2.2
+},
+{
+"at": "cut:cold_1:share_pile+0.1",
+"sfx": "papers-moving",
+"gain": -8,
+"see": "Share certificates and option slips drop onto the scale's pan",
+"len": 1.1
+},
+{
+"at": "cut:cold_1:share_pile+0.65",
+"sfx": "metal-tap-pin",
+"gain": -10,
+"see": "The scale's beam tips down under the pile",
+"len": 0.6
+},
+{
+"at": "word:cold_1:two+0.0",
+"sfx": "gasp-breath",
+"gain": -10,
+"see": "The crowd looks up at the tower screen, mouths open",
+"len": 1.0
+},
+{
+"at": "cut:cold_2:calendar_flip+0.2",
+"sfx": "paper-flick",
+"gain": -10,
+"see": "The desk calendar flips 19 to 20",
+"len": 0.3
+},
+{
+"at": "cut:cold_2:calendar_flip+0.45",
+"sfx": "paper-flick",
+"gain": -10,
+"see": "The desk calendar flips 20 to 23",
+"len": 0.3
+},
+{
+"at": "cut:cold_2:calendar_flip+0.68",
+"sfx": "paper-flick",
+"gain": -10,
+"see": "The desk calendar flips 23 to 24",
+"len": 0.3
+},
+{
+"at": "cut:cold_2:board_down+0.0",
+"sfx": "slot-machine-wheel",
+"gain": -14,
+"see": "The board flips down 97.17, 89.00, 82.78",
+"len": 1.3
+},
+{
+"at": "cut:cold_2:value_down+0.0",
+"sfx": "slot-machine-wheel",
+"gain": -16,
+"see": "The last digits settle on 82.78",
+"len": 0.4
+},
+{
+"at": "cut:cold_2:sticker_peel+0.0",
+"sfx": "wind-blowing",
+"gain": -12,
+"see": "Wind lifts the sticker's corner",
+"len": 1.0
+},
+{
+"at": "cut:cold_2:tag_shrink+0.15",
+"sfx": "whoosh-air",
+"gain": -8,
+"see": "The giant price tag shrinks with a puff",
+"len": 0.8
+},
+{
+"section": "Cold open \u00b7 the question"
+},
+{
+"bed": "city-night",
+"from": "shot:cold_3",
+"to": "end:title",
+"gain": -22,
+"see": "Night: the city outside the research lab"
+},
+{
+"at": "cut:cold_3:split_board+0.0",
+"sfx": "slot-machine-wheel",
+"gain": -14,
+"see": "The split board flips to $2 TRILLION and ?",
+"len": 0.5
+},
+{
+"at": "cut:cold_3:split_board+0.35",
+"sfx": "marker-line",
+"gain": -10,
+"see": "The arrow draws between the two halves",
+"len": 0.5
+},
+{
+"at": "word:cold_3:race-0.8",
+"sfx": "sweep-small",
+"gain": -10,
+"see": "The hand folds the little race flag",
+"len": 0.4
+},
+{
+"at": "word:cold_3:race-0.3",
+"sfx": "paper-slide",
+"gain": -10,
+"see": "The flag goes down into the drawer",
+"len": 0.4
+},
+{
+"at": "word:cold_3:race+0.2",
+"sfx": "wood-hard-hit",
+"gain": -8,
+"see": "The hand pushes the drawer shut",
+"peak": true,
+"len": 0.4
+},
+{
+"at": "cut:cold_3:tag_huge+0.0",
+"sfx": "creak-ship-hull",
+"gain": -12,
+"see": "The crane lowers the huge price tag on its cable",
+"len": 1.2
+},
+{
+"at": "word:cold_3:agree+0.0",
+"sfx": "paper-flick",
+"gain": -8,
+"see": "The two price tags knock together",
+"peak": true,
+"len": 0.35
+},
+{
+"at": "word:cold_3:agree+1.5",
+"sfx": "paper-flick",
+"gain": -12,
+"see": "The two tags knock again",
+"peak": true,
+"len": 0.35
+},
+{
+"at": "cut:cold_3:rewind+0.0",
+"sfx": "rewind-tape-fast",
+"gain": -6,
+"see": "The picture whips back, calendar pages fly 2026 to 2020",
+"len": 1.4
+},
+{
+"section": "Title"
+},
+{
+"at": "cut:title:lab_title+0.3",
+"sfx": "metal-tap-pin",
+"gain": -10,
+"see": "The title board lands and bounces on its springs",
+"len": 0.6
+},
+{
+"at": "word:title:price-0.3",
+"sfx": "paper-flick",
+"gain": -10,
+"see": "A blank price tag drops from under the board and swings",
+"len": 0.4
+},
+{
+"at": "cut:title:title_strip+0.0",
+"sfx": "paper-slide",
+"gain": -12,
+"see": "The strip of cards slides past: FRAUD, PENTAGON, LAWSUIT",
+"len": 2.0
+},
+{
+"at": "word:title:lawsuits+0.0",
+"sfx": "stamp-thud",
+"gain": -4,
+"see": "The pile of lawsuits thumps down on the desk",
+"peak": true,
+"len": 0.6
+},
+{
+"at": "word:title:biggest+0.0",
+"sfx": "church-bell-hit",
+"gain": -10,
+"see": "The opening bell swings and rings",
+"len": 1.8
+},
+{
+"at": "word:title:stock+0.0",
+"sfx": "sparkle-whoosh",
+"gain": -12,
+"see": "Confetti falls over the title board",
+"len": 1.2
+},
+{
+"section": "End \u00b7 the pattern"
+},
+{
+"bed": "city-night",
+"from": "shot:end_pattern",
+"to": "end:end_pattern",
+"gain": -22,
+"see": "Night: the empty lab again"
+},
+{
+"at": "cut:end_pattern:tag_string+0.1",
+"sfx": "papers-moving",
+"gain": -12,
+"see": "The price tags drop onto the string left to right",
+"len": 1.3
+},
+{
+"at": "cut:end_pattern:stamps+0.2",
+"sfx": "stamp-thud",
+"gain": -6,
+"see": "FRAUD stamp",
+"peak": true,
+"len": 0.4
+},
+{
+"at": "cut:end_pattern:stamps+0.45",
+"sfx": "stamp-thud",
+"gain": -7,
+"see": "LAWSUIT stamp",
+"peak": true,
+"len": 0.4
+},
+{
+"at": "cut:end_pattern:stamps+0.7",
+"sfx": "stamp-thud",
+"gain": -6,
+"see": "BLACKLISTED stamp",
+"peak": true,
+"len": 0.4
+},
+{
+"at": "cut:end_pattern:stamps+0.95",
+"sfx": "stamp-thud",
+"gain": -7,
+"see": "BLOCKED stamp",
+"peak": true,
+"len": 0.4
+},
+{
+"at": "word:end_pattern:Pentagon+0.1",
+"sfx": "stamp-thud",
+"gain": -4,
+"see": "BLOCKED slams over BLACKLISTED",
+"peak": true,
+"len": 0.5
+},
+{
+"at": "cut:end_pattern:lawsuit_pile+0.2",
+"sfx": "papers-moving",
+"gain": -8,
+"see": "Lawsuit folders stack up under the tags",
+"len": 1.3
+},
+{
+"at": "cut:end_pattern:pencil_tags+0.3",
+"sfx": "pen-writing",
+"gain": -10,
+"see": "A pencil rubs out the last figure and writes it again",
+"len": 2.0
+},
+{
+"at": "cut:end_pattern:ticker_tag+0.0",
+"sfx": "slot-machine-wheel",
+"gain": -14,
+"see": "The last tag is a tiny ticker board, flipping",
+"len": 1.3
+},
+{
+"section": "End \u00b7 FTX's five hundred million"
+},
+{
+"bed": "suspense-ambience",
+"from": "shot:end_ftx",
+"to": "end:end_ftx",
+"gain": -22,
+"see": "The dark, empty crypto exchange"
+},
+{
+"at": "word:end_ftx:FTX#2+0.1",
+"sfx": "paper-flick",
+"gain": -10,
+"see": "The orange tag flips from $500M to $1.3B",
+"len": 0.3
+},
+{
+"at": "cut:end_ftx:estate_cart+0.0",
+"sfx": "footsteps-tunnel",
+"gain": -12,
+"see": "The estate worker walks the cash cart out of frame",
+"len": 3.4
+},
+{
+"at": "cut:end_ftx:value_now+0.0",
+"sfx": "slot-machine-wheel",
+"gain": -14,
+"see": "The November board flips onto 82.78",
+"len": 0.7
+},
+{
+"at": "cut:end_ftx:two_tags_end+0.0",
+"sfx": "whoosh-air",
+"gain": -10,
+"see": "The giant $1.5 TRILLION tag swings down",
+"len": 0.7
+},
+{
+"at": "word:end_ftx:value-0.1",
+"sfx": "paper-flick",
+"gain": -10,
+"see": "The small $18B tag drops in beside the orange one",
+"len": 0.3
+},
+{
+"section": "End \u00b7 the brake and the ticker"
+},
+{
+"bed": "city-night",
+"from": "shot:end_ticker",
+"to": "end:end_ticker",
+"gain": -22,
+"see": "Night: the empty lab"
+},
+{
+"at": "word:end_ticker:held+0.0",
+"sfx": "gear-metal-lock",
+"gain": -10,
+"see": "The old brake lever shudders and shakes off dust",
+"len": 0.6
+},
+{
+"at": "word:end_ticker:ticker-0.9",
+"sfx": "slot-machine-wheel",
+"gain": -12,
+"see": "The small ticker board flips to A N T",
+"len": 0.9
+},
+{
+"section": "End \u00b7 the sticker"
+},
+{
+"bed": "road-traffic",
+"from": "shot:end_question",
+"to": "end:end_question",
+"gain": -21,
+"see": "Times Square at dusk"
+},
+{
+"at": "cut:end_question:sticker_push+0.0",
+"sfx": "wind-blowing",
+"gain": -16,
+"see": "The sticker's corner flutters in the wind",
+"len": 2.3
+}
+]

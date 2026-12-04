@@ -1,0 +1,237 @@
+{
+ "_note": "per-episode overrides for kit_b/sketch.py (see its docstring). Keyed by the script's view code in [brackets].",
+ "views": {
+  "handshake": {
+   "who": [
+    "Sam",
+    "Dario"
+   ]
+  },
+  "sbf": {
+   "prop": "cheque"
+  },
+  "team_night": {
+   "extras": 6,
+   "placeO": {
+    "night": 0.7,
+    "desks": [
+     [
+      200,
+      270
+     ],
+     [
+      480,
+      270
+     ],
+     [
+      1130,
+      270
+     ],
+     [
+      1400,
+      270
+     ]
+    ]
+   }
+  },
+  "team_count": {
+   "extras": 6,
+   "placeO": {
+    "night": 0.7,
+    "desks": [
+     [
+      200,
+      270
+     ],
+     [
+      480,
+      270
+     ],
+     [
+      1130,
+      270
+     ],
+     [
+      1400,
+      270
+     ]
+    ]
+   }
+  },
+  "window": {
+   "placeO": {
+    "view": "rival",
+    "lit": 0.2
+   }
+  },
+  "rival_lights": {
+   "prop": "building"
+  },
+  "screens_red": {
+   "placeO": {
+    "red": 1
+   }
+  },
+  "dark_floor": {
+   "placeO": {
+    "state": "dark"
+   }
+  },
+  "tape": {
+   "frame": "wide",
+   "placeO": {
+    "state": "dark",
+    "taped": true
+   }
+  },
+  "tv_court": {
+   "place": "exchange"
+  },
+  "verdict": {
+   "place": "exchange"
+  },
+  "ftx_dark": {
+   "place": "exchange"
+  },
+  "desk_wide": {
+   "place": "exchange"
+  },
+  "menlo_queue": {
+   "place": "exchange",
+   "extras": 4
+  },
+  "value_18": {
+   "place": "exchange"
+  },
+  "case_wait": {
+   "extras": 3
+  },
+  "rent_sign": {
+   "frame": "medium"
+  },
+  "crowd_rope": {
+   "extras": 5
+  },
+  "team_cheer": {
+   "extras": 5,
+   "prop": "leaderboard"
+  },
+  "researcher": {
+   "extras": 1
+  },
+  "protest_sign": {},
+  "settle_cheque": {
+   "place": "courtroom"
+  },
+  "cheque_close": {
+   "place": "courtroom"
+  },
+  "per_book": {
+   "place": "courtroom"
+  },
+  "book_rows": {
+   "place": "courtroom"
+  },
+  "motion_card": {
+   "place": "courtroom"
+  },
+  "table_long": {
+   "who": [
+    "Dario",
+    "Pete Hegseth"
+   ]
+  },
+  "fight_numbers": {
+   "box": 5
+  },
+  "map_ven": {
+   "frame": "medium"
+  },
+  "reverse": {
+   "who": [
+    "Pete Hegseth"
+   ]
+  },
+  "official_flags": {
+   "who": [
+    "Pete Hegseth"
+   ]
+  },
+  "badges": {
+   "extras": 3
+  },
+  "trillion_door": {
+   "frame": "medium",
+   "prop": "door"
+  },
+  "envelope_eye": {
+   "extras": 1
+  },
+  "fable_launch": {
+   "frame": "medium"
+  },
+  "screens_dark": {
+   "placeO": {
+    "night": 0.85
+   }
+  },
+  "critics": {
+   "place": "newsroom",
+   "extras": 2
+  },
+  "screens_on": {
+   "frame": "medium",
+   "prop": "calendar"
+  },
+  "world_on": {
+   "frame": "medium"
+  },
+  "analyst_shrug": {
+   "extras": 2
+  },
+  "trust_keys": {
+   "place": "boardroom",
+   "placeO": {
+    "tags": 5
+   }
+  },
+  "other_seats": {
+   "place": "boardroom",
+   "placeO": {
+    "tags": 7
+   }
+  },
+  "big_buyers": {
+   "extras": 4
+  },
+  "clock_noon": {
+   "extras": 0
+  },
+  "bbc_desk": {
+   "place": "newsroom"
+  },
+  "map_iran": {
+   "frame": "medium"
+  },
+  "banks": {
+   "extras": 3,
+   "prop": "slips"
+  },
+  "money_line": {
+   "frame": "wide"
+  },
+  "host_ask": {
+   "place": "clue",
+   "frame": "wide"
+  },
+  "blank_flash": {
+   "place": "office"
+  }
+ },
+ "pal": {
+  "William Alsup": "investor",
+  "Pete Hegseth": "investor",
+  "Rita Lin": "banker",
+  "Jacob Coxon": "ex4"
+ }
+}

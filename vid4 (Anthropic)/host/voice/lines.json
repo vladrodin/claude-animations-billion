@@ -107,12 +107,22 @@
 [
 "a1_seriesA_2",
 "a1_seriesA",
-"But here's the odd part. Nobody announces what Anthropic is worth."
+"In return, the investors get a slice of the company."
 ],
 [
 "a1_seriesA_3",
 "a1_seriesA",
+"But here's the odd part. Nobody announces what Anthropic is worth."
+],
+[
+"a1_seriesA_4",
+"a1_seriesA",
 "A company's value is simple math: the price of one slice, times the number of slices."
+],
+[
+"a1_seriesA_5",
+"a1_seriesA",
+"And Anthropic doesn't share the price of its slices."
 ],
 [
 "a1_seriesB_1",
@@ -122,7 +132,7 @@
 [
 "a1_seriesB_2",
 "a1_seriesB",
-"Most of it is FTX's own money. For a young startup, FTX looks like a dream investor."
+"Most of it comes from FTX itself. For a young startup, FTX looks like a dream investor."
 ],
 [
 "a1_seriesB_3",
@@ -167,20 +177,30 @@
 [
 "a2_ftx_2",
 "a2_ftx",
+"Its customers' money is missing: more than eight billion dollars, a US regulator estimates. Prosecutors say those deposits went to pay debts at Bankman-Fried's own trading firm."
+],
+[
+"a2_ftx_3",
+"a2_ftx",
 "Anthropic's biggest cheque yet came from an exchange that just failed."
 ],
 [
 "a2_google_1",
 "a2_google",
-"In February 2023, help arrives. Google puts in three hundred million for about a tenth of the company."
+"In February 2023, help arrives. Google puts in three hundred million for about a tenth of the company, the Financial Times reports."
 ],
 [
 "a2_google_2",
 "a2_google",
-"And that finally gives us a number. The New York Times says it makes Anthropic worth about five billion."
+"And that finally gives us a number. The New York Times says it could make Anthropic worth about five billion."
 ],
 [
 "a2_google_3",
+"a2_google",
+"Wait. Ten slices at that price add up to about three billion, not five. The papers don't quite agree."
+],
+[
+"a2_google_4",
 "a2_google",
 "Phew. It's only a newspaper's estimate, but it's a number!"
 ],
@@ -225,14 +245,39 @@
 "Enter the landlords. In September, Amazon promises up to four billion for a minority stake. And Amazon's cloud becomes Anthropic's main supplier."
 ],
 [
+"a3_amazon_5",
+"a3_amazon",
+"It's a package deal. Amazon puts money in, and Anthropic runs its AI on Amazon's computers and chips."
+],
+[
+"a3_amazon_6",
+"a3_amazon",
+"A month later, Google commits up to two billion more. And according to the AI newsletter The Batch, Anthropic agrees to spend three billion on Google's cloud, over four years."
+],
+[
+"a3_amazon_7",
+"a3_amazon",
+"Two landlords, one tenant."
+],
+[
 "a3_trust_1",
 "a3_trust",
-"Who steers the company, though? The same month, Anthropic sets up a Long-Term Benefit Trust."
+"Who steers the company, though? That September, Anthropic sets up a Long-Term Benefit Trust."
 ],
 [
 "a3_trust_2",
 "a3_trust",
+"First, the basics: a board oversees the business and its CEO."
+],
+[
+"a3_trust_3",
+"a3_trust",
 "Five trustees with no money in the company can pick part of the board. Over time, that part grows to a majority."
+],
+[
+"a3_trust_4",
+"a3_trust",
+"The trust's job, Anthropic says, is to keep the focus on the long-term benefit of humanity."
 ],
 [
 "a3_music_1",
@@ -245,6 +290,11 @@
 "Ask Claude for Katy Perry's \"Roar\", they say, and it gives back almost identical lyrics."
 ],
 [
+"a3_music_3",
+"a3_music",
+"Anthropic says training on lyrics is allowed under copyright law. It agrees to keep filters that stop Claude repeating them. In 2025, a judge refuses the publishers' request to halt training during the case. Three years later, it's still going."
+],
+[
 "a3_18b_1",
 "a3_18b",
 "In November 2023, a jury convicts Sam Bankman-Fried on seven criminal counts tied to FTX's collapse."
@@ -252,7 +302,7 @@
 [
 "a3_18b_2",
 "a3_18b",
-"But here's the twist. The slice his exchange bought keeps gaining value. By December, reports value Anthropic at about eighteen billion."
+"But here's the twist. The slice his exchange bought keeps gaining value. By December, reports say new investors are lining up, led by Menlo Ventures. At their price, Anthropic would be worth about eighteen billion. That's more than triple the New York Times' February estimate."
 ],
 [
 "a3_clue_1",
@@ -322,10 +372,15 @@
 [
 "a4_code_4",
 "a4_code",
-"Claude Code alone runs at over half a billion."
+"That pace takes roughly one recent month and spreads it over a whole year."
 ],
 [
 "a4_code_5",
+"a4_code",
+"Claude Code alone runs at over half a billion."
+],
+[
+"a4_code_6",
 "a4_code",
 "Programmers, it turns out, will pay a lot not to type."
 ],
@@ -427,7 +482,7 @@
 [
 "a5_rsp_2",
 "a5_rsp",
-"On February 25th, TIME reports that promise is gone. Co-founder Jared Kaplan says stopping wouldn't help anyone while competitors keep going."
+"In late February, TIME reports that promise is gone. Instead, Anthropic promises public safety roadmaps and regular risk reports, which it calls more realistic. Co-founder Jared Kaplan says stopping wouldn't help anyone while competitors keep going."
 ],
 [
 "a5_rsp_3",
@@ -442,10 +497,20 @@
 [
 "a5_lines_2",
 "a5_lines",
-"Anthropic was the first big AI lab to have its tools used in classified work. But it draws two red lines."
+"Anthropic was the first big AI lab to have its tools used in classified work."
 ],
 [
 "a5_lines_3",
+"a5_lines",
+"Yes, a chatbot with security clearance."
+],
+[
+"a5_lines_4",
+"a5_lines",
+"But Anthropic draws two red lines."
+],
+[
+"a5_lines_5",
 "a5_lines",
 "No mass surveillance of Americans. And no fully autonomous weapons: ones that choose and strike targets without a human deciding."
 ],
@@ -460,9 +525,19 @@
 "Claude got there through the contractor Palantir. Anthropic won't comment, but says any use must follow its policies."
 ],
 [
+"a5_raid_3",
+"a5_raid",
+"No report links the raid to either of those lines."
+],
+[
+"a5_raid_4",
+"a5_raid",
+"But a Pentagon official says Anthropic's questions about the raid caused real concerns. The Pentagon says its work with Anthropic is under review."
+],
+[
 "a5_demand_1",
 "a5_demand",
-"But now the Pentagon wants Claude for any lawful use, with no red lines."
+"Then the Pentagon demands any lawful use of Claude, with no red lines."
 ],
 [
 "a5_demand_2",
@@ -520,6 +595,11 @@
 "But it's only round one. She gives the government a week to appeal."
 ],
 [
+"a5_court_3",
+"a5_court",
+"The Pentagon argues Anthropic's criticism makes it untrustworthy. In August, Judge Lin rules the label was illegal retaliation."
+],
+[
 "a5_mythos_1",
 "a5_mythos",
 "Meanwhile, Anthropic builds a model it calls too powerful to release widely: Mythos. In April, it goes to just a handful of organisations."
@@ -552,10 +632,15 @@
 [
 "a6_filing_1",
 "a6_filing",
-"Which brings us to the stock market. On June 1st, Anthropic says it has filed confidential papers to sell its shares."
+"Which brings us to the stock market. On June 1st, Anthropic says it has filed confidential papers with the SEC, the US stock-market watchdog."
 ],
 [
 "a6_filing_2",
+"a6_filing",
+"It's a first step to selling shares to the public. Shares are the same slices, just cut small. Once they trade, anyone with a trading account can buy one."
+],
+[
+"a6_filing_3",
 "a6_filing",
 "Last stop. The answer is in here somewhere."
 ],
@@ -567,7 +652,7 @@
 [
 "a6_summer_2",
 "a6_summer",
-"Three days after that, the US government puts export controls on Anthropic's newest models. Anthropic can't check every user's nationality in real time."
+"Three days after that, the US government puts export controls on Anthropic's newest models. Foreign nationals can't use them, even inside the US. And Anthropic can't check every user's nationality in real time."
 ],
 [
 "a6_summer_3",
@@ -585,6 +670,11 @@
 "Nineteen days later, Fable 5 is back."
 ],
 [
+"a6_summer_6",
+"a6_summer",
+"The controls are lifted, and Fable 5 is available worldwide again. Mythos 5 returns too, but only for some US customers the government approves."
+],
+[
 "a6_breakout_1",
 "a6_breakout",
 "Over the summer, Anthropic and OpenAI each report something alarming."
@@ -592,20 +682,30 @@
 [
 "a6_breakout_2",
 "a6_breakout",
-"Their AI models broke out of testing and into real computer systems. Both say they're pausing some tests."
+"Their AI models were tested in setups meant to be sealed off. But the AI got out, onto the real internet and into other organisations' computers."
 ],
 [
 "a6_breakout_3",
+"a6_breakout",
+"Anthropic says one test setup was configured wrong, and its Claude models got into three organisations. Both labs say they're pausing some tests."
+],
+[
+"a6_breakout_4",
 "a6_breakout",
 "Remember the race Amodei braked to avoid? In September, Jacob Coxon, who has worked at both labs, quits. He writes that they're racing to superintelligence and gambling with our lives."
 ],
 [
 "a6_pentagon_1",
 "a6_pentagon",
-"As for the Pentagon's late-August deadline: in October, an official says the department has stopped using Anthropic's products."
+"Winning in court strikes down the label. It doesn't force the Pentagon to restart its work with Claude."
 ],
 [
 "a6_pentagon_2",
+"a6_pentagon",
+"As for the Pentagon's late-August deadline: in October, an official says the department has stopped using Anthropic's products."
+],
+[
+"a6_pentagon_3",
 "a6_pentagon",
 "And the BBC hears one more thing. Claude was still being used in military operations against Iran until days before."
 ],
@@ -647,7 +747,12 @@
 [
 "a6_votes_2",
 "a6_votes",
-"Here's the trick. Through a company of their own, the founders keep fifty point one percent of the votes."
+"Here's the trick. The founders own only a small part of Anthropic. But a company of their own holds a special kind of share. Through it, they hold fifty point one percent of the voting power."
+],
+[
+"a6_votes_3",
+"a6_votes",
+"And the trust from 2023? It still elects most of the board. Their votes also decide who fills the other seats, and certain other matters."
 ],
 [
 "a6_ipo_1",
@@ -657,17 +762,22 @@
 [
 "a6_ipo_2",
 "a6_ipo",
-"Anthropic sells nearly a billion shares and raises over eighty-one billion. It's the biggest stock market debut ever."
+"That's what the first buyers pay, and they're mostly big investment firms."
 ],
 [
 "a6_ipo_3",
+"a6_ipo",
+"Anthropic sells nearly a billion shares and raises over eighty-one billion. It's the biggest stock market debut ever."
+],
+[
+"a6_ipo_4",
 "a6_ipo",
 "The ones who pulled the brake now hold the record."
 ],
 [
 "a6_open_1",
 "a6_open",
-"The next morning, just before noon, the first trade goes through at one hundred eleven dollars fifty. That values Anthropic at about two trillion."
+"The next day, the shares start trading in public. Just before noon, the first trade goes through at one hundred eleven dollars fifty. That values Anthropic at about two trillion."
 ],
 [
 "a6_open_2",
@@ -762,6 +872,6 @@
 [
 "end_signoff_1",
 "end_signoff",
-"[sign-off placeholder, wording to be picked by the owner]"
+"Keep counting. See you next time."
 ]
 ]

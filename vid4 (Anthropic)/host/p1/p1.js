@@ -113,5 +113,5 @@ function events() { const S = SND, ev = [...ledgerEvents(LED)], add = (t, f, g) 
   EVENT_BLOCKS.forEach(f => f(add, ev, S));
   // beds: each room only while it is on screen (the host's page and inserts are silent paper)
   const seg = (a, b, f) => [f, V0(a), V1(b), bedGain(f, -39)];   /* -52 left them at -47 LUFS in the final (26 Nov) */
-  const beds = [seg('lab_desk', 'trust_card', 'office-ambience'), seg('office_in', 'times', 'office-ambience'), seg('exchange_wide', 'still_q', 'crowd-talking')];
+  const beds = [seg('lab_desk', 'trust_card', 'office-ambience'), seg('office_in', 'tag_flip', 'office-ambience'), seg('exchange_wide', 'still_q', 'crowd-talking')];
   return { events: ev.sort((a, b) => a[0] - b[0]), beds }; }

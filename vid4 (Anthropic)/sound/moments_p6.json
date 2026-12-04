@@ -1,0 +1,590 @@
+{
+ "_note": "Part 6 (Act VI) designed moments, 1 Dec (3rd Part 6 chat). One per block's big beat (times from the blocks: ~0.45 s after the word, A/E ~0.25-0.28). Scenes = host/p6 view ids.",
+ "moments": [
+  {
+   "id": "pie_burst",
+   "what": "the pie bursts into hundreds of tiny share certificates",
+   "tier": "feature",
+   "scene": "pie_shares",
+   "anchor": "drum-impact-subtle",
+   "nth": 0,
+   "window": [
+    -0.03,
+    0.08
+   ],
+   "replace": [
+    "drum-impact-subtle",
+    "papers-moving",
+    "paper-page-big",
+    "sparkle-whoosh"
+   ],
+   "layers": [
+    {
+     "sound": "pop-hard",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "paper-page-big",
+     "role": "transient",
+     "at": 0.012,
+     "db": -3
+    },
+    {
+     "sound": "drum-impact-subtle",
+     "role": "body",
+     "at": 0,
+     "db": -3
+    },
+    {
+     "sound": "papers-moving",
+     "role": "tail",
+     "at": 0.05,
+     "db": -8
+    },
+    {
+     "sound": "sparkle-whoosh",
+     "role": "sweetener",
+     "at": 0.06,
+     "db": -14
+    }
+   ],
+   "db": 3
+  },
+  {
+   "id": "screens_dark",
+   "what": "every screen in the office goes dark at once",
+   "tier": "hero",
+   "scene": "screens_dark",
+   "anchor": "light-switch",
+   "nth": 6,
+   "window": [
+    -0.03,
+    0.05
+   ],
+   "replace": [
+    "light-switch",
+    "drum-impact-subtle",
+    "impact-blow",
+    "tape-switch"
+   ],
+   "layers": [
+    {
+     "sound": "light-switch",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "drum-impact-subtle",
+     "role": "body",
+     "at": 0,
+     "db": -2
+    },
+    {
+     "sound": "tape-switch",
+     "role": "tail",
+     "at": 0.03,
+     "db": -8
+    }
+   ],
+   "db": 3
+  },
+  {
+   "id": "alarm_burst",
+   "what": "the red alarm beacon bursts on over the rack",
+   "tier": "feature",
+   "scene": "alarm",
+   "anchor": "wood-hard-hit",
+   "nth": 0,
+   "window": [
+    -0.03,
+    0.05
+   ],
+   "replace": [
+    "message-pop",
+    "wood-hard-hit",
+    "drum-impact-subtle"
+   ],
+   "layers": [
+    {
+     "sound": "message-pop",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "wood-hard-hit",
+     "role": "transient",
+     "at": 0.012,
+     "db": -3
+    },
+    {
+     "sound": "drum-impact-subtle",
+     "role": "body",
+     "at": 0,
+     "db": -3
+    }
+   ],
+   "dip_db": -6
+  },
+  {
+   "id": "plug_pop",
+   "what": "the plug pops out and the CLAUDE screen dies",
+   "tier": "feature",
+   "scene": "unplug",
+   "anchor": "pop-hard",
+   "nth": 0,
+   "window": [
+    -0.06,
+    0.05
+   ],
+   "replace": [
+    "quick-swoosh-accent",
+    "pop-hard",
+    "drum-impact-subtle",
+    "light-switch",
+    "tape-switch"
+   ],
+   "layers": [
+    {
+     "sound": "quick-swoosh-accent",
+     "role": "swell",
+     "at": -0.04,
+     "db": -9
+    },
+    {
+     "sound": "pop-hard",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "light-switch",
+     "role": "transient",
+     "at": 0.012,
+     "db": -6
+    },
+    {
+     "sound": "drum-impact-subtle",
+     "role": "body",
+     "at": 0,
+     "db": -3
+    },
+    {
+     "sound": "tape-switch",
+     "role": "tail",
+     "at": 0.03,
+     "db": -8
+    }
+   ],
+   "dip_db": -6
+  },
+  {
+   "id": "loss_stamp",
+   "what": "minus 104 billion is stamped on the loss page",
+   "tier": "hero",
+   "scene": "loss_col",
+   "anchor": "stamp-thud",
+   "nth": 0,
+   "window": [
+    -0.03,
+    0.05
+   ],
+   "replace": [
+    "stamp-thud",
+    "impact-big",
+    "body-fall-heavy"
+   ],
+   "layers": [
+    {
+     "sound": "wood-hard-hit",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "stamp-thud",
+     "role": "body",
+     "at": 0,
+     "db": -2
+    },
+    {
+     "sound": "impact-big",
+     "role": "body",
+     "at": 0,
+     "db": -8
+    },
+    {
+     "sound": "body-fall-heavy",
+     "role": "tail",
+     "at": 0.05,
+     "db": -10
+    }
+   ],
+   "db": 3
+  },
+  {
+   "id": "needle_slam",
+   "what": "the vote needle slams past the half line",
+   "tier": "feature",
+   "scene": "half",
+   "anchor": "gear-metal-lock",
+   "nth": 0,
+   "window": [
+    -0.03,
+    0.1
+   ],
+   "replace": [
+    "gear-metal-lock",
+    "drum-impact-subtle",
+    "wood-hard-hit",
+    "marker-line"
+   ],
+   "layers": [
+    {
+     "sound": "gear-metal-lock",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "wood-hard-hit",
+     "role": "transient",
+     "at": 0.012,
+     "db": -4
+    },
+    {
+     "sound": "drum-impact-subtle",
+     "role": "body",
+     "at": 0,
+     "db": -3
+    },
+    {
+     "sound": "marker-line",
+     "role": "tail",
+     "at": 0.08,
+     "db": -12
+    }
+   ],
+   "dip_db": -6
+  },
+  {
+   "id": "sticker_slap",
+   "what": "the $83 sticker slaps onto the glass as the board lands",
+   "tier": "hero",
+   "scene": "sticker_slap",
+   "anchor": "splash-small",
+   "nth": 0,
+   "window": [
+    -0.02,
+    0.05
+   ],
+   "replace": [
+    "splash-small",
+    "drum-impact-subtle",
+    "paper-flick"
+   ],
+   "layers": [
+    {
+     "sound": "splash-small",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "key-single",
+     "role": "transient",
+     "at": 0.012,
+     "db": -6
+    },
+    {
+     "sound": "drum-impact-subtle",
+     "role": "body",
+     "at": 0,
+     "db": -2
+    },
+    {
+     "sound": "paper-flick",
+     "role": "tail",
+     "at": 0.12,
+     "db": -10
+    }
+   ],
+   "db": 3
+  },
+  {
+   "id": "board_111",
+   "what": "the last tile lands: $111.50, the crowd's arms go up",
+   "tier": "feature",
+   "scene": "board_111",
+   "anchor": "drum-impact-subtle",
+   "nth": 0,
+   "window": [
+    -0.02,
+    0.1
+   ],
+   "replace": [
+    "key-single",
+    "drum-impact-subtle",
+    "sparkle-arcade",
+    "vox-ahh"
+   ],
+   "layers": [
+    {
+     "sound": "key-single",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "wood-hard-hit",
+     "role": "transient",
+     "at": 0.012,
+     "db": -4
+    },
+    {
+     "sound": "drum-impact-subtle",
+     "role": "body",
+     "at": 0,
+     "db": -3
+    },
+    {
+     "sound": "sparkle-arcade",
+     "role": "sweetener",
+     "at": 0.04,
+     "db": -12
+    },
+    {
+     "sound": "vox-ahh",
+     "role": "reaction",
+     "at": 0.45,
+     "db": -10
+    }
+   ],
+   "dip_db": -6,
+   "db": 2
+  },
+  {
+   "id": "pledge_line",
+   "what": "the red underline lands under AI COMPANY on the pledge",
+   "tier": "feature",
+   "scene": "pledge_fade",
+   "anchor": "drum-impact-subtle",
+   "nth": 0,
+   "window": [
+    -0.02,
+    0.05
+   ],
+   "replace": [
+    "drum-impact-subtle",
+    "stamp-thud"
+   ],
+   "layers": [
+    {
+     "sound": "wood-hard-hit",
+     "role": "transient",
+     "at": 0,
+     "db": -2
+    },
+    {
+     "sound": "drum-impact-subtle",
+     "role": "body",
+     "at": 0,
+     "db": -3
+    }
+   ],
+   "dip_db": -5
+  },
+  {
+   "id": "close_9717",
+   "what": "the last tile lands: $97.17 at the close",
+   "tier": "feature",
+   "scene": "close_board",
+   "anchor": "key-single",
+   "nth": 7,
+   "window": [
+    -0.02,
+    0.06
+   ],
+   "replace": [
+    "key-single",
+    "drum-impact-subtle",
+    "coin-ding"
+   ],
+   "layers": [
+    {
+     "sound": "key-single",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "coin-ding",
+     "role": "transient",
+     "at": 0.03,
+     "db": -6
+    },
+    {
+     "sound": "drum-impact-subtle",
+     "role": "body",
+     "at": 0,
+     "db": -3
+    }
+   ],
+   "dip_db": -6
+  },
+  {
+   "id": "sticker_rip",
+   "what": "the board drops to $82.78 and the sticker rips up at a corner",
+   "tier": "feature",
+   "scene": "board_82",
+   "anchor": "key-single",
+   "nth": 3,
+   "window": [
+    -0.02,
+    0.06
+   ],
+   "replace": [
+    "key-single",
+    "drum-impact-subtle",
+    "paper-page-big"
+   ],
+   "layers": [
+    {
+     "sound": "key-single",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "drum-impact-subtle",
+     "role": "body",
+     "at": 0,
+     "db": -3
+    },
+    {
+     "sound": "paper-page-big",
+     "role": "tail",
+     "at": 0.03,
+     "db": -6
+    }
+   ],
+   "dip_db": -6
+  },
+  {
+   "id": "ftx_tag",
+   "what": "the giant price tag jolts down on its string",
+   "tier": "feature",
+   "scene": "two_tags_end",
+   "anchor": "wood-hard-hit",
+   "nth": 1,
+   "window": [
+    -0.02,
+    0.06
+   ],
+   "replace": [
+    "drum-impact-subtle",
+    "wood-hard-hit",
+    "paper-flick"
+   ],
+   "layers": [
+    {
+     "sound": "wood-hard-hit",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "drum-impact-subtle",
+     "role": "body",
+     "at": 0,
+     "db": -2
+    },
+    {
+     "sound": "paper-flick",
+     "role": "tail",
+     "at": 0.1,
+     "db": -10
+    }
+   ],
+   "dip_db": -6
+  },
+  {
+   "id": "bell_verdict",
+   "what": "the line lands on the bell and it rings: the host's answer",
+   "tier": "hero",
+   "scene": "host_verdict",
+   "anchor": "service-bell",
+   "nth": 0,
+   "window": [
+    -0.02,
+    0.05
+   ],
+   "replace": [
+    "service-bell",
+    "drum-impact-subtle"
+   ],
+   "layers": [
+    {
+     "sound": "service-bell",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "wood-hard-hit",
+     "role": "transient",
+     "at": 0.012,
+     "db": -6
+    },
+    {
+     "sound": "drum-impact-subtle",
+     "role": "body",
+     "at": 0,
+     "db": -3
+    }
+   ],
+   "db": 3
+  },
+  {
+   "id": "ticker_ant",
+   "what": "the last flap lands: ANT, the ticker symbol",
+   "tier": "feature",
+   "scene": "ticker_ant",
+   "anchor": "wood-hard-hit",
+   "nth": 0,
+   "window": [
+    -0.02,
+    0.05
+   ],
+   "replace": [
+    "wood-hard-hit",
+    "drum-impact-subtle"
+   ],
+   "layers": [
+    {
+     "sound": "wood-hard-hit",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "key-single",
+     "role": "transient",
+     "at": 0.012,
+     "db": -4
+    },
+    {
+     "sound": "drum-impact-subtle",
+     "role": "body",
+     "at": 0,
+     "db": -2
+    }
+   ],
+   "dip_db": -6,
+   "db": 2
+  }
+ ]
+}

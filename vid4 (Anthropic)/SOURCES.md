@@ -41,6 +41,7 @@ Facts by id: `facts.json`. Verdicts and the claims that were cut: `FACTCHECK.md`
 | INTRO-CLAUDE | https://www.anthropic.com/news/introducing-claude | 14 Mar 2023 (date from WIKI ref) |
 | ANTH-C | https://www.anthropic.com/news/anthropic-series-c | 23 May 2023 |
 | TC-2023 | https://techcrunch.com/2023/05/23/anthropic-raises-350m-to-build-next-gen-ai-assistants/ | 23 May 2023 |
+| TC-DECK | https://techcrunch.com/2023/04/06/anthropics-5b-4-year-plan-to-take-on-openai/ (the Series C pitch deck story, F38; read 27 Nov 2026) | 6 Apr 2023 |
 | AMZN-2023 | https://www.aboutamazon.com/news/company-news/amazon-aws-anthropic-ai | 25 Sep 2023 |
 | AMZN-2024 | https://www.aboutamazon.com/news/company-news/amazon-anthropic-ai-investment | 27 Mar 2024 |
 | LTBT | https://www.anthropic.com/news/the-long-term-benefit-trust | 19 Sep 2023 |
@@ -63,6 +64,8 @@ Facts by id: `facts.json`. Verdicts and the claims that were cut: `FACTCHECK.md`
 | ANTH-DOW | https://www.anthropic.com/news/statement-department-of-war (background: Amodei's statement) | 26 Feb 2026 |
 | BBC-SCR | https://www.bbc.co.uk/news/articles/cn5g3z3xe65o | 5 Mar 2026 |
 | CNN-INJ | https://www.cnn.com/2026/03/26/business/anthropic-pentagon-injunction-supply-chain-risk | 26 Mar 2026 |
+| CNBC-RULING | https://www.cnbc.com/2026/08/28/judge-blocks-pentagon-blacklist--anthropic-.html (Ashley Capoot; Judge Lin's August ruling, F41; read 27 Nov 2026) | 27 Aug 2026 (stamped 9:51 PM EDT) |
+| FORTUNE-RULING | https://fortune.com/2026/08/28/anthropic-pentagon-ruling-rita-lin-arrogance/ (AP copy, Kaitlyn Huamani; F41; read 27 Nov 2026) | 28 Aug 2026 |
 | BBC-OCT | https://www.bbc.co.uk/news/articles/c5j9x9pr0240o | 5 Oct 2026 |
 | MYTHOS | https://www.anthropic.com/claude/mythos | live |
 | ANTH-FABLE5 | https://www.anthropic.com/news/claude-fable-5-mythos-5 | 9 Jun 2026 |
@@ -71,6 +74,29 @@ Facts by id: `facts.json`. Verdicts and the claims that were cut: `FACTCHECK.md`
 | ANTH-H | https://www.anthropic.com/news/series-h | 28 May 2026 |
 | TC-SERIESH | https://techcrunch.com/2026/05/28/anthropic-raises-65-billion-nears-1t-valuation-ahead-of-ipo/ | 28 May 2026 |
 | AIWEEK-NOV | https://joinaiweek.com/blog/ai-news-roundup-november-2026 | 16 Nov 2026 |
+| TECHCRUNCH-AMZN | https://techcrunch.com/2023/09/25/amazon-to-invest-up-to-4-billion-in-ai-startup-anthropic (read 28 Nov 2026) | 25 Sep 2023 |
+| GOOGLE-CLOUD-2023 | https://www.googlecloudpresscorner.com/2023-02-03-Anthropic-Forges-Partnership-With-Google-Cloud-to-Help-Deliver-Reliable-and-Responsible-AI (F43) | 3 Feb 2023 |
+| CNBC-GOOG2B | https://www.cnbc.com/2023/10/27/google-commits-to-invest-2-billion-in-openai-competitor-anthropic.html (F43) | 27 Oct 2023 |
+| DEEPLEARNING-BATCH | https://www.deeplearning.ai/the-batch/anthropic-secures-2-billion-investment-from-google-weeks-after-amazon-deal (F43) | 15 Nov 2023 |
+| AL-JAZEERA-FTX | https://www.aljazeera.com/economy/2023/1/11/ftx-recovers-5bn-but-extent-of-losses-still-unknown (Reuters; F42) | 11 Jan 2023 |
+| GUARDIAN-FTX | https://finance.yahoo.com/news/old-fashioned-embezzlement-where-did-130023610.html (The Guardian on Yahoo; F42) | 28 Mar 2024 |
+| CRUNCHBASE-DEC23 | https://news.crunchbase.com/ai/unicorn-anthropic-funding-menlo-goog-amzn/ (F46) | 21 Dec 2023 |
+| MBW-AMENDED | https://www.musicbusinessworldwide.com/music-publishers-file-amended-lyrics-lawsuit-against-anthropic-just-as-ai-firms-separate-1-5b-piracy-settlement-with-authors-wins-court-approval/ (F45) | 23 Jul 2026 |
+| HR-PI-2025 | https://www.yahoo.com/news/anthropic-wins-first-round-lawsuit-163227351.html (The Hollywood Reporter on Yahoo; F45) | 26 Mar 2025 |
+| MBW-DISMISS | https://www.musicbusinessworldwide.com/anthropic-seeks-partial-dismissal-in-music-publishers-3b-lyrics-suit-as-CEO-moves-to-drop-the-direct-infringement-claim-against-him/ (F45) | 6 Aug 2026 |
+| TNW-RUNRATE | https://thenextweb.com/news/anthropic-revenue-run-rate-65-billion (F47) | 18 Aug 2026 |
+| ANTH-RSP-V3 | https://www.anthropic.com/news/responsible-scaling-policy-v3 (F48) | 24 Feb 2026 |
+| ANTH-EVALS | https://www.anthropic.com/research/investigating-incidents-cybersecurity-evals (F49) | 30 Jul 2026 |
+| TNW-OPENAI | https://thenextweb.com/news/openai-long-horizon-model-sandbox-escape-paused (F49) | 21 Jul 2026 |
+| REUTERS-BUSINESSDAY | https://www.businessday.co.za/world/international-companies/2026-10-27-anthropic-sets-governance-to-prioritise-humanity-over-investors/ (Reuters; F50) | 27 Oct 2026 |
+| FOOL-LTBT | https://www.fool.com/investing/2026/10/26/anthropics-ipo-keeps-founders-in-control/ (F50) | 26 Oct 2026 |
+| FOX-RAID | https://www.foxnews.com/politics/maduro-raid-questions-trigger-pentagon-review-top-ai-firm-potential-supply-chain-risk.amp (F54) | 16 Feb 2026 |
+| NBC-RAID | https://www.nbcnews.com/tech/security/anthropic-ai-defense-war-venezuela-maduro-rcna259603 (F54) | 20 Feb 2026 |
+| ANTH-S1 | https://www.anthropic.com/news/confidential-draft-s1-sec (F55) | 1 Jun 2026 |
+| AP-S1 | https://abc7.com/post/anthropic-races-public-offering-debut-confidential-sec-filing/19213604/ (AP; F55) | 1 Jun 2026 |
+| AL-JAZEERA-EXPORT | https://www.aljazeera.com/economy/2026/6/14/us-orders-anthropic-to-disable-ai-models-for-all-foreign-nationals (Reuters; F56) | 13 Jun 2026 |
+| ANTH-REDEPLOY | https://www.anthropic.com/news/redeploying-fable-5 (F56) | 30 Jun 2026 |
+| ANTH-MYTHOS | https://www.anthropic.com/claude/mythos (F56) | 1 Jul 2026 |
 | CNBC-IPO | https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html | 19 Nov 2026 |
 | NBC-IPO | https://www.nbcnews.com/business/markets/live-blog/anthropic-ipo-live-updates-rcna610159 | 19 Nov 2026 |
 | BBC-IPO | https://www.bbc.co.uk/news/live/c933xxm82mr8t | 19 Nov 2026 |

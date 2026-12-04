@@ -1,0 +1,408 @@
+# Watch range r04: 256.91-346.55 s of anthropic_film.mp4 (film time; parts p2, p3)
+
+Part spans: p2 165.67-264.47; p3 264.47-413.97
+
+## 1 fps sheets (960 px, labelled t<film second>; full-size frames for look.py crop in full/)
+sheet_01.jpg sheet_02.jpg sheet_03.jpg sheet_04.jpg sheet_05.jpg sheet_06.jpg sheet_07.jpg sheet_08.jpg sheet_09.jpg sheet_10.jpg sheet_11.jpg sheet_12.jpg sheet_13.jpg sheet_14.jpg sheet_15.jpg
+
+## cuts (sheet rows: just before | just after)
+cuts_01.jpg cuts_02.jpg cuts_03.jpg cuts_04.jpg cuts_05.jpg cuts_06.jpg cuts_07.jpg cuts_08.jpg cuts_09.jpg cuts_10.jpg cuts_11.jpg
+- 256.99 -> clue_page2
+- 261.34 -> brake_bag
+- 264.47 -> p3 start (turn:launch_screen)
+- 265.07 -> launch_screen
+- 267.15 -> launch_team
+- 269.14 -> spark_cheque
+- 271.65 -> spark_cu
+- 274.68 -> dario_shrug
+- 276.53 -> tag_collection
+- 279.85 -> hall_empty
+- 282.28 -> rule_door
+- 286.37 -> deck
+- 288.22 -> deck_slide
+- 290.07 -> chips
+- 292.63 -> meter
+- 294.48 -> calendar_18
+- 297.10 -> rent_sign
+- 301.37 -> truck
+- 304.84 -> cheque_a
+- 306.69 -> pie_small
+- 310.51 -> racks_in
+- 312.36 -> package
+- 314.21 -> money_in
+- 316.92 -> chips_in
+- 319.85 -> cheque_g
+- 323.79 -> cloud_bill
+- 327.73 -> years_4
+- 331.88 -> boardroom
+- 335.79 -> lock
+- 337.64 -> basics
+- 339.49 -> board_cu
+- 341.77 -> trustees
+- 344.37 -> chairs_tag
+
+## moves / shakes / transitions (6 fps, 1 s around t)
+- 256.69 turn: turn:clue_page2  -> move_0256.69_turn.jpg
+- 256.69 pan: turn:clue_page2 pan [1.224, 1060, 520]->[1.224, 1120, 520]  -> move_0256.69_pan.jpg
+- 259.16 pan: clue_page2 pan [1.224, 1060, 520]->[1.224, 1120, 520]  -> move_0259.16_pan.jpg
+- 264.77 turn: turn:launch_screen  -> move_0264.77_turn.jpg
+- 270.12 hit: spark_cheque shake hit at 269.79  -> move_0270.12_hit.jpg
+- 273.16 pan: spark_cu pan [2.5, 965, 470]->[2.55, 1050, 470]  -> move_0273.16_pan.jpg
+- 279.29 hit: tag_collection shake hit at 278.96  -> move_0279.29_hit.jpg
+- 279.73 slide: slide:hall_empty  -> move_0279.73_slide.jpg
+- 279.73 pan: slide:hall_empty pan [1.1016000000000001, 1025, 545]->[1.1016000000000001, 955, 545]  -> move_0279.73_pan.jpg
+- 280.11 pan-start: slide:hall_empty fast pan start  -> move_0280.11_pan-start.jpg
+- 281.06 pan: hall_empty pan [1.1016000000000001, 1025, 545]->[1.1016000000000001, 955, 545]  -> move_0281.06_pan.jpg
+- 282.65 hit: rule_door shake hit at 282.32  -> move_0282.65_hit.jpg
+- 287.35 hit: deck shake hit at 287.02  -> move_0287.35_hit.jpg
+- 294.39 hit: meter shake hit at 294.06  -> move_0294.39_hit.jpg
+- 299.30 hit: rent_sign shake hit at 298.97  -> move_0299.30_hit.jpg
+- 303.30 hit: truck shake hit at 302.97  -> move_0303.30_hit.jpg
+- 318.33 hit: chips_in shake hit at 318.00  -> move_0318.33_hit.jpg
+- 331.76 slide: slide:boardroom  -> move_0331.76_slide.jpg
+- 331.76 pan: slide:boardroom pan [1.1424, 915, 545]->[1.1424, 1005, 545]  -> move_0331.76_pan.jpg
+- 332.14 pan-start: slide:boardroom fast pan start  -> move_0332.14_pan-start.jpg
+- 333.83 pan: boardroom pan [1.1424, 915, 545]->[1.1424, 1005, 545]  -> move_0333.83_pan.jpg
+- 337.75 hit: lock shake hit at 337.42  -> move_0337.75_hit.jpg
+
+## sound cues (film time, sound, gain dB)
+- 257.15 quick-swoosh-accent -24
+- 257.57 wood-porch-step -26
+- 257.59 pen-writing -11
+- 258.13 wood-porch-step -28
+- 258.84 wood-porch-step -22
+- 259.32 wood-porch-step -22
+- 259.35 quick-swoosh-accent -22
+- 259.98 sweep-small -26
+- 261.37 marker-line -14
+- 261.46 pop-explainer -14
+- 261.57 pop-explainer -16
+- 261.88 quick-swoosh-accent -22
+- 262.54 whoosh-air -20
+- 262.57 marker-line -16
+- 263.12 money-bag-drop -12
+- 263.37 quick-swoosh-accent -26
+- 263.47 pop-explainer -16
+- 263.59 whoosh-air -22
+- 264.17 money-bag-drop -15
+- 264.19 coins-clink -18
+- 264.47 paper-page-big -6
+- 265.17 marker-line -12
+- 265.41 pop-bubble -14
+- 265.43 quick-swoosh-accent -28
+- 265.55 quick-swoosh-accent -26
+- 265.71 sweep-small -28
+- 265.81 quick-swoosh-accent -24
+- 265.87 creak-door-wind -4.300000000000001
+- 266.09 quick-swoosh-accent -18
+- 266.36 quick-swoosh-accent -20
+- 266.41 gear-metal-lock -6
+- 266.41 drum-impact-subtle -11
+- 266.53 light-switch -9.100000000000001
+- 266.53 sweep-small -26
+- 266.55 sweep-small -16
+- 266.57 sparkle-magic -18.8
+- 266.63 marker-line -14
+- 266.77 wood-porch-step -22
+- 266.79 sweep-small -28
+- 267.15 keyboard-typing -28
+- 267.21 whoosh-air -12
+- 267.33 message-pop -6.300000000000001
+- 267.35 quick-swoosh-accent -22
+- 267.41 quick-swoosh-accent -26
+- 267.67 message-pop -6.300000000000001
+- 267.75 sweep-small -28
+- 268.01 quick-swoosh-accent -26
+- 268.03 message-pop -6.300000000000001
+- 268.29 message-pop -6.300000000000001
+- 268.54 sweep-small -18
+- 268.58 kids-yay -16
+- 268.64 whoosh-air -20
+- 269.27 pop-bubble -14
+- 269.51 quick-swoosh-accent -24
+- 269.79 paper-flick -14
+- 269.80 drum-impact-subtle -22
+- 270.51 marker-line -20
+- 270.63 pop-bubble -14
+- 270.95 sweep-small -28
+- 271.17 quick-swoosh-accent -24
+- 271.25 paper-slide -16
+- 271.67 marker-line -12
+- 272.09 pop-bubble -19
+- 272.23 pop-bubble -18
+- 272.37 pop-bubble -17.5
+- 272.51 pop-bubble -17
+- 272.65 pop-bubble -16
+- 272.79 pop-bubble -15.5
+- 272.93 pop-bubble -15
+- 273.15 coin-ding -11.8
+- 274.33 paper-flick -20
+- 274.38 sweep-small -26
+- 274.83 quick-swoosh-accent -22
+- 275.41 pop-explainer -20
+- 275.99 vox-hmm -1.8999999999999986
+- 276.59 whoosh-air -12
+- 276.69 paper-flick -30
+- 276.79 message-pop -6.300000000000001
+- 276.83 paper-flick -22
+- 277.57 snore-man -10.600000000000001
+- 277.61 message-pop -6.300000000000001
+- 277.94 paper-flick -22
+- 278.03 sweep-small -24
+- 278.16 keyboard-typing -30
+- 278.43 message-pop -6.300000000000001
+- 278.77 quick-swoosh-accent -26
+- 278.85 quick-swoosh-accent -20
+- 278.96 metal-tap-pin -3.6999999999999993
+- 278.96 stamp-thud -4.199999999999999
+- 279.16 paper-flick -12
+- 279.26 gasp-cartoon -13.399999999999999
+- 279.26 sweep-small -24
+- 279.59 paper-slide -8
+- 279.87 heavy-sliding-door -1
+- 280.40 wood-porch-step -26
+- 280.95 metal-plate-drop -11.5
+- 281.29 wood-porch-step -24
+- 281.50 quick-swoosh-accent -28
+- 281.69 vox-hmm -1.8999999999999986
+- 282.32 paper-flick -14
+- 282.32 stamp-thud -6.199999999999999
+- 282.45 tape-switch -11.5
+- 282.59 tape-switch -12.5
+- 283.00 marker-line -16
+- 283.94 pop-bubble -14
+- 284.92 paper-flick -24
+- 284.92 short-wind-swoosh -21.5
+- 286.39 paper-flick -22
+- 286.42 whoosh-air -12
+- 287.02 quick-swoosh-accent -20
+- 287.03 paper-slide -16
+- 287.28 marker-line -16
+- 287.40 pop-bubble -14
+- 288.72 paper-flick -16
+- 289.14 marker-line -16
+- 289.42 marker-line -18
+- 289.68 pop-explainer -12
+- 290.15 sweep-small -26
+- 290.39 wood-hard-hit -4.899999999999999
+- 290.41 drum-impact-subtle -13.899999999999999
+- 290.46 coins-handling -7.800000000000001
+- 290.64 pop-hard -14
+- 290.66 paper-flick -20
+- 290.91 coins-clink -17.9
+- 291.31 coin-slide -9.8
+- 291.60 coin-slide -11.8
+- 292.26 coin-ding -18.8
+- 292.69 dial-knob-spin 4.600000000000001
+- 292.74 slot-machine-wheel -23.3
+- 293.30 pop-hard -14
+- 293.32 paper-flick -20
+- 293.70 rewind-tape-fast -22.3
+- 294.06 gear-metal-lock -4.199999999999999
+- 294.09 coin-ding -16.8
+- 294.50 pop-hard -14
+- 294.52 paper-flick -20
+- 294.54 paper-flick -24
+- 294.54 papers-moving -2.3999999999999986
+- 294.96 paper-flick -26
+- 295.29 paper-flick -24
+- 295.58 paper-flick -26
+- 295.86 paper-flick -24
+- 296.12 paper-flick -26
+- 296.30 paper-flick -26
+- 296.35 creak-door-wind -11.3
+- 296.37 sweep-small -30
+- 297.18 quick-swoosh-accent -24
+- 298.91 whoosh-air -20
+- 298.97 drum-impact-subtle -5.899999999999999
+- 298.97 stamp-thud 3.8000000000000007
+- 298.98 metal-tap-pin -3.6999999999999993
+- 299.00 whoosh-air -20
+- 299.27 sweep-small -28
+- 299.57 sweep-small -26
+- 300.22 pop-hard -14
+- 300.24 paper-flick -20
+- 300.39 sweep-small -32
+- 300.90 vox-sigh -4.399999999999999
+- 301.42 metal-sliding-door -15.3
+- 301.52 car-engine-start -10.3
+- 301.52 quick-swoosh-accent -30
+- 302.97 body-fall-heavy 8
+- 302.97 metal-plate-drop -6.5
+- 302.98 drum-impact-subtle -5.899999999999999
+- 303.25 wood-porch-step -32
+- 303.41 pop-bubble -14
+- 303.43 wood-porch-step -32
+- 303.54 short-wind-swoosh -15.5
+- 303.57 sweep-small -30
+- 303.62 wood-porch-step -32
+- 303.75 vox-sigh -12.399999999999999
+- 304.27 sweep-small -36
+- 304.29 quick-swoosh-accent -24
+- 304.49 door-hard-shut -11.5
+- 304.55 metal-tap-pin -8.7
+- 304.74 sweep-small -28
+- 304.82 paper-slide -14
+- 304.87 quick-swoosh-accent -36
+- 304.96 marker-line -20
+- 305.08 marker-line -14
+- 305.08 pop-bubble -14
+- 305.10 paper-flick -20
+- 305.50 marker-line -10
+- 305.95 paper-flick -22
+- 306.13 paper-flick -24
+- 306.37 gold-coin-prize -16
+- 306.43 sweep-small -26
+- 306.71 pop-explainer -14
+- 306.71 pop-hard -14
+- 306.73 paper-flick -20
+- 307.57 sweep-small -22
+- 307.59 paper-slide -5.600000000000001
+- 308.30 quick-swoosh-accent -26
+- 308.85 tape-switch -4.5
+- 308.86 paper-flick -18
+- 308.99 sweep-small -28
+- 309.08 rattle-shaker -8.2
+- 309.10 quick-swoosh-accent -26
+- 309.75 lock-tap 1.3000000000000007
+- 310.52 pop-hard -14
+- 310.52 rattle-shaker -7.199999999999999
+- 310.53 heavy-sliding-door -1
+- 310.54 paper-flick -20
+- 310.63 heavy-sliding-door -3
+- 310.66 wood-porch-step -26
+- 310.82 wood-porch-step -26
+- 310.86 wood-porch-step -28
+- 310.93 metal-plate-drop -10.5
+- 311.21 wood-porch-step -28
+- 311.23 quick-swoosh-accent -28
+- 311.49 metal-plate-drop -11.5
+- 311.64 wood-porch-step -26
+- 312.37 heavy-sliding-door 0
+- 312.39 quick-swoosh-accent -24
+- 312.52 sweep-small -22
+- 312.78 pop-explainer -14
+- 312.89 paper-flick -22
+- 313.19 vox-mmhmm -2
+- 313.60 sweep-small -28
+- 314.25 marker-line -20
+- 314.34 paper-slide -14
+- 314.37 pop-bubble -14
+- 314.38 heavy-sliding-door -1
+- 314.94 metal-plate-drop -12.5
+- 315.06 tape-switch -5.5
+- 315.45 light-switch -2.1000000000000014
+- 315.84 pop-explainer -14
+- 316.46 sparkle-magic -15.8
+- 316.97 marker-line -20
+- 317.04 lock-tap 1.3000000000000007
+- 317.09 pop-bubble -14
+- 317.26 lock-tap 0.3000000000000007
+- 317.47 lock-tap 1.3000000000000007
+- 317.67 lock-tap 0.3000000000000007
+- 317.78 whoosh-air -12
+- 318.00 gear-metal-lock 1.8000000000000007
+- 318.01 drum-impact-subtle -2.8999999999999986
+- 318.08 sparkle-arcade -9.8
+- 318.99 pop-bubble -14
+- 319.83 paper-slide -14
+- 319.95 marker-line -20
+- 320.05 paper-flick -20
+- 320.07 pop-bubble -14
+- 320.44 marker-line -14
+- 320.80 marker-line -10
+- 321.19 paper-flick -22
+- 321.37 paper-flick -24
+- 321.47 quick-swoosh-accent -28
+- 321.57 tape-switch -4.5
+- 321.58 paper-flick -18
+- 321.93 gold-coin-prize -16
+- 322.01 sweep-small -26
+- 322.69 paper-flick -24
+- 322.69 short-wind-swoosh -21.5
+- 323.81 papers-moving 1.6000000000000014
+- 324.09 marker-line -20
+- 324.09 paper-flick -20
+- 324.11 tape-switch -7.5
+- 324.21 pop-bubble -14
+- 324.23 tape-switch -8.5
+- 325.33 pen-signing -5.100000000000001
+- 325.99 marker-line -12
+- 326.41 marker-line -20
+- 326.59 sweep-small -28
+- 327.13 marker-line -14
+- 327.57 tape-switch -3.5
+- 327.58 paper-flick -18
+- 327.87 paper-flick -20
+- 328.09 paper-flick -21
+- 328.37 paper-flick -22
+- 328.67 marker-line -14
+- 329.11 quick-swoosh-accent -20
+- 329.42 whoosh-air -12
+- 329.57 tape-switch -2.5
+- 329.58 paper-flick -20
+- 329.93 tape-switch -3.5
+- 329.94 paper-flick -21
+- 330.05 pop-hard -14
+- 330.07 paper-flick -20
+- 330.45 vox-nervous-chuckle -9.1
+- 330.83 sweep-small -26
+- 331.14 pop-hard -14
+- 331.16 paper-flick -20
+- 331.62 paper-slide -8
+- 332.01 pop-hard -14
+- 332.03 paper-flick -20
+- 332.22 creak-door-wind -30
+- 332.72 sweep-small -32
+- 333.42 creak-door-wind -34
+- 334.15 pop-bubble -14
+- 335.35 light-switch -16
+- 335.91 marker-line -20
+- 336.03 pop-bubble -14
+- 336.64 metal-tap-pin -26
+- 337.28 quick-swoosh-accent -28
+- 337.42 drum-impact-subtle -16
+- 337.42 safe-lock -6
+- 337.79 sweep-small -28
+- 338.13 quick-swoosh-accent -32
+- 338.48 wood-hard-hit -13
+- 338.53 pop-bubble -14
+- 338.64 wood-hard-hit -16
+- 339.64 paper-flick -18
+- 339.74 drum-impact-subtle -34
+- 340.98 marker-line -16
+- 341.38 creak-door-wind -32
+- 341.82 whoosh-air -12
+- 341.83 sweep-small -30
+- 342.99 pop-hard -14
+- 342.99 quick-swoosh-accent -24
+- 343.01 paper-flick -20
+- 343.64 sweep-small -28
+- 343.87 whoosh-air -20
+- 344.00 keys-moving -28
+- 344.62 keys-moving -28
+- 344.65 key-single -18
+- 344.73 marker-line -20
+- 345.13 key-single -18
+- 345.21 marker-line -20
+- 345.54 sweep-small -34
+- 346.01 rewind-tape-fast -26
+
+## voice lines start (film time, line id)
+- 257.14 a2_clue_1
+- 265.27 a3_launch_1
+- 269.27 a3_spark_1
+- 276.53 a3_spark_2
+- 280.00 a3_amazon_1
+- 288.22 a3_amazon_2
+- 295.96 a3_amazon_3
+- 301.37 a3_amazon_4
+- 312.20 a3_amazon_5
+- 318.53 a3_amazon_6
+- 329.55 a3_amazon_7
+- 332.01 a3_trust_1
+- 337.90 a3_trust_2
+- 341.77 a3_trust_3
+
+## sound files
+audio.wav (this range), loudness.txt (ebur128 summary, per-second momentary max, silences)

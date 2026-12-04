@@ -72,6 +72,9 @@ def phrase_at(shot, phrase):
     ph = [norm(w) for w in toks(phrase)]; ws = [w for w in ALLW if w[4] == shot]
     for i in range(len(ws) - len(ph) + 1):
         if all(norm(ws[i + j][0]) == ph[j] for j in range(len(ph))): return ws[i][1]
+    poss = lambda w: re.sub(r"'s$", "", w)   # 27 Nov (Part 3): a cut phrase may stop before a possessive ("Katy Perry" -> "Katy Perry's"); only tried when no exact match
+    for i in range(len(ws) - len(ph) + 1):
+        if all(poss(norm(ws[i + j][0])) == poss(ph[j]) for j in range(len(ph))): return ws[i][1]
     raise SystemExit(f"phrase not found in {shot}: {phrase!r}")
 
 # ---- views: each shot's @angle at its start, each @cut on its phrase (part.json may add, drop or move views) ----
@@ -108,7 +111,8 @@ for i, v in enumerate(views):
     kind = "turn" if chap_of[a] != chap_of[b] or b in P.get("turns", []) else ("slide" if place_of[a] != place_of[b] else None)
     v.append(kind)
 # minimum view length
-def lens(): return [(views[i + 1][1] if i + 1 < len(views) else END) - v[1] for i, v in enumerate(views)]
+# 27 Nov (Part 3): a view's length ends where the NEXT view's transition starts (a page slide/turn takes its 0.24/0.6 s from this view)
+def lens(): return [((views[i + 1][1] - {"turn": 0.6, "slide": 0.24}.get(views[i + 1][3], 0)) if i + 1 < len(views) else END) - v[1] for i, v in enumerate(views)]
 for _ in range(4):
     L = lens()
     for i, v in enumerate(views):

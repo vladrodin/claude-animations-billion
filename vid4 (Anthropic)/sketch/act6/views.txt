@@ -1,0 +1,117 @@
+   0.60-   4.74  a6_filing      mailbox        insert   trading     an envelope marked CONFIDENTIAL slides into a mailbox; tag JUNE 1, 2026
+   4.74-   5.70  a6_filing      envelope_eye   closeup  trading     a trader raises an eyebrow at the CONFIDENTIAL stamp
+   5.70-  10.20  a6_filing      sec_label      insert   trading     the envelope's address label: U.S. SECURITIES AND EXCHANGE COMMISSION
+  10.20-  12.24  a6_filing      stock_paper    closeup  trading     a blank share certificate inside the envelope
+  12.24-  14.30  a6_filing      pie_shares     closeup  trading     the pie chart from the start cracks into hundreds of tiny share certificates
+  14.30-  17.41  a6_filing      ticker_blank   medium   trading     a blank stock ticker board, waiting; tag NOT YET LISTED
+  17.41-  20.62  a6_filing      answer_tag     medium   trading     the host holds up a tag: THE ANSWER IS IN HERE
+  20.62-  22.62  a6_summer      calendar_9jun  closeup  office      a calendar flips to JUNE 9
+  22.62-  26.29  a6_summer      fable_launch   medium   office      a big screen flips to FABLE 5 · AVAILABLE; the team cheers silently
+  26.29-  28.77  a6_summer      calendar_12    closeup  office      a calendar flips to JUNE 12
+  28.77-  33.17  a6_summer      stamp_export   closeup  office      a customs stamp slams: EXPORT CONTROLS
+  33.17-  35.45  a6_summer      passport_no    insert   office      a non-US passport slides toward a login screen; a red NO
+  35.45-  39.38  a6_summer      passport       insert   office      a stack of passports; a question mark over each
+  39.38-  43.17  a6_summer      screens_dark   wide     office      every screen in the office goes dark at once
+  43.17-  45.29  a6_summer      critics        medium   newsroom    two commentators at a news desk, one rolling their eyes
+  45.29-  46.68  a6_summer      hype_card      medium   office      a card slides in: CRITICS: "HYPE"
+  46.68-  49.73  a6_summer      screens_on     wide     office      a calendar flips 19 pages; the screens come back on, one by one; the host pops in, deadpan
+  49.73-  53.41  a6_summer      world_on       wide     office      a world map lights up, country by country; tag FABLE 5 · JULY 1
+  53.41-  58.26  a6_summer      mythos_us      closeup  office      the Mythos cage reopens a crack; a tag: US ORGANISATIONS ONLY
+  58.26-  61.42  a6_breakout    test_pen       wide     serverhall  a glass test pen inside the server hall; tag SUMMER 2026
+  61.42-  64.91  a6_breakout    two_releases   insert   serverhall  two press releases slide in side by side; tags ANTHROPIC and OPENAI
+  64.91-  67.25  a6_breakout    sealed         closeup  serverhall  the glass pen's door taped shut; tag SEALED OFF
+  67.25-  68.95  a6_breakout    cable_creep    closeup  serverhall  a glowing cable slides under the glass toward a real server rack
+  68.95-  72.84  a6_breakout    alarm          medium   serverhall  a red light spins on the real rack
+  72.84-  75.44  a6_breakout    loose_cable    closeup  serverhall  behind the pen, a cable still plugged into the wall socket; tag MISCONFIGURED
+  75.44-  77.70  a6_breakout    three_racks    wide     serverhall  three racks in a row, each with a red light; tag 3 ORGANISATIONS
+  77.70-  83.19  a6_breakout    pause_sign     closeup  serverhall  a PAUSED sign is hung on the test pen
+  83.19-  85.35  a6_breakout    coxon          medium   serverhall  a researcher at a desk closes a laptop; name tag JACOB COXON
+  85.35-  86.89  a6_breakout    coxon_door     closeup  serverhall  the box on his hip as the door closes behind him
+  86.89-  88.57  a6_breakout    race_track     wide     serverhall  two runners on a track, neck and neck, toward a finish line that glows
+  88.57-  90.20  a6_breakout    quote_coxon    closeup  serverhall  the quote card types on
+  90.20-  92.60  a6_pentagon    label_off      closeup  govroom     a red line strikes through the SUPPLY CHAIN RISK label on a door that stays shut
+  92.60-  96.78  a6_pentagon    door_shut      medium   govroom     the Pentagon door stays shut; a CLAUDE badge lies unused on the desk inside
+  96.78-  98.08  a6_pentagon    ruling_desk    insert   govroom     the BLOCKED ruling lies on a desk, pushed aside
+  98.08- 100.32  a6_pentagon    oct_calendar   closeup  govroom     a calendar flips to OCTOBER
+ 100.32- 102.93  a6_pentagon    unplug         closeup  govroom     a hand unplugs a cable; one screen goes dark
+ 102.93- 106.31  a6_pentagon    bbc_desk       medium   newsroom    the news desk; tag REPORTED BY THE BBC
+ 106.31- 108.01  a6_pentagon    map_iran       wide     govroom     a plain map of the Gulf region; no explosions; tag REPORTED
+ 108.01- 110.00  a6_pentagon    calendar_back  closeup  govroom     a calendar page flips back one week
+ 110.00- 114.08  a6_books       prospectus     insert   trading     a thick prospectus thuds onto a desk; tag OCTOBER 26, 2026
+ 114.08- 115.43  a6_books       book_open      closeup  trading     the prospectus falls open
+ 115.43- 116.03  a6_books       sales_col      closeup  trading     the SALES column fills: $33.24B, NINE MONTHS
+ 116.03- 120.97  a6_books       calendar_9     closeup  trading     nine calendar pages fan out: JAN to SEP 2026
+ 120.97- 123.54  a6_books       bar_up         medium   trading     a bar chart; this year's bar towers over last year's
+ 123.54- 124.98  a6_books       loss_col       closeup  trading     the LOSS column: -$104B
+ 124.98- 128.54  a6_books       pencil_far     wide     trading     the host stands at the bar chart and rubs at the pencil part with his thumb
+ 128.54- 130.16  a6_books       ious           insert   trading     a stack of IOU slips that grows taller as a small meter beside it climbs
+ 130.16- 133.44  a6_books       iou_turn       closeup  trading     an IOU slip flips over and becomes a share certificate
+ 133.44- 135.18  a6_books       ious_up        closeup  trading     the small meter beside the IOU stack ticks up; the stack grows
+ 135.18- 137.06  a6_books       ledger_cost    insert   trading     a ledger; the line COST grows
+ 137.06- 140.52  a6_books       analyst_shrug  medium   trading     the host pops in between the two analysts; all three shrug
+ 140.52- 144.66  a6_votes       ballot         medium   office      a ballot box on the boardroom table
+ 144.66- 149.35  a6_votes       buyers         wide     office      the host stands by the ballot box as a queue of buyers each drop a small grey share in; it
+ 149.35- 151.53  a6_votes       small_stack    insert   office      the founders' small stack of shares beside a huge pile of everyone else's
+ 151.53- 154.93  a6_votes       gold_share     closeup  office      one gold box marked FOUNDER LLC slides in; the ballot box fills to half; tag FOUNDERS
+ 154.93- 157.92  a6_votes       half           insert   office      a gauge: 50.1%
+ 157.92- 160.04  a6_votes       trust_keys     closeup  boardroom   the boardroom chairs from 2023: most still carry a key tag; tag LONG-TERM BENEFIT TRUST
+ 160.04- 163.26  a6_votes       board_tally    insert   office      a tally card: BOARD SEATS · MOST PICKED BY THE TRUST
+ 163.26- 165.88  a6_votes       other_seats    wide     boardroom   the rest of the boardroom chairs get gold FOUNDERS tags
+ 165.88- 169.68  a6_ipo         tower_eve      wide     tower       the curved stock-market tower in Times Square at night; tag NOVEMBER 18, 2026
+ 169.68- 172.47  a6_ipo         sticker_slap   closeup  tower       an $83 sticker slaps onto the glass
+ 172.47- 176.68  a6_ipo         big_buyers     medium   tower       people in suits with briefcases at the front of the queue; tag BIG INVESTMENT FIRMS
+ 176.68- 176.90  a6_ipo         cash_mountain  insert   tower       a mountain of cash; tag $81.3 BILLION
+ 176.90- 180.40  a6_ipo         share_stack    medium   tower       stacks of share certificates wheel in on carts
+ 180.40- 185.15  a6_ipo         record         medium   tower       the host pops in and rings his RECORD bell doodle from the cold open over the tower
+ 185.15- 187.63  a6_open        view           medium   tower       [tower_morning] LowAngle, Wide: the curved tower in morning light, its screens lit; tag NO
+ 187.63- 189.61  a6_open        clock_noon     closeup  tower       the tower clock at 11:50 as the crowd pours through the doors
+ 189.61- 192.61  a6_open        board_111      closeup  tower       the board flips to 111.50
+ 192.61- 195.61  a6_open        value_2t       medium   tower       the ledger runs out of room; the host tapes on a new strip of paper and writes $2,010,000,
+ 195.61- 197.45  a6_protest     protest_wide   wide     officefront the San Francisco street; protesters gather outside an office door
+ 197.45- 201.53  a6_protest     protest        wide     officefront a crowd of protesters with placards outside an office door
+ 201.53- 203.54  a6_protest     placard        closeup  officefront a placard: BAN AI THAT BUILDS AI
+ 203.54- 206.78  a6_protest     signers        wide     officefront rows of seated academics sign in turn
+ 206.78- 209.64  a6_protest     pledge_fade    closeup  officefront a framed pledge on a wall; its words fade a little; tag THEY SAY
+ 209.64- 211.25  a6_protest     no_comment2    closeup  officefront a closed office door; tag ANTHROPIC: NO COMMENT
+ 211.25- 215.25  a6_close       close_board    medium   tower       the board flips to 97.17; tag CLOSE
+ 215.25- 217.29  a6_close       share_pile     medium   tower       a pile of share certificates and option slips tips onto a scale
+ 217.29- 218.98  a6_close       value_18t      closeup  tower       the ledger: $2,010,000,000,000 struck through, $1,800,000,000,000 under it
+ 218.98- 220.12  a6_close       seven          medium   tower       seven small figures at a balcony; each gets a gold tag
+ 220.12- 222.56  a6_close       gold_tags      closeup  tower       one gold tag: ~$23 BILLION
+ 222.56- 224.80  a6_close       blank_flash    wide     office      a quick flash back to 2020: seven figures by a lab door, boxes in hand
+ 224.80- 226.90  a6_close       worry_card     closeup  tower       the first blank tag from 2021 returns: $ ???
+ 226.90- 228.31  a6_slide       tower_grey     wide     tower       the tower in grey daylight; tag NOVEMBER 24, 2026
+ 228.31- 230.08  a6_slide       calendar_5     closeup  tower       a desk calendar flips five pages to NOV 24
+ 230.08- 232.29  a6_slide       board_82       closeup  tower       the board flips: 82.78; the $83 sticker peels at one corner
+ 232.29- 234.12  a6_slide       value_15t      medium   tower       the host pops in under the ledger and winces as he writes the new line
+ 234.12- 236.02  a6_slide       sell_slip      insert   tower       seven sell slips fan out: 3,378,378 SHARES each; tag PLANNED
+ 236.02- 238.86  a6_slide       slip_value     closeup  tower       each slip: ~$280 MILLION
+ 238.86- 240.87  a6_slide       banks          medium   tower       bankers at a long desk sign for the slips
+ 240.87- 243.52  a6_slide       analyst_signs  medium   tower       one analyst holds up a sign: BUY; tag CANACCORD GENUITY · BROKER
+ 243.52- 245.78  a6_ftx         orange_tag     closeup  exchange    a small orange tag: $500M IN, $1.3B OUT
+ 245.78- 247.28  a6_ftx         estate_cart    medium   exchange    the cash cart from 2024 rolls slowly out of frame
+ 247.28- 249.52  a6_ftx         value_now      closeup  exchange    the November board again: 82.78
+ 249.52- 253.08  a6_ftx         two_tags_end   wide     exchange    the small $18 BILLION tag from 2023 beside a giant tag: $1.5 TRILLION
+ 253.08- 254.97  a6_answer      clue_all       wide     clue        the clue page, all five boxes filled; the host steps up with his marker
+ 254.97- 257.65  a6_answer      box1           closeup  clue        box 1 glows: THE RULE
+ 257.65- 259.97  a6_answer      box2           closeup  clue        box 2 glows: THE BRAKE
+ 259.97- 261.97  a6_answer      box3           closeup  clue        box 3 glows: THE RENT
+ 261.97- 264.09  a6_answer      box4           closeup  clue        box 4 glows: THE CODER
+ 264.09- 266.87  a6_answer      box5           closeup  clue        box 5 glows: THE RED LINES
+ 266.87- 267.87  a6_answer      host_verdict   medium   clue        the host turns to the lens, marker capped
+ 267.87- 269.59  a6_answer      all_lines      wide     clue        the five boxes, all joined by one line
+ 269.59- 272.91  a6_answer      brake_box      closeup  clue        box 2, THE BRAKE: the line runs through it and on, unbroken
+ 272.91- 276.29  a6_answer      money_line     closeup  clue        the line runs from box 1 to boxes 3 and 4
+ 276.29- 280.41  a6_answer      fight_line     closeup  clue        the line passes three small stamps, LAWSUIT, FTX, PENTAGON, and keeps climbing
+ 280.41- 282.85  a6_answer      market_turn    medium   clue        the line reaches the bell, then dips a little
+ 282.85- 286.43  a6_ticker      lever_again    medium   page        the brake lever from the cold open, a few dust lines on it; the host leans on it
+ 286.43- 289.33  a6_ticker      ticker_ant     closeup  page        a small ticker board doodles itself in beside the lever and flips: A N T
+ 289.33- 293.05  end_question   host_ask       closeup  clue        the host points at the lens; the five clue boxes beside him
+ 293.05- 296.84  end_signoff    page_close_wide wide     page        the host waves as the sketchbook closes
+
+WARN a6_close/seven: "Each co-founder now" timed from the text (no word times)
+WARN a6_slide/calendar_5: "On November 24th" timed from the text (no word times)
+WARN a6_pentagon/corridor: never on screen (the next view cuts in at once): left out
+WARN a6_protest/statement_quote: never on screen (the next view cuts in at once): left out
+WARN a6_books/sales_col: on screen only 0.60 s
+WARN a6_ipo/cash_mountain: on screen only 0.22 s

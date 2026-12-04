@@ -50,10 +50,10 @@ function cl2Marker(c, S) { const H = CP.H, h = handPos(S.full, 'r'), sh = cl2Rot
 function cl2DrawHost(c, S, tc) { const F = hostFig({ ...S.o, talk: S.talk || 0 }, tc, 1, S.w); F.T.sy *= S.sq;
   shadowE(c, S.o.x, S.o.y + 5, 150, 18, 0.12); drawFig(c, F, PB, 5); cl2Marker(c, S); }
 
-// ---------- OPEN_OLD: Part 1's last frame (p1/timeline.js: clue_host 134.94-137.295 = Part 1's END; drawn 1 ms before the end, as a turn does) ----------
-const cl2P1 = { mv: MOVE.pan([1.35, 1085, 500], { d: 60 }), sh: ['clue_host', 134.94, 137.295], t: 137.294 };
+// ---------- OPEN_OLD: Part 1's last frame (p1/timeline.js: clue_host 162.996-165.666 = Part 1's END on Kai v2.3, 30 Nov; was 134.94-137.295 (John); drawn 1 ms before the end, as a turn does) ----------
+const cl2P1 = { mv: MOVE.pan([1.35, 1085, 500], { d: 60 }), sh: ['clue_host', 162.996, 165.666], t: 165.665 };
 function cl2P1State() { const tc = twos(cl2P1.t), L = life(1, tc, 0), o = { x: CP.x, y: CP.y, H: CP.H, f: 1, walk: null, hop: 0 }, k = { expr: 'smirk', pose: 'pointup', pose2: 'pointup', pb: 1 };
-  return { tc, o: { ...o, ...k, look: 0.15 }, full: { ...o, rot: L.rot, syR: L.sy, ...k }, sq: 1, w: 0, talk: 0, pen: cl2PEN.pointup }; }   // his line ended at 135.6: mouth shut, no nod
+  return { tc, o: { ...o, ...k, look: 0.15 }, full: { ...o, rot: L.rot, syR: L.sy, ...k }, sq: 1, w: 0, talk: 0, pen: cl2PEN.pointup }; }   // Kai: his line ends ~1.4 s before Part 1's END and his end bob is over by 164.67: mouth shut, settled
 OPEN_OLD = c => { const S = cl2P1State(); drawShot(c, cl2P1.mv, cl2P1.sh, cl2P1.t, q => { cl2Base(q); cl2DrawHost(q, S, S.tc); }); };
 
 // ---------- Part 2: the host's clock (seconds, all from John's voice) ----------

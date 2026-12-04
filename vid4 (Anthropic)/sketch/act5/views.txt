@@ -1,0 +1,79 @@
+   0.60-   3.58  a5_seriesG     board_g        wide     trading     the trading floor; tag FEBRUARY 2026
+   3.58-   5.62  a5_seriesG     cheque_g2      insert   trading     a cheque: $30,000,000,000
+   5.62-   7.78  a5_seriesG     value_380      closeup  trading     the board flips to $380B
+   7.78-  11.36  a5_seriesG     tag_compare    closeup  trading     the old $18 BILLION tag beside the new one, tiny
+  11.36-  14.67  a5_seriesG     ten_towers     wide     trading     ten tall towers in a row; eight light up one after another; tag ANTHROPIC'S FIGURES
+  14.67-  19.23  a5_rsp         pledge_wall    medium   office      a framed pledge on the office wall; tag 2023
+  19.23-  21.13  a5_rsp         pledge_cu      closeup  office      the pledge's first line: NO TRAINING WITHOUT SAFEGUARDS FIRST
+  21.13-  22.93  a5_rsp         checklist      insert   office      a checklist; every box must be ticked before a lever unlocks
+  22.93-  24.43  a5_rsp         pledge_down    medium   office      a hand lifts the frame off the wall; tag LATE FEBRUARY 2026
+  24.43-  26.43  a5_rsp         time_page2     insert   office      a magazine page slides in; tag TIME
+  26.43-  30.77  a5_rsp         roadmap        closeup  office      two new sheets pinned up: SAFETY ROADMAP and RISK REPORTS; tag ANTHROPIC
+  30.77-  32.31  a5_rsp         realistic      closeup  office      a note pinned beside the sheets: MORE REALISTIC; tag ANTHROPIC SAYS
+  32.31-  33.27  a5_rsp         kaplan         medium   office      a man by the empty frame; name tag JARED KAPLAN, CO-FOUNDER
+  33.27-  34.49  a5_rsp         quote_kaplan   closeup  office      the quote card types on
+  34.49-  37.95  a5_rsp         runners        wide     office      through the window, runners stream past on a track
+  37.95-  39.04  a5_rsp         new_frame      medium   office      a longer, rewritten pledge goes up in the frame's place
+  39.04-  42.02  a5_lines       contract       insert   govroom     a contract on a grey table
+  42.02-  46.49  a5_lines       gov_laptop     medium   govroom     a Claude chat window on a laptop in a grey government office; tag SINCE 2024
+  46.49-  48.89  a5_lines       first_badge    closeup  govroom     a security badge printed CLAUDE clips onto a lanyard
+  48.89-  53.83  a5_lines       badge_door     medium   govroom     a heavy door with a CLASSIFIED sign swings shut
+  53.83-  55.51  a5_lines       red_lines      closeup  govroom     a red pen draws two lines across the contract
+  55.51-  57.37  a5_lines       camera_crowd   insert   govroom     a camera icon over a whole crowd of tiny people; a red X
+  57.37-  60.37  a5_lines       drone          insert   govroom     a drone with an empty pilot seat; a red X
+  60.37-  62.12  a5_lines       empty_chair    closeup  govroom     the empty pilot seat
+  62.12-  65.36  a5_raid        paper_slide    insert   newsroom    a newspaper slides onto the desk; tag WALL STREET JOURNAL, FEBRUARY 2026
+  65.36-  66.14  a5_raid        map_ven2       medium   newsroom    a plain map; a dotted line crosses the Caribbean
+  66.14-  70.25  a5_raid        map_ven        wide     newsroom    a map of the Caribbean; Venezuela outlined; tag REPORTED
+  70.25-  72.61  a5_raid        contractor     medium   newsroom    a map line from a contractor's office to a military base; tag PALANTIR
+  72.61-  77.53  a5_raid        no_comment     closeup  newsroom    a card: NO COMMENT · ANY USE MUST FOLLOW OUR POLICIES
+  77.53-  82.21  a5_raid        two_lines      closeup  newsroom    the two red-line cards from before; neither is crossed out
+  82.21-  87.10  a5_raid        review_memo    insert   newsroom    a Pentagon memo stamped UNDER REVIEW; tag FOX NEWS · PENTAGON OFFICIAL
+  87.10-  88.48  a5_demand      table_long     wide     govroom     a long table; two men at either end; tag FEBRUARY 24, 2026
+  88.48-  93.93  a5_demand      new_contract   insert   govroom     a contract slides across: ANY LAWFUL USE in bold
+  93.93-  95.79  a5_demand      hegseth        medium   govroom     the man at the head of the table; name tag PETE HEGSETH, DEFENSE SECRETARY
+  95.79-  97.11  a5_demand      hegseth_stand  medium   govroom     Hegseth stands; Dario stays seated
+  97.11-  98.73  a5_demand      scissors       closeup  govroom     scissors hover over a chain of supplier tags; one tag says ANTHROPIC
+  98.73- 103.49  a5_demand      letter         medium   govroom     Dario at a desk signs a short letter
+ 103.49- 105.90  a5_demand      quote_dario    closeup  govroom     the quote card types on
+ 105.90- 109.22  a5_side        reverse        medium   govroom     the reverse view, from behind Dario: the official across the table
+ 109.22- 113.21  a5_side        law_book       insert   govroom     a thick law book thumps onto the table
+ 113.21- 114.77  a5_side        official_point medium   govroom     the official taps the contract
+ 114.77- 115.87  a5_side        quote_pentagon closeup  govroom     the quote card types on: "ALL LAWFUL PURPOSES" · PENTAGON OFFICIAL
+ 115.87- 119.84  a5_side        official_flags medium   govroom     the official turns toward the flags
+ 119.84- 122.42  a5_side        chain          insert   govroom     a chain-of-command chart; a small supplier box tries to slot in and is pushed out
+ 122.42- 123.78  a5_side        contract_clean closeup  govroom     the contract without the red lines
+ 123.78- 127.58  a5_trump       phone_post     insert   govroom     a phone screen: a post appears; tag FEBRUARY 27
+ 127.58- 132.10  a5_trump       white_house    wide     govroom     a white columned building; tag PRESIDENT DONALD TRUMP
+ 132.10- 134.93  a5_trump       post_quote     closeup  govroom     the post's words type on
+ 134.93- 137.55  a5_trump       file           medium   govroom     a file folder marked ANTHROPIC on a grey desk
+ 137.55- 140.95  a5_trump       stamp_risk     closeup  govroom     a stamp slams: SUPPLY CHAIN RISK; the desk shakes
+ 140.95- 145.12  a5_trump       file_drawer    wide     govroom     a drawer of old files, all foreign flags; the Anthropic file sits alone on top
+ 145.12- 145.38  a5_trump       hegseth_post   medium   govroom     a second phone screen: a new post types on
+ 145.38- 147.93  a5_trump       deadline       closeup  govroom     a wall calendar; LATE AUGUST circled in red
+ 147.93- 150.86  a5_court       court_again    wide     courtroom   the courtroom; tag MARCH 26, 2026
+ 150.86- 152.35  a5_court       judge_lin      medium   courtroom   a judge on the bench; name tag RITA LIN
+ 152.35- 154.89  a5_court       stamp_blocked  closeup  courtroom   a stamp BLOCKED lands over SUPPLY CHAIN RISK
+ 154.89- 158.37  a5_court       quote_lin      closeup  courtroom   the quote card types on
+ 158.37- 159.71  a5_court       calendar_week  closeup  courtroom   a desk calendar; seven days ticked off one by one
+ 159.71- 163.35  a5_court       gov_lectern    medium   courtroom   a government lawyer at the lectern, back to us, taps a stack of newspaper clippings marked
+ 163.35- 167.05  a5_court       stamp_unlawful closeup  courtroom   the desk calendar now reads AUGUST; a stamp UNLAWFUL lands on the file, beside BLOCKED; ta
+ 167.05- 169.57  a5_mythos      cage           medium   serverhall  one server rack behind a locked cage, lights pulsing; tag APRIL 2026
+ 169.57- 170.69  a5_mythos      cage_lock      medium   serverhall  the host pops in beside the cage, finger to his lips; a heavy padlock on it
+ 170.69- 173.51  a5_mythos      mythos_label   closeup  serverhall  a label on the cage: MYTHOS
+ 173.51- 176.48  a5_mythos      badges         medium   serverhall  a few people with visitor badges are let in one at a time
+ 176.48- 179.01  a5_mythos      holes          insert   serverhall  a wall of code with small holes in it; each one gets a patch
+ 179.01- 182.25  a5_seriesH     board_h        wide     trading     the trading floor; tag MAY 2026
+ 182.25- 184.04  a5_seriesH     cheque_h       insert   trading     a cheque: $65,000,000,000
+ 184.04- 186.37  a5_seriesH     value_965      closeup  trading     the ledger: the host climbs a step-stool and writes $965,000,000,000; the digits barely fi
+ 186.37- 189.05  a5_seriesH     press_h        insert   trading     a press release: ANTHROPIC SAYS
+ 189.05- 191.11  a5_seriesH     dial_47        insert   trading     the PER YEAR dial swings to $47B; tag ANTHROPIC'S FIGURES
+ 191.11- 193.71  a5_seriesH     trillion_door  wide     trading     down the trading floor, a door marked $1 TRILLION, a few steps away
+ 193.71- 194.87  a5_clue        clue_page5     medium   clue        the clue page; boxes 1 to 4 filled; the host at box 5
+ 194.87- 198.53  a5_clue        fight_doodle   closeup  clue        box 5: a price arrow climbs from $380B to $965B straight through two red lines
+ 198.53- 201.12  a5_clue        fight_numbers  closeup  clue        the two numbers on the arrow: $380B at the bottom, $965B at the top
+
+WARN a5_trump/file: "On March 5th" timed from the text (no word times)
+WARN a5_court/judge_lin: "Judge Rita Lin" timed from the text (no word times)
+WARN a5_seriesH/value_965: "nine hundred sixty-five" timed from the text (no word times)
+WARN a5_trump/hegseth_post: on screen only 0.26 s

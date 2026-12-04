@@ -1,0 +1,374 @@
+[
+{
+"section": "Act I \u00b7 The brake (night office)"
+},
+{
+"bed": "office-ambience",
+"from": "shot:a1_brake",
+"to": "end:a1_chatgpt",
+"gain": -21,
+"see": "Anthropic's office at night, a quiet room of people at desks"
+},
+{
+"at": "cut:a1_brake:team_night+0.2",
+"sfx": "keyboard-typing",
+"gain": -14,
+"see": "rows of people working at their desks",
+"len": 2.4,
+"fin": 0.5
+},
+{
+"at": "word:a1_brake:about+0.15",
+"sfx": "pop-explainer",
+"gain": -13,
+"see": "heads pop up over the desks one by one",
+"len": 0.6
+},
+{
+"at": "word:a1_brake:Claude-0.25",
+"sfx": "typewriter-soft",
+"gain": -10,
+"see": "the name CLAUDE types on the screen",
+"len": 0.6
+},
+{
+"at": "cut:a1_brake:button+0.15",
+"sfx": "whoosh-air",
+"gain": -14,
+"see": "a hand comes down to hover over the RELEASE button",
+"len": 0.8
+},
+{
+"at": "word:a1_brake:decides+0.45",
+"sfx": "gear-metal-lock",
+"gain": -5,
+"see": "Dario pulls the brake lever back",
+"peak": true,
+"len": 0.8
+},
+{
+"at": "word:a1_brake:not",
+"sfx": "light-switch",
+"gain": -10,
+"see": "the RELEASE button's light goes out",
+"len": 0.4
+},
+{
+"at": "cut:a1_brake:tests+0.15",
+"sfx": "marker-line",
+"gain": -10,
+"see": "boxes ticked on the safety-test whiteboard",
+"len": 1.3
+},
+{
+"at": "cut:a1_brake:race_line+1.15",
+"sfx": "footsteps-tunnel",
+"gain": -14,
+"see": "the raised foot sets back down behind the line",
+"len": 0.4
+},
+{
+"section": "Act I \u00b7 The race starts anyway"
+},
+{
+"at": "word:a1_chatgpt:OpenAI",
+"sfx": "light-switch",
+"gain": -12,
+"see": "the first floors of the building opposite light up",
+"len": 0.4
+},
+{
+"at": "word:a1_chatgpt:launches",
+"sfx": "light-switch",
+"gain": -12,
+"see": "more floors light up",
+"len": 0.4
+},
+{
+"at": "word:a1_chatgpt:launches",
+"sfx": "crowd-talking",
+"gain": -14,
+"see": "a crowd forms at the base of the building",
+"len": 2.0,
+"fin": 0.5
+},
+{
+"at": "word:a1_chatgpt:race+0.05",
+"sfx": "pop-hard",
+"gain": -11,
+"see": "the starter's pistol puffs smoke (soft pop, not a gunshot: director)",
+"peak": true,
+"len": 0.6
+},
+{
+"at": "word:a1_chatgpt:race+0.2",
+"sfx": "footsteps-forest-ground",
+"gain": -13,
+"see": "runners blur past the window",
+"len": 1.0,
+"fin": 0.3,
+"pan": [
+-1,
+1
+]
+},
+{
+"at": "word:a1_chatgpt:magazine+0.35",
+"sfx": "paper-page-big",
+"gain": -8,
+"see": "a magazine slaps down on Dario's desk",
+"len": 0.6
+},
+{
+"at": "cut:a1_chatgpt:time_page+0.3",
+"sfx": "paper-page-big",
+"gain": -10,
+"see": "the TIME magazine drops onto the desk",
+"len": 0.6
+},
+{
+"at": "word:a1_chatgpt:likely",
+"sfx": "typewriter-soft",
+"gain": -11,
+"see": "LIKELY COST \u2026 BILLIONS types on",
+"len": 1.4
+},
+{
+"section": "Act I \u00b7 FTX collapses (serious)"
+},
+{
+"bed": "suspense-ambience",
+"from": "shot:a1_ftx",
+"to": "end:a1_ftx",
+"gain": -22,
+"see": "the empty crypto exchange floor"
+},
+{
+"at": "word:a1_ftx:November",
+"sfx": "suspense-bass",
+"gain": -12,
+"see": "the coin charts turn red one by one",
+"len": 2.2,
+"fin": 0.6
+},
+{
+"at": "cut:a1_ftx:dark_floor+0.1",
+"sfx": "light-switch",
+"gain": -10,
+"see": "the screens switch off",
+"len": 0.4
+},
+{
+"at": "word:a1_ftx:bankruptcy+0.3",
+"sfx": "metal-tap-pin",
+"gain": -10,
+"see": "the BANKRUPT sign is stapled on",
+"len": 0.3
+},
+{
+"at": "word:a1_ftx:bankruptcy+0.45",
+"sfx": "metal-tap-pin",
+"gain": -11,
+"see": "second staple",
+"len": 0.3
+},
+{
+"at": "word:a1_ftx:backer",
+"sfx": "drum-impact-subtle",
+"gain": -9,
+"see": "the orange FTX slice cracks",
+"len": 0.8
+},
+{
+"section": "Act I \u00b7 Google's cheque"
+},
+{
+"bed": "office-ambience",
+"from": "shot:a1_google",
+"to": "end:a1_google",
+"gain": -20,
+"see": "Anthropic's office by day"
+},
+{
+"at": "cut:a1_google:envelope+0.2",
+"sfx": "paper-slide",
+"gain": -8,
+"see": "an envelope slides across the table",
+"len": 0.9
+},
+{
+"at": "cut:a1_google:cheque_g+0.1",
+"sfx": "paper-flick",
+"gain": -9,
+"see": "the cheque slides out of the envelope",
+"len": 0.5
+},
+{
+"at": "word:a1_google:tenth",
+"sfx": "sweep-small",
+"gain": -10,
+"see": "a tenth of the pie turns blue",
+"len": 0.6
+},
+{
+"at": "cut:a1_google:newspaper+0.05",
+"sfx": "papers-moving",
+"gain": -8,
+"see": "a newspaper slides in",
+"len": 0.6
+},
+{
+"at": "word:a1_google:only-0.1",
+"sfx": "pen-writing",
+"gain": -8,
+"see": "a pencil circles ~$5 BILLION twice",
+"len": 1.4
+},
+{
+"section": "Act II \u00b7 Launch and Series C"
+},
+{
+"bed": "wind-blowing",
+"from": "shot:a2_card",
+"to": "end:a2_card",
+"gain": -22,
+"see": "air flowing through the server hall (rack fans)"
+},
+{
+"bed": "office-ambience",
+"from": "shot:a2_launch",
+"to": "end:a2_seriesC",
+"gain": -20,
+"see": "Anthropic's office by day"
+},
+{
+"at": "word:a2_launch:releases",
+"sfx": "gear-metal-lock",
+"gain": -6,
+"see": "Daniela flips the big switch",
+"peak": true,
+"len": 0.7
+},
+{
+"at": "word:a2_launch:releases+0.35",
+"sfx": "correct-ding",
+"gain": -10,
+"see": "the screen turns from CLOSED TEST to OPEN",
+"len": 0.8
+},
+{
+"at": "cut:a2_launch:launch_tag+0.3",
+"sfx": "message-pop",
+"gain": -12,
+"see": "two Claude chat windows open on the screen",
+"len": 0.5
+},
+{
+"at": "cut:a2_seriesC:spark_cheque+0.1",
+"sfx": "paper-slide",
+"gain": -8,
+"see": "the Spark Capital cheque lands on the table",
+"len": 0.7
+},
+{
+"at": "word:a2_seriesC:four",
+"sfx": "typewriter-old",
+"gain": -10,
+"see": "the cheque's zeros fill in one by one",
+"len": 1.7
+},
+{
+"section": "Act II \u00b7 Amazon and the server hall"
+},
+{
+"bed": "wind-blowing",
+"from": "shot:a2_amazon",
+"to": "end:a2_amazon",
+"gain": -22,
+"see": "air flowing through the server hall (rack fans)"
+},
+{
+"at": "cut:a2_amazon:truck",
+"sfx": "metal-sliding-door",
+"gain": -9,
+"see": "the loading doors at the end of the hall slide open",
+"len": 1.0
+},
+{
+"at": "cut:a2_amazon:truck+0.5",
+"sfx": "truck-driving",
+"gain": -11,
+"see": "a delivery truck backs up to the doors",
+"len": 2.6,
+"fin": 0.6
+},
+{
+"at": "cut:a2_amazon:cheque_a+0.1",
+"sfx": "paper-flick",
+"gain": -9,
+"see": "the Amazon cheque lands on the crate lid",
+"len": 0.5
+},
+{
+"at": "word:a2_amazon:minority",
+"sfx": "sweep-small",
+"gain": -10,
+"see": "a slice of the pie turns yellow",
+"len": 0.6
+},
+{
+"at": "cut:a2_amazon:racks_in+0.1",
+"sfx": "rattle-shaker",
+"gain": -13,
+"see": "server racks rolling in on their wheels",
+"len": 2.4,
+"fin": 0.5,
+"pan": [
+1,
+0
+]
+},
+{
+"at": "cut:a2_amazon:deck+0.2",
+"sfx": "papers-moving",
+"gain": -8,
+"see": "the slide deck flutters down",
+"len": 1.2
+},
+{
+"at": "word:a2_amazon:next",
+"sfx": "paper-flick",
+"gain": -11,
+"see": "NEXT MODEL appears on the slide",
+"len": 0.4
+},
+{
+"at": "word:a2_amazon:tens+0.2",
+"sfx": "coins-handling",
+"gain": -7,
+"see": "chips pour out of the crate like coins",
+"len": 2.0,
+"fin": 0.4
+},
+{
+"at": "word:a2_amazon:about-0.1",
+"sfx": "dial-knob-spin",
+"gain": -9,
+"see": "the meter spins up toward $1,000,000,000",
+"len": 1.2
+},
+{
+"at": "cut:a2_amazon:calendar_18+0.1",
+"sfx": "papers-moving",
+"gain": -6,
+"see": "eighteen calendar pages tear off",
+"len": 1.3
+},
+{
+"at": "cut:a2_amazon:rent_sign+0.05",
+"sfx": "creak-door-wind",
+"gain": -11,
+"see": "the RENT DUE sign swings on its string",
+"len": 1.5
+}
+]

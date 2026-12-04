@@ -1,0 +1,251 @@
+{
+ "moments": [
+  {
+   "id": "three_eighty",
+   "tier": "feature",
+   "t": 8.025,
+   "punch_db": 6.0,
+   "phone_db": 6.0,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "pledge_gone",
+   "tier": "feature",
+   "t": 32.245,
+   "punch_db": 10.5,
+   "phone_db": 11.2,
+   "over_voice_db": 5.4,
+   "onset_ms": 0,
+   "pass": true
+  },
+  {
+   "id": "red_lines",
+   "tier": "feature",
+   "t": 66.805,
+   "punch_db": 14.3,
+   "phone_db": 16.3,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "under_review",
+   "tier": "feature",
+   "t": 101.7,
+   "punch_db": 6.8,
+   "phone_db": 7.3,
+   "over_voice_db": 6.2,
+   "onset_ms": 0,
+   "pass": true
+  },
+  {
+   "id": "dario_signs",
+   "tier": "feature",
+   "t": 120.815,
+   "punch_db": 13.1,
+   "phone_db": 12.3,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "law_book",
+   "tier": "feature",
+   "t": 131.595,
+   "punch_db": 12.1,
+   "phone_db": 11.6,
+   "over_voice_db": null,
+   "onset_ms": 0,
+   "pass": true
+  },
+  {
+   "id": "supply_risk",
+   "tier": "hero",
+   "t": 162.625,
+   "punch_db": 19.5,
+   "phone_db": 19.3,
+   "over_voice_db": null,
+   "onset_ms": 0,
+   "pass": true
+  },
+  {
+   "id": "blocked",
+   "tier": "hero",
+   "t": 180.535,
+   "punch_db": 18.3,
+   "phone_db": 19.8,
+   "over_voice_db": null,
+   "onset_ms": 0,
+   "pass": true
+  },
+  {
+   "id": "unlawful",
+   "tier": "feature",
+   "t": 197.015,
+   "punch_db": 6.6,
+   "phone_db": 5.7,
+   "over_voice_db": 3.2,
+   "onset_ms": 0,
+   "pass": true
+  },
+  {
+   "id": "arrow_breaks",
+   "tier": "feature",
+   "t": 235.73,
+   "punch_db": 5.7,
+   "phone_db": 4.3,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "mythos_lock",
+   "tier": "feature",
+   "t": 202.89,
+   "punch_db": 5.7,
+   "phone_db": 4.2,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "nine_sixty_five",
+   "tier": "hero",
+   "t": 221.975,
+   "punch_db": 16.9,
+   "phone_db": 19.1,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  }
+ ],
+ "moments_premaster": [
+  {
+   "id": "three_eighty",
+   "tier": "feature",
+   "t": 8.025,
+   "punch_db": 9.8,
+   "phone_db": 10.1,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "pledge_gone",
+   "tier": "feature",
+   "t": 32.245,
+   "punch_db": 13.5,
+   "phone_db": 14.3,
+   "over_voice_db": 5.6,
+   "onset_ms": 0,
+   "pass": true
+  },
+  {
+   "id": "red_lines",
+   "tier": "feature",
+   "t": 66.805,
+   "punch_db": 15.2,
+   "phone_db": 17.2,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "under_review",
+   "tier": "feature",
+   "t": 101.7,
+   "punch_db": 9.3,
+   "phone_db": 9.8,
+   "over_voice_db": 6.1,
+   "onset_ms": 0,
+   "pass": true
+  },
+  {
+   "id": "dario_signs",
+   "tier": "feature",
+   "t": 120.815,
+   "punch_db": 13.5,
+   "phone_db": 12.8,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "law_book",
+   "tier": "feature",
+   "t": 131.595,
+   "punch_db": 14.7,
+   "phone_db": 14.2,
+   "over_voice_db": null,
+   "onset_ms": 0,
+   "pass": true
+  },
+  {
+   "id": "supply_risk",
+   "tier": "hero",
+   "t": 162.625,
+   "punch_db": 23.9,
+   "phone_db": 24.1,
+   "over_voice_db": null,
+   "onset_ms": 0,
+   "pass": true
+  },
+  {
+   "id": "blocked",
+   "tier": "hero",
+   "t": 180.535,
+   "punch_db": 22.7,
+   "phone_db": 24.7,
+   "over_voice_db": null,
+   "onset_ms": 0,
+   "pass": true
+  },
+  {
+   "id": "unlawful",
+   "tier": "feature",
+   "t": 197.015,
+   "punch_db": 10.2,
+   "phone_db": 9.4,
+   "over_voice_db": 3.6,
+   "onset_ms": 0,
+   "pass": true
+  },
+  {
+   "id": "arrow_breaks",
+   "tier": "feature",
+   "t": 235.73,
+   "punch_db": 9.4,
+   "phone_db": 7.6,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "mythos_lock",
+   "tier": "feature",
+   "t": 202.89,
+   "punch_db": 8.9,
+   "phone_db": 7.5,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "nine_sixty_five",
+   "tier": "hero",
+   "t": 221.975,
+   "punch_db": 19.9,
+   "phone_db": 21.8,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  }
+ ],
+ "master": {
+  "lufs": -14.1,
+  "true_peak": -2.5,
+  "gain": 2.3999999999999986
+ }
+}

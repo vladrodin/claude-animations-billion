@@ -1,0 +1,20 @@
+# Part 5 preview watch, 120 s to end (238.85 s), 1 Dec
+
+~124.2-128 s | E quote card -> F `reverse`: Dario in the bottom-left foreground FACES THE CAMERA (glasses, face front) with his back to the table and the official; the row asks for the reverse from behind him | MUST | turn Dario round: show the back of his head/shoulders at the near end, looking toward of1
+~231-233.5 s | clue_page5: the host walks/stands IN FRONT of the clue boxes while writing box 5; his body hides "4. THE CODER" doodle and the "5. THE RED LINES" title as it is written, then slides across the rows | MUST | keep him beside the boxes (left of the column) and reach in with the marker arm only, so box 5 stays readable while it writes
+~235.3-236 s | clue page: a purple "MAY 2026" tag pops up next to THE CLUES title, almost touching the counter; a date on the recap page is confusing (no date beat here) | MUST | remove the tag from the clue page (it belongs to J's floor view only)
+~233-236 s | "doesn't stop the price": the host keeps his arms crossed the whole time; the planned deadpan point never happens | MINOR | add the point toward the climbing arrow in box 5 on "doesn't stop the price"
+~235.5 s | clue page: box 1's coral circle loop reaches up into the counter's coral circle around $965B (two red loops touching) | MINOR | shrink/lower box 1's loop or nudge the camera so they don't meet
+~236.5-238.8 s | fight_numbers close: box top edge sits at the very top of the frame; the $965B circle touches the box's top border and the arrowhead runs into the "B" | MINOR | lower the camera a little; end the arrow short of the $965B circle
+~135-137.5 s | official_flags: a wall clock sits right behind the counter, its face showing through/around "$380,000,000,000" | MINOR | move the clock left or out of the counter's corner
+~223-224.5 s | press_h: the board's dark clip/magnet is right behind the counter's $965B line, making the counter read dark and muddy | MINOR | move that clip left of the counter's area
+~210 s | holes: the counter's struck line sits on a white ceiling light strip | MINOR | shift the light strip or the camera so the counter has plain wall behind it
+~208-211 s | holes: the three visitors stand in front of the code wall, so the small holes and the patches going on are hard to see; host's whisper hand is at his temple, not his lips | MINOR | stand them to the sides/lower so the holes show; put the host's finger at his lips
+~199.5-200 s | cage_lock: the host pop-up (head only, bottom-left) has a pointing hand floating away from the head before the finger-to-lips | MINOR | bring the hand up from the bottom edge next to his head, or start on the finger-to-lips
+~165.5-168 s | file_drawer: a grey drawer handle shows below the cabinet in the paper margin, outside the view panel | MINOR | clip the cabinet to the panel or remove the lower handle
+~211.5-216 s | board_h floor wide: ~4.5 s with almost nothing moving (traders still, board unchanged until the MAY tag) | MINOR | add small trader idles / a glance at the board early in the view
+~226-227.5 s | trillion_door: opens on an empty corridor (no sign, no people) for ~1 s; it reads as a new room, not "down the floor" of the trading floor | MINOR | have the $1 TRILLION sign already up (or write on at once) and keep the trading-floor desks/traders in the foreground
+
+Checked and fine: counter values ($380B under struck $350B until ~219.5, then $965B under struck $380B to the end; changes as the host writes it), all cuts (clear size/place changes, no jump cuts), F law book/policy/quote, chain chart (supplier pushed out), G phone/White House/file stamp/deadline calendar, H court/BLOCKED/ORWELLIAN/week/lectern/UNLAWFUL, I cage/MYTHOS/badges, J cheque/value_965/dial $47B, K box 5 writes THE RED LINES + $380B -> $965B + MORE THAN DOUBLED.
+
+Overall: the run from 120 s reads clearly and the counter is right throughout; the two staging slips that a viewer would notice are Dario facing us in the reverse and the host covering the clue rows (plus the stray MAY 2026 tag) on the clue page.

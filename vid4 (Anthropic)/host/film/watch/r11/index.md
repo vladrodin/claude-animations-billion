@@ -1,0 +1,357 @@
+# Watch range r11: 863.38-953.02 s of anthropic_film.mp4 (film time; parts p5, p6)
+
+Part spans: p5 629.03-868.97; p6 868.97-1203.63
+
+## 1 fps sheets (960 px, labelled t<film second>; full-size frames for look.py crop in full/)
+sheet_01.jpg sheet_02.jpg sheet_03.jpg sheet_04.jpg sheet_05.jpg sheet_06.jpg sheet_07.jpg sheet_08.jpg sheet_09.jpg sheet_10.jpg sheet_11.jpg sheet_12.jpg sheet_13.jpg sheet_14.jpg sheet_15.jpg
+
+## cuts (sheet rows: just before | just after)
+cuts_01.jpg cuts_02.jpg cuts_03.jpg cuts_04.jpg cuts_05.jpg cuts_06.jpg cuts_07.jpg cuts_08.jpg cuts_09.jpg cuts_10.jpg
+- 866.21 -> fight_numbers
+- 868.97 -> p6 start (turn:mailbox)
+- 869.57 -> mailbox
+- 873.51 -> envelope_eye
+- 875.36 -> sec_label
+- 879.62 -> stock_paper
+- 881.90 -> pie_shares
+- 884.14 -> ticker_blank
+- 887.45 -> answer_tag
+- 891.32 -> calendar_9jun
+- 893.37 -> fable_launch
+- 897.91 -> calendar_12
+- 900.09 -> stamp_export
+- 904.61 -> passport_no
+- 906.77 -> passport
+- 911.14 -> screens_dark
+- 916.98 -> critics
+- 919.14 -> hype_card
+- 920.99 -> screens_on
+- 924.48 -> world_on
+- 928.52 -> mythos_us
+- 932.62 -> test_pen
+- 936.01 -> two_releases
+- 939.93 -> sealed
+- 942.72 -> cable_creep
+- 944.57 -> alarm
+- 948.72 -> loose_cable
+- 951.22 -> three_racks
+
+## moves / shakes / transitions (6 fps, 1 s around t)
+- 869.27 turn: turn:mailbox  -> move_0869.27_turn.jpg
+- 877.90 hit: sec_label shake hit at 877.57  -> move_0877.90_hit.jpg
+- 884.15 hit: pie_shares shake hit at 883.82  -> move_0884.15_hit.jpg
+- 891.20 slide: slide:calendar_9jun  -> move_0891.20_slide.jpg
+- 900.76 hit: stamp_export shake hit at 900.43  -> move_0900.76_hit.jpg
+- 916.22 hit: screens_dark shake hit at 915.89  -> move_0916.22_hit.jpg
+- 932.50 slide: slide:test_pen  -> move_0932.50_slide.jpg
+- 932.50 pan: slide:test_pen pan [1.0608, 920, 540]->[1.0608, 980, 540]  -> move_0932.50_pan.jpg
+- 932.88 pan-start: slide:test_pen fast pan start  -> move_0932.88_pan-start.jpg
+- 934.32 pan: test_pen pan [1.0608, 920, 540]->[1.0608, 980, 540]  -> move_0934.32_pan.jpg
+- 943.65 pan: cable_creep pan [1.7, 1000, 596]->[1.7, 1005, 560]  -> move_0943.65_pan.jpg
+- 946.63 hit: alarm shake hit at 946.30  -> move_0946.63_hit.jpg
+
+## sound cues (film time, sound, gain dB)
+- 863.39 marker-line -16
+- 863.83 marker-line -13
+- 863.88 whoosh-fast -26
+- 864.46 paper-flick -18
+- 864.47 pop-hard -26
+- 864.76 impact-blow -16
+- 864.76 paper-flick -14
+- 864.77 pop-hard -20
+- 864.98 quick-swoosh-accent -28
+- 865.01 marker-line -16
+- 865.04 marker-line -18
+- 865.95 quick-swoosh-accent -28
+- 866.25 marker-line -15
+- 866.53 pop-bubble -24
+- 866.81 pop-explainer -14
+- 867.66 sparkle-magic -28
+- 868.97 paper-page-big -6
+- 869.65 marker-line -14
+- 869.85 whoosh-air -24
+- 870.05 paper-slide -16
+- 870.31 keyboard-typing -36
+- 870.43 paper-flick -16
+- 870.45 metal-tap-pin -26
+- 870.57 sweep-small -30
+- 870.62 quick-swoosh-accent -28
+- 871.45 sweep-small -32
+- 871.49 vox-hmm -1.8999999999999986
+- 872.01 pop-bubble -14
+- 873.02 keyboard-typing -36
+- 873.64 keyboard-typing -36
+- 873.71 sweep-small -28
+- 874.19 sweep-small -26
+- 875.07 sweep-small -34
+- 875.43 marker-line -14
+- 876.07 marker-line -16
+- 876.71 marker-line -16
+- 876.95 marker-line -18
+- 877.55 pop-hard -14
+- 877.57 paper-flick -20
+- 878.49 paper-flick -22
+- 879.09 paper-flick -24
+- 879.62 keyboard-typing -38
+- 879.66 sweep-small -24
+- 879.78 paper-flick -16
+- 879.90 paper-slide -14
+- 880.62 sparkle-magic -26
+- 881.13 keyboard-typing -38
+- 881.27 sweep-small -28
+- 881.92 pop-explainer -16
+- 882.17 sweep-small -26
+- 883.04 knife-fast-hit -22
+- 883.06 marker-line -22
+- 883.28 knife-fast-hit -24
+- 883.36 knife-fast-hit -28
+- 883.60 rattle-shaker -30
+- 883.80 drum-impact-subtle -12
+- 883.80 papers-moving -12
+- 883.82 paper-page-big -18
+- 883.86 sparkle-whoosh -24
+- 884.22 pop-bubble -14
+- 884.48 key-single -24
+- 884.60 key-single -28
+- 885.14 lock-tap -18
+- 885.26 metal-tap-pin -28
+- 886.46 lock-tap -18
+- 886.58 metal-tap-pin -28
+- 887.04 pop-bubble -18
+- 887.45 keyboard-typing -38
+- 887.49 sweep-small -24
+- 887.55 paper-flick -26
+- 887.76 keyboard-typing -38
+- 887.77 paper-flick -34
+- 887.99 quick-swoosh-accent -34
+- 888.39 paper-slide -34
+- 888.41 metal-tap-pin -36
+- 888.53 sweep-small -34
+- 889.09 sweep-small -30
+- 889.85 keyboard-typing -38
+- 890.36 sweep-small -30
+- 890.45 sweep-small -28
+- 890.46 keyboard-typing -38
+- 891.06 paper-slide -8
+- 891.32 keyboard-typing -32
+- 891.55 sweep-small -32
+- 891.85 paper-flick -20
+- 891.98 paper-flick -22
+- 892.12 paper-flick -21
+- 892.26 paper-flick -20
+- 892.35 sweep-small -32
+- 892.40 pop-bubble -24
+- 893.30 quick-swoosh-accent -24
+- 893.34 keyboard-typing -32
+- 893.40 pop-hard -14
+- 893.44 sparkle-whoosh -22
+- 893.90 sweep-small -28
+- 893.90 sweep-small -18
+- 894.06 sweep-small -18
+- 894.10 sweep-small -18
+- 894.40 whoosh-air -34
+- 894.87 vox-ooh -16.6
+- 895.00 metal-tap-pin -14.7
+- 895.02 paper-flick -32
+- 895.30 keyboard-typing -32
+- 895.37 keyboard-typing -32
+- 895.40 paper-flick -38
+- 896.78 pop-explainer -16
+- 896.81 keyboard-typing -32
+- 896.90 correct-ding -24
+- 897.15 sweep-small -30
+- 897.27 sweep-small -32
+- 897.64 sweep-small -32
+- 897.94 paper-flick -20
+- 898.09 paper-flick -21
+- 898.24 paper-flick -22
+- 898.39 pop-bubble -24
+- 898.57 keyboard-typing -32
+- 899.23 sweep-small -28
+- 900.10 whoosh-air -26
+- 900.15 pop-bubble -14
+- 900.37 quick-swoosh-accent -22
+- 900.43 stamp-thud -6
+- 900.44 wood-hard-hit -14
+- 900.63 paper-flick -28
+- 900.93 sweep-small -30
+- 901.65 marker-line -18
+- 901.87 marker-line -18
+- 902.95 pop-explainer -16
+- 903.47 marker-line -14
+- 904.64 paper-slide -14
+- 904.77 pop-bubble -14
+- 905.61 stamp-thud -8
+- 905.62 drum-impact-subtle -18
+- 906.11 paper-slide -20
+- 906.81 papers-moving -20
+- 907.24 pop-bubble -18
+- 907.37 pop-bubble -19
+- 907.50 pop-bubble -20
+- 907.63 pop-bubble -21
+- 907.76 pop-bubble -22
+- 908.89 pop-explainer -16
+- 909.39 wall-clock-tick -24
+- 909.89 wall-clock-tick -24
+- 909.96 paper-slide -18
+- 910.24 pop-bubble -20
+- 910.39 wall-clock-tick -24
+- 910.41 paper-slide -18
+- 910.69 pop-bubble -20
+- 910.89 wall-clock-tick -24
+- 911.14 keyboard-typing -30
+- 911.14 keyboard-typing -30
+- 911.14 keyboard-typing -30
+- 911.14 keyboard-typing -30
+- 911.67 keyboard-typing -30
+- 912.15 marker-line -18
+- 912.25 keyboard-typing -30
+- 912.56 keyboard-typing -30
+- 913.14 keyboard-typing -30
+- 913.25 marker-line -18
+- 913.72 keyboard-typing -30
+- 914.11 light-switch -24
+- 914.19 light-switch -28
+- 914.19 sweep-small -28
+- 914.48 light-switch -25
+- 914.56 light-switch -28
+- 914.82 light-switch -26
+- 914.90 light-switch -28
+- 915.89 drum-impact-subtle -6
+- 915.89 light-switch -8
+- 915.90 impact-blow -12
+- 915.91 tape-switch -16
+- 916.04 sweep-small -26
+- 916.29 vox-ugh -4.5
+- 917.04 sweep-small -28
+- 917.42 sweep-small -30
+- 918.28 sweep-small -26
+- 918.74 sweep-small -28
+- 919.16 paper-slide -14
+- 919.35 marker-line -14
+- 919.64 sweep-small -32
+- 920.31 marker-line -16
+- 921.03 sweep-small -24
+- 921.05 paper-flick -20
+- 921.18 paper-flick -22
+- 921.31 paper-flick -21
+- 921.45 paper-flick -20
+- 921.58 paper-flick -22
+- 921.71 paper-flick -21
+- 921.84 paper-flick -20
+- 921.97 paper-flick -22
+- 922.10 paper-flick -21
+- 922.24 paper-flick -20
+- 922.30 pop-bubble -22
+- 922.42 light-switch -16
+- 922.45 sparkle-whoosh -24
+- 922.63 light-switch -24
+- 922.78 light-switch -26
+- 922.93 light-switch -24
+- 923.08 light-switch -26
+- 923.23 light-switch -24
+- 923.37 light-switch -24
+- 923.49 sweep-small -30
+- 923.83 vox-ahh -10.7
+- 923.95 sweep-small -28
+- 924.20 keyboard-typing -32
+- 924.53 pop-bubble -14
+- 925.00 paper-flick -18
+- 925.05 whoosh-air -22
+- 926.36 pop-bubble -20
+- 926.36 sparkle-whoosh -26
+- 926.51 pop-bubble -22
+- 926.58 pop-hard -14
+- 926.60 paper-flick -20
+- 926.66 pop-bubble -20
+- 926.81 pop-bubble -22
+- 926.96 pop-bubble -20
+- 927.11 pop-bubble -22
+- 927.66 sparkle-arcade -14.8
+- 928.82 metal-tap-pin -24
+- 928.82 sweep-small -32
+- 928.86 wood-porch-step -24
+- 929.04 keys-lock-door -12
+- 929.06 gear-metal-lock -18
+- 929.34 keys-moving -22
+- 929.67 creak-door-wind -16
+- 929.97 sparkle-whoosh -26
+- 930.27 metal-tap-pin -30
+- 930.58 pop-bubble -14
+- 931.13 keys-moving -30
+- 931.43 wood-porch-step -26
+- 932.15 sweep-small -30
+- 932.36 paper-slide -8
+- 932.97 keys-moving -30
+- 933.26 wood-porch-step -26
+- 933.38 pop-bubble -14
+- 933.60 wood-porch-step -26
+- 933.94 wood-porch-step -26
+- 934.28 wood-porch-step -26
+- 934.62 wood-porch-step -26
+- 934.96 sweep-small -32
+- 935.02 sweep-small -32
+- 935.31 sweep-small -32
+- 935.79 metal-tap-pin -6.699999999999999
+- 935.97 metal-tap-pin -8.7
+- 936.05 paper-slide -14
+- 936.23 paper-slide -16
+- 936.43 pop-bubble -14
+- 936.47 pop-hard -14
+- 936.49 paper-flick -20
+- 936.63 pop-bubble -15
+- 937.86 marker-line -20
+- 938.61 marker-line -18
+- 939.09 marker-line -19
+- 939.91 quick-swoosh-accent -24
+- 939.95 paper-slide -14
+- 940.17 quick-swoosh-accent -24
+- 940.21 paper-slide -15
+- 940.52 pop-bubble -14
+- 941.33 sparkle-whoosh -16.8
+- 941.73 whoosh-air -26
+- 942.16 sweep-small -28
+- 942.80 sweep-small -28
+- 943.13 whoosh-air -26
+- 943.59 sparkle-whoosh -16.8
+- 944.35 metal-tap-pin -2.6999999999999993
+- 944.37 light-switch -24
+- 944.73 message-pop -30
+- 945.10 message-pop -30
+- 945.48 message-pop -30
+- 945.85 message-pop -30
+- 946.30 message-pop -10
+- 946.30 wood-hard-hit -10
+- 946.31 drum-impact-subtle -6
+- 946.90 message-pop -26
+- 947.50 message-pop -26
+- 948.10 message-pop -26
+- 948.84 pop-bubble -14
+- 949.06 marker-line -18
+- 949.80 sparkle-whoosh -16.8
+- 950.82 light-switch -20
+- 950.84 sparkle-arcade -16.8
+- 951.27 message-pop -14
+- 951.28 wood-hard-hit -22
+- 951.64 message-pop -15
+- 951.65 wood-hard-hit -22
+- 951.88 message-pop -16
+- 951.89 wood-hard-hit -22
+- 952.39 pop-bubble -14
+
+## voice lines start (film time, line id)
+- 869.77 a6_filing_1
+- 878.44 a6_filing_2
+- 887.45 a6_filing_3
+- 891.45 a6_summer_1
+- 897.91 a6_summer_2
+- 909.96 a6_summer_3
+- 916.98 a6_summer_4
+- 920.99 a6_summer_5
+- 924.34 a6_summer_6
+- 932.75 a6_breakout_1
+- 937.59 a6_breakout_2
+- 946.66 a6_breakout_3
+
+## sound files
+audio.wav (this range), loudness.txt (ebur128 summary, per-second momentary max, silences)

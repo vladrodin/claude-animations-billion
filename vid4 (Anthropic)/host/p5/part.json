@@ -1,0 +1,32 @@
+{
+ "name": "Part 5: Act V (Clue 5, The Red Lines)",
+ "shots": [
+  "a5_seriesG",
+  "a5_rsp",
+  "a5_lines",
+  "a5_raid",
+  "a5_demand",
+  "a5_side",
+  "a5_trump",
+  "a5_court",
+  "a5_mythos",
+  "a5_seriesH",
+  "a5_clue"
+ ],
+ "turns": [
+  "a5_clue"
+ ],
+ "pause_after": {
+  "a5_raid_4": 1.6,
+  "a5_demand_3": 0.6,
+  "a5_seriesH_1": 0.4
+ },
+ "lead": 0.8,
+ "tail": 1.4,
+ "add_views": {},
+ "gap_in": 0.15,
+ "gap_shot": 0.25,
+ "gap_chapter": 0.6,
+ "open_turn": true,
+ "drop_views": []
+}

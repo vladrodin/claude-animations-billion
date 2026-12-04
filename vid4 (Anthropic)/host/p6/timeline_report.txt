@@ -1,0 +1,139 @@
+END 334.66 s, 108 views, shortest 1.85 s, median 2.76 s
+subtitle warnings: []
+views under 1.85 s: []
+corridor folded: its first cut lands on the shot's first word (label_off)
+statement_quote folded: its first cut lands on the shot's first word (no_comment2)
+envelope_eye starts 0.60 s before its word
+sec_label cut lands 0.33 s after its word
+hype_card starts 0.18 s before its word
+cable_creep starts 0.41 s before its word
+coxon_door starts 0.29 s before its word
+quote_coxon cut lands 0.01 s after its word
+ruling_desk starts 0.25 s before its word
+ious starts 0.07 s before its word
+no_comment2 starts 0.54 s before its word
+seven starts 0.14 s before its word
+gold_tags cut lands 0.05 s after its word
+calendar_5 starts 0.24 s before its word
+board_82 cut lands 0.17 s after its word
+host_verdict starts 0.45 s before its word
+turn:mailbox              0.00    0.60  0.60
+mailbox                   0.60    4.54  3.94
+envelope_eye              4.54    6.39  1.85
+sec_label                 6.39   10.65  4.26
+stock_paper              10.65   12.93  2.28
+pie_shares               12.93   15.17  2.24
+ticker_blank             15.17   18.48  3.31
+answer_tag               18.48   22.11  3.63
+slide:calendar_9jun      22.11   22.35  0.24
+calendar_9jun            22.35   24.40  2.05
+fable_launch             24.40   28.95  4.55
+calendar_12              28.95   31.12  2.18
+stamp_export             31.12   35.65  4.52
+passport_no              35.65   37.80  2.16
+passport                 37.80   42.17  4.37
+screens_dark             42.17   48.02  5.84
+critics                  48.02   50.17  2.16
+hype_card                50.17   52.02  1.85
+screens_on               52.02   55.52  3.49
+world_on                 55.52   59.55  4.04
+mythos_us                59.55   63.41  3.86
+slide:test_pen           63.41   63.66  0.24
+test_pen                 63.66   67.05  3.39
+two_releases             67.05   70.97  3.92
+sealed                   70.97   73.75  2.79
+cable_creep              73.75   75.61  1.85
+alarm                    75.61   79.75  4.15
+loose_cable              79.75   82.25  2.50
+three_racks              82.25   84.97  2.72
+pause_sign               84.97   90.05  5.07
+coxon                    90.05   92.31  2.27
+coxon_door               92.31   94.17  1.85
+race_track               94.17   96.02  1.85
+quote_coxon              96.02   98.52  2.50
+slide:label_off          98.52   98.76  0.24
+label_off                98.76  101.29  2.53
+door_shut               101.29  105.25  3.96
+ruling_desk             105.25  107.10  1.85
+oct_calendar            107.10  109.42  2.32
+unplug                  109.42  112.26  2.84
+bbc_desk                112.26  116.46  4.20
+map_iran                116.46  118.42  1.96
+calendar_back           118.42  120.30  1.88
+slide:prospectus        120.30  120.53  0.24
+prospectus              120.53  124.84  4.31
+book_open               124.84  126.79  1.95
+calendar_9              126.79  129.71  2.92
+sales_col               129.71  132.53  2.82
+bar_up                  132.53  136.12  3.59
+loss_col                136.12  138.75  2.62
+pencil_far              138.75  142.79  4.05
+ious                    142.79  144.65  1.85
+iou_turn                144.65  148.01  3.36
+ious_up                 148.01  150.45  2.44
+ledger_cost             150.45  153.32  2.87
+analyst_shrug           153.32  156.93  3.61
+slide:ballot            156.93  157.17  0.24
+ballot                  157.17  161.56  4.39
+buyers                  161.56  166.10  4.54
+small_stack             166.10  168.42  2.32
+gold_share              168.42  172.86  4.44
+half                    172.86  176.42  3.56
+trust_keys              176.42  178.70  2.28
+board_tally             178.70  182.48  3.78
+other_seats             182.48  184.65  2.17
+slide:tower_eve         184.65  184.89  0.24
+tower_eve               184.89  190.10  5.21
+sticker_slap            190.10  192.28  2.18
+big_buyers              192.28  196.35  4.07
+share_stack             196.35  198.51  2.16
+cash_mountain           198.51  201.09  2.58
+record                  201.09  207.32  6.23
+tower_morning           207.32  210.59  3.27
+clock_noon              210.59  212.99  2.40
+board_111               212.99  216.95  3.96
+value_2t                216.95  220.90  3.95
+slide:protest_wide      220.90  221.13  0.24
+protest_wide            221.13  224.25  3.11
+protest                 224.25  227.71  3.46
+placard                 227.71  230.47  2.76
+signers                 230.47  233.67  3.20
+pledge_fade             233.67  237.83  4.16
+no_comment2             237.83  239.68  1.85
+slide:close_board       239.68  239.92  0.24
+close_board             239.92  244.77  4.85
+share_pile              244.77  246.87  2.10
+value_18t               246.87  248.72  1.85
+seven                   248.72  250.57  1.85
+gold_tags               250.57  253.20  2.63
+blank_flash             253.20  256.10  2.90
+worry_card              256.10  258.32  2.22
+tower_grey              258.32  260.17  1.85
+calendar_5              260.17  262.02  1.85
+board_82                262.02  264.75  2.73
+value_15t               264.75  266.99  2.24
+sell_slip               266.99  269.20  2.22
+slip_value              269.20  272.90  3.70
+banks                   272.90  275.58  2.68
+analyst_signs           275.58  277.80  2.22
+slide:orange_tag        277.80  278.04  0.24
+orange_tag              278.04  280.13  2.09
+estate_cart             280.13  282.89  2.76
+value_now               282.89  285.35  2.46
+two_tags_end            285.35  289.26  3.91
+turn:clue_all           289.26  289.86  0.60
+clue_all                289.86  291.84  1.98
+box1                    291.84  295.06  3.22
+box2                    295.06  297.76  2.70
+box3                    297.76  300.36  2.60
+box4                    300.36  303.12  2.76
+box5                    303.12  305.80  2.68
+host_verdict            305.80  307.64  1.85
+all_lines               307.64  309.70  2.06
+brake_box               309.70  313.43  3.72
+money_line              313.43  317.56  4.14
+fight_line              317.56  322.76  5.20
+market_turn             322.76  324.89  2.12
+turn:lever_again        324.89  325.49  0.60
+lever_again             325.49  329.97  4.48
+ticker_ant              329.97  334.66  4.69

@@ -1,0 +1,54 @@
+   0.60-   0.70  a3_launch      launch_screen  medium   office      Daniela flips a big switch; the screen goes from CLOSED TEST to OPEN
+   0.70-   4.58  a3_launch      launch_tag     closeup  office      the tag MARCH 2023 pops on the screen
+   4.58-   6.94  a3_spark       spark_cheque   insert   office      a cheque: $450,000,000, tag SPARK CAPITAL, MAY 2023
+   6.94-   9.14  a3_spark       spark_cu       closeup  office      the cheque's zeros fill in one by one
+   9.14-  10.62  a3_spark       dario_shrug    medium   office      Dario shrugs, palms up
+  10.62-  13.54  a3_spark       tag_collection medium   office      the host pops in beside the margin, where three blank price tags hang on pins: $ ???, $ ??
+  13.54-  15.52  a3_amazon      hall_empty     wide     serverhall  a huge server hall, only a few racks in it; tag SPRING 2023
+  15.52-  19.14  a3_amazon      rule_door      closeup  serverhall  the margin note from Act I, MORE DATA + MORE CHIPS = BETTER AI, taped to the hall door
+  19.14-  20.63  a3_amazon      deck           medium   serverhall  the host in the server hall catches a slide deck as it flutters down; tag LEAKED TO TECHCR
+  20.63-  21.97  a3_amazon      deck_slide     closeup  serverhall  a slide reads NEXT MODEL
+  21.97-  24.19  a3_amazon      chips          insert   serverhall  chips pour out of a crate like coins
+  24.19-  25.37  a3_amazon      meter          closeup  serverhall  an electricity-style meter spins toward $1,000,000,000
+  25.37-  27.70  a3_amazon      calendar_18    medium   serverhall  eighteen calendar pages tear off one after another
+  27.70-  30.75  a3_amazon      rent_sign      wide     serverhall  the host stands in the server hall beside a RENT DUE sign on the door
+  30.75-  33.87  a3_amazon      truck          wide     serverhall  a delivery truck backs up to the server hall; tag SEPTEMBER 2023
+  33.87-  35.05  a3_amazon      cheque_a       insert   serverhall  a cheque: UP TO $4,000,000,000, tag AMAZON
+  35.05-  37.83  a3_amazon      pie_small      closeup  serverhall  a slice of the pie chart turns yellow: MINORITY
+  37.83-  39.43  a3_amazon      racks_in       medium   serverhall  workers wheel racks of servers in; cables snake across the floor
+  39.43-  40.31  a3_amazon      package        medium   serverhall  in the server hall a cheque and a rack of servers are tied together with one ribbon; tag O
+  40.31-  43.49  a3_amazon      money_in       insert   serverhall  the AMAZON cheque goes in at one end of the ribbon; a rack of servers rolls out the other
+  43.49-  45.84  a3_amazon      chips_in       closeup  serverhall  chips tagged AMAZON slot into the rack
+  45.84-  49.12  a3_amazon      cheque_g       insert   serverhall  a second cheque: UP TO $2,000,000,000, tag GOOGLE, OCTOBER 2023
+  49.12-  52.54  a3_amazon      cloud_bill     closeup  serverhall  a bill: $3,000,000,000 · GOOGLE CLOUD · 4 YEARS; tag THE BATCH · AI NEWSLETTER
+  52.54-  56.41  a3_amazon      years_4        closeup  serverhall  four calendar years flip past on the bill
+  56.41-  59.89  a3_trust       boardroom      wide     office      a boardroom table with seven empty chairs; tag SEPTEMBER 2023
+  59.89-  61.63  a3_trust       lock           closeup  office      a padlock clicks shut on the boardroom door from the inside
+  61.63-  63.45  a3_trust       basics         medium   office      the host taps the empty boardroom table; tag THE BOARD
+  63.45-  65.91  a3_trust       board_cu       closeup  office      the head chair, name card CEO, with the board's chairs around it
+  65.91-  66.95  a3_trust       trustees       medium   office      the host stands at the end of a row of five trustees, hands folded, no coins in front of t
+  66.95-  68.11  a3_trust       empty_hands    closeup  office      five open, empty hands
+  68.11-  71.13  a3_trust       chairs_tag     wide     office      one chair gets a key tag, then a second
+  71.13-  72.08  a3_trust       chairs_more    wide     office      more chairs get key tags until most of the table has one
+  72.08-  74.76  a3_trust       mission        medium   office      a framed card goes up on the boardroom wall: LONG-TERM BENEFIT OF HUMANITY; tag ANTHROPIC 
+  74.76-  78.03  a3_trust       mission_cu     closeup  office      the framed card LONG-TERM BENEFIT OF HUMANITY; the five trustees nod below it
+  78.03-  80.79  a3_music       complaint      insert   studio      a thick complaint lands on the mixing desk with a thud; stamp LAWSUIT
+  80.79-  83.87  a3_music       lawyers        medium   studio      three lawyers in a row, arms folded; tag MUSIC PUBLISHERS
+  83.87-  86.37  a3_music       laptop         closeup  studio      a laptop: a chat window fills with blurred lines under the title "ROAR"
+  86.37-  90.23  a3_music       blur_lines     closeup  studio      the blurred lines keep scrolling; a red circle around them
+  90.23-  92.39  a3_music       fair_use       medium   studio      a lawyer on Anthropic's side holds up a card: ALLOWED
+  92.39-  94.85  a3_music       filter         closeup  studio      the chat window: a lyrics request bounces off a filter; tag GUARDRAILS
+  94.85-  98.65  a3_music       judge_25       medium   studio      a judge stamps the publishers' request DENIED; tag 2025
+  98.65- 100.83  a3_music       case_wait      closeup  studio      the publishers' lawyers drum their fingers on the mixing desk
+ 100.83- 102.14  a3_music       case_file      insert   studio      the case file keeps growing thicker; tag STILL OPEN · 2026
+ 102.14- 103.98  a3_18b         tv_court       medium   exchange    a TV on a trading-desk wall: a courthouse; tag NOVEMBER 2023
+ 103.98- 107.10  a3_18b         verdict        closeup  exchange    the TV: a gavel falls; tag CONVICTED · 7 COUNTS; a faceless silhouette
+ 107.10- 112.04  a3_18b         ftx_dark       medium   exchange    the TV shows the dark FTX floor
+ 112.04- 114.56  a3_18b         desk_wide      wide     exchange    the trading floor; screens flip to green
+ 114.56- 119.80  a3_18b         menlo_queue    medium   exchange    a new line of investors with cheques at the door; tag MENLO VENTURES
+ 119.80- 124.61  a3_18b         value_18       closeup  exchange    a newspaper headline: ANTHROPIC ~$18 BILLION; tag REPORTED
+ 124.61- 126.37  a3_clue        clue_page3     medium   clue        the clue page; boxes 1 and 2 filled; the host at box 3
+ 126.37- 131.28  a3_clue        cloud_doodle   closeup  clue        box 3: a cloud doodle hands a coin to a RENT DUE sign and takes a slice of pie
+
+WARN a3_music/studio_wide: never on screen (the next view cuts in at once): left out
+WARN a3_launch/launch_screen: on screen only 0.10 s

@@ -1,0 +1,6 @@
+END 9.29 s, 2 views, shortest 3.96 s, median 4.73 s
+subtitle warnings: []
+views under 1.85 s: []
+turn:host_ask             0.00    0.60  0.60
+host_ask                  0.60    4.56  3.96
+page_close_wide           4.56    9.29  4.73

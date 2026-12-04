@@ -1,0 +1,110 @@
+open_brake_1: not heard ['brake'] | heard: hey guys welcome back to billion counter see this it's a break
+open_brake_2: not heard ['twenty', 'twenty', 'two'] | heard: in the summer of 2022 a small ai company called anthropic pulls one hard
+open_question_1: not heard ['brake'] | heard: wait the ones who hit the break win the biggest prize on the stock market how
+title_1: not heard ['brake'] | heard: where does that break come from
+title_2: not heard ['twenty', 'twenty'] | heard: at a research lab in san francisco in 2020
+a1_dario_1: not heard ['ah', 'mo', 'day', 'g', 'p', 't', 'three'] | heard: back then dario amode is a physicist and openai's vice president of research it's the lab behind gpt 3 a program that writes like a person
+a1_dario_6: not heard ['twenty', 'nineteen'] | heard: and microsoft put a billion dollars into openai in 2019
+a1_leave_1: not heard ['twenty', 'twenty'] | heard: in late 2020 the worry turns into a walkout he and six senior colleagues quit
+a1_leave_2: not heard ["openai's"] | heard: fortune magazine says they'd grown disillusioned with openai strategy and culture
+a1_leave_3: not heard ['ah', 'mo', 'day'] | heard: amadeh himself keeps it diplomatic it all comes down to trust he says
+a1_found_1: not heard ['twenty', 'twenty', 'one', 'anthropic', 'c', 'e', 'o'] | heard: in january 2021 they start their own company and thropic dario becomes ceo and his sister daniela another co founder becomes president
+a1_seriesA_1: not heard ['yahn', 'tallinn', 'one', 'hundred', 'twenty', 'four', 'dollars'] | heard: now they need money that may skype co founder jan talon leads a funding round of 124 million
+a1_seriesA_2: not heard ['anthropic'] | heard: but here's the odd part nobody announces what enthropic is worth
+a1_seriesB_1: not heard ['twenty', 'twenty', 'two', 'cheque', 'five', 'hundred', 'eighty', 'bankman', 'fried', 'f', 't', 'x'] | heard: in april 2022 a much bigger check 580 million sam bagman freed leads the round and he runs a cryptocurrency exchange called ftx
+a1_seriesB_2: not heard ['f', 't', "x's", 'f', 't', 'x'] | heard: most of it is ftx's own money for a young startup ftx looks like a dream investor
+a1_clue_1: not heard ['one', 'ah', 'mo', 'day'] | heard: clue 1 the rule amode helped find better ai takes more data more chips and that means more money
+a2_brake_1: not heard ['brake', 'twenty', 'twenty', 'two', 'fifty'] | heard: remember that break in the summer of 2022 here it comes anthropic's team of about 50 finishes training its first chatbot claude
+a2_brake_2: not heard ['ah', 'mo', 'day'] | heard: releasing it now would give them a head start amade says no he wants more safety testing and he doesn't want to start a race
+a2_chatgpt_1: not heard ['chat', 'g', 'p', 't'] | heard: but three months later his old lab openai launches chachi pt the race starts anyway just without them
+a2_chatgpt_2: not heard ['ouch'] | heard: ffft out
+a2_time_1: not heard ['brake', 'ah', 'mo', 'day'] | heard: how much does the break cost time magazine later reports it likely cost anthropic billions and amadeh he thinks it was probably right but not totally clear cut
+a2_ftx_1: not heard ['f', 't', 'x'] | heard: and it gets worse that november ftx collapses into bankruptcy
+a2_ftx_2: not heard ['cheque'] | heard: anthropic's biggest check yet came from an exchange that just failed
+a2_google_1: not heard ['twenty', 'twenty', 'three', 'three', 'hundred'] | heard: in february 2023 help arrives google puts in 300 million for about a tenth of the company
+a2_google_2: not heard ['five'] | heard: and that finally gives us a number the new york times says it makes anthropic worth about 5 billion
+a2_clue_1: not heard ['two', 'brake'] | heard: clue 2 the break costs them the head start but the investors come anyway
+a3_launch_1: not heard ['twenty', 'twenty', 'three'] | heard: in march 2023 claude is finally released to the public
+a3_spark_1: not heard ['spark', 'four', 'hundred', 'fifty'] | heard: two months later spock capital leads another 450 million and anthropic still won't say what it's worth
+a3_amazon_2: not heard ['eighteen'] | heard: it says the next model needs tens of thousands of chips the bill about a billion dollars over 18 months
+a3_amazon_4: not heard ['four'] | heard: enter the landlords in september amazon promises up to 4 billion for a minority stake and amazon's cloud becomes anthropic's main supplier
+a3_trust_1: not heard ['anthropic'] | heard: who steers the company though the same month and thropic sets up a long term benefit trust
+a3_trust_2: not heard ['part', 'board', 'part'] | heard: five trustees with no money in the company can pick pot of the bod over time that pot grows to a majority
+a3_music_1: not heard ['publishers', 'sue'] | heard: october brings trouble music publishes including universal soo anthropic
+a3_music_2: not heard ['roar'] | heard: ask claude for katy perry's raw they say and it gives back almost identical lyrics
+a3_18b_1: not heard ['twenty', 'twenty', 'three', 'f', 't', "x's"] | heard: in november 2023 a jury convicts sam bankman fried on seven criminal counts tied to ftx's collapse
+a3_18b_2: not heard ['eighteen'] | heard: but here's the twist the slice his exchange bought keeps gaining value by december reports value anthropic at about 18 billion
+a3_clue_1: not heard ['three', 'its', 'buy'] | heard: clue 3 the companies that sell anthropic it's computing also by a slice of the company
+a4_estate_1: not heard ['f', 't', 'x', 'eight', 'percent'] | heard: remember ftx its bankruptcy estate now holds that stake about 8 and needs cash to pay customers back
+a4_estate_2: not heard ['twenty', 'twenty', 'four', 'stake', 'f', 't', 'x'] | heard: in 2024 it sells the steak for more than two and a half times what ftx paid
+a4_estate_3: not heard ['five', 'hundred', 'one', 'point', 'three'] | heard: 500 million in 1 3 billion out
+a4_estate_4: not heard ['f', 't', 'x'] | heard: some ftx customers argue that money was theirs in the first place
+a4_claude3_1: not heard ['twenty', 'twenty', 'four', 'three'] | heard: meanwhile in march 2024 anthropic releases claude iii by some measures time says it's the most capable ai the public can use
+a4_claude3_2: not heard ['starters', 'are'] | heard: on some charts the late start is a suddenly in front
+a4_authors_1: not heard ['but', 'sues'] | heard: a claude's reading list is about to get expensive that summer a group of authors
+a4_authors_2: not heard ['claude'] | heard: they say anthropic trained clawed on pirated copies of their books the copies came from shadow libraries websites that share books without permission
+a4_seriesE_1: not heard ['twenty', 'twenty', 'five', 'sixty', 'one'] | heard: lawsuit or not the money doesn't blink by march 2025 investors value anthropic at 61 and a half billion that's more than triple the last price
+a4_code_3: not heard ['twenty', 'twenty', 'five', "anthropic's", 'one', 'five'] | heard: in 2025 anthropic sales pace goes from about 1 billion a year to over 5 billion by august
+a4_code_5: not heard ['programmers'] | heard: program as it turns out will pay a lot not to type
+a4_ruling_2: not heard ['alsup', 'claude'] | heard: judge william elsep rules that training clawed on books is fair use that's the part of copyright law that allows some copying
+a4_ruling_3: not heard ['copies', 'seven'] | heard: but the pirated cop is more than 7 million of them are another story that part goes to trial
+a4_reddit_1: not heard ['sues', "users'"] | heard: the same month reddit soothes too it says claude was trained on its users posts without their consent
+a4_reddit_3: not heard ["anthropic's"] | heard: anthropics reply it disagrees and it will defend itself vigorously
+a4_seriesF_1: not heard ['one', 'hundred', 'eighty', 'three'] | heard: in september the price jumps to 183 billion
+a4_seriesF_2: not heard ['three', 'thousand', 'dollars'] | heard: the same week instead of a trial anthropic settles with the authors one and a half billion about 3 000 a book for roughly half a million books
+a4_seriesF_3: not heard ["authors'", 'reported'] | heard: the author's lawyers call it the largest publicly repotted copyright recovery in history
+a4_seriesF_4: not heard ['one', 'percent'] | heard: it's less than 1 of the new price
+a4_hack_2: not heard ['thirty', 'organisations'] | heard: they posed as security researchers and used claude to automate attacks on about 30 organizations
+a4_350_1: not heard ['want', 'fifteen'] | heard: still two more giants won in days later microsoft and nvidia promise up to 15 billion between them
+a4_350_2: not heard ['thirty', 'dollars', 'three', 'hundred', 'fifty'] | heard: in return anthropic will buy 30 billion of microsoft's computing power a person close to the deal puts anthropic at about 350 billion
+a4_clue_1: not heard ['four', 'twenty', 'twenty', 'five', 'fivefold'] | heard: clue faugh claude learns to code by august 2025 the sales pace is more than 5 fold and claude code is part of it
+a5_seriesG_1: not heard ['twenty', 'twenty', 'six', 'thirty', 'three', 'hundred', 'eighty'] | heard: by february 2026 anthropic is flying it raises 30 billion which values it at 380 billion
+a5_rsp_1: not heard ['brake', 'twenty', 'twenty', 'three'] | heard: but the break is about to change in 2023 anthropic made a promise it would never train an ai system without showing its safety measures were good enough
+a5_lines_1: not heard ['u', 's', 'twenty', 'twenty', 'four'] | heard: some lines though anthropic still won't cross claude has worked for the us government and military since 2024
+a5_raid_1: not heard ['reports'] | heard: in february the wall street journal repots that claude was used in the operation that seized venezuela's president nicolas maduro
+a5_raid_2: not heard ['anthropic'] | heard: claude got there through the contractor palantir and thropic won't comment but says any use must follow its policies
+a5_demand_1: not heard ['claude'] | heard: but now the pentagon wants clawed for any lawful use with no red lines
+a5_demand_2: not heard ['24th', 'hegseth', 'ah', 'mo'] | heard: on february 24 defense secretary pete hegzith meets amo day their talk ends with a threat to cut anthropic out
+a5_demand_3: not heard ['ah', 'mo'] | heard: two days later amo day still says no in writing these threats he says do not change anthropic's position
+a5_side_1: not heard ['barred'] | heard: the pentagon's side the two uses anthropic rules out are already bought by law and by pentagon policy
+a5_side_2: not heard ['an'] | heard: why it comes down to one principle and official says the military must be able to use technology for all lawful purposes
+a5_trump_1: not heard ['ah', 'mo', "anthropic's"] | heard: but the fight doesn't stay at the pentagon the day after amo day's statement president donald trump directs every federal agency to stop using anthropics products
+a5_trump_4: not heard ['claude'] | heard: and the pentagon gives itself until late august to stop using clard
+a5_court_1: not heard ['sues', 'lin'] | heard: anthropic souss and on march 26th it wins round one judge rita lynn blocks the label her ruling calls the idea behind it orwellian
+a5_mythos_1: not heard ['organisations'] | heard: meanwhile anthropic builds a model it calls too powerful to release widely mythos in april it goes to just a handful of organizations
+a5_seriesH_1: not heard ['nine', 'hundred', 'sixty', 'five'] | heard: through all of it investors keep lining up in may a giant new round values anthropic at 965 billion
+a5_seriesH_2: not heard ['forty', 'seven'] | heard: anthropic says its sales now run at more than 47 billion a year
+a5_clue_1: not heard ['five', 'may'] | heard: clue fives the fight with the pentagon doesn't stop the price from climbing by me it has more than doubled
+a6_filing_1: not heard ['anthropic'] | heard: which brings us to the stock market on june 1st and thropic says it has filed confidential papers to sell its shares
+a6_summer_1: not heard ['five', 'safeguards'] | heard: a week later anthropic releases fable 5 to the public a version of mythos with safe gods
+a6_summer_2: not heard ['u', 's', 'export'] | heard: three days after that the us government puts expot controls on anthropic's newest models anthropic can't check every user's nationality in real time
+a6_summer_3: not heard ['five'] | heard: which means it has to switch off both mythos and fable 5 for everyone
+a6_summer_4: not heard ['too'] | heard: some critics say the two powerful talk was hype to begin with
+a6_summer_5: not heard ['nineteen', 'five'] | heard: 19 days later fable 5 is back
+a6_breakout_1: not heard ['openai', 'report'] | heard: over the summer anthropic and open ai each repot something alarming
+a6_breakout_3: not heard ['ah', 'mo', 'braked', 'coxon', "they're"] | heard: remember the race amo day break to avoid in september jacob coxin who has worked at both labs quits he writes that they are racing to superintelligence and gambling with our lives
+a6_pentagon_1: not heard ["anthropic's"] | heard: as for the pentagon's late august deadline in october an official says the department has stopped using anthropics products
+a6_pentagon_2: not heard ['b', 'b', 'c'] | heard: and the bbc hears one more thing claude was still being used in military operations against iran until days before
+a6_books_2: not heard ['twenty', 'twenty', 'six', 'thirty', 'three', 'dollars', 'twelve', 'hundred', 'percent'] | heard: in the first nine months of 2026 sales are 33 billion up about 1 200
+a6_books_3: not heard ['loss', 'one', 'hundred', 'four'] | heard: and the lost 104 billion
+a6_books_4: not heard ['ninety', 'four'] | heard: don't panic about 94 billion of it is on paper some investors hold ious that turn into shares
+a6_books_5: not heard ['books', 'as'] | heard: when the company's value climbs those ious are worth more and the book's count that has a cost
+a6_votes_2: not heard ["here's", 'fifty', 'point', 'one', 'percent'] | heard: he is the trick through a company of their own the founders keep 50 1 of the votes
+a6_ipo_1: not heard ['eighty', 'three', 'dollars'] | heard: then the big day in new york on november 18th the price is set 83 a share
+a6_ipo_2: not heard ['eighty', 'one'] | heard: anthropic sells nearly a billion shares and raises over 81 billion it's the biggest stock market debut ever
+a6_ipo_3: not heard ['brake'] | heard: the ones who pulled the break now hold the record
+a6_open_1: not heard ['one', 'hundred', 'eleven', 'dollars', 'fifty', 'values', 'two'] | heard: the next morning just before noon the first trade goes through at 111 50 that value is anthropic at about 2 trillion
+a6_open_2: not heard ['two'] | heard: do trillion
+a6_protest_1: not heard ["anthropic's", 'a', 'hundred'] | heard: but not everyone is celebrating outside anthropics san francisco offices more than 100 protesters chant ban ai that builds ai
+a6_protest_2: not heard ['ninety'] | heard: over 90 academics and safety experts say the company has quietly weakened its safety pledges
+a6_close_1: not heard ['ninety', 'seven', 'dollars', 'seventeen', 'one', 'point', 'eight'] | heard: still by the closing bell the stock is at 97 17 counting every share and option that's about 1 8 trillion
+a6_close_2: not heard ['twenty', 'three'] | heard: each co founder now holds about 23 billion in shares
+a6_slide_2: not heard ['one', 'point', 'five'] | heard: that's about 1 5 trillion
+a6_slide_3: not heard ['reports', 'founder', 'two', 'hundred', 'eighty', "dollars'"] | heard: repots say each co found a sold about 280 million worth of shares the sales were planned before the debut
+a6_slide_4: not heard ['broker', 'canaccord'] | heard: the broca canacaw genuity still rates it a buy
+a6_ftx_1: not heard ['f', 't', "x's", 'five', 'hundred', 'twenty', 'twenty', 'four', 'eighty', 'twenty', 'twenty', 'three'] | heard: and ftx's 500 million sold in 2024 at its november low anthropic is still worth over 80 times its price at the end of 2023
+a6_answer_2: not heard ['one', 'two', 'three', 'four', 'five'] | heard: clue 1 better ai costs more clue 2 the investors come anyway clue 3 the landlords buy in clue 4 claude learns to code clue 5 not even the pentagon stops the climb clue 5 not even the end of the climb
+a6_answer_3: not heard ['brake', 'a'] | heard: my answer all five working together the break may have cost them billions but the investors kept coming better ai needs money and the money keeps finding anthropic lawsuits are crypto collapse the pentagon none of it stops the climb until the stock market gets its turn
+a6_ticker_1: not heard ['twenty', 'twenty', 'two', 'brake'] | heard: in 2022 anthropic pulled the break to avoid a race
+a6_ticker_2: not heard ['four'] | heard: far years later the race has a ticker symbol
+end_question_1: not heard ['mattered'] | heard: which of the five clues do you think matted most tell me in the comments

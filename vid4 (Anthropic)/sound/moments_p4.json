@@ -1,0 +1,462 @@
+{
+ "_note": "Part 4 (Act IV) designed moments, 30 Nov (Part 4 chat). Scenes = host/p4 view ids. Hits sit in narration pauses where the voice allows; callbacks reuse Part 3's stacks (stamps = lawsuit_thud, counter = eighteen_billion).",
+ "moments": [
+  {
+   "id": "scale_tips",
+   "what": "the scale tips: $500M in, $1.3B out (FTX's estate sells the stake)",
+   "tier": "feature",
+   "scene": "scale_ftx",
+   "anchor": "metal-plate-drop",
+   "nth": 0,
+   "window": [
+    -0.05,
+    0.3
+   ],
+   "layers": [
+    {
+     "sound": "metal-plate-drop",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "drum-impact-subtle",
+     "role": "body",
+     "at": 0,
+     "db": -3
+    },
+    {
+     "sound": "coins-clink",
+     "role": "tail",
+     "at": 0.22,
+     "db": -10
+    }
+   ],
+   "dip_db": -5,
+   "replace": [
+    "drum-impact-subtle",
+    "coins-clink"
+   ]
+  },
+  {
+   "id": "claude3_top",
+   "what": "CLAUDE 3 slides to the top of the leaderboard with a ding",
+   "tier": "feature",
+   "scene": "slide_top",
+   "anchor": "correct-ding",
+   "nth": 0,
+   "window": [
+    -0.4,
+    0.15
+   ],
+   "layers": [
+    {
+     "sound": "correct-ding",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "drum-impact-subtle",
+     "role": "body",
+     "at": 0,
+     "db": -4
+    },
+    {
+     "sound": "sparkle-magic",
+     "role": "tail",
+     "at": 0.12,
+     "db": -12
+    }
+   ],
+   "dip_db": -8,
+   "replace": [
+    "whoosh-air",
+    "quick-swoosh-accent",
+    "drum-impact-subtle",
+    "sparkle-magic"
+   ],
+   "db": 4
+  },
+  {
+   "id": "sued_stamp",
+   "what": "SUED is stamped on the authors' summons",
+   "tier": "hero",
+   "scene": "summons",
+   "anchor": "wood-hard-hit",
+   "nth": 0,
+   "window": [
+    -0.12,
+    0.06
+   ],
+   "layers": [
+    {
+     "sound": "quick-swoosh-accent",
+     "role": "swell",
+     "at": -0.06,
+     "db": -9
+    },
+    {
+     "sound": "wood-hard-hit",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "stamp-thud",
+     "role": "body",
+     "at": 0,
+     "db": -2
+    },
+    {
+     "sound": "impact-blow",
+     "role": "body",
+     "at": 0,
+     "db": -9
+    },
+    {
+     "sound": "paper-flick",
+     "role": "tail",
+     "at": 0.14,
+     "db": -10
+    }
+   ],
+   "replace": [
+    "quick-swoosh-accent",
+    "stamp-thud",
+    "impact-blow"
+   ],
+   "db": 4
+  },
+  {
+   "id": "sixty_one",
+   "what": "the board's tiles lock on $61.5 billion and the counter is circled",
+   "tier": "feature",
+   "scene": "value_61",
+   "anchor": "gear-metal-lock",
+   "nth": 0,
+   "window": [
+    -0.5,
+    0.1
+   ],
+   "dip_db": -8,
+   "db": 4,
+   "replace": [
+    "typewriter-click",
+    "key-single",
+    "quick-swoosh-accent",
+    "drum-impact-subtle",
+    "gold-coin-prize"
+   ],
+   "layers": [
+    {
+     "sound": "gear-metal-lock",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "service-bell",
+     "role": "transient",
+     "at": 0.012,
+     "db": -4
+    },
+    {
+     "sound": "drum-impact-subtle",
+     "role": "body",
+     "at": 0,
+     "db": -3
+    },
+    {
+     "sound": "gold-coin-prize",
+     "role": "swell",
+     "at": 0.05,
+     "db": -8
+    },
+    {
+     "sound": "coins-clink",
+     "role": "tail",
+     "at": 0.14,
+     "db": -10
+    }
+   ]
+  },
+  {
+   "id": "dial_slam",
+   "what": "the PER YEAR needle slams past $5 billion (Claude Code's sales pace)",
+   "tier": "hero",
+   "scene": "runrate_5",
+   "anchor": "gear-metal-lock",
+   "nth": 0,
+   "window": [
+    -1.0,
+    0.1
+   ],
+   "replace": [
+    "rattle-shaker",
+    "drum-impact-subtle",
+    "metal-tap-pin",
+    "quick-swoosh-accent"
+   ],
+   "layers": [
+    {
+     "sound": "rattle-shaker",
+     "role": "swell",
+     "at": -0.45,
+     "db": -14,
+     "len": 0.5
+    },
+    {
+     "sound": "gear-metal-lock",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "metal-tap-pin",
+     "role": "transient",
+     "at": 0.012,
+     "db": -5
+    },
+    {
+     "sound": "drum-impact-subtle",
+     "role": "body",
+     "at": 0,
+     "db": -2
+    },
+    {
+     "sound": "metal-plate-drop",
+     "role": "tail",
+     "at": 0.18,
+     "db": -12
+    }
+   ],
+   "db": 3
+  },
+  {
+   "id": "trial_stamp",
+   "what": "TRIAL is stamped on the grey mountain of pirated copies",
+   "tier": "feature",
+   "scene": "two_stacks",
+   "anchor": "wood-hard-hit",
+   "nth": 0,
+   "window": [
+    -0.7,
+    0.06
+   ],
+   "layers": [
+    {
+     "sound": "quick-swoosh-accent",
+     "role": "swell",
+     "at": -0.06,
+     "db": -9
+    },
+    {
+     "sound": "wood-hard-hit",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "gavel-wood",
+     "role": "transient",
+     "at": 0.012,
+     "db": -4
+    },
+    {
+     "sound": "stamp-thud",
+     "role": "body",
+     "at": 0,
+     "db": -2
+    },
+    {
+     "sound": "impact-blow",
+     "role": "body",
+     "at": 0,
+     "db": -9
+    }
+   ],
+   "dip_db": -5,
+   "replace": [
+    "quick-swoosh-accent",
+    "gavel-wood",
+    "stamp-thud",
+    "impact-blow"
+   ]
+  },
+  {
+   "id": "anything_but",
+   "what": "IT IS ANYTHING BUT is stamped across the white knight's helmet",
+   "tier": "hero",
+   "scene": "stamp_but",
+   "anchor": "wood-hard-hit",
+   "nth": 0,
+   "window": [
+    -0.15,
+    0.06
+   ],
+   "layers": [
+    {
+     "sound": "quick-swoosh-accent",
+     "role": "swell",
+     "at": -0.06,
+     "db": -9
+    },
+    {
+     "sound": "wood-hard-hit",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "metal-tap-pin",
+     "role": "transient",
+     "at": 0.012,
+     "db": -5
+    },
+    {
+     "sound": "stamp-thud",
+     "role": "body",
+     "at": 0,
+     "db": -2
+    },
+    {
+     "sound": "impact-blow",
+     "role": "body",
+     "at": 0,
+     "db": -9
+    }
+   ],
+   "replace": [
+    "quick-swoosh-accent",
+    "stamp-thud",
+    "impact-blow",
+    "metal-tap-pin"
+   ]
+  },
+  {
+   "id": "one_eighty_three",
+   "what": "the board flips to $183 billion; the host writes it and it is circled",
+   "tier": "feature",
+   "scene": "value_183",
+   "anchor": "gold-coin-prize",
+   "nth": 0,
+   "window": [
+    -0.1,
+    0.1
+   ],
+   "layers": [
+    {
+     "sound": "service-bell",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "coin-bag-touch",
+     "role": "transient",
+     "at": 0.015,
+     "db": -5
+    },
+    {
+     "sound": "gold-coin-prize",
+     "role": "swell",
+     "at": 0.05,
+     "db": -8
+    },
+    {
+     "sound": "coins-clink",
+     "role": "tail",
+     "at": 0.14,
+     "db": -10
+    }
+   ],
+   "dip_db": -8,
+   "db": 5,
+   "replace": [
+    "marker-line",
+    "drum-impact-subtle"
+   ]
+  },
+  {
+   "id": "three_fifty",
+   "what": "the board flips to about $350 billion and it is circled",
+   "tier": "feature",
+   "scene": "value_350",
+   "anchor": "gold-coin-prize",
+   "nth": 0,
+   "window": [
+    -0.05,
+    0.1
+   ],
+   "layers": [
+    {
+     "sound": "service-bell",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "coin-bag-touch",
+     "role": "transient",
+     "at": 0.015,
+     "db": -5
+    },
+    {
+     "sound": "gold-coin-prize",
+     "role": "swell",
+     "at": 0.05,
+     "db": -4
+    },
+    {
+     "sound": "coins-clink",
+     "role": "tail",
+     "at": 0.14,
+     "db": -10
+    }
+   ],
+   "dip_db": -6,
+   "db": 3,
+   "replace": [
+    "drum-impact-subtle"
+   ]
+  },
+  {
+   "id": "register_ping",
+   "what": "the cash register in box 4 pings ka-ching",
+   "tier": "feature",
+   "scene": "coder_doodle",
+   "anchor": "service-bell",
+   "nth": 0,
+   "window": [
+    -0.05,
+    0.1
+   ],
+   "layers": [
+    {
+     "sound": "service-bell",
+     "role": "transient",
+     "at": 0,
+     "db": 0
+    },
+    {
+     "sound": "coin-slide",
+     "role": "tail",
+     "at": 0.01,
+     "db": -6
+    },
+    {
+     "sound": "coins-clink",
+     "role": "tail",
+     "at": 0.05,
+     "db": -8
+    }
+   ],
+   "dip_db": -5,
+   "replace": [
+    "coin-slide",
+    "coins-clink"
+   ]
+  }
+ ]
+}

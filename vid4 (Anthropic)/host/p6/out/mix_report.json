@@ -1,0 +1,291 @@
+{
+ "moments": [
+  {
+   "id": "pie_burst",
+   "tier": "feature",
+   "t": 14.83,
+   "punch_db": 6.5,
+   "phone_db": 5.2,
+   "over_voice_db": null,
+   "onset_ms": 5,
+   "pass": true
+  },
+  {
+   "id": "screens_dark",
+   "tier": "hero",
+   "t": 46.925,
+   "punch_db": 18.1,
+   "phone_db": 11.7,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "alarm_burst",
+   "tier": "feature",
+   "t": 77.335,
+   "punch_db": 11.7,
+   "phone_db": 11.1,
+   "over_voice_db": null,
+   "onset_ms": 20,
+   "pass": true
+  },
+  {
+   "id": "plug_pop",
+   "tier": "feature",
+   "t": 111.71,
+   "punch_db": 14.7,
+   "phone_db": 14.1,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "loss_stamp",
+   "tier": "hero",
+   "t": 138.235,
+   "punch_db": 9.3,
+   "phone_db": 8.2,
+   "over_voice_db": null,
+   "onset_ms": 0,
+   "pass": true
+  },
+  {
+   "id": "needle_slam",
+   "tier": "feature",
+   "t": 176.03,
+   "punch_db": 17.7,
+   "phone_db": 17.8,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "sticker_slap",
+   "tier": "hero",
+   "t": 191.85,
+   "punch_db": 15.4,
+   "phone_db": 17.5,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "board_111",
+   "tier": "feature",
+   "t": 215.12,
+   "punch_db": 8.2,
+   "phone_db": 6.0,
+   "over_voice_db": null,
+   "onset_ms": 10,
+   "pass": true
+  },
+  {
+   "id": "pledge_line",
+   "tier": "feature",
+   "t": 235.9,
+   "punch_db": 17.3,
+   "phone_db": 16.7,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "close_9717",
+   "tier": "feature",
+   "t": 244.09,
+   "punch_db": 7.4,
+   "phone_db": 4.7,
+   "over_voice_db": 6.9,
+   "onset_ms": 0,
+   "pass": true
+  },
+  {
+   "id": "sticker_rip",
+   "tier": "feature",
+   "t": 263.84,
+   "punch_db": 13.0,
+   "phone_db": 12.9,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "ftx_tag",
+   "tier": "feature",
+   "t": 288.96,
+   "punch_db": 15.6,
+   "phone_db": 15.1,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "bell_verdict",
+   "tier": "hero",
+   "t": 306.15,
+   "punch_db": 11.6,
+   "phone_db": 10.8,
+   "over_voice_db": null,
+   "onset_ms": 10,
+   "pass": true
+  },
+  {
+   "id": "ticker_ant",
+   "tier": "feature",
+   "t": 333.36,
+   "punch_db": 20.9,
+   "phone_db": 19.9,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  }
+ ],
+ "moments_premaster": [
+  {
+   "id": "pie_burst",
+   "tier": "feature",
+   "t": 14.83,
+   "punch_db": 9.0,
+   "phone_db": 7.7,
+   "over_voice_db": null,
+   "onset_ms": 5,
+   "pass": true
+  },
+  {
+   "id": "screens_dark",
+   "tier": "hero",
+   "t": 46.925,
+   "punch_db": 18.1,
+   "phone_db": 13.0,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "alarm_burst",
+   "tier": "feature",
+   "t": 77.335,
+   "punch_db": 11.7,
+   "phone_db": 11.1,
+   "over_voice_db": null,
+   "onset_ms": 20,
+   "pass": true
+  },
+  {
+   "id": "plug_pop",
+   "tier": "feature",
+   "t": 111.71,
+   "punch_db": 15.1,
+   "phone_db": 14.5,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "loss_stamp",
+   "tier": "hero",
+   "t": 138.235,
+   "punch_db": 13.1,
+   "phone_db": 11.8,
+   "over_voice_db": null,
+   "onset_ms": 0,
+   "pass": true
+  },
+  {
+   "id": "needle_slam",
+   "tier": "feature",
+   "t": 176.03,
+   "punch_db": 19.1,
+   "phone_db": 19.1,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "sticker_slap",
+   "tier": "hero",
+   "t": 191.85,
+   "punch_db": 20.3,
+   "phone_db": 22.6,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "board_111",
+   "tier": "feature",
+   "t": 215.12,
+   "punch_db": 10.4,
+   "phone_db": 8.2,
+   "over_voice_db": null,
+   "onset_ms": 10,
+   "pass": true
+  },
+  {
+   "id": "pledge_line",
+   "tier": "feature",
+   "t": 235.9,
+   "punch_db": 18.2,
+   "phone_db": 17.6,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "close_9717",
+   "tier": "feature",
+   "t": 244.09,
+   "punch_db": 7.4,
+   "phone_db": 4.7,
+   "over_voice_db": 6.9,
+   "onset_ms": 0,
+   "pass": true
+  },
+  {
+   "id": "sticker_rip",
+   "tier": "feature",
+   "t": 263.84,
+   "punch_db": 13.0,
+   "phone_db": 12.9,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "ftx_tag",
+   "tier": "feature",
+   "t": 288.96,
+   "punch_db": 16.4,
+   "phone_db": 15.9,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  },
+  {
+   "id": "bell_verdict",
+   "tier": "hero",
+   "t": 306.15,
+   "punch_db": 15.0,
+   "phone_db": 14.2,
+   "over_voice_db": null,
+   "onset_ms": 10,
+   "pass": true
+  },
+  {
+   "id": "ticker_ant",
+   "tier": "feature",
+   "t": 333.36,
+   "punch_db": 22.9,
+   "phone_db": 22.1,
+   "over_voice_db": null,
+   "onset_ms": -5,
+   "pass": true
+  }
+ ],
+ "master": {
+  "lufs": -14.1,
+  "true_peak": -2.4,
+  "gain": 2.3999999999999986
+ }
+}

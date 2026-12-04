@@ -1,0 +1,17 @@
+{
+ "name": "Part 7: End (the comment question + sign-off)",
+ "shots": [
+  "end_question",
+  "end_signoff"
+ ],
+ "turns": [],
+ "pause_after": {},
+ "lead": 0.8,
+ "tail": 2.4,
+ "add_views": {},
+ "gap_in": 0.15,
+ "gap_shot": 0.25,
+ "gap_chapter": 0.6,
+ "open_turn": true,
+ "drop_views": []
+}

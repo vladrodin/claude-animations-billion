@@ -1,0 +1,48 @@
+{
+ "name": "Part 3: Act III (Clue 3, The Rent)",
+ "shots": [
+  "a3_launch",
+  "a3_spark",
+  "a3_amazon",
+  "a3_trust",
+  "a3_music",
+  "a3_18b",
+  "a3_clue"
+ ],
+ "turns": [
+  "a3_clue"
+ ],
+ "pause_after": {
+  "a3_spark_2": 0.35,
+  "a3_amazon_4": 0.3,
+  "a3_trust_1": 0.3,
+  "a3_trust_3": 0.3,
+  "a3_music_3": 0.15
+ },
+ "lead": 0.8,
+ "tail": 1.4,
+ "add_views": {
+  "launch_team": [
+   "a3_launch",
+   "finally released"
+  ],
+  "studio_lawyers": [
+   "a3_music",
+   "Music publishers"
+  ],
+  "slice_glow": [
+   "a3_18b",
+   "But here's the twist"
+  ]
+ },
+ "gap_in": 0.15,
+ "gap_shot": 0.25,
+ "gap_chapter": 0.6,
+ "open_turn": true,
+ "drop_views": [
+  "launch_tag",
+  "complaint",
+  "lawyers",
+  "empty_hands"
+ ]
+}

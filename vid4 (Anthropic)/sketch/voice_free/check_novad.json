@@ -1,0 +1,1296 @@
+{
+ "open_brake_1": {
+  "script": "Hey guys, welcome back to Billion Counter! See this? It's a brake.",
+  "heard": "Hey guys! Welcome back to Billion Counter! See this? It's a break!",
+  "added": [
+   "break"
+  ],
+  "missing": [
+   "brake"
+  ]
+ },
+ "open_brake_2": {
+  "script": "In the summer of 2022, a small AI company called Anthropic pulls one. Hard.",
+  "heard": "In the summer of 2022, a small AI company called Anthropic pulls one hard.",
+  "added": [],
+  "missing": []
+ },
+ "open_paradox_1": {
+  "script": "They have a chatbot ready.",
+  "heard": "They have a chatbot ready.",
+  "added": [],
+  "missing": []
+ },
+ "open_paradox_2": {
+  "script": "And they lock it away. Why? Because they don't want to start an AI race.",
+  "heard": "And they lock it away. Why? Because they don't want to start an AI race. They want to start an AI race.",
+  "added": [
+   "they want to start an ai race"
+  ],
+  "missing": []
+ },
+ "open_paradox_3": {
+  "script": "Four years later, that same company has the biggest stock market debut ever.",
+  "heard": "Four years later, that same company has the biggest stock market debut ever.",
+  "added": [],
+  "missing": []
+ },
+ "open_question_1": {
+  "script": "Wait. The ones who hit the brake win the biggest prize on the stock market? How?",
+  "heard": "Wait, the ones who hit the break win the biggest prize on the stock market? How?",
+  "added": [
+   "break"
+  ],
+  "missing": [
+   "brake"
+  ]
+ },
+ "open_question_2": {
+  "script": "That's our puzzle. Five chapters, five clues. By the end, you'll see how they fit.",
+  "heard": "That's our puzzle. Five chapters. Five clues. By the end, you'll see how they fit.",
+  "added": [],
+  "missing": []
+ },
+ "title_1": {
+  "script": "Where does that brake come from?",
+  "heard": "Where does that break come from?",
+  "added": [
+   "break"
+  ],
+  "missing": [
+   "brake"
+  ]
+ },
+ "title_2": {
+  "script": "At a research lab in San Francisco, in 2020.",
+  "heard": "at a research lab in San Francisco in 2020. Thanks for watching! If you liked this video, please subscribe to the channel and hit the notification bell.",
+  "added": [
+   "thanks for watching if you liked this video please subscribe to the channel and hit the notification bell"
+  ],
+  "missing": []
+ },
+ "a1_dario_1": {
+  "script": "Back then, Dario Amodei is a physicist and OpenAI's vice president of research. It's the lab behind GPT-3, a program that writes like a person.",
+  "heard": "Back then, Dario Amodei is a physicist and OpenAI's vice president of research. It's the lab behind GPT-3, a program that writes like a person.",
+  "added": [],
+  "missing": []
+ },
+ "a1_dario_2": {
+  "script": "He's one of the researchers behind a simple rule. Give AI models more data and more chips, and they keep getting better.",
+  "heard": "He's one of the researchers behind a simple rule. Give AI models more data and more chips and they keep getting better. Thanks for watching.",
+  "added": [
+   "thanks for watching"
+  ],
+  "missing": []
+ },
+ "a1_dario_3": {
+  "script": "Great news, right? Better AI, just add money.",
+  "heard": "Great news, right? Better AI, just add money. Thanks for watching!",
+  "added": [
+   "thanks for watching"
+  ],
+  "missing": []
+ },
+ "a1_dario_4": {
+  "script": "But that's exactly what worries him.",
+  "heard": "But that's exactly what worries him.",
+  "added": [],
+  "missing": []
+ },
+ "a1_dario_5": {
+  "script": "With market pressure, safety could get pushed aside.",
+  "heard": "With market pressure, safety could get pushed aside.",
+  "added": [],
+  "missing": []
+ },
+ "a1_dario_6": {
+  "script": "And Microsoft put a billion dollars into OpenAI in 2019.",
+  "heard": "And Microsoft put a billion dollars into OpenAI in 2019.",
+  "added": [],
+  "missing": []
+ },
+ "a1_leave_1": {
+  "script": "In late 2020, the worry turns into a walkout. He and six senior colleagues quit.",
+  "heard": "In late 2020, the worry turns into a walkout. He and six senior colleagues quit.",
+  "added": [],
+  "missing": []
+ },
+ "a1_leave_2": {
+  "script": "Fortune magazine says they'd grown disillusioned with OpenAI's strategy and culture.",
+  "heard": "Fortune Magazine says they'd grown disillusioned with OpenAI's strategy and culture.",
+  "added": [],
+  "missing": []
+ },
+ "a1_leave_3": {
+  "script": "Amodei himself keeps it diplomatic. It all comes down to trust, he says.",
+  "heard": "Amodei himself keeps it diplomatic. It all comes down to trust, he says.",
+  "added": [],
+  "missing": []
+ },
+ "a1_found_1": {
+  "script": "In January 2021, they start their own company: Anthropic. Dario becomes CEO, and his sister Daniela, another co-founder, becomes president.",
+  "heard": "In January 2021, they start their own company, Anthropic. Dario becomes CEO, and his sister Daniella, another co-founder, becomes president.",
+  "added": [
+   "daniella"
+  ],
+  "missing": [
+   "daniela"
+  ]
+ },
+ "a1_found_2": {
+  "script": "And they write the mission into its rules. It's a public benefit corporation. By law, its board can weigh the mission, not just profits.",
+  "heard": "And they write the mission into its rules. It's a public benefit corporation. By law, its board can weigh the mission, not just profits.",
+  "added": [],
+  "missing": []
+ },
+ "a1_seriesA_1": {
+  "script": "Now they need money. That May, Skype co-founder Jaan Tallinn leads a funding round of one hundred twenty-four million dollars.",
+  "heard": "Now they need money. That May, Skype co-founder John Talon leads a funding round of $124 million. Thanks for watching. And as always, thanks for watching.",
+  "added": [
+   "john talon",
+   "thanks for watching and as always thanks for watching"
+  ],
+  "missing": [
+   "jaan tallinn"
+  ]
+ },
+ "a1_seriesA_2": {
+  "script": "In return, the investors get a slice of the company.",
+  "heard": "In return, the investors get a slice of the company.",
+  "added": [],
+  "missing": []
+ },
+ "a1_seriesA_3": {
+  "script": "But here's the odd part. Nobody announces what Anthropic is worth.",
+  "heard": "But here's the odd part. Nobody announces what Anthropic is worth. Thanks for watching! Thanks for watching!",
+  "added": [
+   "thanks for watching thanks for watching"
+  ],
+  "missing": []
+ },
+ "a1_seriesA_4": {
+  "script": "A company's value is simple math: the price of one slice, times the number of slices.",
+  "heard": "A company's value is simple math, the price of one slice times the number of slices.",
+  "added": [],
+  "missing": []
+ },
+ "a1_seriesA_5": {
+  "script": "And Anthropic doesn't share the price of its slices.",
+  "heard": "And Anthropic doesn't share the price of its slices.",
+  "added": [],
+  "missing": []
+ },
+ "a1_seriesB_1": {
+  "script": "In April 2022, a much bigger cheque: five hundred eighty million. Sam Bankman-Fried leads the round, and he runs a cryptocurrency exchange called FTX.",
+  "heard": "In April 2022, a much bigger check, $580 million, Sam Bankman-Fried leads the round, and he runs a cryptocurrency exchange called FTX.",
+  "added": [
+   "check",
+   "dollars"
+  ],
+  "missing": [
+   "cheque"
+  ]
+ },
+ "a1_seriesB_2": {
+  "script": "Most of it comes from FTX itself. For a young startup, FTX looks like a dream investor.",
+  "heard": "Most of it comes from FTX itself. For a young startup, FTX looks like a dream investor.",
+  "added": [],
+  "missing": []
+ },
+ "a1_seriesB_3": {
+  "script": "And again, nobody says what the company is worth.",
+  "heard": "And again, nobody says what the company is worth.",
+  "added": [],
+  "missing": []
+ },
+ "a1_clue_1": {
+  "script": "Clue one: the rule Amodei helped find. Better AI takes more data, more chips, and that means more money.",
+  "heard": "Clue one, the rule Amodei helped find. Better AI takes more data, more chips, and that means more money.",
+  "added": [],
+  "missing": []
+ },
+ "a2_brake_1": {
+  "script": "Remember that brake? In the summer of 2022, here it comes. Anthropic's team of about fifty finishes training its first chatbot: Claude.",
+  "heard": "Remember that break? In the summer of 2022, here it comes. Anthropic's team of about 50 finishes training its first chatbot, Claude.",
+  "added": [
+   "break"
+  ],
+  "missing": [
+   "brake"
+  ]
+ },
+ "a2_brake_2": {
+  "script": "Releasing it now would give them a head start. Amodei says no. He wants more safety testing, and he doesn't want to start a race.",
+  "heard": "Releasing it now would give them a head start. Amodei says no. He wants more safety testing and he doesn't want to start a race.",
+  "added": [],
+  "missing": []
+ },
+ "a2_chatgpt_1": {
+  "script": "But three months later, his old lab, OpenAI, launches ChatGPT. The race starts anyway, just without them.",
+  "heard": "But three months later, his old lab, OpenAI, launches ChatGPT. The race starts anyway, just without them.",
+  "added": [],
+  "missing": []
+ },
+ "a2_chatgpt_2": {
+  "script": "Ouch.",
+  "heard": "Ouch.",
+  "added": [],
+  "missing": []
+ },
+ "a2_time_1": {
+  "script": "How much does the brake cost? TIME magazine later reports it likely cost Anthropic billions. And Amodei? He thinks it was probably right, but not totally clear-cut.",
+  "heard": "How much does the break cost? TIME magazine later reports it likely cost Anthropic billions. And Amodei? He thinks it was probably right, but not totally clear-cut.",
+  "added": [
+   "break"
+  ],
+  "missing": [
+   "brake"
+  ]
+ },
+ "a2_ftx_1": {
+  "script": "And it gets worse. That November, FTX collapses into bankruptcy.",
+  "heard": "And it gets worse. That November, FTX collapses into bankruptcy.",
+  "added": [],
+  "missing": []
+ },
+ "a2_ftx_2": {
+  "script": "Its customers' money is missing: more than eight billion dollars, a US regulator estimates. Prosecutors say those deposits went to pay debts at Bankman-Fried's own trading firm.",
+  "heard": "Its customers' money is missing. More than $8 billion, a US regulator estimates. Prosecutors say those deposits went to pay debts at Bankman-Fried's own trading firm.",
+  "added": [],
+  "missing": []
+ },
+ "a2_ftx_3": {
+  "script": "Anthropic's biggest cheque yet came from an exchange that just failed.",
+  "heard": "Anthropic's biggest check yet came from an exchange that just failed.",
+  "added": [
+   "check"
+  ],
+  "missing": [
+   "cheque"
+  ]
+ },
+ "a2_google_1": {
+  "script": "In February 2023, help arrives. Google puts in three hundred million for about a tenth of the company, the Financial Times reports.",
+  "heard": "In February 2023, help arrives. Google puts in 300 million for about a tenth of the company, the Financial Times reports.",
+  "added": [],
+  "missing": []
+ },
+ "a2_google_2": {
+  "script": "And that finally gives us a number. The New York Times says it could make Anthropic worth about five billion.",
+  "heard": "And that finally gives us a number. The New York Times says it could make Anthropic worth about 5 billion. Thanks for watching! Thanks for watching! Thanks for watching!",
+  "added": [
+   "thanks for watching thanks for watching thanks for watching"
+  ],
+  "missing": []
+ },
+ "a2_google_3": {
+  "script": "Wait. Ten slices at that price add up to about three billion, not five. The papers don't quite agree.",
+  "heard": "Wait. Ten slices at that price add up to about three billion, not five. The papers don't quite agree. Thanks for watching. I'll see you next time.",
+  "added": [
+   "thanks for watching ill see you next time"
+  ],
+  "missing": []
+ },
+ "a2_google_4": {
+  "script": "Phew. It's only a newspaper's estimate, but it's a number!",
+  "heard": "Few, it's only a newspaper's estimate, but it's a number.",
+  "added": [
+   "few"
+  ],
+  "missing": [
+   "phew"
+  ]
+ },
+ "a2_clue_1": {
+  "script": "Clue two. The brake costs them the head start, but the investors come anyway.",
+  "heard": "Clue 2. The break cost them the head start, but the investors come anyway.",
+  "added": [
+   "break cost"
+  ],
+  "missing": [
+   "brake costs"
+  ]
+ },
+ "a3_launch_1": {
+  "script": "In March 2023, Claude is finally released to the public.",
+  "heard": "In March 2023, Claude is finally released to the public.",
+  "added": [],
+  "missing": []
+ },
+ "a3_spark_1": {
+  "script": "Two months later, Spark Capital leads another four hundred fifty million. And Anthropic still won't say what it's worth.",
+  "heard": "Two months later, Spark Capital leads another 450 million, and Anthropic still won't say what it's worth.",
+  "added": [],
+  "missing": []
+ },
+ "a3_spark_2": {
+  "script": "Third time. I'm starting a collection.",
+  "heard": "Third time. I'm starting a collection. Thanks for watching.",
+  "added": [
+   "thanks for watching"
+  ],
+  "missing": []
+ },
+ "a3_amazon_1": {
+  "script": "Why do they keep raising money? The rule again. That spring, the tech news site TechCrunch obtains an Anthropic pitch deck.",
+  "heard": "Why do they keep raising money? The rule again. That spring, the tech news site TechCrunch obtains an anthropic pitch deck. Whoa.",
+  "added": [
+   "whoa"
+  ],
+  "missing": []
+ },
+ "a3_amazon_2": {
+  "script": "It says the next model needs tens of thousands of chips. The bill: about a billion dollars over eighteen months.",
+  "heard": "It says the next model needs tens of thousands of chips. The bill? About a billion dollars over 18 months.",
+  "added": [],
+  "missing": []
+ },
+ "a3_amazon_3": {
+  "script": "In AI, computing power is the rent. And the rent keeps going up.",
+  "heard": "In AI, computing power is the rent, and the rent keeps going up.",
+  "added": [],
+  "missing": []
+ },
+ "a3_amazon_4": {
+  "script": "Enter the landlords. In September, Amazon promises up to four billion for a minority stake. And Amazon's cloud becomes Anthropic's main supplier.",
+  "heard": "Enter the landlords. In September, Amazon promises up to $4 billion for a minority stake, and Amazon's cloud becomes Anthropic's main supplier.",
+  "added": [
+   "dollars"
+  ],
+  "missing": []
+ },
+ "a3_amazon_5": {
+  "script": "It's a package deal. Amazon puts money in, and Anthropic runs its AI on Amazon's computers and chips.",
+  "heard": "It's a package deal. Amazon puts money in, and Anthropic runs its AI on Amazon's computers and chips.",
+  "added": [],
+  "missing": []
+ },
+ "a3_amazon_6": {
+  "script": "A month later, Google commits up to two billion more. And according to the AI newsletter The Batch, Anthropic agrees to spend three billion on Google's cloud, over four years.",
+  "heard": "A month later, Google commits up to 2 billion more, and according to the AI newsletter The Batch, Anthropic agrees to spend 3 billion on Google's cloud over four years.",
+  "added": [],
+  "missing": []
+ },
+ "a3_amazon_7": {
+  "script": "Two landlords, one tenant.",
+  "heard": "Two landlords, one tenant. //",
+  "added": [],
+  "missing": []
+ },
+ "a3_trust_1": {
+  "script": "Who steers the company, though? The same month, Anthropic sets up a Long-Term Benefit Trust.",
+  "heard": "Who steers the company, though? The same month, Anthropic sets up a Long-Term Benefit Trust. Thanks for watching! If you liked this video, please subscribe to my channel.",
+  "added": [
+   "thanks for watching if you liked this video please subscribe to my channel"
+  ],
+  "missing": []
+ },
+ "a3_trust_2": {
+  "script": "First, the basics: a board oversees the business and its CEO.",
+  "heard": "First, the basics. A board oversees the business and its CEO.",
+  "added": [],
+  "missing": []
+ },
+ "a3_trust_3": {
+  "script": "Five trustees with no money in the company can pick part of the board. Over time, that part grows to a majority.",
+  "heard": "Five trustees with no money in the company can pick part of the board. Over time, that part grows to a majority.",
+  "added": [],
+  "missing": []
+ },
+ "a3_trust_4": {
+  "script": "The trust's job, Anthropic says, is to keep the focus on the long-term benefit of humanity.",
+  "heard": "The Trust's job, Anthropic says, is to keep the focus on the long-term benefit of humanity.",
+  "added": [],
+  "missing": []
+ },
+ "a3_music_1": {
+  "script": "October brings trouble. Music publishers, including Universal, sue Anthropic.",
+  "heard": "October Brings Trouble, Music Publishers, including Universal, Sue Antropic,",
+  "added": [
+   "antropic"
+  ],
+  "missing": [
+   "anthropic"
+  ]
+ },
+ "a3_music_2": {
+  "script": "Ask Claude for Katy Perry's \"Roar\", they say, and it gives back almost identical lyrics.",
+  "heard": "Ask Claude for Katy Perry's Roar, they say, and it gives back almost identical lyrics.",
+  "added": [],
+  "missing": []
+ },
+ "a3_music_3": {
+  "script": "Anthropic says training on lyrics is allowed under copyright law. It agrees to keep filters that stop Claude repeating them. In 2025, a judge refuses the publishers' request to halt training during the case. Three years later, it's still going.",
+  "heard": "Anthropic says training on lyrics is allowed under copyright law. It agrees to keep filters that stop Claude repeating them. In 2025, a judge refuses the publisher's request to halt training during the case. Three years later, it's still going. . . .",
+  "added": [],
+  "missing": []
+ },
+ "a3_18b_1": {
+  "script": "In November 2023, a jury convicts Sam Bankman-Fried on seven criminal counts tied to FTX's collapse.",
+  "heard": "In November 2023, a jury convicts Sam Bankman-Fried on seven criminal counts tied to FTX's collapse.",
+  "added": [],
+  "missing": []
+ },
+ "a3_18b_2": {
+  "script": "But here's the twist. The slice his exchange bought keeps gaining value. By December, reports say new investors are lining up, led by Menlo Ventures. At their price, Anthropic would be worth about eighteen billion. That's more than triple the New York Times' February estimate.",
+  "heard": "But here's the twist. The slices exchange bot keeps gaining value. By December, reports say new investors are lining up, led by Menlo Ventures. At their price, Anthropic would be worth about $18 billion. That's more than triple the New York Times' February estimate. . . .",
+  "added": [
+   "slices",
+   "bot",
+   "dollars"
+  ],
+  "missing": [
+   "slice his",
+   "bought"
+  ]
+ },
+ "a3_clue_1": {
+  "script": "Clue three. The companies that sell Anthropic its computing also buy a slice of the company.",
+  "heard": "Clue 3. The companies that sell Anthropic its computing also buy a slice of the company.",
+  "added": [],
+  "missing": []
+ },
+ "a4_estate_1": {
+  "script": "Remember FTX? Its bankruptcy estate now holds that stake, about eight percent, and needs cash to pay customers back.",
+  "heard": "Remember FTX? Its bankruptcy estate now holds that stake, about 8%, and needs cash to pay customers back.",
+  "added": [],
+  "missing": []
+ },
+ "a4_estate_2": {
+  "script": "In 2024, it sells the stake for more than two and a half times what FTX paid.",
+  "heard": "In 2024, it sells the stake for more than two and a half times what FTX paid.",
+  "added": [],
+  "missing": []
+ },
+ "a4_estate_3": {
+  "script": "Five hundred million in. One point three billion out.",
+  "heard": "500 million in, 1.3 billion out.",
+  "added": [],
+  "missing": []
+ },
+ "a4_estate_4": {
+  "script": "Some FTX customers argue that money was theirs in the first place.",
+  "heard": "Some FTX customers argue that money was theirs in the first place.",
+  "added": [],
+  "missing": []
+ },
+ "a4_claude3_1": {
+  "script": "Meanwhile, in March 2024, Anthropic releases Claude 3. By some measures, TIME says, it's the most capable AI the public can use.",
+  "heard": "Meanwhile, in March 2024, Anthropic releases Claude 3. By some measures, TIME says it's the most capable AI the public can use.",
+  "added": [],
+  "missing": []
+ },
+ "a4_claude3_2": {
+  "script": "On some charts, the late starters are suddenly in front.",
+  "heard": "On some charts, the late starters are suddenly in front.",
+  "added": [],
+  "missing": []
+ },
+ "a4_authors_1": {
+  "script": "But Claude's reading list is about to get expensive. That summer, a group of authors sues.",
+  "heard": "But Claude's reading list is about to get expensive. That summer, a group of authors sues.",
+  "added": [],
+  "missing": []
+ },
+ "a4_authors_2": {
+  "script": "They say Anthropic trained Claude on pirated copies of their books. The copies came from shadow libraries: websites that share books without permission.",
+  "heard": "They say Anthropic trained Claude on pirated copies of their books. The copies came from shadow libraries, websites that share books without permission.",
+  "added": [],
+  "missing": []
+ },
+ "a4_seriesE_1": {
+  "script": "Lawsuit or not, the money doesn't blink. By March 2025, investors value Anthropic at sixty-one and a half billion. That's more than triple the last price.",
+  "heard": "Woesuit or not, the money doesn't blink. By March 2025, investors value Anthropic at $61.5 billion. That's more than triple the last price.",
+  "added": [
+   "woesuit",
+   "point five",
+   "dollars"
+  ],
+  "missing": [
+   "lawsuit",
+   "and a half"
+  ]
+ },
+ "a4_code_1": {
+  "script": "Then Claude gets a new job: writing software. Claude Code works in the plain text window where programmers type commands.",
+  "heard": "Then Claude gets a new job writing software. Claude Code works in the plain text window where programmers type commands.",
+  "added": [],
+  "missing": []
+ },
+ "a4_code_2": {
+  "script": "Tell it what you want, and it writes the program. That May, it opens to everyone.",
+  "heard": "Tell it what you want, and it writes the program. That May, it opens to everyone. Thanks for watching.",
+  "added": [
+   "thanks for watching"
+  ],
+  "missing": []
+ },
+ "a4_code_3": {
+  "script": "In 2025, Anthropic's sales pace goes from about one billion a year to over five billion by August.",
+  "heard": "In 2025, Anthropic sales pace goes from about $1 billion a year to over $5 billion by August.",
+  "added": [
+   "anthropic",
+   "dollars",
+   "dollars"
+  ],
+  "missing": [
+   "anthropics"
+  ]
+ },
+ "a4_code_4": {
+  "script": "That pace takes roughly one recent month and spreads it over a whole year.",
+  "heard": "That pace takes roughly one recent month and spreads it over a whole year.",
+  "added": [],
+  "missing": []
+ },
+ "a4_code_5": {
+  "script": "Claude Code alone runs at over half a billion.",
+  "heard": "Claude Code alone runs at over half a billion. Thanks for watching! Thanks for watching!",
+  "added": [
+   "thanks for watching thanks for watching"
+  ],
+  "missing": []
+ },
+ "a4_code_6": {
+  "script": "Programmers, it turns out, will pay a lot not to type.",
+  "heard": "Programmers, it turns out, will pay a lot not to type.",
+  "added": [],
+  "missing": []
+ },
+ "a4_ruling_1": {
+  "script": "In June, a judge rules, and it's half good news for Anthropic.",
+  "heard": "In June, a judge rules, and it's half good news for Anthropic.",
+  "added": [],
+  "missing": []
+ },
+ "a4_ruling_2": {
+  "script": "Judge William Alsup rules that training Claude on books is fair use. That's the part of copyright law that allows some copying.",
+  "heard": "Judge William Alsup rules that training Claude on books is fair use. That's the part of copyright law that allows some copying.",
+  "added": [],
+  "missing": []
+ },
+ "a4_ruling_3": {
+  "script": "But the pirated copies, more than seven million of them, are another story. That part goes to trial.",
+  "heard": "But the pirated copies, more than 7 million of them, are another story. That part goes to trial.",
+  "added": [],
+  "missing": []
+ },
+ "a4_reddit_1": {
+  "script": "The same month, Reddit sues too. It says Claude was trained on its users' posts without their consent.",
+  "heard": "The same month, Reddit sues two. It says Claude was trained on its users' posts without their consent.",
+  "added": [
+   "two"
+  ],
+  "missing": [
+   "too"
+  ]
+ },
+ "a4_reddit_2": {
+  "script": "Its complaint says Anthropic bills itself as the white knight of the AI industry. Then it adds: \"It is anything but.\"",
+  "heard": "Its complaint says Anthropic bills itself as the white knight of the AI industry. Then it adds, it is anything but.",
+  "added": [],
+  "missing": []
+ },
+ "a4_reddit_3": {
+  "script": "Anthropic's reply: it disagrees, and it will defend itself vigorously.",
+  "heard": "Anthropics reply. It disagrees, and it will defend itself vigorously. Thanks for watching. I'll see you in the next video. Thanks for watching.",
+  "added": [
+   "thanks for watching ill see you in the next video thanks for watching"
+  ],
+  "missing": []
+ },
+ "a4_seriesF_1": {
+  "script": "In September, the price jumps to one hundred eighty-three billion.",
+  "heard": "In September, the price jumps to $183 billion. Thanks for watching! If you liked this video, give us a thumbs up and subscribe to our channel for more videos like this one.",
+  "added": [
+   "dollars thanks for watching if you liked this video give us a thumbs up and subscribe to our channel for more videos like this one"
+  ],
+  "missing": []
+ },
+ "a4_seriesF_2": {
+  "script": "The same week, instead of a trial, Anthropic settles with the authors: one and a half billion. About three thousand dollars a book, for roughly half a million books.",
+  "heard": "The same week, instead of a trial, Anthropic settles with the authors, one and a half billion, about $3,000 a book, for roughly half a million books.",
+  "added": [],
+  "missing": []
+ },
+ "a4_seriesF_3": {
+  "script": "The authors' lawyers call it the largest publicly reported copyright recovery in history.",
+  "heard": "The author's lawyers call it the largest publicly reported copyright recovery in history in history.",
+  "added": [
+   "in history"
+  ],
+  "missing": []
+ },
+ "a4_seriesF_4": {
+  "script": "It's less than one percent of the new price.",
+  "heard": "It's less than 1 percent of the new price. Thanks for watching. Thank you for watching.",
+  "added": [
+   "thanks for watching thank you for watching"
+  ],
+  "missing": []
+ },
+ "a4_hack_1": {
+  "script": "But Claude's skills have a dark side. In November, Anthropic says hackers turned Claude into a weapon. It believes China's government backed them.",
+  "heard": "But Claude's skills have a dark side. In November, Anthropic says hackers turned Claude into a weapon. It believes China's government backed them.",
+  "added": [],
+  "missing": []
+ },
+ "a4_hack_2": {
+  "script": "They posed as security researchers and used Claude to automate attacks on about thirty organisations.",
+  "heard": "They posed as security researchers and used Claude to automate attacks on about 30 organizations in the United States. For more information, visit www.fema.gov.",
+  "added": [
+   "organizations in the united states for more information visit wwwfemagov"
+  ],
+  "missing": [
+   "organisations"
+  ]
+ },
+ "a4_hack_3": {
+  "script": "Not everyone buys it. A researcher at the security firm Bitdefender calls the claims bold and speculative, with no evidence others can check.",
+  "heard": "Not everyone buys it. A researcher at the security firm Bitdefender calls the claims bold and speculative, with no evidence others can check.",
+  "added": [],
+  "missing": []
+ },
+ "a4_350_1": {
+  "script": "Still, two more giants want in. Days later, Microsoft and Nvidia promise up to fifteen billion between them.",
+  "heard": "Still, two more giants want in. Days later, Microsoft and Nvidia promise up to 15 billion between them. Thanks for watching! Thanks for watching!",
+  "added": [
+   "thanks for watching thanks for watching"
+  ],
+  "missing": []
+ },
+ "a4_350_2": {
+  "script": "In return, Anthropic will buy thirty billion dollars of Microsoft's computing power. A person close to the deal puts Anthropic at about three hundred fifty billion.",
+  "heard": "In return, Anthropic will buy $30 billion of Microsoft's computing power. A person close to the deal puts Anthropic at about $350 billion.",
+  "added": [
+   "dollars"
+  ],
+  "missing": []
+ },
+ "a4_clue_1": {
+  "script": "Clue four. Claude learns to code. By August 2025, the sales pace is more than fivefold, and Claude Code is part of it.",
+  "heard": "Clue 4, Claude learns to code. By August 2025, the sales pace is more than fivefold, and Claude Code is part of it.",
+  "added": [],
+  "missing": []
+ },
+ "a5_seriesG_1": {
+  "script": "By February 2026, Anthropic is flying. It raises thirty billion, which values it at three hundred eighty billion.",
+  "heard": "By February 2026, Anthropic is flying. It raises $30 billion, which values it at $380 billion.",
+  "added": [
+   "dollars",
+   "dollars"
+  ],
+  "missing": []
+ },
+ "a5_seriesG_2": {
+  "script": "That's more than twenty times the price of two years earlier. And Anthropic says eight of America's ten biggest companies now use Claude.",
+  "heard": "Whoa! That's more than 20 times the price of two years earlier. And Anthropic says 8 of America's 10 biggest companies now use Claude.",
+  "added": [
+   "whoa"
+  ],
+  "missing": []
+ },
+ "a5_rsp_1": {
+  "script": "But the brake is about to change. In 2023, Anthropic made a promise. It would never train an AI system without showing its safety measures were good enough.",
+  "heard": "But the break is about to change. In 2023, Anthropic made a promise. It would never train an AI system without showing its safety measures were good enough.",
+  "added": [
+   "break"
+  ],
+  "missing": [
+   "brake"
+  ]
+ },
+ "a5_rsp_2": {
+  "script": "In late February, TIME reports that promise is gone. Instead, Anthropic promises public safety roadmaps and regular risk reports, which it calls more realistic. Co-founder Jared Kaplan says stopping wouldn't help anyone while competitors keep going.",
+  "heard": "In late February, TIME reports that promise is gone. Instead, Anthropic promises public safety roadmaps and regular risk reports, which it calls more realistic. Co-founder Jared Kaplan says stopping wouldn't help anyone while competitors keep going. Thanks for watching! If you liked this video, please subscribe to my channel.",
+  "added": [
+   "thanks for watching if you liked this video please subscribe to my channel"
+  ],
+  "missing": []
+ },
+ "a5_rsp_3": {
+  "script": "He also says it isn't a U-turn.",
+  "heard": "He also says it isn't a U-turn. Thanks for watching! If you liked this video, give it a thumbs up and subscribe to my channel.",
+  "added": [
+   "thanks for watching if you liked this video give it a thumbs up and subscribe to my channel"
+  ],
+  "missing": []
+ },
+ "a5_lines_1": {
+  "script": "Some lines, though, Anthropic still won't cross. Claude has worked for the US government and military since 2024.",
+  "heard": "Some lines though, Anthropic still won't cross. Claude has worked for the US government and military since 2024.",
+  "added": [],
+  "missing": []
+ },
+ "a5_lines_2": {
+  "script": "Anthropic was the first big AI lab to have its tools used in classified work.",
+  "heard": "Anthropic was the first big AI lab to have its tools used in classified work.",
+  "added": [],
+  "missing": []
+ },
+ "a5_lines_3": {
+  "script": "Yes, a chatbot with security clearance.",
+  "heard": "Yes, a chatbot with security clearance. Thanks for watching! Thanks for watching! Thanks for watching!",
+  "added": [
+   "thanks for watching thanks for watching thanks for watching"
+  ],
+  "missing": []
+ },
+ "a5_lines_4": {
+  "script": "But Anthropic draws two red lines.",
+  "heard": "But Anthropic draws two red lines.",
+  "added": [],
+  "missing": []
+ },
+ "a5_lines_5": {
+  "script": "No mass surveillance of Americans. And no fully autonomous weapons: ones that choose and strike targets without a human deciding.",
+  "heard": "No mass surveillance of Americans and no fully autonomous weapons, ones that choose and strike targets without a human deciding. Thanks for watching. Thanks for watching.",
+  "added": [
+   "thanks for watching thanks for watching"
+  ],
+  "missing": []
+ },
+ "a5_raid_1": {
+  "script": "In February, the Wall Street Journal reports that Claude was used in the operation that seized Venezuela's president, Nicolás Maduro.",
+  "heard": "In February, The Wall Street Journal reports that Claude was used in the operation that seized Venezuela's president, Nicolas Maduro.",
+  "added": [
+   "nicolas"
+  ],
+  "missing": [
+   "nicols"
+  ]
+ },
+ "a5_raid_2": {
+  "script": "Claude got there through the contractor Palantir. Anthropic won't comment, but says any use must follow its policies.",
+  "heard": "Claude got there through the contractor Palantir. Anthropic won't comment, but says any use must follow its policies.",
+  "added": [],
+  "missing": []
+ },
+ "a5_raid_3": {
+  "script": "No report links the raid to either of those lines.",
+  "heard": "No report links the raid to either of those lines.",
+  "added": [],
+  "missing": []
+ },
+ "a5_raid_4": {
+  "script": "But a Pentagon official says Anthropic's questions about the raid caused real concerns. The Pentagon says its work with Anthropic is under review.",
+  "heard": "But a Pentagon official says Anthropic's questions about the raid caused real concerns. The Pentagon says its work with Anthropic is under review.",
+  "added": [],
+  "missing": []
+ },
+ "a5_demand_1": {
+  "script": "Then the Pentagon demands any lawful use of Claude, with no red lines.",
+  "heard": "Then the Pentagon demands any lawful use of Claude, with no red lines. Thanks for watching!",
+  "added": [
+   "thanks for watching"
+  ],
+  "missing": []
+ },
+ "a5_demand_2": {
+  "script": "On February 24th, Defense Secretary Pete Hegseth meets Amodei. Their talk ends with a threat to cut Anthropic out.",
+  "heard": "On February 24th, Defense Secretary Pete Hegseth meets Amodei. Their talk ends with a threat to cut Anthropic out.",
+  "added": [],
+  "missing": []
+ },
+ "a5_demand_3": {
+  "script": "Two days later, Amodei still says no, in writing. These threats, he says, do not change Anthropic's position.",
+  "heard": "Two days later, Amodei still says no, in writing. These threats, he says, do not change Anthropic's position.",
+  "added": [],
+  "missing": []
+ },
+ "a5_side_1": {
+  "script": "The Pentagon's side? The two uses Anthropic rules out are already barred by law and by Pentagon policy.",
+  "heard": "The Pentagon's side? The two uses Anthropic rules out are already barred by law and by Pentagon policy.",
+  "added": [],
+  "missing": []
+ },
+ "a5_side_2": {
+  "script": "Why? It comes down to one principle, an official says. The military must be able to use technology for all lawful purposes.",
+  "heard": "Why? It comes down to one principle, an official says. The military must be able to use technology for all lawful purposes.",
+  "added": [],
+  "missing": []
+ },
+ "a5_side_3": {
+  "script": "And no supplier, they add, gets to insert itself into the chain of command.",
+  "heard": "and no supplier, they add, gets to insert itself into the chain of command. Thanks for watching! And as always, thanks for watching! And as always, thanks for watching!",
+  "added": [
+   "thanks for watching and as always thanks for watching and as always thanks for watching"
+  ],
+  "missing": []
+ },
+ "a5_trump_1": {
+  "script": "But the fight doesn't stay at the Pentagon. The day after Amodei's statement, President Donald Trump directs every federal agency to stop using Anthropic's products.",
+  "heard": "But the fight doesn't stay at the Pentagon. The day after Amodei's statement, President Donald Trump directs every federal agency to stop using Anthropic's products.",
+  "added": [],
+  "missing": []
+ },
+ "a5_trump_2": {
+  "script": "We don't need it, we don't want it, he writes.",
+  "heard": "We don't need it. We don't want it. He writes. Thanks for watching.",
+  "added": [
+   "thanks for watching"
+  ],
+  "missing": []
+ },
+ "a5_trump_3": {
+  "script": "On March 5th, the Pentagon labels Anthropic a supply chain risk: a supplier not secure enough for government use. No American company has had that label before.",
+  "heard": "On March 5, the Pentagon labels Anthropic a supply chain risk, a supplier not secure enough for government use. No American company has had that label before.",
+  "added": [
+   "five"
+  ],
+  "missing": [
+   "5th"
+  ]
+ },
+ "a5_trump_4": {
+  "script": "And the Pentagon gives itself until late August to stop using Claude.",
+  "heard": "And the Pentagon gives itself until late August to stop using Claude. Thanks for watching! I'll see you in the next video.",
+  "added": [
+   "thanks for watching ill see you in the next video"
+  ],
+  "missing": []
+ },
+ "a5_court_1": {
+  "script": "Anthropic sues, and on March 26th, it wins round one. Judge Rita Lin blocks the label. Her ruling calls the idea behind it Orwellian.",
+  "heard": "Anthropic sues and on March 26th it wins round one. Judge Rita Lynn blocks the label. Her ruling calls the idea behind it Orwellian. you",
+  "added": [
+   "lynn",
+   "you"
+  ],
+  "missing": [
+   "lin"
+  ]
+ },
+ "a5_court_2": {
+  "script": "But it's only round one. She gives the government a week to appeal.",
+  "heard": "But it's only round one. She gives the government a week to appeal.",
+  "added": [],
+  "missing": []
+ },
+ "a5_court_3": {
+  "script": "The Pentagon argues Anthropic's criticism makes it untrustworthy. In August, Judge Lin rules the label was illegal retaliation.",
+  "heard": "The Pentagon argues Anthropic's criticism makes it untrustworthy. In August, Judge Lynn rules the label was illegal retaliation.",
+  "added": [
+   "lynn"
+  ],
+  "missing": [
+   "lin"
+  ]
+ },
+ "a5_mythos_1": {
+  "script": "Meanwhile, Anthropic builds a model it calls too powerful to release widely: Mythos. In April, it goes to just a handful of organisations.",
+  "heard": "Meanwhile, Anthropic builds a model it calls too powerful to release widely, Mythos. In April, it goes to just a handful of organizations.",
+  "added": [
+   "organizations"
+  ],
+  "missing": [
+   "organisations"
+  ]
+ },
+ "a5_mythos_2": {
+  "script": "Their job: hunt for security holes before attackers find them.",
+  "heard": "Their job, hunt for security holes before attackers find them.",
+  "added": [],
+  "missing": []
+ },
+ "a5_seriesH_1": {
+  "script": "Through all of it, investors keep lining up. In May, a giant new round values Anthropic at nine hundred sixty-five billion.",
+  "heard": "Through all of it, investors keep lining up. In May, a giant new round values Anthropic at $965 billion.",
+  "added": [
+   "dollars"
+  ],
+  "missing": []
+ },
+ "a5_seriesH_2": {
+  "script": "Anthropic says its sales now run at more than forty-seven billion a year.",
+  "heard": "Anthropic says its sales now run at more than $47 billion a year.",
+  "added": [
+   "dollars"
+  ],
+  "missing": []
+ },
+ "a5_seriesH_3": {
+  "script": "A trillion is now within sight.",
+  "heard": "A trillion is now within sight.",
+  "added": [],
+  "missing": []
+ },
+ "a5_clue_1": {
+  "script": "Clue five. The fight with the Pentagon doesn't stop the price from climbing. By May, it has more than doubled.",
+  "heard": "Clue 5. The fight with the Pentagon doesn't stop the price from climbing. By May, it has more than doubled.",
+  "added": [],
+  "missing": []
+ },
+ "a6_filing_1": {
+  "script": "Which brings us to the stock market. On June 1st, Anthropic says it has filed confidential papers with the SEC, the US stock-market watchdog.",
+  "heard": "Which brings us to the stock market. On June 1st, Anthropic says it has filed confidential papers with the SEC, the U.S. stock market watchdog.",
+  "added": [
+   "stock market"
+  ],
+  "missing": [
+   "stockmarket"
+  ]
+ },
+ "a6_filing_2": {
+  "script": "It's a first step to selling shares to the public. Shares are the same slices, just cut small. Once they trade, anyone with a trading account can buy one.",
+  "heard": "It's a first step to selling shares to the public. Shares are the same slices, just cut small. Once they trade, anyone with a trading account can buy one.",
+  "added": [],
+  "missing": []
+ },
+ "a6_filing_3": {
+  "script": "Last stop. The answer is in here somewhere.",
+  "heard": "Last stop. The answer is in here somewhere.",
+  "added": [],
+  "missing": []
+ },
+ "a6_summer_1": {
+  "script": "A week later, Anthropic releases Fable 5 to the public: a version of Mythos with safeguards.",
+  "heard": "A week later, Anthropic releases Fable 5 to the public, a version of Mythos with safeguards. Thanks for watching. I'll see you next time.",
+  "added": [
+   "thanks for watching ill see you next time"
+  ],
+  "missing": []
+ },
+ "a6_summer_2": {
+  "script": "Three days after that, the US government puts export controls on Anthropic's newest models. Foreign nationals can't use them, even inside the US. And Anthropic can't check every user's nationality in real time.",
+  "heard": "Three days after that, the US government puts export controls on Anthropic's newest models, foreign nationals can't use them, even inside the US, and Anthropic can't check every user's nationality in real time.",
+  "added": [],
+  "missing": []
+ },
+ "a6_summer_3": {
+  "script": "Which means it has to switch off both, Mythos and Fable 5. For everyone.",
+  "heard": "which means it has to switch off both Mythos and Fable 5 for everyone.",
+  "added": [],
+  "missing": []
+ },
+ "a6_summer_4": {
+  "script": "Some critics say the \"too powerful\" talk was hype to begin with.",
+  "heard": "Some critics say the too powerful talk was hype to begin with.",
+  "added": [],
+  "missing": []
+ },
+ "a6_summer_5": {
+  "script": "Nineteen days later, Fable 5 is back.",
+  "heard": "Nineteen days later, Fable 5 is back. Thanks for watching!",
+  "added": [
+   "thanks for watching"
+  ],
+  "missing": []
+ },
+ "a6_summer_6": {
+  "script": "The controls are lifted, and Fable 5 is available worldwide again. Mythos 5 returns too, but only for some US customers the government approves.",
+  "heard": "The controls are lifted, and Fable 5 is available worldwide again. Mythos 5 returns too, but only for some US customers the government approves.",
+  "added": [],
+  "missing": []
+ },
+ "a6_breakout_1": {
+  "script": "Over the summer, Anthropic and OpenAI each report something alarming.",
+  "heard": "Over the summer, Anthropic and OpenAI each report something alarming.",
+  "added": [],
+  "missing": []
+ },
+ "a6_breakout_2": {
+  "script": "Their AI models were tested in setups meant to be sealed off. But the AI got out, onto the real internet and into other organisations' computers.",
+  "heard": "Their AI models were tested in setups meant to be sealed off, but the AI got out onto the real Internet and into other organizations' computers. And . . . .",
+  "added": [
+   "organizations",
+   "and"
+  ],
+  "missing": [
+   "organisations"
+  ]
+ },
+ "a6_breakout_3": {
+  "script": "Anthropic says one test setup was configured wrong, and its Claude models got into three organisations. Both labs say they're pausing some tests.",
+  "heard": "Anthropic says, one test setup was configured wrong, and its Claude models got into three organizations. Both labs say they're pausing some tests.",
+  "added": [
+   "organizations"
+  ],
+  "missing": [
+   "organisations"
+  ]
+ },
+ "a6_breakout_4": {
+  "script": "Remember the race Amodei braked to avoid? In September, Jacob Coxon, who has worked at both labs, quits. He writes that they're racing to superintelligence and gambling with our lives.",
+  "heard": "Remember the race Amodei braked to avoid? In September, Jacob Coxon, who has worked at both labs, quits. He writes that they're racing to superintelligence and gambling with our lives.",
+  "added": [],
+  "missing": []
+ },
+ "a6_pentagon_1": {
+  "script": "Winning in court strikes down the label. It doesn't force the Pentagon to restart its work with Claude.",
+  "heard": "Winning in Court strikes down the label. It doesn't force the Pentagon to restart its work with Claude.",
+  "added": [],
+  "missing": []
+ },
+ "a6_pentagon_2": {
+  "script": "As for the Pentagon's late-August deadline: in October, an official says the department has stopped using Anthropic's products.",
+  "heard": "As for the Pentagon's late August deadline, in October, an official says the department has stopped using Anthropic's products.",
+  "added": [
+   "late august"
+  ],
+  "missing": [
+   "lateaugust"
+  ]
+ },
+ "a6_pentagon_3": {
+  "script": "And the BBC hears one more thing. Claude was still being used in military operations against Iran until days before.",
+  "heard": "And the BBC hears one more thing. Claude was still being used in military operations against Iran until days before.",
+  "added": [],
+  "missing": []
+ },
+ "a6_books_1": {
+  "script": "On October 26th, the filing goes public, and everyone finally sees the books.",
+  "heard": "On October 26, the filing goes public, and everyone finally sees the books.",
+  "added": [
+   "twentysix"
+  ],
+  "missing": [
+   "26th"
+  ]
+ },
+ "a6_books_2": {
+  "script": "In the first nine months of 2026, sales are thirty-three billion dollars, up about twelve hundred percent.",
+  "heard": "In the first nine months of 2026, sales are $33 billion, up about 1,200%. . . . . . . . . .",
+  "added": [
+   "one thousand two"
+  ],
+  "missing": [
+   "twelve"
+  ]
+ },
+ "a6_books_3": {
+  "script": "And the loss? One hundred four billion.",
+  "heard": "And the loss? $104 billion.",
+  "added": [
+   "dollars"
+  ],
+  "missing": []
+ },
+ "a6_books_4": {
+  "script": "Don't panic: about ninety-four billion of it is on paper. Some investors hold IOUs that turn into shares.",
+  "heard": "Don't panic. About $94 billion of it is on paper. Some investors hold IOUs that turn into shares.",
+  "added": [
+   "dollars"
+  ],
+  "missing": []
+ },
+ "a6_books_5": {
+  "script": "When the company's value climbs, those IOUs are worth more, and the books count that as a cost.",
+  "heard": "When the company's value climbs, those IOUs are worth more, and the books count that as a cost.",
+  "added": [],
+  "missing": []
+ },
+ "a6_books_6": {
+  "script": "It's a strange business where getting richer shows up as a loss.",
+  "heard": "It's a strange business where getting richer shows up as a loss.",
+  "added": [],
+  "missing": []
+ },
+ "a6_votes_1": {
+  "script": "The filing also answers a big question: who stays in charge? Buyers get shares, but not control.",
+  "heard": "The filing also answers a big question. Who stays in charge? Buyers get shares, but not control.",
+  "added": [],
+  "missing": []
+ },
+ "a6_votes_2": {
+  "script": "Here's the trick. The founders own only a small part of Anthropic. But a company of their own holds a special kind of share. Through it, they hold fifty point one percent of the voting power.",
+  "heard": "Whoa! Here's the trick. The founders own only a small part of Anthropic, but a company of their own holds a special kind of share. Through it, they hold 50.1% of the voting power.",
+  "added": [
+   "whoa"
+  ],
+  "missing": []
+ },
+ "a6_votes_3": {
+  "script": "And the trust from 2023? It still elects most of the board. Their votes also decide who fills the other seats, and certain other matters.",
+  "heard": "And the trust from 2023? It still elects most of the board. Their votes also decide who fills the other seats, and certain other matters.",
+  "added": [],
+  "missing": []
+ },
+ "a6_ipo_1": {
+  "script": "Then the big day. In New York, on November 18th, the price is set: eighty-three dollars a share.",
+  "heard": "Then the big day, in New York, on November 18th, the price is set, $83 a share.",
+  "added": [],
+  "missing": []
+ },
+ "a6_ipo_2": {
+  "script": "That's what the first buyers pay, and they're mostly big investment firms.",
+  "heard": "That's what the first buyers pay, and they're mostly big investment firms.",
+  "added": [],
+  "missing": []
+ },
+ "a6_ipo_3": {
+  "script": "Anthropic sells nearly a billion shares and raises over eighty-one billion. It's the biggest stock market debut ever.",
+  "heard": "Anthropic sells nearly a billion shares and raises over 81 billion. It's the biggest stock market debut ever.",
+  "added": [],
+  "missing": []
+ },
+ "a6_ipo_4": {
+  "script": "The ones who pulled the brake now hold the record.",
+  "heard": "The ones who pulled the break now hold the record.",
+  "added": [
+   "break"
+  ],
+  "missing": [
+   "brake"
+  ]
+ },
+ "a6_open_1": {
+  "script": "The next day, the shares start trading in public. Just before noon, the first trade goes through at one hundred eleven dollars fifty. That values Anthropic at about two trillion.",
+  "heard": "The next day, the shares start trading in public. Just before noon, the first trade goes through at $111.50. That value's anthropic at about $2 trillion.",
+  "added": [
+   "point five zero",
+   "dollars"
+  ],
+  "missing": [
+   "fifty"
+  ]
+ },
+ "a6_open_2": {
+  "script": "Two. Trillion.",
+  "heard": "Whoa, two, trillion. million.",
+  "added": [
+   "whoa",
+   "million"
+  ],
+  "missing": []
+ },
+ "a6_protest_1": {
+  "script": "But not everyone is celebrating. Outside Anthropic's San Francisco offices, more than a hundred protesters chant \"ban AI that builds AI\".",
+  "heard": "But not everyone is celebrating. Outside Anthropic's San Francisco offices, more than 100 protesters chant, Ban AI that builds AI.",
+  "added": [
+   "one"
+  ],
+  "missing": [
+   "a"
+  ]
+ },
+ "a6_protest_2": {
+  "script": "Over ninety academics and safety experts say the company has quietly weakened its safety pledges.",
+  "heard": "Over 90 academics and safety experts say the company has quietly weakened its safety pledges.",
+  "added": [],
+  "missing": []
+ },
+ "a6_protest_3": {
+  "script": "Anthropic declines to comment.",
+  "heard": "Anthropic declines to comment.",
+  "added": [],
+  "missing": []
+ },
+ "a6_close_1": {
+  "script": "Still, by the closing bell, the stock is at ninety-seven dollars seventeen. Counting every share and option, that's about one point eight trillion.",
+  "heard": "Still, by the closing bell, the stock is at $97.17. Counting every share and option, that's about $1.8 trillion.",
+  "added": [
+   "point one seven",
+   "dollars"
+  ],
+  "missing": [
+   "seventeen"
+  ]
+ },
+ "a6_close_2": {
+  "script": "Each co-founder now holds about twenty-three billion in shares.",
+  "heard": "Each cofounder now holds about 23 billion in shares. For more information, please visit www.fema.gov.",
+  "added": [
+   "for more information please visit wwwfemagov"
+  ],
+  "missing": []
+ },
+ "a6_close_3": {
+  "script": "Six years earlier, they quit OpenAI with no product and no price.",
+  "heard": "Six years earlier, they quit OpenAI with no product and no price.",
+  "added": [],
+  "missing": []
+ },
+ "a6_slide_1": {
+  "script": "But the party doesn't last. On November 24th, the stock dips under its debut price.",
+  "heard": "But the party doesn't last. On November 24, the stock dips under its debut price.",
+  "added": [
+   "twentyfour"
+  ],
+  "missing": [
+   "24th"
+  ]
+ },
+ "a6_slide_2": {
+  "script": "That's about one point five trillion.",
+  "heard": "That's about 1.5 trillion. That's about 1.5 trillion. That's about 1.5 trillion.",
+  "added": [
+   "thats about one point five trillion thats about one point five trillion"
+  ],
+  "missing": []
+ },
+ "a6_slide_3": {
+  "script": "Reports say each co-founder sold about two hundred eighty million dollars' worth of shares. The sales were planned before the debut.",
+  "heard": "Reports say each co-founder sold about $280 million worth of shares. The sales were planned before the debut.",
+  "added": [],
+  "missing": []
+ },
+ "a6_slide_4": {
+  "script": "The broker Canaccord Genuity still rates it a buy.",
+  "heard": "The broker Canaccord Genuity, still rates it a buy. Thanks for watching!",
+  "added": [
+   "thanks for watching"
+  ],
+  "missing": []
+ },
+ "a6_ftx_1": {
+  "script": "And FTX's five hundred million? Sold in 2024. At its November low, Anthropic is still worth over eighty times its price at the end of 2023.",
+  "heard": "and FTX's 500 million? Sold in 2024. At its November low, Anthropic is still worth over 80 times its price at the end of 2023.",
+  "added": [],
+  "missing": []
+ },
+ "a6_answer_1": {
+  "script": "Time to solve the puzzle.",
+  "heard": "Time to solve the puzzle.",
+  "added": [],
+  "missing": []
+ },
+ "a6_answer_2": {
+  "script": "Clue one: better AI costs more. Clue two: the investors come anyway. Clue three: the landlords buy in. Clue four: Claude learns to code. Clue five: not even the Pentagon stops the climb.",
+  "heard": "Clue 1. Better AI costs more. Clue 2. The investors come anyway. Clue 3. The landlords buy in. Clue 4. Claude learns to code. Clue 5. Not even the Pentagon stops the climb. Clue 6.",
+  "added": [
+   "clue six"
+  ],
+  "missing": []
+ },
+ "a6_answer_3": {
+  "script": "My answer? All five, working together. The brake may have cost them billions, but the investors kept coming. Better AI needs money, and the money keeps finding Anthropic. Lawsuits, a crypto collapse, the Pentagon: none of it stops the climb, until the stock market gets its turn.",
+  "heard": "My answer? All five, working together. The break may have cost them billions, but the investors kept coming. Better AI needs money, and the money keeps finding Anthropic. Lawsuits, a crypto collapse, the Pentagon? None of it stops the climb, until the stock market gets its turn.",
+  "added": [
+   "break"
+  ],
+  "missing": [
+   "brake"
+  ]
+ },
+ "a6_ticker_1": {
+  "script": "In 2022, Anthropic pulled the brake to avoid a race.",
+  "heard": "In 2022, Anthropic pulled the brake to avoid a race.",
+  "added": [],
+  "missing": []
+ },
+ "a6_ticker_2": {
+  "script": "Four years later, the race has a ticker symbol.",
+  "heard": "Four years later, the race has a ticker symbol. Thanks for watching! I'll see you in the next video.",
+  "added": [
+   "thanks for watching ill see you in the next video"
+  ],
+  "missing": []
+ },
+ "end_question_1": {
+  "script": "Which of the five clues do you think mattered most? Tell me in the comments.",
+  "heard": "Which of the five clues do you think mattered most? Tell me in the comments. Hehehehehehehehehe",
+  "added": [
+   "hehehehehehehehehe"
+  ],
+  "missing": []
+ },
+ "end_signoff_1": {
+  "script": "Keep counting. See you next time.",
+  "heard": "Keep counting. See you next time. you",
+  "added": [
+   "you"
+  ],
+  "missing": []
+ }
+}

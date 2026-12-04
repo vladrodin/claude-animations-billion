@@ -1,0 +1,18 @@
+{
+ "open_paradox_2": "-2.0 dB",
+ "open_question_1": "-3.9 dB",
+ "title_1": "-3.3 dB",
+ "a1_leave_3": "single-line retake r2 (take heard as 'Amode'), +1.2 dB to match the take; all takes in build/eleven/retake_natural",
+ "a2_brake_1": "+2.3 dB",
+ "a2_clue_1": "+2.4 dB",
+ "a3_amazon_4": "take kept: whisper wrote '$4 billion' (its money formatting); the prompted read and the word timing show no 'dollars' spoken. 3 retakes made before that was proven (r1-r3, unused).",
+ "a3_trust_3": "tail trimmed at 6.950 s: Drama 3 spoke its direction ('uh-oh') after the last word; untrimmed take build/eleven/retake_p37/a3_trust_2_take.wav. Never re-ingest this chapter (the extra words come back). (take of old id a3_trust_2)",
+ "a4_code_5": "retake r3 (the take was heard as 'ClodCode'; r1 'Clod Code', r2/r3 'Claude Code'): r3 picked, -16.0 LUFS, no gain; old take build/eleven/retake_p37/a4_code_4_take.wav, all retakes beside it (take of old id a4_code_4)",
+ "a5_rsp_1": "+0.4 dB (still over 2 dB off after its batch's shift; now -17.9 LUFS)",
+ "a5_court_1": "take kept: says 'twenty-sixth' (an ordinal-biased read hears '26th'; the 'th' hiss follows 'six').",
+ "a5_mythos_2": "+0.8 dB (still over 2 dB off after its batch's shift; now -19.4 LUFS)",
+ "a5_seriesH_2": "-1.7 dB (still over 2 dB off after its batch's shift; now -14.9 LUFS)",
+ "a6_ipo_4": "-1.3 dB (still over 2 dB off after its batch's shift; now -14.9 LUFS) (take of old id a6_ipo_3)",
+ "_v2.3": "30 Nov: 33 lines of script v2.3 voiced on Kai drama-3 (list sketch/revoice_v2.3.json, 22 requests, 5,242 bytes, $0.05 at Fish's promo price; credit $0.697 -> $0.645). No retakes: whisper's extras proven false (a2_google_2 and a3_18b_2 'Thanks for watching' over silence: the raw take ends on 'estimate'; a3_amazon_6 / a6_open_1 money words: a script-prompted read hears the script exactly). Levelled: a6_votes_2 +1.3, a2_google_2 -0.4, a6_summer_6 -0.4, a6_ipo_2 -0.3 dB (originals build/eleven/v23_unlevelled/). The other 142 takes are copies of host/voice_kai/ under their v2.3 ids (source_of_takes.json; 14 had moved ids).",
+ "a3_trust_1": "30 Nov fact fix (owner OK, ~1 cent): 'The same month' -> 'That September' (trust 19 Sep 2023; Google's cheque Oct 2023). drama-3, 134 chars. V1 PASS, voice_edges 0 failed, medium.en transcript = script ('Anthropix' = whisper's spelling), -16.2 LUFS (old -16.1), 5.44 s (old 6.40 s: no lead-in silence). Old take: session scratchpad bak_p3/sept/."
+}

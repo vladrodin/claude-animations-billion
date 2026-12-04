@@ -17,11 +17,11 @@
  ],
  "pause_after": {
   "a1_leave_3": 0.65,
-  "open_brake_2": 0.2,
+  "open_brake_2": 0.5,
   "open_paradox_1": 0.3,
   "a1_dario_4": 0.3,
-  "a1_seriesA_3": 0.55,
-  "title_2": 0.55
+  "title_2": 0.75,
+  "a1_seriesA_4": 0.55
  },
  "lead": 0.5,
  "tail": 1.4,

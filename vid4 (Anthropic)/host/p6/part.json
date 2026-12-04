@@ -1,0 +1,38 @@
+{
+ "name": "Part 6: Act VI (The Answer)",
+ "shots": [
+  "a6_filing",
+  "a6_summer",
+  "a6_breakout",
+  "a6_pentagon",
+  "a6_books",
+  "a6_votes",
+  "a6_ipo",
+  "a6_open",
+  "a6_protest",
+  "a6_close",
+  "a6_slide",
+  "a6_ftx",
+  "a6_answer",
+  "a6_ticker"
+ ],
+ "turns": [
+  "a6_answer",
+  "a6_ticker"
+ ],
+ "pause_after": {
+  "a6_breakout_4": 1.0,
+  "a6_protest_2": 1.6,
+  "a6_summer_3": 1.0,
+  "a6_ftx_1": 0.6,
+  "a6_books_3": 0.3
+ },
+ "lead": 0.8,
+ "tail": 1.4,
+ "add_views": {},
+ "gap_in": 0.15,
+ "gap_shot": 0.25,
+ "gap_chapter": 0.6,
+ "open_turn": true,
+ "drop_views": []
+}

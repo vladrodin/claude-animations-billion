@@ -4,8 +4,8 @@
    "id": "brake_yank",
    "tier": "hero",
    "t": 15.96,
-   "punch_db": 9.1,
-   "phone_db": 10.9,
+   "punch_db": 9.5,
+   "phone_db": 11.3,
    "over_voice_db": null,
    "onset_ms": 10,
    "pass": true
@@ -14,18 +14,18 @@
    "id": "pistol_bang",
    "tier": "feature",
    "t": 26.035,
-   "punch_db": 12.2,
-   "phone_db": 14.5,
-   "over_voice_db": -2.0,
+   "punch_db": 12.0,
+   "phone_db": 14.8,
+   "over_voice_db": -1.9,
    "onset_ms": -5,
    "pass": true
   },
   {
    "id": "bankrupt_staple",
    "tier": "feature",
-   "t": 47.43,
-   "punch_db": 13.6,
-   "phone_db": 13.4,
+   "t": 47.435,
+   "punch_db": 14.4,
+   "phone_db": 14.3,
    "over_voice_db": null,
    "onset_ms": 0,
    "pass": true
@@ -33,9 +33,9 @@
   {
    "id": "first_number",
    "tier": "feature",
-   "t": 65.38,
-   "punch_db": 5.6,
-   "phone_db": 5.7,
+   "t": 78.22,
+   "punch_db": 13.7,
+   "phone_db": 15.9,
    "over_voice_db": null,
    "onset_ms": 10,
    "pass": true
@@ -43,9 +43,9 @@
   {
    "id": "bag_lands",
    "tier": "feature",
-   "t": 76.469,
-   "punch_db": 6.7,
-   "phone_db": 7.1,
+   "t": 97.45,
+   "punch_db": 7.2,
+   "phone_db": 7.4,
    "over_voice_db": null,
    "onset_ms": -5,
    "pass": true
@@ -56,8 +56,8 @@
    "id": "brake_yank",
    "tier": "hero",
    "t": 15.96,
-   "punch_db": 13.3,
-   "phone_db": 15.1,
+   "punch_db": 13.5,
+   "phone_db": 15.3,
    "over_voice_db": null,
    "onset_ms": 10,
    "pass": true
@@ -66,18 +66,18 @@
    "id": "pistol_bang",
    "tier": "feature",
    "t": 26.035,
-   "punch_db": 12.3,
-   "phone_db": 14.6,
-   "over_voice_db": -2.1,
+   "punch_db": 12.0,
+   "phone_db": 14.8,
+   "over_voice_db": -1.9,
    "onset_ms": -5,
    "pass": true
   },
   {
    "id": "bankrupt_staple",
    "tier": "feature",
-   "t": 47.43,
-   "punch_db": 16.3,
-   "phone_db": 16.4,
+   "t": 47.435,
+   "punch_db": 16.8,
+   "phone_db": 16.8,
    "over_voice_db": null,
    "onset_ms": 0,
    "pass": true
@@ -85,9 +85,9 @@
   {
    "id": "first_number",
    "tier": "feature",
-   "t": 65.38,
-   "punch_db": 9.5,
-   "phone_db": 9.1,
+   "t": 78.22,
+   "punch_db": 17.2,
+   "phone_db": 19.0,
    "over_voice_db": null,
    "onset_ms": 10,
    "pass": true
@@ -95,17 +95,17 @@
   {
    "id": "bag_lands",
    "tier": "feature",
-   "t": 76.469,
-   "punch_db": 6.9,
-   "phone_db": 7.1,
+   "t": 97.45,
+   "punch_db": 7.2,
+   "phone_db": 7.4,
    "over_voice_db": null,
    "onset_ms": -5,
    "pass": true
   }
  ],
  "master": {
-  "lufs": -14.1,
+  "lufs": -14.2,
   "true_peak": -2.4,
-  "gain": 3.1000000000000014
+  "gain": 2.5
  }
 }
