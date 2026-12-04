@@ -6,7 +6,7 @@ usage (from Animation/):  .venv/bin/python "2D/Billion Counter/kit_b/mix.py" <vi
   DEFAULT (owner, 26 Nov: "make it the kit's default"): the sound-design master below, with no moments unless --design names a
   moments.json. --loudnorm keeps the old two-pass loudnorm mix (the approved look test's audio, bit-identical).
   --music <name>[:dB][@s]: a music bed (@s: start the track s seconds in, faded in as usual) from _shared/sound-pack/music, dB under the voice while he talks (default -17), +4 dB in his
-  pauses, dipped before designed moments with everything else. Off unless named (owner 27 Nov: the host format uses a PixelLab bed, vid4 = bc4-c3:-15; CHANNEL.md).
+  pauses, dipped before designed moments with everything else. Joined films: --no-fade-in/--no-fade-out/--music-in/--music-out (below). Off unless named (owner 27 Nov: the host format uses a PixelLab bed, vid4 = bc4-c3:-15; CHANNEL.md).
   Beds: [file, t0, t1, dB] or [file, t0, t1, dB, {"lp": Hz}] (a soft low-pass on that bed; opt-in, the 4-field form is unchanged).
   --gain <dB>: master by this fixed gain instead of aiming at -14 LUFS (a test page with no voice would otherwise be raised until its
   effects and beds alone hit -14; use the episode's own gain from its mix_report.json, e.g. vid4 Part 1: +5.0).
@@ -23,6 +23,10 @@ if DESIGN:
     import importlib.util
     _sp = importlib.util.spec_from_file_location("sd", ROOT / ".claude" / "skills" / "sound-design" / "scripts" / "design.py"); sd = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(sd)
 V = json.load(open(OUT / "voice.json")); END, VO = V["end"], V["vo"]; N = int(SR * END)
+if "--to-picture" in sys.argv:   # joined films (2 Dec): the mix is EXACTLY the picture long, so join_parts.py never pads zeros (a gap +
+    # a step = a tick once the bed carries across the join) or trims the next part's crossfade-in; END stays the voice timeline
+    _pf = subprocess.run(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v:0", "-show_entries", "stream=nb_read_packets,r_frame_rate", "-of", "json", str(OUT / "video_only.mp4")], capture_output=True, text=True).stdout
+    _st = json.loads(_pf)["streams"][0]; _a, _b = map(int, _st["r_frame_rate"].split("/")); N = int(round(int(_st["nb_read_packets"]) * _b / _a * SR)); print(f"--to-picture: {N} samples ({N / SR:.4f} s; voice END {END:.4f})")
 def dec(p): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(p), "-f", "f32le", "-ac", "2", "-ar", str(SR), "-"], capture_output=True, check=True).stdout, np.float32).reshape(-1, 2).copy()
 def add(buf, a, s):
     if s < 0: a, s = a[-s:], 0
@@ -52,12 +56,20 @@ for f, t0, t1, g, *bo in P["beds"]:          # optional 5th field {lp: Hz}: a so
         from scipy import signal as _sg; a = _sg.sosfiltfilt(_sg.butter(2, bo[0]["lp"], "lowpass", fs=SR, output="sos"), a[:n], axis=0).astype(np.float32)
     a = a[:n] * db(g); fi = int(0.6 * SR); a[:fi] *= np.linspace(0, 1, fi)[:, None]; a[-fi:] *= np.linspace(1, 0, fi)[:, None]; add(bg, a, int(t0 * SR)); add(beds, a, int(t0 * SR))
 MUS = sys.argv[sys.argv.index("--music") + 1] if "--music" in sys.argv else None; music = np.zeros((N, 2), np.float32)
+# music across part joins (2 Dec, owner "music carry on"): --no-fade-in / --no-fade-out keep the bed at level at that end (the neighbour
+# part carries it); --music-in NAME@POS [--xf-in S]: the previous part's track continues from POS and crossfades into this bed over the
+# first S s (default 2); --music-out NAME@POS [--xf-out S]: the next part's track (the S s before its @POS) crossfades in over the last
+# S s, so the next part (mixed --no-fade-in --music NAME@POS) picks up exactly there. Both off unless named: one-part videos unchanged.
+_o = lambda k, d=None: sys.argv[sys.argv.index(k) + 1] if k in sys.argv else d
+NOFI, NOFO = "--no-fade-in" in sys.argv, "--no-fade-out" in sys.argv; MIN, MOUT = _o("--music-in"), _o("--music-out"); XFI, XFO = float(_o("--xf-in", 2)), float(_o("--xf-out", 2))
 if MUS:   # a music bed (owner 27 Nov, vid4 Part 1 notes: "maybe we can even add some background music"); off unless named: --music name[:dB]
     mus, _, moff = MUS.partition("@"); moff = float(moff) if moff else 0.0     # name[:dB][@start s]: start the track later (27 Nov, vid4 Part 2: take 3 from its second section)
     mname, _, mdb = mus.partition(":"); mdb = float(mdb) if mdb else -17.0       # dB under the voice's active level while he talks
     m0 = dec(ROOT / "_shared" / "sound-pack" / "music" / f"{mname}.mp3")[int(moff * SR):]; m = m0.copy(); xf = SR   # loop with a 1 s crossfade if the track is short
     while len(m) < N: m = np.concatenate([m[:-xf], m[-xf:] * np.linspace(1, 0, xf)[:, None] + m0[:xf] * np.linspace(0, 1, xf)[:, None], m0[xf:]])
-    m = m[:N]; fi, fo = int(1.5 * SR), int(3.0 * SR); m[:fi] *= np.linspace(0, 1, fi)[:, None]; m[-fo:] *= np.linspace(1, 0, fo)[:, None]
+    m = m[:N]; fi, fo = int(1.5 * SR), int(3.0 * SR)
+    if not (NOFI or MIN): m[:fi] *= np.linspace(0, 1, fi)[:, None]
+    if not (NOFO or MOUT): m[-fo:] *= np.linspace(1, 0, fo)[:, None]
     fr = int(0.1 * SR); nf = N // fr; fr_rms = lambda x: np.sqrt((x[: nf * fr].reshape(nf, fr, 2) ** 2).mean((1, 2)) + 1e-12)
     vr, mr = fr_rms(voice), fr_rms(m); spk = vr > vr.max() * 0.1
     for i in range(nf):                                                               # pauses under 0.4 s between words stay "talking"
@@ -66,6 +78,21 @@ if MUS:   # a music bed (owner 27 Nov, vid4 Part 1 notes: "maybe we can even add
             while j < nf and not spk[j]: j += 1
             if j - i < 4 and i > 0 and j < nf: spk[i:j] = True
     m *= db(20 * np.log10(np.median(vr[spk])) + mdb - 20 * np.log10(np.median(mr[mr > mr.max() * 0.05])))
+    if MIN or MOUT:   # music across part joins (owner 2 Dec, "music carry on"): an equal-power crossfade with the neighbour part's bed
+        aim = 20 * np.log10(np.median(vr[spk])) + mdb
+        def nb(spec, a, b, r0, r1):   # the neighbour's track from a to b s (zeros outside it), levelled on its r0-r1 s (what that part plays) as this part levels its own bed
+            nm, _, ps = spec.partition("@"); ps = float(ps or 0); t = dec(ROOT / "_shared" / "sound-pack" / "music" / f"{nm}.mp3")
+            ref = t[max(0, int(r0 * SR)): int(r1 * SR)]; k = len(ref) // fr; rr = np.sqrt((ref[: k * fr].reshape(k, fr, 2) ** 2).mean((1, 2)) + 1e-12)
+            out = np.zeros((int(round((b - a) * SR)), 2), np.float32); i0, i1 = int(a * SR), int(a * SR) + len(out)
+            seg = t[max(0, i0): max(0, min(i1, len(t)))]; out[max(0, -i0): max(0, -i0) + len(seg)] = seg[: len(out) - max(0, -i0)]
+            return out * db(aim - 20 * np.log10(np.median(rr[rr > rr.max() * 0.05])))
+        if MIN:    # head: the previous part's track carries on from where it stopped and fades out while this bed fades in
+            h = int(XFI * SR); ps = float(MIN.partition("@")[2] or 0); A = nb(MIN, ps, ps + XFI, ps - END, ps)[:h]; th = np.linspace(0, np.pi / 2, h)[:, None]
+            m[:h] = m[:h] * np.sin(th) + A * np.cos(th)
+        if MOUT:   # tail: the next part's track comes in (its own seconds just before its @start) while this bed fades out
+            h = int(XFO * SR); ps = float(MOUT.partition("@")[2] or 0); B = nb(MOUT, ps - XFO, ps, ps, ps + END)[:h]; th = np.linspace(0, np.pi / 2, h)[:, None]
+            m[-h:] = m[-h:] * np.cos(th) + B * np.sin(th)
+        print("music joins:", (f"in from {MIN} over {XFI:g} s" if MIN else "fade-in" if not NOFI else "no fade-in"), "|", (f"out to {MOUT} over {XFO:g} s" if MOUT else "fade-out" if not NOFO else "no fade-out"))
     lift = np.convolve(np.where(spk, 0.0, 4.0), np.ones(3) / 3, mode="same")         # +4 dB in the narration's gaps, eased over 0.3 s
     gm = np.ones(N, np.float32); gm[: nf * fr] = np.repeat(10 ** (lift / 20), fr); m *= gm[:, None]
     music = m.astype(np.float32); bg += music; print(f"music: {mname}" + (f" from {moff:g} s" if moff else "") + f", {mdb:+.0f} dB under the voice while he talks, +4 dB in his pauses")

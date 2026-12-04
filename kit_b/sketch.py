@@ -1,0 +1,181 @@
+"""ROUGH ACT SKETCH, step 2: script.txt -> a very rough marker sketch video, one act at a time (PIPELINE_HOST.md §7 step 2,
+owner 28 Nov 2026: the script gate is a watch, not a read). Step 1 is the free voice: kit_b/sketch_voice.py.
+
+usage (from Animation/):
+  .venv/bin/python "2D/Billion Counter/kit_b/sketch.py" build  <ep> --act N        -> <ep>/sketch/actN/ (page.html, sk.js, voice.wav, views.txt)
+  .venv/bin/python "2D/Billion Counter/kit_b/sketch.py" stills <ep> --act N        -> one still per view + look.py sheets in sketch/actN/stills/
+  .venv/bin/python "2D/Billion Counter/kit_b/sketch.py" render <ep> --act N [--pages 2]   -> <ep>/sketch/actN.mp4 (1080p30, voice only)
+Acts: act 1 = the chapters before ACT I plus ACT I (the cold open rides with Act I); act k = the k-th "ACT" chapter; chapters after the
+last ACT (the End) ride with the last act.
+
+What a view shows (kit_b/sketch.js): every @angle / @cut is one view, cut on the first word of its phrase (word times from the free
+voice's medium.en transcript, sketch/voice_free/words.json). The place from the shot's plate (kit places.js, map below), the people the
+view names (rig.js figures with their name over the head; faceless when @cast says so), the key prop named in the view's text (a keyword
+table in sketch.js), the view's CAPS / quoted tags, each @mark written on at its word, the ledger counter (@counter, carried across acts),
+@turn chapter titles, [card] cards, and the host where @host puts him (his page, pop-in, guide, margin note). A view the kit can't draw
+is a labelled box with a stick figure, never a blank. A small grey line at the bottom says what the finished view will show.
+No acting, camera moves, designed sounds or music: plain cuts on the voice. Optional per-episode overrides: <ep>/sketch/views.json
+  {"places": {"plate": "kitplace"}, "views": {"<view code>": {"prop": "cheque", "who": ["Dario"], "frame": "close", "tags": ["..."]}}}
+"""
+import sys, json, re, pathlib, subprocess, difflib
+HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parents[2]
+sys.path.insert(0, str(ROOT / "_shared" / "toolkit")); import scriptfmt
+from voice_edges import words as spoken_words
+import soundfile as sf, numpy as np
+
+HEAD, LINE_GAP, SHOT_GAP, TAIL = 0.6, 0.3, 0.55, 1.2
+PLACE_MAP = {"research_lab": "lab", "anthropic_office": "office", "wall_street": "trading", "crypto_exchange": "exchange", "server_hall": "serverhall",
+             "courtroom": "courtroom", "pentagon_hall": "govroom", "news_desk": "newsroom", "record_studio": "studio", "message_board": "forum",
+             "nasdaq_tower": "tower", "hq_street": "officefront", "host_page": "page", "clue_page": "clue"}
+KIT_PLACES = ["office", "street", "stage", "bank", "lab", "courtroom", "newsroom", "boardroom", "trading", "govroom", "corridor", "exchange", "tower",
+              "serverhall", "studio", "forum", "officefront"]
+NUMW = {"two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10}
+
+def acts_of(S):
+    chs = list(dict.fromkeys(s["chapter"] for s in S["shots"])); act_i = [i for i, c in enumerate(chs) if c.upper().startswith("ACT")]
+    out = {}
+    for i, c in enumerate(chs):
+        k = sum(1 for j in act_i if j <= i) or 1
+        out.setdefault(k, []).append(c)
+    return out
+
+def toks(s): return [w for w in spoken_words(s.replace("-", " "))]
+
+def phrase_time(phrase, line, words, t0, dur):
+    """seconds of the phrase's first word inside a line placed at t0: whisper word times, else the phrase's place in the text"""
+    P = toks(phrase)
+    if words and P:
+        W = [(x, s) for w, s, e in words for x in toks(w)]
+        hw = [x for x, _ in W]
+        like = lambda x, p: x == p or difflib.SequenceMatcher(a=x, b=p).ratio() >= 0.75
+        for j in range(len(P)):   # anchor on the phrase's first word, else on a later one (whisper hears "John Tallon" for "Jaan Tallinn")
+            for i in range(j, len(hw)):
+                if all(i + k < len(hw) and like(hw[i + k], p) for k, p in enumerate(P[j:j + 3])):
+                    return round(t0 + W[i - j][1], 2), "word"
+    i = re.sub(r"[^a-z0-9 ]", "", line.lower()).find(re.sub(r"[^a-z0-9 ]", "", phrase.lower()))
+    return round(t0 + max(0, i) / max(1, len(line)) * dur, 2), "text"
+
+def caps_tags(desc):
+    out = [q for q in re.findall(r'"([^"]+)"', desc)]
+    for m in re.finditer(r"\$?[A-Z0-9][A-Z0-9$,.·'’&/+=×? -]*[A-Z0-9?]", re.sub(r'"[^"]*"', "", desc)):
+        s = m.group(0).strip(" ,.-")
+        if len(re.findall(r"[A-Z]", s)) >= 2 or re.search(r"\d{3,}", s): out.append(s)
+    seen = []
+    for s in out:
+        if s not in seen and not any(s in o for o in seen): seen.append(s)
+    return seen
+
+def cast_of(shot_cast, header_cast):
+    """the shot's @cast -> [{name, label, faceless}] + a count of unnamed extras ("five colleagues")"""
+    people, extra = [], 0
+    for full in header_cast:
+        first, last = full.split()[0], full.split()[-1]
+        if re.search(rf"\b({re.escape(first)}|{re.escape(last)})\b", shot_cast):
+            people.append({"name": full, "label": first.upper() if first not in ("Judge",) else last.upper(), "faceless": "faceless" in shot_cast.lower() and last in shot_cast})
+    for w, n in NUMW.items():
+        if re.search(rf"\b{w}\b (colleagues|people|figures|others|staff|investors|researchers)", shot_cast.lower()): extra += n
+    return people, extra
+
+def build(EP, act):
+    S = scriptfmt.parse((EP / "script.txt").read_text()); raw = (EP / "script.txt").read_text()
+    header_cast = [x.split("=")[0].strip() for l in raw.splitlines() if l.startswith("# CAST:") for x in l[7:].split("|") if "=" in x]
+    C = json.loads((EP / "voices_kai_free.json").read_text()); VD = EP / C["voice_dir"]
+    WT = json.loads((EP / "sketch/voice_free/words.json").read_text()) if (EP / "sketch/voice_free/words.json").exists() else {}
+    OV = json.loads((EP / "sketch/views.json").read_text()) if (EP / "sketch/views.json").exists() else {}
+    pmap = {**PLACE_MAP, **OV.get("places", {})}
+    chapters = acts_of(S)[act]; shots = [s for s in S["shots"] if s["chapter"] in chapters]
+    # the counter carried in from earlier acts
+    counter = [{"t": -1, "v": ""}]; carried = []
+    for s in S["shots"]:
+        if s["chapter"] in chapters: break
+        for k, it in s["items"]:
+            if k == "dir" and it["key"] == "counter": counter[0]["v"] = it["fmt"]["new"].strip()
+            if k == "dir" and it["key"] == "mark" and re.search(r"box \d", it["value"], re.I) and it["fmt"].get("text"):   # clue boxes filled in earlier acts stay filled
+                carried.append({"t": -1, "verb": it["fmt"]["verb"], "text": it["fmt"]["text"], "value": it["value"], "shot": s["id"]})
+    t, views, lines, marks, hosts, acts_, cards, turns, warn, sr = HEAD, [], [], [], [], [], [], [], [], 24000
+    clips = []
+    for s in shots:
+        s0 = t; L = []
+        for k, it in s["items"]:
+            if k == "line":
+                n = len([x for x in L]) + 1; lid = f"{s['id']}_{n}"; f = VD / f"{lid}.wav"
+                a, sr = sf.read(f, dtype="float32"); dur = len(a) / sr
+                L.append({"id": lid, "text": it["text"], "t0": round(t, 2), "t1": round(t + dur, 2), "emo": it.get("emotion"), "pose": it.get("pose"), "speaker": it["speaker"]})
+                clips.append((t, a)); t += dur + LINE_GAP
+            elif k == "pause": t += float(it) if isinstance(it, (int, float)) else 0.4
+            elif k == "cue" and it.get("kind") == "card": cards.append({"t": round(t, 2), "text": it["text"].replace('\\"', '"'), "shot": s["id"]})
+        t += SHOT_GAP - LINE_GAP; s1 = round(t, 2); lines += L
+        def at(ph):
+            if not ph: return s0, "start"
+            for x in L:
+                if re.sub(r"[^a-z0-9]", "", ph.lower()) in re.sub(r"[^a-z0-9]", "", x["text"].lower()):
+                    return phrase_time(ph, x["text"], WT.get(x["id"]), x["t0"], x["t1"] - x["t0"])
+            warn.append(f"{s['id']}: phrase \"{ph}\" is in none of the shot's lines"); return s0, "missing"
+        d = {it["key"]: it["value"] for k, it in s["items"] if k == "dir" and not it["phrase"]}
+        people, extra = cast_of(d.get("cast", ""), header_cast)
+        place = pmap.get(s["plate"], s["plate"] if s["plate"] in KIT_PLACES else None)
+        for k, it in s["items"]:
+            if k != "dir": continue
+            key, ph = it["key"], it["phrase"]
+            if key in ("angle", "cut"):
+                tt, how = at(ph) if key == "cut" else (s0, "start")
+                m = re.match(r"\[(\w+)\]\s*(\w+):\s*(.*)", it["value"]); code, kind, desc = (m.groups() if m else ("view", "Medium", it["value"])); desc = re.sub(r"\s*\([^)]*\)", "", desc).strip()
+                if how == "text" and key == "cut": warn.append(f"{s['id']}/{code}: \"{ph}\" timed from the text (no word times)")
+                views.append({"code": code, "kind": kind.lower(), "desc": desc, "t0": max(s0, round(tt - 0.08, 2)), "shot": s["id"], "place": OV.get("views", {}).get(code, {}).get("place", place), "plate": s["plate"],
+                              "cast": people, "extra": extra, "castText": d.get("cast", ""), "tags": caps_tags(desc) or [w for w in re.findall(r"[A-Za-z0-9$-]+", ph or "") if len(re.findall(r"[A-Z]", w)) >= 2 and re.search(r"\d", w)], "over": OV.get("views", {}).get(code, {}), "phrase": ph})
+            elif key == "mark": tt, _ = at(ph); marks.append({"t": tt, "verb": it["fmt"]["verb"], "text": it["fmt"]["text"], "value": it["value"], "shot": s["id"]})
+            elif key == "counter": tt, _ = at(ph); counter.append({"t": tt + 0.2, "v": it["fmt"]["new"].strip(), "old": it["fmt"]["old"].strip(), "react": it["fmt"].get("reaction")})
+            elif key == "host": tt, _ = at(ph); hosts.append({"t": tt if ph else s0, "where": it["fmt"]["where"], "x": it["fmt"]["x"], "shot": s["id"]})
+            elif key == "act": tt, _ = at(ph); acts_ += [{"t": tt, **w} for w in it["fmt"]["who"]]
+            elif key == "turn": tt, _ = at(ph); turns.append({"t": tt, "title": it["value"]})
+        for x in L:
+            if x["speaker"] == "HOST" and x["emo"]: acts_.append({"t": x["t0"], "who": "HOST", "emotion": x["emo"], "pose": x["pose"] or "", "soft": True})
+    END = round(t + TAIL, 2)
+    views.sort(key=lambda v: v["t0"])
+    for i, v in enumerate(views): v["t1"] = views[i + 1]["t0"] if i + 1 < len(views) else END
+    for v in [v for v in views if v["t1"] - v["t0"] < 0.05]: warn.append(f"{v['shot']}/{v['code']}: never on screen (the next view cuts in at once): left out"); views.remove(v)
+    short = [v for v in views if v["t1"] - v["t0"] < 0.6]
+    for v in short: warn.append(f"{v['shot']}/{v['code']}: on screen only {v['t1'] - v['t0']:.2f} s")
+    hosts.sort(key=lambda h: h["t"]); acts_.sort(key=lambda a: a["t"]); marks = carried + marks; marks.sort(key=lambda m: m["t"])
+    O = EP / "sketch" / f"act{act}"; O.mkdir(parents=True, exist_ok=True)
+    buf = np.zeros(int(END * sr), np.float32)
+    for st, a in clips: i = int(st * sr); buf[i:i + len(a)] += a[: len(buf) - i]
+    sf.write(O / "voice.wav", buf, sr)
+    SK = {"END": END, "castAll": header_cast, "pal": OV.get("pal", {}), "views": views, "lines": lines, "marks": marks, "hosts": hosts, "acts": acts_, "cards": cards, "turns": turns, "counter": counter,
+          "title": f"Act {act}: " + " + ".join(chapters)}
+    (O / "sk.js").write_text("const SK = " + json.dumps(SK, ensure_ascii=False, indent=0) + ";\n")
+    rel = "../../../kit_b/"   # the page sits in <ep>/sketch/actN/
+    kit = "".join(f'<script src="{rel}{f}.js"></script>' for f in ["core", "paper", "rig", "marks", "ledger", "stage", "places", "host_outside", "sketch"])
+    (O / "page.html").write_text('<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body>\n'
+        f'<canvas id="c" width="1920" height="1080"></canvas>\n{kit}\n<script src="sk.js"></script><script>sketchBoot();</script>\n</body></html>\n')
+    rows = [f"{v['t0']:7.2f}-{v['t1']:7.2f}  {v['shot']:<14} {v['code']:<14} {v['kind']:<8} {v['place'] or '-':<11} {v['desc'][:90]}" for v in views]
+    (O / "views.txt").write_text("\n".join(rows + [""] + ["WARN " + w for w in warn]) + "\n")
+    print(f"act {act} ({' + '.join(chapters)}): {len(shots)} shots, {len(lines)} lines, {len(views)} views, {END:.1f} s = {END / 60:.2f} min -> {O}")
+    for w in warn: print("WARN", w)
+    return O
+
+def stills(EP, act, O=None):
+    O = O or build(EP, act); SK = json.loads((O / "sk.js").read_text()[len("const SK = "):].rstrip().rstrip(";"))
+    ts = [round((v["t0"] + v["t1"]) / 2 if v["t1"] - v["t0"] < 2.5 else v["t1"] - 0.4, 2) for v in SK["views"]]   # late in the view: its marks are on
+    st = O / "stills"; st.mkdir(exist_ok=True)
+    for f in st.glob("*.png"): f.unlink()
+    subprocess.run([str(ROOT / ".venv/bin/python"), str(HERE / "render.py"), str(O / "page.html"), "--stills", *map(str, ts), "--out", str(st)], check=True)
+    files = [st / f"still_{t}.png" for t in ts]
+    for i in range(0, len(files), 6):
+        subprocess.run([str(ROOT / ".venv/bin/python"), str(ROOT / "_shared/toolkit/look.py"), "sheet", str(st / f"sheet_{i // 6 + 1:02d}.jpg"), *map(str, files[i:i + 6]), "--w", "1500", "--cols", "3"], check=True)
+    print(f"{len(files)} stills, sheets in {st}")
+
+def render(EP, act, pages="2"):
+    O = build(EP, act)
+    subprocess.run([str(ROOT / ".venv/bin/python"), str(HERE / "render.py"), str(O / "page.html"), "--pages", pages], check=True)
+    out = EP / "sketch" / f"act{act}.mp4"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(O / "out/video_only.mp4"), "-i", str(O / "voice.wav"), "-map", "0:v", "-map", "1:a",
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-shortest", str(out)], check=True)
+    print("->", out)
+
+if __name__ == "__main__":
+    a = sys.argv[1:]; cmd, EP = a[0], pathlib.Path(a[1]).resolve(); act = int(a[a.index("--act") + 1]) if "--act" in a else 1
+    if cmd == "build": build(EP, act)
+    elif cmd == "stills": stills(EP, act)
+    elif cmd == "render": render(EP, act, a[a.index("--pages") + 1] if "--pages" in a else "2")
+    else: sys.exit(__doc__)

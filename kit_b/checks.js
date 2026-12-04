@@ -31,7 +31,13 @@ function contactCheck(spec) { const out = [], step = spec.step || 0.4, base = { 
   for (let t = spec.shot[1] + 0.05; t < spec.shot[2]; t += step) {
     const B0 = grab_(spec.view, t, base).img, M = {}, A = {}, bad = [];
     for (const who of spec.cast || []) { A[who] = grab_(spec.view, t, { ...base, cast: who }).img; M[who] = diff_(B0, A[who]); }
-    const both = (a, b) => { let n = 0; for (let i = 0; i < a.length; i++) if (a[i] && b[i]) n++; return n; };
+    // 30 Nov (Anthropic Part 3, chairs_tag 80.75): drawing ANY one person made the GPU anti-alias a wall chart's top edge a shade
+    // lighter, far from every person (it stays when the person is clipped to the lower frame), so all ten trustee pairs "touched" on
+    // the same 71 cells. A cell that changes for EVERY one of 3+ people drawn alone is that side effect of "someone is drawn", never
+    // one person's ink: drop it. Two-person casts keep every cell (there "every" is just the pair).
+    if (Object.keys(M).length >= 3) { const ms = Object.values(M);
+      for (let i = 0; i < ms[0].length; i++) if (ms.every(m => m[i])) for (const m of ms) m[i] = 0; }
+    const both =(a, b) => { let n = 0; for (let i = 0; i < a.length; i++) if (a[i] && b[i]) n++; return n; };
     const names = Object.keys(M);
     for (let i = 0; i < names.length; i++) for (let j = i + 1; j < names.length; j++) { const n = both(M[names[i]], M[names[j]]);
       if (n > TOUCH_CELLS && !ok(names[i], names[j])) bad.push(names[i] + ' touches ' + names[j] + ' (' + n + ' cells)'); }
