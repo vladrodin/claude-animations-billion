@@ -18,6 +18,9 @@ H8 feel and cause (owner, 26 Nov): every shot has exactly one {aim: x} (intrigue
    one aim runs at most 3 shots in a row; no HOST line says "so" (even so, so far...) or "and then"; WARN on 3+ fact-only HOST lines
    in a row (felt = right after a {joke} tag, or a link/stake word, or ends in ? or !, or a reaction emotion). Rough: the
    thread_reader and story_listener agents judge the feel.
+H9 chapter hooks (owner, 4 Dec, vid5): the last HOST line of every chapter (split at @turn and at '# CHAPTER' header lines) is a
+   hook: a question, "but", "until", or a forward link (what comes next: "next", "soon", "not yet", "about to", "still", "what
+   happens"...). The last chapter is exempt (it ends on the sign-off).
 """
 import sys, re, json, pathlib
 HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parents[2]
@@ -225,7 +228,61 @@ def check(EP, script="script.txt"):
     add("H8 felt lines (warning)", True, f"no {RULES['max_flat_lines']} fact-only HOST lines in a row" if not flat else
         f"WARN {len(flat)} runs of {RULES['max_flat_lines']}+ fact-only lines (rough heuristic; thread_reader / story_listener judge): " +
         " || ".join(" / ".join(f"{sid}: \"{t[:70]}{'…' if len(t) > 70 else ''}\"" for sid, t in r) for r in flat))
+    # H9 chapter hooks (owner, 4 Dec): every chapter but the last ends on a hook line
+    for r in hooks(EP, script, S, shots, spans, dirs, when): add("H9 chapter hooks", r[0], r[1], r[2])
     return res
+
+HOOK_Q = re.compile(r"\?\s*[\"”’')\]]*\s*$")
+HOOK_W = re.compile(r"\b(but|until)\b", re.I)
+HOOK_FWD = re.compile(r"\b(next|soon|later|not yet|yet|about to|is coming|are coming|was coming|coming up|still|what happens|what comes|"
+                      r"for now|for long|wait|watch|going to|gonna|won't last|wouldn't last|isn't over|wasn't over|the last time|the first time|"
+                      r"before long|that's when|which is when|(?:is|was) (?:exactly |just )?when|here's (?:how|why|what|where|when)|one more|remember|"
+                      # teasers: an unnamed person or thing the next chapter names, or a jump forward in time
+                      r"the (?:man|woman|men|people|one|ones|person) (?:who|that)|the one|of (?:their|his|her|its) own|already|"
+                      r"within (?:a|an|one|two|three|four|five|six|\d+) (?:days?|weeks?|months?|years?)|on a (?:monday|tuesday|wednesday|thursday|friday|saturday|sunday))\b", re.I)
+STOP = set("the a an and of to in on at it its is was for with that this what who how why one".split())
+def hook_kind(text, next_title=""):
+    """why a line counts as a hook, or None. next_title: the next chapter's title (a line that names it is a forward link)"""
+    t = text.strip()
+    if HOOK_Q.search(t) and "?" in t: return "question"
+    m = HOOK_W.search(t)
+    if m: return f'"{m.group(1).lower()}"'
+    m = HOOK_FWD.search(t)
+    if m: return f'forward link "{m.group(1).lower()}"'
+    tw = [w for w in re.findall(r"[a-z']+", re.sub(r"^[^a-z]*[·:]\s*", "", next_title.lower())) if w not in STOP and len(w) > 2]
+    if tw and re.search(r"\b" + r"\s+".join(map(re.escape, tw)) + r"\b", t, re.I): return f'names the next chapter "{next_title}"'
+    return None
+def hooks(EP, script, S, shots, spans, dirs, when):
+    """[(ok, msg, where)] for H9: chapters split at @turn and at '# CHAPTER' header lines (the next shot starts a chapter)"""
+    heads, pend = {}, None
+    for l in (EP / script).read_text().splitlines():
+        m = re.match(r"^#\s*CHAPTER\b[:\s]*(.*)$", l, re.I)
+        if m: pend = m.group(1).strip() or "chapter"
+        elif pend is not None and l.startswith("= "): heads[l[2:].split("|")[0].strip()] = pend; pend = None
+    cuts = {}                                                    # time -> chapter name
+    for s in shots:
+        if s["id"] in heads: cuts.setdefault(round(s["start"], 3), heads[s["id"]])
+    for s, it in dirs:
+        if it["key"] == "turn":
+            tt = round(when(s, it), 3); near = [k for k in cuts if abs(k - tt) < 6 and any(x["id"] == s["id"] for x in shots if abs(x["start"] - k) < 1e-6)]
+            if not near: cuts[tt] = it["fmt"]["title"]
+    order = sorted(cuts.items()); host = [(t0, s, it) for s, it, t0, t1 in spans if it["speaker"] == "HOST"]
+    who = "HOST"
+    if not host: host, who = [(t0, s, it) for s, it, t0, t1 in spans], "spoken (no HOST lines: narrator script)"
+    if not order or order[0][0] > (host[0][0] if host else 0) + 1e-6: order = [(-1.0, "Opening")] + order
+    out, chap = [], []
+    for i, (a, name) in enumerate(order):
+        b = order[i + 1][0] if i + 1 < len(order) else 1e9
+        L = [x for x in host if a - 1e-6 <= x[0] < b - 1e-6]
+        if L: chap.append((name, L[-1]))
+    if len(chap) < 2: return [(True, f"{len(chap)} chapter(s): nothing to check", "")]
+    bad, good = [], []
+    for i, (name, (t0, s, it)) in enumerate(chap[:-1]):
+        k = hook_kind(it["text"], chap[i + 1][0])
+        (good if k else bad).append(f"{name} ({s['id']}): \"{it['text'][-90:]}\"" + (f" [{k}]" if k else ""))
+    msg = ("" if who == "HOST" else f"[{who}] ") + (f"all {len(chap) - 1} chapter endings are hooks (the last chapter, {chap[-1][0]}, is exempt): " + "; ".join(good)) if not bad else \
+          (f"{len(bad)} of {len(chap) - 1} chapter endings are not hooks (a question, 'but', 'until' or a forward link): " + "; ".join(bad) + (" | hooks: " + "; ".join(good) if good else ""))
+    return [(not bad, msg, "")]
 
 def run(EP, script="script.txt", write=False):
     EP = pathlib.Path(EP).resolve(); res = check(EP, script)

@@ -72,7 +72,7 @@ HOST: Year one. Four people, two desks, and one very busy whiteboard.
 HOST (deadpan, crossed): And zero chairs.
 ```
 
-## 4. Host rules (checked by `kit_b/check_host.py`, H0–H8)
+## 4. Host rules (checked by `kit_b/check_host.py`, H0–H9)
 - **H1 share:** the host is on screen for 25–35% of the runtime, and never more than 40 s in a row unless it's his set at a chapter break.
 - **H2 emotion runs:** no emotion runs longer than ~20 s; each chapter uses at least 4 of the 12.
 - **H3 acting on the word:** every `@act` and `@mark` phrase is found in the spoken text (and so lands on its word).
@@ -80,6 +80,7 @@ HOST (deadpan, crossed): And zero chairs.
 - **H5 serious beats:** shots tagged `{serious}` (a fall, allegations, deaths) use only `sympathetic`, `deadpan` or `thinking`, with no pop-in gags and no margin jokes.
 - **H6 counter:** every `@counter` has a `{fact}`; the host's reaction is a visible action, never a narrated metaphor.
 - **H8 feel and cause** (owner, 26 Nov): every shot carries `{aim: <feeling>}`, one of intrigue, tension, dread, relief, laugh, awe, sting or sympathy. No 3 fact-only lines in a row (lines with no stake, link or reaction). Every new beat opens on a link: *but*, *because*, *which means*, *meanwhile*, *then* or a stake. A cause is said only if `facts.json` gives it. The same `{aim}` may run at most 3 shots in a row. Checked by `kit_b/check_host.py` (aims, aim runs, so / and then fail; the fact-only test is a warning), plus the `thread_reader` and `story_listener` agents, who judge the feel.
+- **H9 chapter hooks** (owner, 4 Dec, vid5): the last HOST line of every chapter (split at `@turn` and `# CHAPTER`) is a hook: a question, *but*, *until*, or a forward link (a link word such as *next*, *still*, *not yet*, *about to*; a teaser that leaves someone or something unnamed, such as *the man who*, *the one*, *of their own*; a jump forward such as *within four years*, *on a Wednesday*, *already*; or the next chapter's title). The last chapter is exempt (it ends on the sign-off). A narrator script with no HOST lines is read on its spoken lines.
 - Plus the existing checks: `check_script.py` S0–S11, `check_voice.py`, `check_repeats.py`, `check_thread.py`, the lore checker and the line editor. The channel's narration rules still apply: outlets named by what they are, story events keep their dates, real people never get invented words.
 
 ## 5. Finn's graphics kit, redrawn in marker
