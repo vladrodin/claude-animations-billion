@@ -64,10 +64,9 @@ function penProp(feats, x, y, a, H) { const L = 0.075 * H, dx = Math.cos(a - 0.6
 //   o.promised = [{ t, v: '$1B (pledge)' }, ...]  the pencil strip (v may also start with 'PROMISED'); from the script's @mark lines
 //   o.big = { at, dur: 0.9, x: 960, y: 470, s: 1.9, back }  slides from the corner to (x, y) and grows (end_cash, once); back = return time
 //   o.seed (8), o.mode = 'io' forces this mode
-// colour code (owner, 4 Dec): money in is green, money out is red; CASH LEFT stays ink on a marigold swipe; labels are purple so red
-// only ever means money spent. Each row sits on a faint band of its colour; the row that just moved gets a stronger swipe.
-const LIO_COL = { RAISED: '#23874D', EARNED: '#23874D', OUT: '#D23B2F', 'CASH LEFT': '#2B2B2B' }, LIO_BAND = { RAISED: '#DCF2E3', EARNED: '#DCF2E3', OUT: '#FCE1DD' },
-  LIO_HI = { RAISED: '#9ADBB2', EARNED: '#9ADBB2', OUT: '#F6AFA6', 'CASH LEFT': '#F7B32B' }, LIO_LABEL = '#6A55A6';
+// colour code (owner, 4 Dec): money in is green, money out is red; CASH LEFT stays ink with a marigold letter fill; labels are purple so red
+// only ever means money spent. Only the numbers and row names carry colour: no band or highlighter behind them (owner, 5 Dec).
+const LIO_COL = { RAISED: '#23874D', EARNED: '#23874D', OUT: '#D23B2F', 'CASH LEFT': '#2B2B2B' }, LIO_LABEL = '#6A55A6';
 const LIO = { w: 480, x1: W - 28, y0: 28, s: 0.8, amtX: 150, pencil: '#8C8780', card: '#FFFDF6',
   labels: ['our maths', 'reported', 'committed', 'projected', 'expected', 'pledged', 'pledge'] };
 const LIO_RE = /^\s*(RAISED|EARNED|OUT|CASH LEFT|PROMISED)\b[:\s]*(.*)$/i, LIO_ROWS = ['RAISED', 'EARNED', 'OUT', 'CASH LEFT'];
@@ -121,19 +120,18 @@ function ledgerIO(c, t, entries, o = {}) {
     if (lab) mtext(c, lab, x + sw, y + 23, ss, null, { seed: sb + 9 + (o2.k || 0), align: 'left', ink: o2.labCol || LIO_LABEL, passes: 1 });
     c.restore(); };
   const name = (s2, y, ink) => mtext(c, s2, 18, y - 4, 20, null, { seed: sb + 20, align: 'left', ink: ink || PB.ink, passes: 1 });
-  const band = (R, y) => { if (!LIO_BAND[R]) return; c.save(); c.globalAlpha = 0.75; c.fillStyle = LIO_BAND[R]; c.beginPath(); wobble(c, [[8, y - 35], [w - 8, y - 36], [w - 8, y + 23 + hx], [8, y + 23 + hx], [8, y - 35]], sb + 90 + R.length, 1); c.fill(); c.restore(); };
   const tally = (k, y, ink) => { c.save(); c.strokeStyle = ink || LIO.pencil; c.lineWidth = 2.2; c.lineCap = 'round'; for (let j = 0; j < Math.min(k, 10); j++) { const x = 20 + j * 8 + (j >= 5 ? 6 : 0); c.beginPath(); c.moveTo(x, y + 6); c.lineTo(x + 1.5, y + 20); c.stroke(); } c.restore(); };
   const history = (list, y) => { if (hist <= 0 || !list.length) return; const str = list.map(e => e.q.amt + (e.q.desc ? ' ' + e.q.desc : '')).join('  ·  '); c.save(); c.globalAlpha = hist;
     mtext(c, str, LIO.amtX, y + 46, fitSize(str, 16, w - LIO.amtX - 14, 9), null, { seed: sb + 30, align: 'left', ink: LIO.pencil, passes: 1 }); c.restore(); };
   // the three rows, the rule, CASH LEFT
   LIO_ROWS.forEach((R, r) => { const y = R === 'CASH LEFT' ? cashY : rowY(r), list = all.filter(e => e.q.row === R && t >= e.t), cur = list[list.length - 1], prev = list[list.length - 2];
-    band(R, y); name(R, y, LIO_COL[R]);
+    name(R, y, LIO_COL[R]);   // no row band or highlighter behind the numbers (owner, 5 Dec): only the numbers carry the colour
     const empty = () => mtext(c, R === 'CASH LEFT' ? '$ ???' : '—', LIO.amtX, y, R === 'CASH LEFT' ? 40 : 34, null, { seed: sb + 11 + r, align: 'left', ink: LIO.pencil, passes: 1 });
     if (!cur) { empty(); return; }
     if (!prev && cur.t > -1e8 && t < cur.t + 0.3) { const d = since(t, cur.t, 0.28); c.save(); c.globalAlpha = 1 - d; c.translate(0, -12 * E(d)); empty(); c.restore(); }   // the placeholder lifts away too
     tally(list.length - 1, y, LIO_COL[R]);
     if (prev && t < cur.t + 0.3) { const d = since(t, cur.t, 0.28); c.save(); c.globalAlpha = 1 - d; c.translate(0, -12 * E(d)); entry(prev, y, 36, { k: r, ink: LIO_COL[R] }); c.restore(); }   // the old entry lifts away
-    entry(cur, y, R === 'CASH LEFT' ? 44 : 36, { k: r, hi: cur === last, hiCol: LIO_HI[R], ink: R === 'CASH LEFT' ? null : LIO_COL[R], fill: R === 'CASH LEFT' ? PB.marigold : null });
+    entry(cur, y, R === 'CASH LEFT' ? 44 : 36, { k: r, ink: R === 'CASH LEFT' ? null : LIO_COL[R], fill: R === 'CASH LEFT' ? PB.marigold : null });
     history(list.slice(0, -1), y); });
   c.save(); c.strokeStyle = PB.ink; c.lineWidth = 3; c.beginPath(); wobble(c, [[14, ruleY], [w - 14, ruleY + 2]], sb + 50, 1.2); c.stroke(); c.restore();
   // the PROMISED strip: pencil, dashed, never added in
