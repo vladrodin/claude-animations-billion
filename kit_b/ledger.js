@@ -204,6 +204,7 @@ function runwayClockEvents(o = {}) { const ev = []; if (o.t0 != null) ev.push([o
 //   race    [[t0, t1], ...]  racing: the whole body shakes, every digit blurs, speed lines (c2_demo, c5_meter). The value stays true.
 //   sticky  [t0, t1]  a yellow sticky note (cfg.stickyText, 'LATER') is slapped over it at t0 and peeled off at t1 (c2_demo -> c5_meter)
 //   bolted  [t0, t1]  the corner is empty: the scene draws it bolted to the podium with burnMeter(c, t, cfg, { scene: true, x, y, s, bolts: true })
+//           (no sticky note on the bolted copy, even inside cfg.sticky: the joke reads its digits)
 //   big     t  it grows 1.7x in its corner (end_meter, "now huge in the corner")
 //   final   t  a receipt pops above it with the reading for the whole video: rate x end (cfg.end = the final runtime, END)
 // The value shown is always rate x (t - on), so the end reading is the real runtime x rate; the spoken line says only
@@ -244,7 +245,7 @@ function burnMeter(c, t, cfg, o = {}) {
   if (o.bolts) for (const [bx, by2] of [[10, 10], [w - 10, 10], [10, h - 10], [w - 10, h - 10]]) { c.fillStyle = '#B8B8C0'; c.strokeStyle = PB.ink; c.lineWidth = 2.5; c.beginPath(); c.arc(bx, by2, 8, 0, 7); c.fill(); c.stroke();
     c.beginPath(); c.moveTo(bx - 5, by2 - 5); c.lineTo(bx + 5, by2 + 5); c.stroke(); }
   // the sticky note: slapped on (from 1.25x, a little turn), peeled off from its top-left corner
-  if (cfg.sticky && t >= cfg.sticky[0]) { const [s0, s1] = cfg.sticky, sp = since(t, s0, 0.16), pe = E(since(t, s1, 0.35));
+  if (cfg.sticky && t >= cfg.sticky[0] && !o.bolts) { const [s0, s1] = cfg.sticky, sp = since(t, s0, 0.16), pe = E(since(t, s1, 0.35));
     if (pe < 1) { c.save(); c.translate(w * 0.5, h * 0.5); const sc = lerp(1.25, 1, E(sp)) * kick(t - s0 - 0.16); c.rotate(-0.05 - pe * 0.9); c.translate(-pe * 120, -pe * 160); c.scale(sc, sc); c.globalAlpha = sp > 0 ? 1 - pe * pe : 0;
       mshape(c, q => q.rect(-w * 0.5 - 8, -h * 0.5 - 6, w + 16, h + 12), '#FCE77D', { seed: sb + 7, dx: 6, dy: 5, lw: 3 });
       mtext(c, cfg.stickyText || 'LATER', 0, 16, 52, null, { seed: sb + 8 }); c.restore(); } }

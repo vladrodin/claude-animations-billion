@@ -5,8 +5,14 @@ usage (from Animation/):
   .venv/bin/python "2D/Billion Counter/kit_b/sketch.py" build  <ep> --act N        -> <ep>/sketch/actN/ (page.html, sk.js, voice.wav, views.txt)
   .venv/bin/python "2D/Billion Counter/kit_b/sketch.py" stills <ep> --act N        -> one still per view + look.py sheets in sketch/actN/stills/
   .venv/bin/python "2D/Billion Counter/kit_b/sketch.py" render <ep> --act N [--pages 2]   -> <ep>/sketch/actN.mp4 (1080p30, voice only)
-Acts: act 1 = the chapters before ACT I plus ACT I (the cold open rides with Act I); act k = the k-th "ACT" chapter; chapters after the
-last ACT (the End) ride with the last act.
+  add --est to any of them to time the sketch from the text (170 wpm, silent voice.wav) before any voice exists (vid5, 5 Dec).
+Acts: act 1 = the chapters before ACT I plus ACT I (the cold open rides with Act I); act k = the k-th "ACT" chapter ("ACT II · ..." or,
+from vid5, a numbered chapter "2 · ..."); chapters after the last act chapter (the End) ride with the last act.
+Money kit (vid5+, kit_b/ledger.js; sketch.py money()): RAISED / SPEND @counter values carry every earlier entry; @mark "PROMISED ..." lines
+feed the ledger's pencil strip (not written as marks); a "full-size ledger" view makes it big (o.big) until the next other view; the
+burn meter clicks on at @gag burn-meter plant, takes its sticky note / peel / race / bolted-to-podium / huge states from the views and
+@action words, and its "on the meter" @mark becomes the end receipt (rate x runtime); "under the meter" tags sit above it; the
+runway clock is an empty face on "clock face with no hands" views and runs from "hands spin" to "hands stop on JULY 2028".
 
 What a view shows (kit_b/sketch.js): every @angle / @cut is one view, cut on the first word of its phrase (word times from the free
 voice's medium.en transcript, sketch/voice_free/words.json). The place from the shot's plate (kit places.js, map below), the people the
@@ -26,13 +32,14 @@ import soundfile as sf, numpy as np
 HEAD, LINE_GAP, SHOT_GAP, TAIL = 0.6, 0.3, 0.55, 1.2
 PLACE_MAP = {"research_lab": "lab", "anthropic_office": "office", "wall_street": "trading", "crypto_exchange": "exchange", "server_hall": "serverhall",
              "courtroom": "courtroom", "pentagon_hall": "govroom", "news_desk": "newsroom", "record_studio": "studio", "message_board": "forum",
-             "nasdaq_tower": "tower", "hq_street": "officefront", "host_page": "page", "clue_page": "clue"}
+             "nasdaq_tower": "tower", "hq_street": "officefront", "host_page": "page", "clue_page": "clue",
+             "openai_office": "office", "board_room": "boardroom", "court_room": "courtroom", "gov_hall": "govroom", "test_lab": "lab", "trading_floor": "trading"}
 KIT_PLACES = ["office", "street", "stage", "bank", "lab", "courtroom", "newsroom", "boardroom", "trading", "govroom", "corridor", "exchange", "tower",
               "serverhall", "studio", "forum", "officefront"]
 NUMW = {"two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10}
 
 def acts_of(S):
-    chs = list(dict.fromkeys(s["chapter"] for s in S["shots"])); act_i = [i for i, c in enumerate(chs) if c.upper().startswith("ACT")]
+    chs = list(dict.fromkeys(s["chapter"] for s in S["shots"])); act_i = [i for i, c in enumerate(chs) if c.upper().startswith("ACT") or re.match(r"\d", c)]   # "ACT II · ..." (vid4) or "2 · ..." (vid5)
     out = {}
     for i, c in enumerate(chs):
         k = sum(1 for j in act_i if j <= i) or 1
@@ -76,35 +83,122 @@ def cast_of(shot_cast, header_cast):
         if re.search(rf"\b{w}\b (colleagues|people|figures|others|staff|investors|researchers)", shot_cast.lower()): extra += n
     return people, extra
 
-def build(EP, act):
+EST_WPM = 170   # --est: no voice yet; vid5 v1.2 reads 2,313 words in ~13:37 (~170 wpm, the 1.2x act takes)
+def est_dur(text): return len(toks(text)) / (EST_WPM / 60) + 0.15
+norm = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
+
+def est_abs(S):
+    """the whole script on one clock, timed from the text (EST_WPM): shot id -> (start, [(text, t0, dur)]), total runtime.
+    Used for the money states that sit in other acts (the burn meter's click-on, the sticky note) and the receipt's runtime."""
+    t, pos = HEAD, {}
+    for s in S["shots"]:
+        s0, L = t, []
+        for k, it in s["items"]:
+            if k == "line": d = est_dur(it["text"]); L.append((it["text"], t, d)); t += d + LINE_GAP
+            elif k == "pause": t += float(it) if isinstance(it, (int, float)) else 0.4
+        t += SHOT_GAP - LINE_GAP; pos[s["id"]] = (s0, L)
+    return pos, round(t + TAIL, 2)
+
+LIO_ROW = re.compile(r"^\s*(RAISED|SPEND|SPENT|OUT|CASH LEFT|PROMISED)\b", re.I)
+def money(S, shots, SPAN, LINES, WT, views, marks):
+    """vid5's money kit (kit_b/ledger.js) from the script: the PROMISED strip, the big ledger (end_cash), the burn meter's states
+    (@gag burn-meter plant + the @action / view words), the runway clock (the empty faces, the run at end_cash). Times are this
+    act's; a state in another act is placed by est_abs (its own act's real voice is not read here)."""
+    ids = {s["id"] for s in shots}; pos, total = est_abs(S); a0 = pos[shots[0]["id"]][0] - HEAD
+    def T(sid, ph=None):
+        if sid in ids:
+            if ph:
+                for x in LINES[sid]:
+                    if norm(ph) in norm(x["text"]): return phrase_time(ph, x["text"], WT.get(x["id"]), x["t0"], x["t1"] - x["t0"])[0]
+            return SPAN[sid][0]
+        s0, L = pos[sid]
+        if ph:
+            for text, t0, d in L:
+                i = norm(text).find(norm(ph))
+                if i >= 0: return round(t0 + i / max(1, len(norm(text))) * d - a0, 2)
+        return round(s0 - a0, 2)
+    def dirs(s): return [it for k, it in s["items"] if k == "dir"]
+    def act_of(s): return next((it["value"] for it in dirs(s) if it["key"] == "action"), "")
+    def cuts(s):
+        for it in dirs(s):
+            if it["key"] in ("angle", "cut"):
+                m = re.match(r"\[(\w+)\]\s*\w+:\s*(.*)", it["value"]); yield it["phrase"] if it["key"] == "cut" else None, (m.group(2) if m else it["value"])
+    M = {"io": any(LIO_ROW.match(it["fmt"]["new"]) for s in S["shots"] for it in dirs(s) if it["key"] == "counter")}
+    # PROMISED @mark lines -> the pencil strip; earlier acts' promises are already on it
+    M["promised"] = []
+    for s in S["shots"]:
+        for it in dirs(s):
+            if it["key"] == "mark" and re.match(r"PROMISED\b", it["fmt"].get("text") or "", re.I):
+                if s["id"] in ids: M["promised"].append({"t": T(s["id"], it["phrase"]), "v": it["fmt"]["text"]})
+                elif T(s["id"]) < 0: M["promised"].append({"t": -1e9, "v": it["fmt"]["text"]})
+    # the burn meter
+    plant = [(s, it) for s in S["shots"] for it in dirs(s) if it["key"] == "gag" and it["fmt"].get("name") == "burn-meter" and it["fmt"].get("mode") == "plant"]
+    if plant:
+        s, it = plant[0]; B = {"on": T(s["id"], it["phrase"]), "rate": 1427, "end": total, "race": []}
+        for s in S["shots"]:
+            nxt = S["shots"][S["shots"].index(s) + 1]["id"] if s is not S["shots"][-1] else None
+            s1 = SPAN[s["id"]][1] if s["id"] in ids else (T(nxt) if nxt else total - a0)
+            for ph, desc in cuts(s):
+                if re.search(r"sticky note over the meter", desc, re.I) and "sticky" not in B:
+                    B["sticky"] = [round(T(s["id"], ph) + 0.25, 2), 1e9]; q = re.search(r'"([^"]+)"', desc); B["stickyText"] = q.group(1) if q else "LATER"
+                if re.search(r"\bmeter\b.*\bhuge\b|\bmeter\b.*\b(big|grows)\b", desc, re.I) and "big" not in B: B["big"] = round(T(s["id"], ph) + 0.2, 2)
+            a = act_of(s)
+            if "sticky" in B and re.search(r"peels? the .*sticky note off the meter", a, re.I):
+                B["sticky"][1] = round(T(s["id"]) + 0.4, 2)
+                if re.search(r"\bracing\b", a, re.I): B["race"].append([B["sticky"][1], s1])
+            if re.search(r"bolted to .*podium", a, re.I): B["bolted"] = [T(s["id"]), s1]
+            for it in dirs(s):
+                if it["key"] == "mark" and re.search(r"\bon the meter\s*$", it["value"], re.I): B["final"] = T(s["id"], it["phrase"])
+        for v in views:
+            if re.search(r"\b(meter|digits)\b[^;]*\b(blur\w*|races?|racing)\b|\bracing meter\b", v["desc"], re.I): B["race"].append([v["t0"], v["t1"]])
+        B["race"].sort(); M["burn"] = B
+    # marks the money kit draws itself (not the overlay's big coral write-on)
+    M["meterTags"] = [{"t": m["t"], "text": m["text"], "t1": SPAN[m["shot"]][1]} for m in marks if m["t"] >= 0 and re.search(r"\b(under|above) the meter\b", m["value"], re.I)]
+    M["ledgerNotes"] = [{"t": m["t"], "text": m["text"], "t1": SPAN[m["shot"]][1]} for m in marks if not re.match(r"PROMISED\b", m.get("text") or "", re.I) and re.search(r"under the ledger", m["value"], re.I)]
+    gone = lambda m: re.match(r"PROMISED\b", m.get("text") or "", re.I) or re.search(r"\b(under|above|on) the meter\s*$|under the ledger", m["value"], re.I)
+    # the big ledger (end_cash): from the first full-size ledger view, back to the corner at the next view that isn't one
+    LV = r"full-size ledger|ledger in the middle|ledger slides|CASH LEFT writes"
+    for i, v in enumerate(views):
+        if re.search(LV, v["desc"], re.I):
+            back = next((w["t0"] for w in views[i + 1:] if w["shot"] == v["shot"] and not re.search(LV, w["desc"], re.I)), None)
+            M["ledgerBig"] = {"at": round(v["t0"] + 0.2, 2), **({"back": back} if back else {})}; break
+    # the runway clock run (end_cash): hands at "hands spin", stop at "hands stop on MONTH YEAR"
+    run = next((v for v in views if re.search(r"hands spin", v["desc"], re.I)), None)
+    stop = next((v for v in views if re.search(r"hands stop on ([A-Z]+ \d{4})", v["desc"])), None)
+    if run and stop: M["clock"] = {"hands": run["t0"], "run": [round(run["t0"] + 0.4, 2), stop["t0"]], "stop": re.search(r"hands stop on ([A-Z]+ \d{4})", stop["desc"]).group(1)}
+    return M, [m for m in marks if not gone(m)]
+
+def build(EP, act, est=False):
     S = scriptfmt.parse((EP / "script.txt").read_text()); raw = (EP / "script.txt").read_text()
     header_cast = [x.split("=")[0].strip() for l in raw.splitlines() if l.startswith("# CAST:") for x in l[7:].split("|") if "=" in x]
-    C = json.loads((EP / "voices_kai_free.json").read_text()); VD = EP / C["voice_dir"]
+    if not est and not (EP / "voices_kai_free.json").exists(): sys.exit("no voices_kai_free.json: voice first (sketch_voice.py), or --est to time the sketch from the text (silent)")
+    VD = None if est else EP / json.loads((EP / "voices_kai_free.json").read_text())["voice_dir"]
     WT = json.loads((EP / "sketch/voice_free/words.json").read_text()) if (EP / "sketch/voice_free/words.json").exists() else {}
     OV = json.loads((EP / "sketch/views.json").read_text()) if (EP / "sketch/views.json").exists() else {}
     pmap = {**PLACE_MAP, **OV.get("places", {})}
     chapters = acts_of(S)[act]; shots = [s for s in S["shots"] if s["chapter"] in chapters]
     # the counter carried in from earlier acts
-    counter = [{"t": -1, "v": ""}]; carried = []
+    counter = [{"t": -1, "v": ""}]; carried = []; earlier = []
     for s in S["shots"]:
         if s["chapter"] in chapters: break
         for k, it in s["items"]:
-            if k == "dir" and it["key"] == "counter": counter[0]["v"] = it["fmt"]["new"].strip()
+            if k == "dir" and it["key"] == "counter": counter[0]["v"] = it["fmt"]["new"].strip(); earlier.append({"t": -1e9, "v": it["fmt"]["new"].strip()})
             if k == "dir" and it["key"] == "mark" and re.search(r"box \d", it["value"], re.I) and it["fmt"].get("text"):   # clue boxes filled in earlier acts stay filled
                 carried.append({"t": -1, "verb": it["fmt"]["verb"], "text": it["fmt"]["text"], "value": it["value"], "shot": s["id"]})
     t, views, lines, marks, hosts, acts_, cards, turns, warn, sr = HEAD, [], [], [], [], [], [], [], [], 24000
-    clips = []
+    clips = []; SPAN, LINES = {}, {}
     for s in shots:
         s0 = t; L = []
         for k, it in s["items"]:
             if k == "line":
-                n = len([x for x in L]) + 1; lid = f"{s['id']}_{n}"; f = VD / f"{lid}.wav"
-                a, sr = sf.read(f, dtype="float32"); dur = len(a) / sr
+                n = len([x for x in L]) + 1; lid = f"{s['id']}_{n}"; f = VD / f"{lid}.wav" if VD else None
+                if est: dur = est_dur(it["text"]); a = np.zeros(int(dur * sr), np.float32)
+                else: a, sr = sf.read(f, dtype="float32"); dur = len(a) / sr
                 L.append({"id": lid, "text": it["text"], "t0": round(t, 2), "t1": round(t + dur, 2), "emo": it.get("emotion"), "pose": it.get("pose"), "speaker": it["speaker"]})
                 clips.append((t, a)); t += dur + LINE_GAP
             elif k == "pause": t += float(it) if isinstance(it, (int, float)) else 0.4
             elif k == "cue" and it.get("kind") == "card": cards.append({"t": round(t, 2), "text": it["text"].replace('\\"', '"'), "shot": s["id"]})
-        t += SHOT_GAP - LINE_GAP; s1 = round(t, 2); lines += L
+        t += SHOT_GAP - LINE_GAP; s1 = round(t, 2); lines += L; SPAN[s["id"]] = (round(s0, 2), s1); LINES[s["id"]] = L
         def at(ph):
             if not ph: return s0, "start"
             for x in L:
@@ -120,7 +214,7 @@ def build(EP, act):
             if key in ("angle", "cut"):
                 tt, how = at(ph) if key == "cut" else (s0, "start")
                 m = re.match(r"\[(\w+)\]\s*(\w+):\s*(.*)", it["value"]); code, kind, desc = (m.groups() if m else ("view", "Medium", it["value"])); desc = re.sub(r"\s*\([^)]*\)", "", desc).strip()
-                if how == "text" and key == "cut": warn.append(f"{s['id']}/{code}: \"{ph}\" timed from the text (no word times)")
+                if how == "text" and key == "cut" and not est: warn.append(f"{s['id']}/{code}: \"{ph}\" timed from the text (no word times)")
                 views.append({"code": code, "kind": kind.lower(), "desc": desc, "t0": max(s0, round(tt - 0.08, 2)), "shot": s["id"], "place": OV.get("views", {}).get(code, {}).get("place", place), "plate": s["plate"],
                               "cast": people, "extra": extra, "castText": d.get("cast", ""), "tags": caps_tags(desc) or [w for w in re.findall(r"[A-Za-z0-9$-]+", ph or "") if len(re.findall(r"[A-Z]", w)) >= 2 and re.search(r"\d", w)], "over": OV.get("views", {}).get(code, {}), "phrase": ph})
             elif key == "mark": tt, _ = at(ph); marks.append({"t": tt, "verb": it["fmt"]["verb"], "text": it["fmt"]["text"], "value": it["value"], "shot": s["id"]})
@@ -137,12 +231,14 @@ def build(EP, act):
     short = [v for v in views if v["t1"] - v["t0"] < 0.6]
     for v in short: warn.append(f"{v['shot']}/{v['code']}: on screen only {v['t1'] - v['t0']:.2f} s")
     hosts.sort(key=lambda h: h["t"]); acts_.sort(key=lambda a: a["t"]); marks = carried + marks; marks.sort(key=lambda m: m["t"])
+    M, marks = money(S, shots, SPAN, LINES, WT, views, marks)
+    if M["io"]: counter = earlier + counter[1:]   # RAISED / SPEND mode: every earlier entry stays on the ledger (tally marks)
     O = EP / "sketch" / f"act{act}"; O.mkdir(parents=True, exist_ok=True)
     buf = np.zeros(int(END * sr), np.float32)
     for st, a in clips: i = int(st * sr); buf[i:i + len(a)] += a[: len(buf) - i]
     sf.write(O / "voice.wav", buf, sr)
     SK = {"END": END, "castAll": header_cast, "pal": OV.get("pal", {}), "views": views, "lines": lines, "marks": marks, "hosts": hosts, "acts": acts_, "cards": cards, "turns": turns, "counter": counter,
-          "title": f"Act {act}: " + " + ".join(chapters)}
+          "title": f"Act {act}: " + " + ".join(chapters), "est": est, **M}
     (O / "sk.js").write_text("const SK = " + json.dumps(SK, ensure_ascii=False, indent=0) + ";\n")
     rel = "../../../kit_b/"   # the page sits in <ep>/sketch/actN/
     kit = "".join(f'<script src="{rel}{f}.js"></script>' for f in ["core", "paper", "rig", "marks", "ledger", "stage", "places", "host_outside", "sketch"])
@@ -150,12 +246,13 @@ def build(EP, act):
         f'<canvas id="c" width="1920" height="1080"></canvas>\n{kit}\n<script src="sk.js"></script><script>sketchBoot();</script>\n</body></html>\n')
     rows = [f"{v['t0']:7.2f}-{v['t1']:7.2f}  {v['shot']:<14} {v['code']:<14} {v['kind']:<8} {v['place'] or '-':<11} {v['desc'][:90]}" for v in views]
     (O / "views.txt").write_text("\n".join(rows + [""] + ["WARN " + w for w in warn]) + "\n")
+    if est: warn.insert(0, f"timed from the text at {EST_WPM} wpm (--est): no voice, silent")
     print(f"act {act} ({' + '.join(chapters)}): {len(shots)} shots, {len(lines)} lines, {len(views)} views, {END:.1f} s = {END / 60:.2f} min -> {O}")
     for w in warn: print("WARN", w)
     return O
 
-def stills(EP, act, O=None):
-    O = O or build(EP, act); SK = json.loads((O / "sk.js").read_text()[len("const SK = "):].rstrip().rstrip(";"))
+def stills(EP, act, O=None, est=False):
+    O = O or build(EP, act, est); SK = json.loads((O / "sk.js").read_text()[len("const SK = "):].rstrip().rstrip(";"))
     ts = [round((v["t0"] + v["t1"]) / 2 if v["t1"] - v["t0"] < 2.5 else v["t1"] - 0.4, 2) for v in SK["views"]]   # late in the view: its marks are on
     st = O / "stills"; st.mkdir(exist_ok=True)
     for f in st.glob("*.png"): f.unlink()
@@ -165,8 +262,8 @@ def stills(EP, act, O=None):
         subprocess.run([str(ROOT / ".venv/bin/python"), str(ROOT / "_shared/toolkit/look.py"), "sheet", str(st / f"sheet_{i // 6 + 1:02d}.jpg"), *map(str, files[i:i + 6]), "--w", "1500", "--cols", "3"], check=True)
     print(f"{len(files)} stills, sheets in {st}")
 
-def render(EP, act, pages="2"):
-    O = build(EP, act)
+def render(EP, act, pages="2", est=False):
+    O = build(EP, act, est)
     subprocess.run([str(ROOT / ".venv/bin/python"), str(HERE / "render.py"), str(O / "page.html"), "--pages", pages], check=True)
     out = EP / "sketch" / f"act{act}.mp4"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(O / "out/video_only.mp4"), "-i", str(O / "voice.wav"), "-map", "0:v", "-map", "1:a",
@@ -174,8 +271,8 @@ def render(EP, act, pages="2"):
     print("->", out)
 
 if __name__ == "__main__":
-    a = sys.argv[1:]; cmd, EP = a[0], pathlib.Path(a[1]).resolve(); act = int(a[a.index("--act") + 1]) if "--act" in a else 1
-    if cmd == "build": build(EP, act)
-    elif cmd == "stills": stills(EP, act)
-    elif cmd == "render": render(EP, act, a[a.index("--pages") + 1] if "--pages" in a else "2")
+    a = sys.argv[1:]; cmd, EP = a[0], pathlib.Path(a[1]).resolve(); act = int(a[a.index("--act") + 1]) if "--act" in a else 1; est = "--est" in a
+    if cmd == "build": build(EP, act, est)
+    elif cmd == "stills": stills(EP, act, est=est)
+    elif cmd == "render": render(EP, act, a[a.index("--pages") + 1] if "--pages" in a else "2", est)
     else: sys.exit(__doc__)

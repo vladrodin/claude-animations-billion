@@ -64,10 +64,27 @@ const SKPROPS = [
   ['arrow', /arrow/i], ['bell', /\bbell\b/i], ['peek', /page corner lifts/i], ['calendar', /calendar|page corner/i], ['race', /starting line/i], ['chat', /chat window|blurred lines/i], ['lever', /lever|brake/i], ['button', /\bbutton\b/i],
   ['sign', /letters write on|writes itself on the wall|wall:/i], ['door', /\bdoor\b/i], ['title', /title writes/i], ['whiteboard', /whiteboard/i],
 ];
-function skProp(v) { if (v.over.prop) return v.over.prop; for (const [k, re] of SKPROPS) if (re.test(v.desc)) return k; return null; }
+// vid5+ money kit views (ledger.js): only when the episode uses the RAISED / SPEND ledger or the burn meter, so older sketches are unchanged
+const SKMONEY = [['burnbars', /burn bars/i], ['runway', /clock face|clock's hands|hands (spin|stop)|runway clock/i],
+  ['burnview', /taxi meter|burn meter|\bthe meter\b|meter's digits|meter digits|racing meter/i], ['ledgerview', /\bledger\b|CASH LEFT writes|pencil strip/i]];
+function skProp(v) { if (v.over.prop) return v.over.prop; if (SK.io || SK.burn) for (const [k, re] of SKMONEY) if (re.test(v.desc) && (k !== 'burnview' || SK.burn)) return k;
+  for (const [k, re] of SKPROPS) if (re.test(v.desc)) return k; return null; }
+const skClose = v => /closeup|close|insert/.test(v.over.frame || v.kind);
 // draw prop k centred at (cx, cy) in a box w × h
 function skDrawProp(c, k, cx, cy, w, h, v, t) { let s = Math.min(w / 900, h / 600); const x0 = cx - w / 2, y0 = cy - h / 2, amt = skAmount(v), nm = skNames(v);
   const ink = { lw: 4 }, big = Math.round(70 * s);
+  if (k === 'ledgerview') { SKW.push(...v.tags.map(x => x.toUpperCase())); return; }   // the ledger itself (overlay) is the picture: no tag repeats it
+  if (k === 'burnview') { if (!skClose(v)) return; const S = Math.min(2.4, Math.min(w / BURN.w, h / BURN.h) * 0.8);   // a close-up of the meter: a big copy mid-page
+    burnMeter(c, t, SK.burn, { scene: true, x: cx - BURN.w * S / 2, y: cy + BURN.h * S / 2, s: S, bolts: inWin(t, SK.burn.bolted) }); return; }
+  if (k === 'runway') { const C = SK.clock, o = C && v.t0 >= C.hands - 0.05 ? { hands: C.hands, run: C.run, stop: C.stop } : { t0: /writes itself/i.test(v.desc) ? v.t0 + 0.1 : null };
+    runwayClock(c, t, cx, cy - h * 0.08, Math.min(w, h) * 0.36, o); return; }
+  if (k === 'burnbars') { const P = [...v.desc.matchAll(/(\d{4})(?: (\$[\d.]+[MBT]))?/g)], vals = P.map(m => m[2] ? parseFloat(m[2].slice(1)) : null), mx = Math.max(1, ...vals.filter(x => x != null));
+    const n = P.length, bw = 160 * s, gap = 90 * s, x0 = cx - (n * bw + (n - 1) * gap) / 2, base = cy + 200 * s, H0 = 380 * s;
+    P.forEach((m, i) => { const bx = x0 + i * (bw + gap), hh = vals[i] != null ? H0 * vals[i] / mx : H0 * 0.7;
+      if (vals[i] != null) mshape(c, q => q.rect(bx, base - hh, bw, hh), PB.coral, { seed: 1600 + i });
+      else { c.save(); c.strokeStyle = LIO.pencil; c.lineWidth = 4; c.setLineDash([14, 10]); c.strokeRect(bx, base - hh, bw, hh); c.restore(); skM(c, '?', bx + bw / 2, base - hh / 2 + 20 * s, 80 * s, null); }
+      skM(c, m[1], bx + bw / 2, base + 56 * s, 44 * s, null); if (m[2]) skM(c, m[2], bx + bw / 2, base - hh - 18 * s, 50 * s, PB.coral); });
+    c.save(); c.strokeStyle = PB.ink; c.lineWidth = 5; c.beginPath(); c.moveTo(x0 - 30 * s, base); c.lineTo(x0 + n * bw + (n - 1) * gap + 30 * s, base); c.stroke(); c.restore(); return; }
   if (k === 'cheque') { skCard(c, cx - 400 * s, cy - 190 * s, cx + 400 * s, cy + 190 * s, '#FFF6D8', 21); mtext(c, 'CHEQUE', cx - 360 * s, cy - 110 * s, 40 * s, null, { align: 'left' });
     const am2 = amt || SK.views.filter(x => x.shot === v.shot && x.t0 < v.t0).map(skAmount).filter(Boolean).slice(-1)[0];
     if (am2) skM(c, am2, cx, cy + 30 * s, 90 * s * Math.min(1, 13 / am2.length), PB.marigold); const who = nm.filter(x => !/\$/.test(x))[0]; if (who) skM(c, who, cx + 340 * s, cy + 150 * s, 40 * s, null, { align: 'right' });
@@ -440,7 +457,7 @@ function skFrame(c, t) { const v = skView(t), who = skWho(v), prop = skProp(v), 
   if (page) { paperB(c, 3); spiral(c);
     if (!v.place) { mshape(c, q => q.rect(ROOM.x0, ROOM.top, ROOM.x1 - ROOM.x0, ROOM.fl - ROOM.top), PT.cream, { seed: 170 }); mtext(c, (v.plate || '').replace(/_/g, ' ').toUpperCase(), 960, 230, 60, PB.lavender); }
     const hostOn = hs.where === 'set' && (v.place === 'page' || v.place === 'clue');
-    if (hostOn) skDrawHost(c, t, 'set', 470, 1010, kind === 'closeup' || kind === 'close' ? 820 : 700);
+    if (hostOn) skDrawHost(c, t, 'set', SK.burn && SK.burn.big != null && t >= SK.burn.big ? 860 : 470, 1010, kind === 'closeup' || kind === 'close' ? 820 : 700);   // clear of the huge meter (end_meter)
     if (v.place === 'clue') { const bm = SK.marks.filter(m => /box \d/i.test(m.value) && m.text && m.t <= t), close = kind === 'closeup' || kind === 'close', bm1 = /box (\d)/i.exec(v.desc), only = close ? (bm1 ? +bm1[1] : v.over.box || 0) : 0;
       for (let i = 0; i < 5; i++) { if (only && i + 1 !== only) continue; const by = only ? 220 : 170 + i * 150, bh = only ? 600 : 120; skCard(c, 1000, by, 1800, by + bh, '#FFFDF6', 180 + i);
         const m = bm.filter(x => +/box (\d)/i.exec(x.value)[1] === i + 1).slice(-1)[0]; if (m) { writeOn(c, t, m.t, m.text, 1040, by + 80, 56, PB.coral, { align: 'left', rate: 40, seed: 185 + i }); SKW.push(m.text.toUpperCase()); } else mtext(c, `${i + 1}.`, 1040, by + 80, 56, null, { align: 'left' }); }
@@ -487,7 +504,8 @@ function skOverlay(c, t) { const v = skView(t), hs = skHost(t), page = v.place =
     if (/^count heads/i.test(m.value) && SKPPL.length) { SKPPL.forEach(([x, y], j) => writeOn(c, t, m.t + j * 0.18, `${j + 1}`, x, y - 30, 64, PB.coral, { seed: 240 + j })); return; }
     const note = /margin note/i.test(m.value) || hs.where === 'note';
     const txt = m.text || m.value.replace(/^(doodle|draw|write|tag|circle|count heads|margin note)[:\s]*/i, '').split(';')[0];
-    if (!txt) return; const big = !!m.text, size = big ? 64 : 40, x = note ? 1340 : 960, y = (note ? 640 : 160) + row * (big ? 84 : 56);
+    if (!txt) return; const big = !!m.text; let size = big ? 64 : 40, x = note ? 1340 : 960; const y = (note ? 640 : 160) + row * (big ? 84 : 56);
+    if (SK.io && !note) { c.save(); c.font = `${size}px "Marker Felt"`; const mw = c.measureText((big ? '' : '✎ ') + txt).width; c.restore(); if (mw > 1380) size *= 1380 / mw; x = Math.max(60 + Math.min(mw, 1380) / 2, Math.min(960, 1470 - Math.min(mw, 1380) / 2)); }   // clear of the ledger card
     if (note) { skCard(c, 1080, y - 70, 1880, y + 30, '#FFF6D8', 210 + i); }
     writeOn(c, t, m.t, (big ? '' : '✎ ') + txt, x, y, size, big ? PB.coral : null, { rate: 40, seed: 220 + i }); row++; });
   // cards: the title (caps) as a banner, a quote as a card
@@ -496,9 +514,18 @@ function skOverlay(c, t) { const v = skView(t), hs = skHost(t), page = v.place =
     if (/^"/.test(cd.text)) { skCard(c, 360, 640, 1560, 960, '#FFFDF6', 230); skText(c, cd.text, 960, 730, 52, { maxW: 1100 }); }
     else banner(c, t, t0, 230, cd.text, { size: 84, h: 150 }); }
   // the chapter title (@turn), 3 s
-  for (const tu of SK.turns) if (t >= tu.t && t < tu.t + 3) banner(c, t, tu.t, 540, tu.title, { size: 90, h: 160, col: PB.mint });
-  // the ledger counter
-  const ce = SK.counter.filter(e => e.v && e.v !== '(empty)'); if (ce.length && t >= ce[0].t) ledger(c, t, [{ t: -1, v: ce[0].v }, ...ce.slice(1)]);
+  for (const tu of SK.turns) if (t >= tu.t && t < tu.t + 3) { const lb = SK.ledgerBig && tu.t + 3 > SK.ledgerBig.at && (SK.ledgerBig.back == null || tu.t < SK.ledgerBig.back);   // above the big ledger
+    banner(c, t, tu.t, lb ? 50 : 540, tu.title, lb ? { size: 50, h: 82, col: PB.mint } : { size: 90, h: 160, col: PB.mint }); }
+  // the burn meter (vid5 gag): bottom-left corner from its click-on; bolted to a podium in the scene; hidden while a close-up shows it big
+  if (SK.burn) { const B = SK.burn, closeM = skProp(v) === 'burnview' && skClose(v);
+    if (!closeM) burnMeter(c, t, B);
+    if (inWin(t, B.bolted) && !closeM && !page) { mshape(c, q => q.rect(740, 780, 440, 236), '#B9805A', { seed: 1650, dx: 5, dy: 4, lw: 4 }); burnMeter(c, t, B, { scene: true, x: 795, y: 975, s: 1, bolts: true }); }
+    (SK.meterTags || []).forEach((m, i) => { if (t >= m.t && t < m.t1) swipeLabel(c, t, m.t, 40, 812, m.text, { size: 30, col: PB.lavender, seed: 1660 + i }); }); }
+  // the ledger counter. vid5+ (RAISED / SPEND): every entry with its time (earlier acts' at -1e9), the PROMISED strip, big at end_cash
+  const ce = SK.counter.filter(e => e.v && e.v !== '(empty)');
+  if (SK.io) { ledger(c, t, ce, { mode: 'io', promised: SK.promised || [], big: SK.ledgerBig });
+    (SK.ledgerNotes || []).forEach((m, i) => { if (t >= m.t && t < m.t1) writeOn(c, t, m.t, m.text, W - 30, 320, 30, null, { align: 'right', ink: LIO.pencil, rate: 40, seed: 1670 + i }); }); }
+  else if (ce.length && t >= ce[0].t) ledger(c, t, [{ t: -1, v: ce[0].v }, ...ce.slice(1)]);
   // the note line: what the finished view will show (plain words, no codes)
   c.save(); c.globalAlpha = 0.82; c.fillStyle = PB.paper; c.fillRect(0, 1018, W, 62); c.restore();
   c.save(); c.font = '30px "Avenir Next"'; c.fillStyle = '#6B6B72'; c.textAlign = 'left'; let d = v.desc; while (c.measureText(d).width > 1800 && d.length > 10) d = d.slice(0, -2); c.fillText(d === v.desc ? d : d + '…', 60, 1058); c.restore(); }
