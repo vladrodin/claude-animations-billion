@@ -4,7 +4,7 @@
 # Engine from MagnatesMedia's "The INSANE Truth About OpenAI": cliffhanger last line per chapter, "officially... but...", ironic callbacks. None of its chapters or lines are used.
 # Only HOST speaks. HOST (emotion, pose) = on screen; HOST (emotion) = voice over a story shot. Real people act in silence, mouths never talk; sourced quotes are on-screen cards, word for word as in facts.json, which the host may read word for word.
 # @host: set | off | popin-right | popin-left | guide <x> | note ; @act "phrase": who emotion pose ; @mark "phrase": a write-on ; @counter "phrase": old -> new | host: reaction ; @gag "phrase": name plant|pay ; @turn "phrase": chapter title.
-# THE LEDGER (top right, small, marker): rows RAISED / EARNED / OUT and a CASH LEFT line ($ ??? until F55), plus a pencil PROMISED strip below it that is never added in. Each @counter value names the row that moves and its newest entry; earlier entries stay on the ledger. Rows are NOT summed on screen (facts.json does not hold every round); only CASH LEFT shows a total, and only from F55. Kit: ledger.js IN/OUT mode (kit chat).
+# THE LEDGER (top right, small, marker): rows RAISED / SPEND and a CASH LEFT line ($ ??? until F55), plus a pencil PROMISED strip below it that is never added in. Each @counter value names the row that moves and its newest entry; earlier entries stay on the ledger. Rows are NOT summed on screen (facts.json does not hold every round); only CASH LEFT shows a total, and only from F55. Kit: ledger.js IN/OUT mode (kit chat).
 # THE BURN METER (running gag, bottom left, taxi-style): ticks at $1,427 a second (F58, our maths on the reported $45B 2026 burn, F52). The host never names it (H6). Planted in the cold open and paid 5 times as silent glances; the end reads about $1.28M for the video (our maths: 15 min x $1,427/s).
 # THE RUNWAY CLOCK (end only): our maths, F57: from more than $100B at the end of Q3 2026 with the reported burns, the cash runs out around late July 2028 if nothing new comes in. Said as an illustration, not a forecast.
 # THE REVEAL CARD: the official line in neat ink (who, when), then what happened, written underneath in red. 7 reveals, all from BEATS v3.
@@ -335,7 +335,7 @@ HOST (smirk): The same post admits it's less capable than humans in many real-wo
 @angle: [poster] Medium: the HYPE poster; PushIn
 @cut "Every answer runs": [cloud_cost] Insert: a doodled cloud with a price tag dangling from it
 @cut "reportedly loses": [bill_unroll] CloseUp: a paper bill unrolls past the bottom of the frame
-@counter "reportedly loses": RAISED $13B Microsoft, all in (its filing) -> OUT $540M lost in 2022 (reported) | host: wince
+@counter "reportedly loses": RAISED $13B Microsoft, all in (its filing) -> SPEND $540M lost in 2022 (reported) | host: wince
 @mark "reportedly loses": write "2022: LOSS ~$540M (REPORTED)" on the bill
 @cut "small change": [coin] Insert: one small coin rolls in; tag "REVENUE $28M (REPORTED)"
 @host "small change": popin-left
@@ -586,7 +586,7 @@ HOST (excited): In February 2024, Musk sues too. His suit calls OpenAI a closed-
 @mark "the cash cow one": circle "cash cow" again, twice
 @cut "Meanwhile": [cheque_in] Insert: a cheque slides into the top-right corner: $6.6B, tag OCT 2024
 @host "Meanwhile": off
-@counter "Meanwhile": OUT $540M lost in 2022 (reported) -> RAISED +$6.6B (Oct 2024) | host: look
+@counter "Meanwhile": SPEND $540M lost in 2022 (reported) -> RAISED +$6.6B (Oct 2024) | host: look
 @cut "In October 2024": [in_october] CloseUp: the cheque's amount writes on
 {fact: F74}
 {fact: F10}
@@ -743,7 +743,7 @@ HOST (smirk, shrug): Within days, Altman brings the old one back.
 @act "Inference means": HOST thinking present
 @cut "Building the models": [training] Medium: beside the host, a doodled crane builds a giant robot brain; tag TRAINING
 @cut "the leaked accounts": [red5] CloseUp: red marker: "2025 OPERATING LOSS: $20.92B (REPORTED)"
-@counter "the leaked accounts": RAISED +$6.6B (Oct 2024) -> OUT $20.92B operating loss, 2025 (reported) | host: double-take
+@counter "the leaked accounts": RAISED +$6.6B (Oct 2024) -> SPEND $20.92B operating loss, 2025 (reported) | host: double-take
 @act "the leaked accounts": HOST shocked whoa
 @cut "revenue minus all costs": [tag_all] CloseUp: the host taps a small tag on the red line: "ALL COSTS, RESEARCH TOO"
 @act "revenue minus all costs": HOST thinking chin
@@ -928,7 +928,7 @@ HOST (confused, shrug): Its post says: We have not decided on timing yet.
 @action: a giant collection jar labelled $30B on the trading floor; coins trickle in; the label is crossed out and rewritten $20B; a cheque for $122B from March sits pinned on the wall behind it
 @angle: [jar_wide] Wide: the trading floor, a cheque pinned on the wall; tag MAR 2026; Hold
 @cut "Back in March": [march_cheque] Insert: the cheque on the wall: $122B COMMITTED, tag MAR 2026
-@counter "Back in March": OUT $20.92B operating loss, 2025 (reported) -> RAISED $122B committed (Mar 2026) | host: look
+@counter "Back in March": SPEND $20.92B operating loss, 2025 (reported) -> RAISED $122B committed (Mar 2026) | host: look
 @cut "goes back for more": [jar] Wide: a giant collection jar rolls onto the floor
 @cut "CNBC puts the target": [jar_label] CloseUp: the jar's label: $30B TARGET (REPORTED)
 @mark "thirty billion": write "$30B TARGET (REPORTED)" on the jar

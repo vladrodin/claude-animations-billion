@@ -8,7 +8,7 @@
 // The host reacts to it with a visible action, never a narrated metaphor (owner 25 Nov): counterReaction() below.
 const LEDGER = { x: 1700, rows: [84, 164], sizes: [50, 58], out: 4, maxW: 400 };   // maxW: long values shrink to fit 1500-1900
 function ledger(c, t, entries, o = {}) {
-  if (ledgerIsIO(entries, o)) return ledgerIO(c, t, entries, o);                    // vid5+: RAISED / EARNED / OUT / CASH LEFT rows (below)
+  if (ledgerIsIO(entries, o)) return ledgerIO(c, t, entries, o);                    // vid5+: RAISED / SPEND / CASH LEFT rows (below)
   const cx = o.x ?? LEDGER.x, [Y0, Y1] = LEDGER.rows, [S0, S1] = LEDGER.sizes, sb = o.seed ?? 8;
   let k = 0; for (let i = 1; i < entries.length; i++) if (t >= entries[i].t) k = i;
   const sc = k >= 2 ? E(since(t, entries[k].t, 0.25)) : 1;                          // the column lifting one row
@@ -53,10 +53,10 @@ function penProp(feats, x, y, a, H) { const L = 0.075 * H, dx = Math.cos(a - 0.6
   feats.push({ kind: 'stroke', mat: 'pop', lw: 0.018 * H, path: c => { c.moveTo(x + dx * 0.78, y + dy * 0.78); c.lineTo(x + dx * 1.05, y + dy * 1.05); } }); }
 
 // ======================= IN/OUT mode (vid5 on; owner approved 4 Dec 2026, "yes to all") =======================
-// The ledger as a small card in the top-right corner: rows RAISED / EARNED / OUT, a rule, CASH LEFT ("$ ???" in pencil until a
+// The ledger as a small card in the top-right corner: rows RAISED / SPEND (owner, 5 Dec: EARNED dropped, OUT renamed SPEND), a rule, CASH LEFT ("$ ???" in pencil until a
 // sourced total arrives), and a pencil PROMISED strip under it that is never added in. ledger() switches to this mode by itself when
 // any value starts with a row name, so the @counter chain is read as written: each value = "ROW + newest entry", e.g.
-//   'RAISED +$1B Microsoft (2019)'   'OUT $20.92B operating loss, 2025 (reported)'   'CASH LEFT $100B+ (Sep 2026, reported)'
+//   'RAISED +$1B Microsoft (2019)'   'SPEND $20.92B operating loss, 2025 (reported)' (OUT is still read, as SPEND)   'CASH LEFT $100B+ (Sep 2026, reported)'
 // Rows are never summed. A row shows its newest entry (amount in marker, the words and the label small under it); its earlier
 // entries stay on the ledger as pencil tally marks, and are spelled out when the ledger is big. Labels (reported / committed /
 // our maths / projected / expected / pledged) show small, in coral caps, on the entry. Values that name no row ('(empty)', '$0') are
@@ -66,25 +66,26 @@ function penProp(feats, x, y, a, H) { const L = 0.075 * H, dx = Math.cos(a - 0.6
 //   o.seed (8), o.mode = 'io' forces this mode
 // colour code (owner, 4 Dec): money in is green, money out is red; CASH LEFT stays ink with a marigold letter fill; labels are purple so red
 // only ever means money spent. Only the numbers and row names carry colour: no band or highlighter behind them (owner, 5 Dec).
-const LIO_COL = { RAISED: '#23874D', EARNED: '#23874D', OUT: '#D23B2F', 'CASH LEFT': '#2B2B2B' }, LIO_LABEL = '#6A55A6';
+const LIO_COL = { RAISED: '#23874D', SPEND: '#D23B2F', 'CASH LEFT': '#2B2B2B' }, LIO_LABEL = '#6A55A6';
 const LIO = { w: 480, x1: W - 28, y0: 28, s: 0.8, amtX: 150, pencil: '#8C8780', card: '#FFFDF6',
   labels: ['our maths', 'reported', 'committed', 'projected', 'expected', 'pledged', 'pledge'] };
-const LIO_RE = /^\s*(RAISED|EARNED|OUT|CASH LEFT|PROMISED)\b[:\s]*(.*)$/i, LIO_ROWS = ['RAISED', 'EARNED', 'OUT', 'CASH LEFT'];
+const LIO_RE = /^\s*(RAISED|SPEND|SPENT|OUT|CASH LEFT|PROMISED)\b[:\s]*(.*)$/i, LIO_ROWS = ['RAISED', 'SPEND', 'CASH LEFT'];
 function ledgerIsIO(entries, o = {}) { return o.mode === 'io' || (o.mode == null && entries.some(e => LIO_RE.test(e.v || ''))); }
-// 'OUT $20.92B operating loss, 2025 (reported)' -> { row: 'OUT', amt: '$20.92B', desc: 'operating loss, 2025', note: '', labels: ['REPORTED'] }
+// 'SPEND $20.92B operating loss, 2025 (reported)' -> { row: 'SPEND', amt: '$20.92B', desc: 'operating loss, 2025', note: '', labels: ['REPORTED'] }
 function ledgerParse(v) {
   const m = String(v || '').match(LIO_RE); if (!m) return null;
   let body = m[2].trim(), note = ''; const p = body.match(/\(([^()]*)\)\s*$/); if (p) { note = p[1].trim(); body = body.slice(0, p.index).trim(); }
   const a = body.match(/^([+\-−]?\s?\$\s?(?:\?\?\?|[\d.,]+\s?[KMBT]?\+?))\s*(.*)$/i), labels = [];
   let amt = a ? a[1].replace(/\s+/g, '') : body, desc = a ? a[2].replace(/^[,\s]+/, '') : '';
   if (amt === '$???') amt = '$ ???';
-  if (m[1].toUpperCase() === 'OUT' && /^\$/.test(amt)) amt = '−' + amt;                              // money out reads as a minus
+  const row = /^(OUT|SPENT)$/i.test(m[1]) ? 'SPEND' : m[1].toUpperCase();
+  if (row === 'SPEND' && /^\$/.test(amt)) amt = '−' + amt;                                         // money spent reads as a minus
   const pull = s => { const hit = [];                                                    // labels keep the order they are written in
     for (const L of LIO.labels) { const re = new RegExp('(^|[\\s,;·])' + L + '(?=$|[\\s,;·])', 'i'), m2 = s.match(re); if (m2) { hit.push([m2.index, (L === 'pledge' ? 'pledged' : L).toUpperCase()]); s = s.replace(re, '$1'); } }
     hit.sort((a, b) => a[0] - b[0]).forEach(([, u]) => { if (!labels.includes(u)) labels.push(u); });
     return s.replace(/\s*[,;·]\s*[,;·]\s*/g, ', ').replace(/^[\s,;·]+|[\s,;·]+$/g, '').replace(/\s{2,}/g, ' '); };
   desc = pull(desc); note = pull(note);
-  return { row: m[1].toUpperCase(), amt, desc, note, labels };
+  return { row, amt, desc, note, labels };
 }
 const lioSmall = q => [q.desc, q.note].filter(Boolean).join(' · ');
 function ledgerIOState(entries, o) {
@@ -98,7 +99,7 @@ function ledgerIO(c, t, entries, o = {}) {
   const sb = o.seed ?? 8, w = LIO.w, B = o.big, last = all.filter(e => t >= e.t).pop();
   const bp = B ? E(since(t, B.at, B.dur ?? 0.9)) * (B.back != null ? 1 - E(since(t, B.back, 0.6)) : 1) : 0, hist = clamp((bp - 0.55) / 0.45);
   const pp = prom.filter(e => t >= e.t), stripP = pp.length ? E(since(t, pp[0].t, 0.3)) : 0;
-  const hx = 26 * bp, g = 62 + hx, rowY = r => 46 + r * g, ruleY = rowY(2) + 30 + hx, cashY = ruleY + 46, stripY = cashY + 66 + hx, h = lerp(cashY + 34 + hx, stripY + 40 + hx, stripP);   // hx: room for the history lines when big
+  const hx = 26 * bp, g = 62 + hx, rowY = r => 46 + r * g, ruleY = rowY(1) + 30 + hx, cashY = ruleY + 46, stripY = cashY + 66 + hx, h = lerp(cashY + 34 + hx, stripY + 40 + hx, stripP);   // hx: room for the history lines when big
   const s = lerp(LIO.s, B?.s ?? 1.9, bp), tx = lerp(LIO.x1 - w * LIO.s, (B?.x ?? 960) - w * s / 2, bp), ty = lerp(LIO.y0, (B?.y ?? 470) - h * s / 2, bp);
   const ap = tApp < -1e8 ? 1 : pop(since(t, tApp, 0.3)); if (ap <= 0) return;
   const amp0 = BOIL_AMP; c.save(); BOIL_AMP = amp0 / Math.max(1, s);

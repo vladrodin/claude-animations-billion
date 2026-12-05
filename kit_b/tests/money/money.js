@@ -3,7 +3,7 @@
 // Stills: render.py tests/money/money.html --stills ...   Video: render.py tests/money/money.html --preview
 const VO = {}, END = 22, SHOTS = [['corner', 0, 8.5], ['big', 8.5, 12], ['clock', 12, 18], ['podium', 18, END]];
 const LED = [{ v: '(empty)' }, { t: 1.0, v: 'RAISED $133.2M (gifts, 2015-2021)' }, { t: 2.2, v: 'RAISED +$1B Microsoft (2019)' }, { t: 3.4, v: 'RAISED $13B Microsoft, all in (its filing)' },
-  { t: 4.6, v: 'OUT $540M lost in 2022 (reported)' }, { t: 5.4, v: 'RAISED +$6.6B (Oct 2024)' }, { t: 6.2, v: 'OUT $20.92B operating loss, 2025 (reported)' },
+  { t: 4.6, v: 'SPEND $540M lost in 2022 (reported)' }, { t: 5.4, v: 'RAISED +$6.6B (Oct 2024)' }, { t: 6.2, v: 'SPEND $20.92B operating loss, 2025 (reported)' },
   { t: 6.9, v: 'RAISED $122B committed (Mar 2026)' }, { t: 7.5, v: 'RAISED +$11B first close (reported)' }, { t: 8.7, v: 'CASH LEFT $100B+ (Sep 2026, reported)' }];
 const PROM = [{ t: 0.5, v: '$1B (pledge)' }, { t: 5.0, v: 'PROMISED: $500B (EXPECTED, REPORTED)' }];
 const LO = { promised: PROM, big: { at: 8.6, y: 520, back: 11.4 } };
