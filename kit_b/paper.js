@@ -47,4 +47,6 @@ function paperB(c, seed = 1) { c.fillStyle = PB.paper; c.fillRect(0, 0, W, H); c
   grain(c, 26000, 'rgba(120,90,50,0.05)', seed, 1.4);
   const g = c.createLinearGradient(W - 140, 0, W, 0); g.addColorStop(0, 'rgba(120,90,50,0)'); g.addColorStop(1, 'rgba(120,90,50,0.12)'); c.fillStyle = g; c.fillRect(W - 140, 0, 140, H); }
 function spiral(c) { for (let x = 80; x < W; x += 64) { c.save(); c.strokeStyle = '#8A8A92'; c.lineWidth = 5; c.beginPath(); c.ellipse(x, 10, 12, 22, 0, 0, 7); c.stroke(); c.restore(); } }
-const shadowE = (c, x, y, rx, ry, a = 0.25, col = '0,0,0') => { c.save(); c.fillStyle = `rgba(${col},${a})`; c.beginPath(); c.ellipse(x, y, rx, ry, 0, 0, 7); c.fill(); c.restore(); };
+// SHADOW_COL (6 Dec, depth.js): the default contact-shadow colour; black as always, depth.js tints it warm only while it draws
+var SHADOW_COL = '0,0,0';
+const shadowE = (c, x, y, rx, ry, a = 0.25, col = SHADOW_COL) => { c.save(); c.fillStyle = `rgba(${col},${a})`; c.beginPath(); c.ellipse(x, y, rx, ry, 0, 0, 7); c.fill(); c.restore(); };
