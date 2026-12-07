@@ -4,6 +4,13 @@
 // A view the kit can't draw becomes a labelled box with a stick figure: never a blank page.
 let SHOTS = [], END = 0; const VO = {};
 const SKP = ['founder', 'reporter', 'investor', 'engineer', 'banker', 'intern'], SKX = ['ex1', 'ex2', 'ex3', 'ex4', 'ex5', 'ex6'];
+// extra looks for real people the kit palettes don't fit (vid5, 6 Dec); used only when an episode's sketch/views.json "pal" names them
+Object.assign(CAST, { skGrey: { skin: '#F2C7A5', hair: '#5A4030', top: '#8C929C', legs: '#4A4A57' }, skNavy: { skin: '#F0BE9C', hair: '#E6D7A6', top: '#26304A', tie: '#D9443A' },
+  skBald: { skin: '#EFC2A2', hair: '#3B2A20', top: '#5E7A9A', legs: '#3E3A52' }, skWhite: { skin: '#EEC3A6', hair: '#E4E4E4', top: '#7A6A58', legs: '#4A4A57' },
+  skCharcoal: { skin: '#F2C4A2', hair: '#4A3426', top: '#3A3D46', tie: '#6E8FB8' }, skBrown: { skin: '#E9B994', hair: '#2B1E1A', top: '#6B4A33', tie: '#2E8B8B' } });
+Object.assign(CASTDEF, { skGrey: { outfit: 'sweater', hair: 'short' }, skNavy: { outfit: 'suit', hair: 'short', build: 'wide' },
+  skBald: { outfit: 'sweater', hair: 'none', beard: true }, skWhite: { outfit: 'suit', hair: 'short', glasses: true, tie: false },
+  skCharcoal: { outfit: 'suit', hair: 'short', build: 'wide' }, skBrown: { outfit: 'suit', hair: 'short' } });
 function sketchBoot() { END = SK.END; SHOTS = SK.views.map((v, i) => [`v${i}`, v.t0, v.t1]); kitBoot(); }
 function events() { return { events: [], beds: [] }; }
 const skView = t => SK.views.find(v => t >= v.t0 && t < v.t1) || SK.views[SK.views.length - 1];
@@ -67,15 +74,25 @@ const SKPROPS = [
 // vid5+ money kit views (ledger.js): only when the episode uses the RAISED / SPEND ledger or the burn meter, so older sketches are unchanged
 const SKMONEY = [['burnbars', /burn bars/i], ['runway', /clock face|clock's hands|hands (spin|stop)|runway clock/i],
   ['burnview', /taxi meter|burn meter|\bthe meter\b|meter's digits|meter digits|racing meter/i], ['ledgerview', /\bledger\b|CASH LEFT writes|pencil strip/i]];
+// vid5+ (6 Dec): props for the RAISED / SPEND episodes, checked after SKMONEY and before SKPROPS, only when SK.io (older sketches never see them)
+const SKIO = [['enterkey', /ENTER key|taps the key|doodled keyboard/], ['coinbag', /coin bag/i], ['tag5', /price tag/i], ['jar', /\bjar\b|label is crossed out|new \$\d+B label/i], ['chair5', /empty chair|board chair/i],
+  ['drawer5', /\bdrawer\b|out of the disk/i], ['mailbox5', /mailbox/i], ['gavel5', /doodled gavel/i], ['reveal', /^neat ink|^red marker|^a neat card|back of the card/i],
+  ['chat', /chat box|types a question|ad banner slides|laptop on the table/i], ['newspaper', /news clipping|(?<!TV )news strip|report lands|newspaper clipping/i],
+  ['complaint', /lawsuit|the suit's/i], ['invoice', /paper bill unrolls/i], ['phone', /phone glows|phone's top-apps/i], ['pagecorner', /page corner/i]];
 function skProp(v) { if (v.over.prop) return v.over.prop; if (SK.io || SK.burn) for (const [k, re] of SKMONEY) if (re.test(v.desc) && (k !== 'burnview' || SK.burn)) return k;
+  if (SK.io) for (const [k, re] of SKIO) if (re.test(v.desc)) return k;
+  if (SK.io) for (const [k, re] of SKIO2) if (re.test(v.desc)) return k;   // vid5+ (6 Dec): the rest of the key objects
   for (const [k, re] of SKPROPS) if (re.test(v.desc)) return k; return null; }
 const skClose = v => /closeup|close|insert/.test(v.over.frame || v.kind);
 // draw prop k centred at (cx, cy) in a box w × h
 function skDrawProp(c, k, cx, cy, w, h, v, t) { let s = Math.min(w / 900, h / 600); const x0 = cx - w / 2, y0 = cy - h / 2, amt = skAmount(v), nm = skNames(v);
   const ink = { lw: 4 }, big = Math.round(70 * s);
-  if (k === 'ledgerview') { SKW.push(...v.tags.map(x => x.toUpperCase())); return; }   // the ledger itself (overlay) is the picture: no tag repeats it
-  if (k === 'burnview') { if (!skClose(v)) return; const S = Math.min(2.4, Math.min(w / BURN.w, h / BURN.h) * 0.8);   // a close-up of the meter: a big copy mid-page
-    burnMeter(c, t, SK.burn, { scene: true, x: cx - BURN.w * S / 2, y: cy + BURN.h * S / 2, s: S, bolts: inWin(t, SK.burn.bolted) }); return; }
+  if (k === 'ledgerview') { SKW.push(...v.tags.map(x => x.toUpperCase())); return; }
+  if (SK.io && skIoProp(c, k, cx, cy, w, h, s, v, t)) return;
+  if (SK.io && skIo2Prop(c, k, cx, cy, w, h, s, v, t)) return;   // the ledger itself (overlay) is the picture: no tag repeats it
+  if (k === 'burnview') { if (!skClose(v)) { if (SK.io && /chat bubble/i.test(v.desc)) skChatBubble(c, t, v.t0 + 0.15, cx + 120 * s, cy - 60 * s, 1.5 * s, (/chat bubble tagged ([A-Z][A-Z0-9-]*)/.exec(v.desc) || [])[1]); return; }   const S = Math.min(2.4, Math.min(w / BURN.w, h / BURN.h) * 0.8);   // 7 Dec: open_meter's chat bubble on the page view; a close-up of the meter: a big copy mid-page
+    const bag = /coin bag/i.test(v.desc), bx = bag ? cx + 90 * s : cx; if (bag) PROPS.moneyBag(c, bx - BURN.w * S / 2 - 150 * s, cy + 150 * s, { s: 2.6 * s, seed: 353 });   // vid5 bag_vs_meter: the coin bag beside it
+    burnMeter(c, t, SK.burn, { scene: true, x: bx - BURN.w * S / 2, y: cy + BURN.h * S / 2, s: S, bolts: inWin(t, SK.burn.bolted) }); return; }
   if (k === 'runway') { const C = SK.clock, o = C && v.t0 >= C.hands - 0.05 ? { hands: C.hands, run: C.run, stop: C.stop } : { t0: /writes itself/i.test(v.desc) ? v.t0 + 0.1 : null };
     runwayClock(c, t, cx, cy - h * 0.08, Math.min(w, h) * 0.36, o); return; }
   if (k === 'burnbars') { const P = [...v.desc.matchAll(/(\d{4})(?: (\$[\d.]+[MBT]))?/g)], vals = P.map(m => m[2] ? parseFloat(m[2].slice(1)) : null), mx = Math.max(1, ...vals.filter(x => x != null));
@@ -86,9 +103,13 @@ function skDrawProp(c, k, cx, cy, w, h, v, t) { let s = Math.min(w / 900, h / 60
       skM(c, m[1], bx + bw / 2, base + 56 * s, 44 * s, null); if (m[2]) skM(c, m[2], bx + bw / 2, base - hh - 18 * s, 50 * s, PB.coral); });
     c.save(); c.strokeStyle = PB.ink; c.lineWidth = 5; c.beginPath(); c.moveTo(x0 - 30 * s, base); c.lineTo(x0 + n * bw + (n - 1) * gap + 30 * s, base); c.stroke(); c.restore(); return; }
   if (k === 'cheque') { skCard(c, cx - 400 * s, cy - 190 * s, cx + 400 * s, cy + 190 * s, '#FFF6D8', 21); mtext(c, 'CHEQUE', cx - 360 * s, cy - 110 * s, 40 * s, null, { align: 'left' });
-    const am2 = amt || SK.views.filter(x => x.shot === v.shot && x.t0 < v.t0).map(skAmount).filter(Boolean).slice(-1)[0];
+    const amD = x => SK.io ? (/\$[\d.,]+\s?[MBT]\b/.exec(x.desc) || [])[0] : null, am2 = amt || amD(v) || SK.views.filter(x => x.shot === v.shot && x.t0 < v.t0).map(x => skAmount(x) || amD(x)).filter(Boolean).slice(-1)[0];
     if (am2) skM(c, am2, cx, cy + 30 * s, 90 * s * Math.min(1, 13 / am2.length), PB.marigold); const who = nm.filter(x => !/\$/.test(x))[0]; if (who) skM(c, who, cx + 340 * s, cy + 150 * s, 40 * s, null, { align: 'right' });
     c.save(); c.strokeStyle = PB.ink; c.lineWidth = 3; c.beginPath(); c.moveTo(cx - 360 * s, cy + 120 * s); c.lineTo(cx, cy + 120 * s); c.stroke(); c.restore(); return; }
+  if (k === 'pie' && SK.io) { const shotD = SK.views.filter(x => x.shot === v.shot).map(x => x.desc).join(' '), pc = [...(shotD + ' ' + v.tags.join(' ')).matchAll(/(\d{2})%/g)].map(m => +m[1]), fr = pc.length === 3 && Math.abs(pc.reduce((a, b) => a + b) - 100) < 3 ? pc : [26, 27, 47];   // vid5+: three slices (Foundation, Microsoft, employees + investors)
+    const lab = ['FOUNDATION', 'MICROSOFT', 'EMPLOYEES + INVESTORS'], hi = /biggest/i.test(v.desc) ? 2 : /middle/i.test(v.desc) ? 1 : /smallest|foundation/i.test(v.desc) ? 0 : -1, r = 240 * s; let a = -1.57;
+    fr.forEach((f, i) => { const a1 = a + f / 100 * Math.PI * 2, mid = (a + a1) / 2, lift = i === hi ? 30 * s : 0, a0 = a; mshape(c, q => { q.moveTo(cx + Math.cos(mid) * lift, cy + Math.sin(mid) * lift); q.arc(cx + Math.cos(mid) * lift, cy + Math.sin(mid) * lift, r, a0, a1); q.closePath(); }, i === hi ? PB.marigold : [PT.cream, '#BFE0F0', PT.sun][i], { seed: 30 + i, dx: 4, dy: 3, lw: 3 });
+      mtext(c, `${f}%`, cx + Math.cos(mid) * (r * 0.6 + lift), cy + Math.sin(mid) * (r * 0.6 + lift) + 14 * s, 40 * s, null); mtext(c, lab[i], cx + Math.cos(mid) * (r + 30 * s), cy + Math.sin(mid) * (r + 50 * s), 30 * s, null, { align: Math.cos(mid) < 0 ? 'right' : 'left' }); SKW.push(lab[i]); a = a1; }); return; }
   if (k === 'pie' || k === 'tagflip') { const r = 230 * s, n = 8, px = cx - (k === 'tagflip' ? 150 * s : 0);
     for (let i = 0; i < n; i++) { const a0 = i / n * Math.PI * 2 - 1.57, a1 = (i + 1) / n * Math.PI * 2 - 1.57, lift = (i === 0 && /lifts|hand/i.test(v.desc)) ? 40 * s : 0, mx = Math.cos((a0 + a1) / 2) * lift, my = Math.sin((a0 + a1) / 2) * lift;
       const col = i === 0 ? (/FTX|orange/i.test(v.desc) ? PB.coral : /blue/i.test(v.desc) ? '#7FB3E6' : PB.marigold) : (i % 2 ? PT.sun : PT.cream);
@@ -133,6 +154,10 @@ function skDrawProp(c, k, cx, cy, w, h, v, t) { let s = Math.min(w / 900, h / 60
     c.save(); c.strokeStyle = PB.ink; c.lineWidth = 8; c.lineCap = 'round'; c.beginPath(); c.moveTo(cx - 170 * s, cy); c.quadraticCurveTo(cx, cy - 120 * s, cx + 170 * s, cy); c.moveTo(cx + 140 * s, cy - 40 * s); c.lineTo(cx + 172 * s, cy); c.lineTo(cx + 125 * s, cy + 12 * s); c.stroke(); c.restore(); skM(c, '?', cx, cy - 120 * s, 150 * s, PB.coral); return; }
   if (k === 'bell') { mshape(c, q => { q.moveTo(cx - 170 * s, cy + 140 * s); q.quadraticCurveTo(cx - 150 * s, cy - 220 * s, cx, cy - 230 * s); q.quadraticCurveTo(cx + 150 * s, cy - 220 * s, cx + 170 * s, cy + 140 * s); q.closePath(); }, PB.marigold, { seed: 110 });
     mshape(c, q => q.arc(cx, cy + 165 * s, 34 * s, 0, 7), PB.marigold, { seed: 111 }); for (const sx of [-1, 1]) for (let i = 0; i < 3; i++) { c.save(); c.strokeStyle = PB.ink; c.lineWidth = 5; c.beginPath(); c.arc(cx, cy - 20 * s, (230 + i * 40) * s, sx < 0 ? 3.4 : -0.25, sx < 0 ? 3.65 : 0); c.stroke(); c.restore(); } return; }
+  if (k === 'calendar' && SK.io) { const nd = /\b(\d+|five|eight) days\b/i.exec(v.desc), dmy = /\b(\d{1,2}) (JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)\w* (\d{4})/.exec(v.desc), wd = /\b(MON|TUE|WED|THU|FRI|SAT|SUN)\b/.exec(v.desc);
+    if (nd) { const n = { five: 5, eight: 8 }[nd[1].toLowerCase()] || +nd[1]; PROPS.calendar(c, cx, cy - 220 * s, { w: 320 * s, text: `${n}`, month: 'DAYS' });
+      if (/crossed out/i.test(v.desc)) { c.save(); c.strokeStyle = PB.coral; c.lineWidth = 12; c.beginPath(); c.moveTo(cx - 120 * s, cy - 80 * s); c.lineTo(cx + 120 * s, cy + 120 * s); c.moveTo(cx + 120 * s, cy - 80 * s); c.lineTo(cx - 120 * s, cy + 120 * s); c.stroke(); c.restore(); } return; }
+    if (dmy || wd) { PROPS.calendar(c, cx, cy - 220 * s, { w: 320 * s, text: dmy ? dmy[1] : wd[1], month: dmy ? `${wd ? wd[1] + ' · ' : ''}${dmy[2]} ${dmy[3]}` : 'DAY' }); return; } }
   if (k === 'calendar') { const m18 = /eighteen|\b18\b/i.test(v.desc), my = /(JANUARY|FEBRUARY|MARCH|APRIL|MAY|JUNE|JULY|AUGUST|SEPTEMBER|OCTOBER|NOVEMBER|DECEMBER) (\d{4})/.exec(v.desc), mo = /(LATE |EARLY )?(JANUARY|FEBRUARY|MARCH|APRIL|MAY|JUNE|JULY|AUGUST|SEPTEMBER|OCTOBER|NOVEMBER|DECEMBER)\b/.exec(v.desc);
   const SM = { JAN: 'JANUARY', FEB: 'FEBRUARY', MAR: 'MARCH', APR: 'APRIL', JUN: 'JUNE', JUL: 'JULY', AUG: 'AUGUST', SEP: 'SEPTEMBER', OCT: 'OCTOBER', NOV: 'NOVEMBER', DEC: 'DECEMBER' };
   if (/nine calendar pages/i.test(v.desc)) { ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP'].forEach((x, i) => { const bx = cx - 440 * s + i * 110 * s, by = cy - 120 * s + Math.abs(i - 4) * 18 * s; mshape(c, q => q.rect(bx - 48 * s, by - 70 * s, 96 * s, 130 * s), '#FFFFFF', { seed: 400 + i, lw: 3 }); mshape(c, q => q.rect(bx - 48 * s, by - 70 * s, 96 * s, 30 * s), PB.coral, { seed: 410 + i, lw: 2 }); mtext(c, x, bx, by + 20 * s, 30 * s, null); }); mtext(c, '2026', cx, cy + 150 * s, 60 * s, PB.coral); SKW.push('JAN', 'SEP 2026'); return; }
@@ -146,7 +171,7 @@ function skDrawProp(c, k, cx, cy, w, h, v, t) { let s = Math.min(w / 900, h / 60
   if (k === 'race') { c.save(); c.strokeStyle = PB.ink; c.lineWidth = 10; c.setLineDash([40, 22]); c.beginPath(); c.moveTo(cx - 400 * s, cy + 150 * s); c.lineTo(cx + 400 * s, cy + 150 * s); c.stroke(); c.restore(); mtext(c, 'START', cx, cy + 240 * s, 70 * s, PB.coral);
     PROPS.flag ? PROPS.flag(c, cx + 340 * s, cy + 150 * s, 260 * s, { col: PB.coral }) : 0; mtext(c, 'AI RACE', cx, cy - 60 * s, 90 * s, PB.marigold); return; }
   if (k === 'padlock' && /door/i.test(v.desc)) { PROPS.door(c, cx - 170 * s, cy - 300 * s, 340 * s, 600 * s, {}); PROPS.padlock(c, cx + 110 * s, cy + 20 * s, { s: 2.2 * s }); return; }
-  if (k === 'chat' || k === 'padlock') { PROPS.laptop(c, cx, cy + 170 * s, { w: 560 * s }); if (/CLAUDE|chatbot/i.test(v.desc + v.phrase)) skM(c, 'CLAUDE', cx, cy - 250 * s, 64 * s, PB.teal);
+  if (k === 'chat' || k === 'padlock') { PROPS.laptop(c, cx, cy + 170 * s, { w: 560 * s }); if (SK.io) { if (/chat/i.test(v.desc)) skM(c, 'CHATGPT', cx, cy - 250 * s, 64 * s, PB.teal); } else if (/CLAUDE|chatbot/i.test(v.desc + v.phrase)) skM(c, 'CLAUDE', cx, cy - 250 * s, 64 * s, PB.teal);
     if (/stack of books/i.test(v.desc)) for (let i = 0; i < 8; i++) mshape(c, q => q.rect(cx + 330 * s + (i % 2) * 8 * s, cy + 140 * s - i * 50 * s, 170 * s, 46 * s), [PB.teal, PB.coral, PB.marigold, PB.lavender][i % 4], { seed: 380 + i, lw: 3 });
     if (/glows red/i.test(v.desc)) { c.save(); c.strokeStyle = 'rgba(216,64,47,0.6)'; c.lineWidth = 26; c.strokeRect(cx - 300 * s, cy - 210 * s, 600 * s, 370 * s); c.restore(); }
     const qt = (/"([^"]+)"/.exec(v.desc) || [])[1]; if (qt) skM(c, qt, cx, cy - 250 * s, 64 * s, PB.coral);
@@ -169,8 +194,8 @@ function skDrawProp(c, k, cx, cy, w, h, v, t) { let s = Math.min(w / 900, h / 60
     else if (ck) skM(c, 'TESTS', cx + 250 * s, cy - 180 * s, 50 * s, PB.coral); return; }
   if (k === 'peek') { skCard(c, cx - 380 * s, cy - 230 * s, cx + 380 * s, cy + 230 * s, '#2E3550', 140); for (let i = 0; i < 4; i++) mshape(c, q => q.rect(cx - 300 * s + i * 160 * s, cy - 60 * s, 90 * s, 200 * s), '#4C5578', { seed: 141 + i }); mtext(c, 'LAB · NIGHT', cx, cy - 140 * s, 56 * s, PB.marigold); return; }
   if (k === 'button') { mshape(c, q => q.rect(cx - 260 * s, cy + 90 * s, 520 * s, 120 * s), '#8A8A92', { seed: 260 });
-    const off = /goes out|off/i.test(v.desc); mshape(c, q => { q.moveTo(cx - 200 * s, cy + 92 * s); q.quadraticCurveTo(cx, cy - 190 * s, cx + 200 * s, cy + 92 * s); q.closePath(); }, off ? '#7E8C82' : PB.mint, { seed: 261 });
-    skM(c, 'RELEASE', cx, cy + 172 * s, 56 * s, PB.white);
+    const off = /goes out|off/i.test(v.desc); mshape(c, q => { q.moveTo(cx - 200 * s, cy + 92 * s); q.quadraticCurveTo(cx, cy - 190 * s, cx + 200 * s, cy + 92 * s); q.closePath(); }, off ? '#7E8C82' : SK.io && /\bred\b/i.test(v.desc) ? PB.coral : PB.mint, { seed: 261 });
+    if (!(SK.io && /\bred\b/i.test(v.desc))) skM(c, 'RELEASE', cx, cy + 172 * s, 56 * s, PB.white);
     if (/hand/i.test(v.desc)) mshape(c, q => { q.ellipse(cx + 20 * s, cy - 75 * s, 120 * s, 46 * s, -0.12, 0, 7); }, '#F3C9A4', { seed: 262 }); mshape(c, q => q.rect(cx + 70 * s, cy - 340 * s, 80 * s, 250 * s), '#5A7FA8', { seed: 263 }); return; }
   if (k === 'pistol') { c.save(); c.translate(cx - 120 * s, cy + 40 * s); mshape(c, q => { q.rect(-160 * s, -50 * s, 300 * s, 70 * s); }, '#4A4A57', { seed: 270 }); mshape(c, q => { q.moveTo(-150 * s, 20 * s); q.lineTo(-80 * s, 20 * s); q.lineTo(-110 * s, 170 * s); q.lineTo(-190 * s, 160 * s); q.closePath(); }, '#6B4E3D', { seed: 271 }); c.restore();
     for (let i = 0; i < 4; i++) mshape(c, q => q.arc(cx + 110 * s + i * 70 * s, cy - 10 * s - i * 40 * s, (40 + i * 18) * s, 0, 7), '#EDEDED', { seed: 272 + i, lw: 3 });
@@ -228,6 +253,9 @@ function skDrawProp(c, k, cx, cy, w, h, v, t) { let s = Math.min(w / 900, h / 60
     if (/goes in|rolls out/i.test(v.desc)) { mtext(c, 'IN ▶', cx - 245 * s, cy + 160 * s, 50 * s, PB.mint); mtext(c, '▶ OUT', cx + 170 * s, cy + 160 * s, 50 * s, PB.mint); } return; }
   if (k === 'invoice') { skCard(c, cx - 300 * s, cy - 280 * s, cx + 300 * s, cy + 280 * s, '#FFFFFF', 480); mtext(c, 'BILL', cx, cy - 200 * s, 56 * s, null);
     const bd = [v, ...SK.views.filter(x => x.shot === v.shot && x.t0 < v.t0).reverse()].map(x => (/a bill: ([^;]+)/.exec(x.desc) || [])[1]).find(Boolean), parts = (bd || '').split('·').map(x => x.trim()).filter(Boolean); parts.forEach((x, i) => skM(c, x, cx, cy - 80 * s + i * 90 * s, (i ? 50 : 64) * s, i ? null : PB.coral));
+    if (SK.io && !parts.length) { const sv = [v, ...SK.views.filter(x => x.shot === v.shot && x.t0 < v.t0).reverse()].map(x => x.desc), fig = sv.map(x => (/"([^"]*\$[^"]+)"/.exec(x) || [])[1]).find(Boolean), tag = sv.map(x => (/tag stapled to the bill: "([^"]+)"/.exec(x) || [])[1]).find(Boolean);   // vid5+: the bill's own figure
+      if (fig) { skText(c, fig, cx, cy - 60 * s, 48 * s, { maxW: 520 * s, fill: PB.coral }); SKW.push(fig.toUpperCase()); if (sv.some(x => /underlined twice/i.test(x))) for (let j = 0; j < 2; j++) { c.save(); c.strokeStyle = PB.coral; c.lineWidth = 6; c.beginPath(); c.moveTo(cx - 240 * s, cy + (10 + j * 22) * s); c.lineTo(cx + 240 * s, cy + (6 + j * 22) * s); c.stroke(); c.restore(); } }
+      if (tag) { c.save(); c.translate(cx + 200 * s, cy + 200 * s); c.rotate(0.12); skCard(c, -160 * s, -60 * s, 160 * s, 60 * s, '#FFF6D8', 481); skText(c, tag, 0, -10 * s, 28 * s, { maxW: 290 * s }); c.restore(); SKW.push(tag.toUpperCase()); } }
     if (/calendar years|years flip/i.test(v.desc)) { PROPS.calendar(c, cx + 300 * s, cy - 40 * s, { w: 200 * s, text: '4', month: 'YEARS' }); } return; }
   if (k === 'board') { const tw = 900 * s, ty = cy + 60 * s, nT = /until most/i.test(v.desc) ? 5 : /then a second/i.test(v.desc) ? 2 : 0;
     for (let i = 0; i < 7; i++) { const top = i < 3, x = top ? cx - 300 * s + i * 300 * s : i < 6 ? cx - 300 * s + (i - 3) * 300 * s : cx + tw / 2 + 70 * s, y = top ? ty - 110 * s : i < 6 ? ty + 150 * s : ty + 20 * s;
@@ -298,7 +326,7 @@ function skDrawProp(c, k, cx, cy, w, h, v, t) { let s = Math.min(w / 900, h / 60
   if (k === 'helmet') { mshape(c, q => q.rect(cx - 20 * s, cy + 130 * s, 40 * s, 120 * s), PT.woodDk, { seed: 820 }); mshape(c, q => { q.moveTo(cx - 170 * s, cy + 140 * s); q.lineTo(cx - 170 * s, cy - 60 * s); q.quadraticCurveTo(cx, cy - 280 * s, cx + 170 * s, cy - 60 * s); q.lineTo(cx + 170 * s, cy + 140 * s); q.closePath(); }, '#F2F2F5', { seed: 821 });
     const shut = /shut|stamp/i.test(v.desc); mshape(c, q => q.rect(cx - 130 * s, cy - (shut ? 40 : 120) * s, 260 * s, 50 * s), shut ? '#C9CED6' : '#2E2E36', { seed: 822 });
     if (/stamp/i.test(v.desc)) { const q2 = (/"([^"]+)"/.exec(v.desc) || [])[1] || ''; c.save(); c.translate(cx, cy + 40 * s); c.rotate(-0.15); c.strokeStyle = PB.coral; c.lineWidth = 9; c.strokeRect(-380 * s, -60 * s, 760 * s, 110 * s); c.restore(); skM(c, q2, cx, cy + 60 * s, 56 * s, PB.coral); } return; }
-  if (k === 'reply') { const q2 = (/"([^"]+)"/.exec(v.desc) || [])[1] || ''; skCard(c, cx - 420 * s, cy - 180 * s, cx + 420 * s, cy + 180 * s, '#FFFFFF', 830); mtext(c, 'ANTHROPIC REPLIES', cx, cy - 100 * s, 40 * s, '#8A8A92'); skText(c, q2, cx, cy, 54 * s, { maxW: 720 * s }); SKW.push(q2); return; }
+  if (k === 'reply') { const q2 = (/"([^"]+)"/.exec(v.desc) || [])[1] || ''; skCard(c, cx - 420 * s, cy - 180 * s, cx + 420 * s, cy + 180 * s, '#FFFFFF', 830); const q3 = SK.io ? q2 || v.tags[0] || '' : q2; mtext(c, SK.io ? 'OPENAI REPLIES' : 'ANTHROPIC REPLIES', cx, cy - 100 * s, 40 * s, '#8A8A92'); skText(c, q3, cx, cy, 54 * s, { maxW: 720 * s }); SKW.push(q3); return; }
   if (k === 'rows') { for (let r = 0; r < 5; r++) { const ry = cy + 200 * s - r * 80 * s, sc = 1 - r * 0.15; for (let i = 0; i < 16; i++) mshape(c, q => q.rect(cx - 520 * s * sc + i * 66 * s * sc, ry - 60 * s * sc, 56 * s * sc, 60 * s * sc), [PB.teal, PB.coral, PB.marigold, PB.lavender][(i + r) % 4], { seed: 840 + r * 16 + i, lw: 2 }); } return; }
   if (k === 'filing') { skCard(c, cx - 300 * s, cy - 290 * s, cx + 300 * s, cy + 290 * s, '#FFFFFF', 850); mtext(c, 'COURT FILING', cx, cy - 220 * s, 44 * s, null); for (let i = 0; i < 8; i++) { if (i === 3 || i === 4) { c.save(); c.globalAlpha = 0.7; c.fillStyle = '#FFE36E'; c.fillRect(cx - 250 * s, cy - 160 * s + i * 52 * s - 10 * s, 500 * s, 32 * s); c.restore(); }
       mshape(c, q => q.rect(cx - 240 * s, cy - 160 * s + i * 52 * s, 480 * s, 12 * s), '#9AA6B8', { seed: 851 + i, line: false }); } return; }
@@ -429,6 +457,48 @@ function skDrawProp(c, k, cx, cy, w, h, v, t) { let s = Math.min(w / 900, h / 60
   if (k === 'title') return;
   skFallback(c, cx, cy, w, h, v); }
 // a view the kit can't draw: a labelled box and a stick figure
+// vid5+ drawings (SKIO keys); true = drawn
+function skIoProp(c, k, cx, cy, w, h, s, v, t) { const tag = v.tags[0] || '', q = (/"([^"]+)"/.exec(v.desc) || [])[1];
+  if (k === 'enterkey') { const kw = 520 * s, kh = 300 * s; mshape(c, p => p.rect(cx - kw / 2, cy - kh / 2 + 30 * s, kw, kh), '#B9BCC6', { seed: 2001 }); mshape(c, p => p.rect(cx - kw / 2 + 24 * s, cy - kh / 2, kw - 48 * s, kh - 50 * s), '#FFFFFF', { seed: 2002 });
+    mtext(c, 'ENTER ↵', cx, cy + 10 * s, 84 * s, null); SKW.push('ENTER'); if (/spark/i.test(v.desc)) for (let i = 0; i < 6; i++) { const a = i / 6 * 6.28; c.save(); c.strokeStyle = PB.marigold; c.lineWidth = 8; c.beginPath(); c.moveTo(cx + Math.cos(a) * 320 * s, cy + Math.sin(a) * 220 * s); c.lineTo(cx + Math.cos(a) * 400 * s, cy + Math.sin(a) * 280 * s); c.stroke(); c.restore(); }
+    if (/chat box|keyboard/i.test(v.desc)) { skCard(c, cx - 300 * s, cy - 420 * s, cx + 300 * s, cy - 230 * s, '#FFFFFF', 2003); for (let i = 0; i < 3; i++) mshape(c, p => p.rect(cx - 250 * s, cy - 390 * s + i * 50 * s, (420 - i * 90) * s, 16 * s), PT.mint, { seed: 2004 + i, line: false }); }
+    const tap = v.t0 + 0.55;   // 7 Dec: "the mitten taps it; one chat bubble pops up" (open_enter)
+    if (/mitten taps|taps it\b|taps the key/i.test(v.desc)) { const dn = t < tap ? E(since(t, v.t0 + 0.1, 0.45)) : 1 - E(since(t, tap + 0.9, 0.4)), mx = cx + 90 * s, my = cy - kh / 2 - 30 * s - (1 - dn) * 520 * s;
+      if (dn > 0.02) { mshape(c, p => p.rect(mx - 50 * s, -40, 100 * s, my + 40), '#3A3D4A', { seed: 2006 }); mshape(c, p => p.ellipse(mx, my + 10 * s, 70 * s, 58 * s, 0, 0, 7), '#3A3D4A', { seed: 2007 }); }
+      if (t >= tap && t < tap + 0.35) { c.save(); c.strokeStyle = PB.ink; c.lineWidth = 6; c.beginPath(); for (const a of [-2.4, -1.57, -0.7]) { c.moveTo(mx + Math.cos(a) * 110 * s, my + Math.sin(a) * 90 * s); c.lineTo(mx + Math.cos(a) * 150 * s, my + Math.sin(a) * 125 * s); } c.stroke(); c.restore(); } }
+    if (/chat bubble pops/i.test(v.desc)) skChatBubble(c, t, tap + 0.2, cx + 330 * s, cy - 330 * s, 1.0 * s, null); return true; }
+  if (k === 'coinbag') { PROPS.moneyBag(c, cx, cy + 220 * s, { s: 3.2 * s, seed: 353 }); return true; }
+  if (k === 'jar') { const jw = 380 * s, jh = 480 * s, x0 = cx - jw / 2, y0 = cy - jh / 2 + 20 * s; mshape(c, p => p.rect(x0, y0, jw, jh), '#E4F2F5', { seed: 2010 }); mshape(c, p => p.rect(x0 - 16 * s, y0 - 46 * s, jw + 32 * s, 50 * s), '#8A8A92', { seed: 2011 });
+    const fill = /barely|thin trickle|trickle/i.test(v.desc) ? 0.12 : 0.3; mshape(c, p => p.rect(x0 + 10 * s, y0 + jh * (1 - fill), jw - 20 * s, jh * fill - 8 * s), PB.marigold, { seed: 2012 });
+    if (/trickle|coins/i.test(v.desc)) for (let i = 0; i < 4; i++) mshape(c, p => p.arc(cx + (i % 2 ? 14 : -10) * s, y0 - 150 * s + i * 52 * s, 20 * s, 0, 7), PB.marigold, { seed: 2013 + i });
+    const sv = SK.views.filter(x => x.shot === v.shot).map(x => x.desc), lab = (/\$[\d.]+[MBT]? TARGET/.exec(v.desc) || /labelled (\$[\d.]+[MBT]?)/.exec(v.desc) || [])[0]?.replace(/^labelled /, '') || sv.map(d => (/\$[\d.]+[MBT]? TARGET/.exec(d) || [])[0]).find(Boolean) || sv.map(d => (/labelled (\$[\d.]+[MBT]?)/.exec(d) || [])[1]).find(Boolean) || '';
+    if (lab) { skCard(c, cx - 150 * s, y0 + 120 * s, cx + 150 * s, y0 + 220 * s, '#FFFFFF', 2017); const cross = /crossed out|new \$20B|\$20B label/i.test(v.desc), lt = lab;
+      mtext(c, lt, cx, y0 + 188 * s, 52 * s, null); SKW.push(lt.toUpperCase()); if (cross) { c.save(); c.strokeStyle = PB.coral; c.lineWidth = 9; c.beginPath(); c.moveTo(cx - 120 * s, y0 + 200 * s); c.lineTo(cx + 120 * s, y0 + 140 * s); c.stroke(); c.restore(); mtext(c, '$20B', cx, y0 + 100 * s, 64 * s, PB.coral); SKW.push('$20B'); } }
+    return true; }
+  if (k === 'tag5') { const tx = (q || tag || (/\$[\d.]+\s?[MBT]?\b/.exec(v.desc) || [])[0] || '$ ?').replace(/^a (giant )?price tag:?\s*/i, ''), cl = /cloud/i.test(v.desc);
+    if (cl) mshape(c, p => { for (const [dx, dy, r] of [[-110, 0, 100], [0, -50, 120], [110, 0, 100]]) { p.moveTo(cx - 200 * s + (dx + r) * s, cy - 120 * s + dy * s); p.arc(cx - 200 * s + dx * s, cy - 120 * s + dy * s, r * s, 0, 7); } }, '#FFFFFF', { seed: 2020 });
+    const tx0 = cl ? cx - 60 * s : cx - 330 * s, ty = cl ? cy + 120 * s : cy; c.save(); c.strokeStyle = PB.ink; c.lineWidth = 4; c.beginPath(); c.moveTo(tx0 - 60 * s, ty - 150 * s); c.lineTo(tx0, ty); c.stroke(); c.restore();
+    mshape(c, p => { p.moveTo(tx0, ty); p.lineTo(tx0 + 90 * s, ty - 110 * s); p.lineTo(tx0 + 640 * s, ty - 110 * s); p.lineTo(tx0 + 640 * s, ty + 110 * s); p.lineTo(tx0 + 90 * s, ty + 110 * s); p.closePath(); }, '#FFF6D8', { seed: 2021 });
+    mshape(c, p => p.arc(tx0 + 70 * s, ty, 14 * s, 0, 7), '#FFFFFF', { seed: 2022 }); const shown = /flips/i.test(v.desc) ? (/flips:\s*(.*)$/.exec(v.desc) || [])[1] || tx : tx.split(',')[0];
+    const fs = Math.max(40, Math.min(76, 1000 / Math.max(1, shown.length))) * s; skText(c, shown, tx0 + 370 * s, ty + (shown.length > 16 ? -10 : 22) * s, fs, { maxW: 500 * s }); SKW.push(...v.tags.map(x => x.toUpperCase())); return true; }
+  if (k === 'chair5') { PROPS.chair(c, cx, cy + 230 * s, { s: 1.7 * s, seed: 2030 }); if (/2018/.test(v.desc)) mtext(c, '2018', cx, cy - 270 * s, 60 * s, PB.coral); return true; }
+  if (k === 'drawer5') { const dw = 620 * s, dh = 300 * s, x0 = cx - dw / 2, y0 = cy - dh / 2 + 40 * s; mshape(c, p => p.rect(x0 - 30 * s, y0 - 60 * s, dw + 60 * s, dh + 110 * s), PT.woodDk || '#8A5A3B', { seed: 2040 });
+    mshape(c, p => p.rect(x0, y0, dw, dh), '#C8925E', { seed: 2041 }); mshape(c, p => p.rect(cx - 90 * s, y0 + 50 * s, 180 * s, 30 * s), PB.ink, { seed: 2042 });
+    const lab = (/(?:marked|reads) ([A-Z0-9][A-Z0-9 -]*[A-Z0-9])/.exec(v.desc) || /\b(GPT-2)\b/.exec(v.desc) || [])[1] || (/GPT-2|disk|drawer lock|locked drawer|rattles/i.test(v.desc) ? 'GPT-2' : '');
+    if (lab && !/sign that reads/i.test(v.desc)) { skCard(c, cx - 170 * s, y0 + 150 * s, cx + 170 * s, y0 + 240 * s, '#FFFFFF', 2043); mtext(c, lab, cx, y0 + 212 * s, Math.min(54, 54 * 11 / lab.length) * s, null); SKW.push(lab.toUpperCase()); }
+    if (/lock|rattle/i.test(v.desc)) PROPS.padlock(c, cx + 230 * s, y0 + 120 * s, { s: 1.8 * s });
+    if (/rattle/i.test(v.desc)) for (const sx of [-1, 1]) { c.save(); c.strokeStyle = PB.ink; c.lineWidth = 6; c.beginPath(); for (let j = 0; j < 3; j++) { c.moveTo(cx + sx * (dw / 2 + 40 * s + j * 22 * s), y0 + 40 * s); c.lineTo(cx + sx * (dw / 2 + 40 * s + j * 22 * s), y0 + dh - 40 * s); } c.stroke(); c.restore(); }
+    if (/sign that reads ([A-Z]+)/.test(v.desc)) { const sg = /sign that reads ([A-Z]+)/.exec(v.desc)[1]; skCard(c, cx - 160 * s, y0 - 160 * s, cx + 160 * s, y0 + 10 * s, '#FFFFFF', 2044); mtext(c, sg, cx, y0 - 50 * s, 90 * s, PB.coral); SKW.push(sg); }
+    if (/disk/i.test(v.desc)) mshape(c, p => p.arc(cx - 200 * s, y0 - 110 * s, 50 * s, 0, 7), PT.mint, { seed: 2045 }); return true; }
+  if (k === 'mailbox5') { PROPS.mailbox(c, cx, cy + 260 * s, { s: 3.6 * s, seed: 2050 }); if (/post card|pops out/i.test(v.desc)) skCard(c, cx - 140 * s, cy - 300 * s, cx + 140 * s, cy - 150 * s, '#FFFFFF', 2051); return true; }
+  if (k === 'gavel5') { PROPS.gavel(c, cx, cy, { s: 5 * s, seed: 2060 }); c.save(); c.strokeStyle = PB.ink; c.lineWidth = 5; c.setLineDash([14, 12]); c.beginPath(); c.moveTo(cx, cy + 90 * s); c.lineTo(cx, cy + 260 * s); c.stroke(); c.restore(); return true; }
+  if (k === 'reveal') { const red = /^red marker|back of the card/i.test(v.desc), tx = q || (/:\s*(.*)$/.exec(v.desc) || [])[1] || tag; const x1 = Math.min(cx + 460 * s, 1460), x0 = cx === 960 ? x1 - 920 * s : Math.max(x1 - 920 * s, cx - 260 * s);   // clear of the host when he is on the page
+    skCard(c, x0, cy - 200 * s, x1, cy + 120 * s, '#FFFDF6', 2070); if (red) { c.save(); c.strokeStyle = '#8A8A92'; c.lineWidth = 4; c.beginPath(); c.moveTo(x0 + 60 * s, cy - 140 * s); c.lineTo(x1 - 60 * s, cy - 140 * s); c.stroke(); c.restore(); }
+    skText(c, tx.replace(/ in red$/i, ''), (x0 + x1) / 2, cy - 40 * s, 60 * s * Math.min(1, 26 / Math.max(14, tx.length)) * 1.4, { maxW: x1 - x0 - 100 * s, fill: red ? PB.coral : null }); SKW.push(tx.toUpperCase(), ...v.tags.map(x => x.toUpperCase())); return true; }
+  if (k === 'pagecorner') { const px = cx + 300 * s, py = cy + 200 * s; mshape(c, p => { p.moveTo(px, py - 260 * s); p.lineTo(px - 260 * s, py); p.lineTo(px, py); p.closePath(); }, '#E9E1CF', { seed: 2080 });
+    mshape(c, p => { p.moveTo(px, py - 260 * s); p.quadraticCurveTo(px - 60 * s, py - 60 * s, px - 260 * s, py); p.lineTo(px - 200 * s, py - 150 * s); p.closePath(); }, '#FFFDF6', { seed: 2081 });
+    c.save(); c.strokeStyle = PB.ink; c.lineWidth = 6; c.beginPath(); c.moveTo(px - 320 * s, py - 80 * s); c.quadraticCurveTo(px - 380 * s, py - 200 * s, px - 300 * s, py - 280 * s); c.stroke(); c.restore(); return true; }
+  return false; }
 function skFallback(c, cx, cy, w, h, v) { skCard(c, cx - w * 0.42, cy - h * 0.38, cx + w * 0.42, cy + h * 0.38, '#FFFDF6', 150);
   const words = v.desc.replace(/^(the|a|an)\s+/i, '').split(/[;:,]/)[0]; skText(c, words.toUpperCase(), cx + w * 0.08, cy - h * 0.12, 46, { maxW: w * 0.55 });
   const fx = cx - w * 0.3, fy = cy + h * 0.28; c.save(); c.strokeStyle = PB.ink; c.lineWidth = 7; c.lineCap = 'round'; c.beginPath(); c.arc(fx, fy - 190, 30, 0, 7);
@@ -437,6 +507,7 @@ function skFallback(c, cx, cy, w, h, v) { skCard(c, cx - w * 0.42, cy - h * 0.38
 // ---------- people ----------
 function skPeople(c, v, who, xs, y, Hh, t) { who.forEach((p, i) => { const k = skPal(v, p, i), a = skLast(SK.acts, t + 0.01, x => x.who.toLowerCase() === p.name.split(' ')[0].toLowerCase());
   castFig(c, k, { x: xs[i], y, H: Hh, f: xs[i] > 960 ? -1 : 1, look: 0.5, faceless: p.faceless || undefined, expr: a && EXPR[a.emotion] ? a.emotion : 'smirk', pose: a && POSE[a.pose] ? a.pose : 'hang', pose2: a && POSE[a.pose] ? a.pose : 'hang', pb: 1 }, 500 + i, 0);
+  if (p.label && SK.io) SKW.push(p.label.toUpperCase(), ...p.name.toUpperCase().split(' '));   // vid5+: the person's own label is the tag: never twice
   if (p.label) swipeLabel(c, 1, 0, xs[i] + Hh * 0.2, y - Hh * 0.78, p.label, { size: Math.round(Hh * 0.075), col: PB.marigold, alpha: 0.75, seed: 160 + i });
   if (v.carry) carryBox(c, xs[i], y, xs[i] > 960 ? -1 : 1, Hh); }); }
 function skSpread(n, x0 = 330, x1 = 1590) { return n === 1 ? [960] : n === 2 ? [740, 1180] : Array.from({ length: n }, (_, i) => lerp(x0, x1, i / (n - 1))); }
@@ -451,6 +522,7 @@ function skPlaceO(v) { const d = v.desc, o = {};
     const tm = ds.map(x => /morning/i.test(x) ? 'morning' : /grey daylight/i.test(x) ? 'grey' : /at night/i.test(x) ? 'night' : '').filter(Boolean).slice(-1)[0]; if (tm) o.time = tm;
     const bd = ds.map(x => (/board flips(?: to|:) ~?([\d.]+)/i.exec(x) || [])[1]).filter(Boolean).slice(-1)[0]; if (bd) o.board = bd;
     if (ds.some(x => /sticker slaps/i.test(x))) { o.sticker = '$83'; if (ds.some(x => /peels/i.test(x))) o.peel = 0.6; } }
+  if (v.place === 'bank' && SK.io) { const sg = SK.views.filter(x => x.shot === v.shot && x.t0 <= v.t0 + 0.01).map(x => (/\bsign ([A-Z][A-Z-]*[A-Z])\b/.exec(x.desc) || [])[1]).filter(Boolean).pop(); if (sg) o.name = sg; }   // 7 Dec
   return { ...o, ...(v.over.placeO || {}) }; }
 function skFrame(c, t) { const v = skView(t), who = skWho(v), prop = skProp(v), hs = skHost(t), kind = v.over.frame || v.kind; SKW = []; SKV = v; SKPPL = []; v.carry = prop === 'boxes' && who.length > 0;
   const page = v.place === 'page' || v.place === 'clue' || !v.place;
@@ -475,8 +547,10 @@ function skFrame(c, t) { const v = skView(t), who = skWho(v), prop = skProp(v), 
     return; }
   // a kit place
   if (kind === 'wide' && (!v.over.prop || ['board', 'truck', 'racks', 'rope', 'stacks', 'rows', 'coder', 'planes', 'towers', 'runners', 'drawer', 'whitehouse', 'pen', 'alarm', 'yearbars', 'protest', 'ballot'].includes(v.over.prop))) { const n = who.length, Hh = n >= 5 ? 360 : 430, xs = skSpread(n); SKPPL = xs.map(x => [x, 915 - Hh]);
-    if (skPlaceO(v).taped) SKW.push((skPlaceO(v).sign || 'BANKRUPT').toUpperCase());   // the sign the place draws is not tagged again
-    drawPlace(c, v.place, t, { life: false, ...skPlaceO(v) }, { near: q => skPeople(q, v, who, xs, 915, Hh, t) }); if (prop === 'cash') skDrawProp(c, 'cash', 960, 420, 1300, 560, v, t); if (['board', 'truck', 'racks', 'rope', 'stacks', 'rows', 'coder', 'planes', 'towers', 'runners', 'drawer', 'whitehouse', 'pen', 'alarm', 'yearbars', 'protest', 'ballot'].includes(prop)) skDrawProp(c, prop, 960, 660, 1300, 560, v, t); return; }
+    if (skPlaceO(v).taped) SKW.push((skPlaceO(v).sign || 'BANKRUPT').toUpperCase()); if (v.place === 'bank' && skPlaceO(v).name) SKW.push(skPlaceO(v).name.toUpperCase());   // the sign the place draws is not tagged again
+    drawPlace(c, v.place, t, { life: false, ...skPlaceO(v) }, { near: q => skPeople(q, v, who, xs, 915, Hh, t) }); if (prop === 'cash') skDrawProp(c, 'cash', 960, 420, 1300, 560, v, t); if (['board', 'truck', 'racks', 'rope', 'stacks', 'rows', 'coder', 'planes', 'towers', 'runners', 'drawer', 'whitehouse', 'pen', 'alarm', 'yearbars', 'protest', 'ballot'].includes(prop)) skDrawProp(c, prop, 960, 660, 1300, 560, v, t);
+    else if (SK.io && prop && (SKIO2K.has(prop) || SKIO.some(x => x[0] === prop) || prop === 'pie')) skDrawProp(c, prop, 960, 600, 1150, 620, v, t);   // vid5+: the key object over the wide place
+    return; }
   const panel = prop && !['door', 'boxes', 'whiteboard', 'sign'].includes(prop) || (prop && !who.length);
   if (panel && (!who.length || kind === 'insert')) { drawPlace(c, v.place, t, { life: false, ...skPlaceO(v) }, {}); c.save(); c.globalAlpha = 0.55; c.fillStyle = PB.paper; c.fillRect(0, 0, W, H); c.restore();
     skDrawProp(c, prop, 960, 560, 1300, 760, v, t); return; }
@@ -495,37 +569,216 @@ function skOverlay(c, t) { const v = skView(t), hs = skHost(t), page = v.place =
     if (hs.where.startsWith('popin')) { const L = hs.where.endsWith('left'); skDrawHost(c, t, hs.where, L ? 230 : 1690, 1230, 760, L ? 1 : -1); }
     else if (hs.where === 'guide') { const R = hs.x !== 'left'; skDrawHost(c, t, 'guide', R ? 1660 : 260, 1000, 520, R ? -1 : 1); }
     else if (hs.where === 'note') skDrawHost(c, t, 'note', 1730, 1150, 520, -1); }
+  if (SK.io && !page && (hs.where === 'set' || (hs.where === 'off' && /\bthe host\b/i.test(v.desc)))) skDrawHost(c, t, 'guide', 1690, 1000, 520, -1);   // right side: clear of the burn meter   // vid5+: the host in a re-staged place
   // tags written in the view's text
   const mk = SK.marks.filter(m => m.t < v.t1 && m.t >= v.t0 - 0.01 && !(v.place === 'clue' && /box \d/i.test(m.value))), mtexts = mk.map(m => (m.text || '').toUpperCase()).filter(Boolean);
   const seen = [...mtexts, ...SKW], tags = v.tags.filter((s, i, A) => s !== 'TV' && !seen.some(w => w.includes(s.toUpperCase()) || s.toUpperCase().includes(w)) && !A.some((o, j) => j !== i && o.length > s.length && o.includes(s)));
-  tags.slice(0, 4).forEach((s, i) => swipeLabel(c, t, v.t0 + 0.1 + i * 0.15, 130, 250 + i * 86, s.length > 34 ? s.slice(0, 33) + '…' : s, { size: 46, col: PB.lavender, seed: 200 + i }));
+  tags.slice(0, 4).forEach((s, i) => { let size = 46; if (SK.io) { c.save(); c.font = `${size}px "Marker Felt"`; const tw = c.measureText(s).width; c.restore(); if (tw > 1240) size = Math.max(26, size * 1240 / tw); }   // vid5+: whole tag, shrunk to fit left of the ledger card
+    swipeLabel(c, t, v.t0 + 0.1 + i * 0.15, 130, 250 + i * 86, SK.io ? s : s.length > 34 ? s.slice(0, 33) + '…' : s, { size, col: PB.lavender, seed: 200 + i }); });
   // marks: quoted words big at their word; the others as a short pen note
   let row = 0; mk.forEach((m, i) => { if (t < m.t) return;
     if (/^count heads/i.test(m.value) && SKPPL.length) { SKPPL.forEach(([x, y], j) => writeOn(c, t, m.t + j * 0.18, `${j + 1}`, x, y - 30, 64, PB.coral, { seed: 240 + j })); return; }
     const note = /margin note/i.test(m.value) || hs.where === 'note';
     const txt = m.text || m.value.replace(/^(doodle|draw|write|tag|circle|count heads|margin note)[:\s]*/i, '').split(';')[0];
-    if (!txt) return; const big = !!m.text; let size = big ? 64 : 40, x = note ? 1340 : 960; const y = (note ? 640 : 160) + row * (big ? 84 : 56);
+    if (!txt) return; const big = !!m.text;
+    if (SK.io && !big && !note) { if (/^circle/i.test(m.value)) skRing(c, 960, 540, 330, 120); else if (/^underline/i.test(m.value)) { c.save(); c.strokeStyle = PB.coral; c.lineWidth = 8; c.beginPath(); c.moveTo(700, 640); c.lineTo(1220, 632); c.stroke(); c.restore(); } return; }   /* vid5+: a gesture, never the direction's words */
+    let size = big ? 64 : 40, x = note ? 1340 : 960; const y = (note ? 640 : 160) + row * (big ? 84 : 56);
     if (SK.io && !note) { c.save(); c.font = `${size}px "Marker Felt"`; const mw = c.measureText((big ? '' : '✎ ') + txt).width; c.restore(); if (mw > 1380) size *= 1380 / mw; x = Math.max(60 + Math.min(mw, 1380) / 2, Math.min(960, 1470 - Math.min(mw, 1380) / 2)); }   // clear of the ledger card
     if (note) { skCard(c, 1080, y - 70, 1880, y + 30, '#FFF6D8', 210 + i); }
     writeOn(c, t, m.t, (big ? '' : '✎ ') + txt, x, y, size, big ? PB.coral : null, { rate: 40, seed: 220 + i }); row++; });
   // cards: the title (caps) as a banner, a quote as a card
-  for (const cd of SK.cards) { const sv = SK.views.filter(x => x.shot === cd.shot && skProp(x) !== 'reply'), tv = sv.filter(x => /quote|title|card/i.test(x.desc) || skProp(x) === 'quote'), on = tv.length ? tv : sv.slice(-1);
+  for (const cd of SK.cards) { if (skAbsorbed(cd)) continue; let sv = SK.views.filter(x => x.shot === cd.shot && skProp(x) !== 'reply' && !(SK.io && SKNOCARD.has(skProp(x)))); if (!sv.length) sv = SK.views.filter(x => x.shot === cd.shot && skProp(x) !== 'reply'); const tv = sv.filter(x => /quote|title|card/i.test(x.desc) || skProp(x) === 'quote'), on = tv.length ? tv : sv.slice(-1);
     if (!on.includes(v) || skProp(v) === 'quote') continue; const t0 = Math.max(cd.t, v.t0);
-    if (/^"/.test(cd.text)) { skCard(c, 360, 640, 1560, 960, '#FFFDF6', 230); skText(c, cd.text, 960, 730, 52, { maxW: 1100 }); }
+    if (/^"/.test(cd.text) && SK.io && skProp(v)) { skCard(c, 400, 828, 1520, 1012, '#FFFDF6', 230); skText(c, cd.text, 960, 885, 36, { maxW: 1060 }); }   // vid5+: a low strip, clear of the view's object
+    else if (/^"/.test(cd.text)) { skCard(c, 360, 640, 1560, 960, '#FFFDF6', 230); skText(c, cd.text, 960, 730, 52, { maxW: 1100 }); }
+    else if (SK.io) { c.save(); c.font = '84px "Marker Felt"'; const tw = c.measureText(cd.text).width; c.restore();   // clear of the ledger card (x < 1470)
+      if (tw > 2600) { const p = E(since(t, t0, 0.25)); if (p > 0) { c.save(); c.globalAlpha = p; skCard(c, 60, 250, 1460, 440, '#FFF6D8', 231); skText(c, cd.text, 760, 325, 50, { maxW: 1320 }); c.restore(); } }   // a long line: a wrapped card, not a banner
+      else { const k = 1410 / 1800; c.save(); c.translate(60 * (1 - k), 230 * (1 - k)); c.scale(k, k); banner(c, t, t0, 230, cd.text, { size: Math.min(84, 84 * 1660 / tw), h: 150 }); c.restore(); } }
     else banner(c, t, t0, 230, cd.text, { size: 84, h: 150 }); }
   // the chapter title (@turn), 3 s
   for (const tu of SK.turns) if (t >= tu.t && t < tu.t + 3) { const lb = SK.ledgerBig && tu.t + 3 > SK.ledgerBig.at && (SK.ledgerBig.back == null || tu.t < SK.ledgerBig.back);   // above the big ledger
     banner(c, t, tu.t, lb ? 50 : 540, tu.title, lb ? { size: 50, h: 82, col: PB.mint } : { size: 90, h: 160, col: PB.mint }); }
   // the burn meter (vid5 gag): bottom-left corner from its click-on; bolted to a podium in the scene; hidden while a close-up shows it big
-  if (SK.burn) { const B = SK.burn, closeM = skProp(v) === 'burnview' && skClose(v);
-    if (!closeM) burnMeter(c, t, B);
-    if (inWin(t, B.bolted) && !closeM && !page) { mshape(c, q => q.rect(740, 780, 440, 236), '#B9805A', { seed: 1650, dx: 5, dy: 4, lw: 4 }); burnMeter(c, t, B, { scene: true, x: 795, y: 975, s: 1, bolts: true }); }
-    (SK.meterTags || []).forEach((m, i) => { if (t >= m.t && t < m.t1) swipeLabel(c, t, m.t, 40, 812, m.text, { size: 30, col: PB.lavender, seed: 1660 + i }); }); }
+  if (SK.burn) { const B = SK.burn, closeM = skProp(v) === 'burnview' && skClose(v), sl = skSlide(t, B.show, B.on);   // 7 Dec: only on its @gag shots
+    if (sl != null) { c.save(); c.translate(-(B.big != null && t >= B.big ? 1100 : 560) * sl, 0);
+      if (!closeM) burnMeter(c, t, B);
+      (SK.meterTags || []).forEach((m, i) => { if (t >= m.t && t < m.t1) swipeLabel(c, t, m.t, 40, 812, m.text, { size: 30, col: PB.lavender, seed: 1660 + i }); }); c.restore(); }
+    if (inWin(t, B.bolted) && !closeM && !page) { mshape(c, q => q.rect(740, 780, 440, 236), '#B9805A', { seed: 1650, dx: 5, dy: 4, lw: 4 }); burnMeter(c, t, B, { scene: true, x: 795, y: 975, s: 1, bolts: true }); } }
   // the ledger counter. vid5+ (RAISED / SPEND): every entry with its time (earlier acts' at -1e9), the PROMISED strip, big at end_cash
   const ce = SK.counter.filter(e => e.v && e.v !== '(empty)');
-  if (SK.io) { ledger(c, t, ce, { mode: 'io', promised: SK.promised || [], big: SK.ledgerBig });
-    (SK.ledgerNotes || []).forEach((m, i) => { if (t >= m.t && t < m.t1) writeOn(c, t, m.t, m.text, W - 30, 320, 30, null, { align: 'right', ink: LIO.pencil, rate: 40, seed: 1670 + i }); }); }
+  if (SK.io) { const ls = skSlide(t, SK.ledgerShow);   // 7 Dec: only around its @counter moves (sketch.py money() ledgerShow)
+    if (ls != null) { c.save(); c.translate(720 * ls, 0); ledger(c, t, ce, { mode: 'io', promised: SK.promised || [], big: SK.ledgerBig });
+      (SK.ledgerNotes || []).forEach((m, i) => { if (t >= m.t && t < m.t1) writeOn(c, t, m.t, m.text, W - 30, 320, 30, null, { align: 'right', ink: LIO.pencil, rate: 40, seed: 1670 + i }); }); c.restore(); } }
   else if (ce.length && t >= ce[0].t) ledger(c, t, [{ t: -1, v: ce[0].v }, ...ce.slice(1)]);
   // the note line: what the finished view will show (plain words, no codes)
   c.save(); c.globalAlpha = 0.82; c.fillStyle = PB.paper; c.fillRect(0, 1018, W, 62); c.restore();
   c.save(); c.font = '30px "Avenir Next"'; c.fillStyle = '#6B6B72'; c.textAlign = 'left'; let d = v.desc; while (c.measureText(d).width > 1800 && d.length > 10) d = d.slice(0, -2); c.fillText(d === v.desc ? d : d + '…', 60, 1058); c.restore(); }
+
+// ---------- vid5+ (6 Dec, owner: "Fix the sketch tool to draw the missing props"): the key object of every RAISED / SPEND view ----------
+// Only when SK.io (older sketches never see these). Checked after SKIO, before SKPROPS. Drawn in a 900 × 600 design box (s = scale).
+const SKIO2 = [['email5', /screenshot of an old email/i], ['invoice', /bill unrolls|on the bill|stapled to the bill/i], ['robot5', /\brobot\b(?! brain)/i], ['chatflock', /chat windows (pour|crowd)|tiny chat windows/i], ['tvchat', /TV screen|chat window hops/i], ['stamp5', /stamp lands/i], ['researcher5', /researcher/i], ['replypost', /post card with a big question mark/i], ['post5', /blog post card/i], ['newspaper', /^the headline [A-Z]/], ['gavel5', /lifts her gavel/i], ['race5', /race track/i], ['post5', /giant post|big pinned post|big post|big 2024 post|faded post|message-board wall/i], ['replypost', /reply post/i],
+  ['email5', /pinned email|printed emails?|old email|email on/i], ['booth5', /teller booth|the booth|booth's window|lid labelled|lid keeps/i], ['globe5', /\bglobe\b/i],
+  ['car5', /electric car/i], ['graph5', /traffic graph|price line falls|line falls/i], ['filing5', /filing page/i], ['exams5', /exam papers?|gold stars/i],
+  ['photo5', /doodled photo/i], ['poster5', /HYPE poster/i], ['coin5', /small coin|coin rolls/i], ['hand5', /a hand reaches|hand presses/i],
+  ['plate5', /name plates?/i], ['blankcard', /blank card/i], ['badges5', /\bbadges?\b/i], ['letter5', /\bletter\b|signatures|count keeps climbing/i],
+  ['lights5', /lights? (flick|click)|lights? go(es|ing)? out|light going out/i], ['doors5', /three doors/i], ['screenpost', /wall screens?/i],
+  ['slip5', /withdrawal slip|return slips?/i], ['sign5', /\bsign swings\b|STARGATE sign/i], ['sheds5', /\bsheds\b/i], ['cranes5', /\bcranes?\b/i],
+  ['bird5', /\bbird\b/i], ['onecard', /one-word card/i], ['blueprint5', /blueprint/i], ['key5', /\bbig key\b|key labelled/i],
+  ['box5', /box labelled GPT|GPT-5 box|tagline banner/i], ['dinner5', /dinner table/i], ['racks5', /row of racks|rows? of racks/i],
+  ['billboard5', /billboard/i], ['lectern5', /lectern|lecture stage|the big screen jumps|foot of the big screen/i], ['easel5', /\beasel\b|chart's top number/i],
+  ['jury5', /jury box/i], ['glass5', /glass test box|crack in the glass|doodle (squeezes|slips)/i], ['cable5', /\bcables?\b/i],
+  ['building5', /building marked/i], ['namecard5', /name card on/i], ['sticky5', /sticky notes?/i], ['piggy5', /piggy bank/i],
+  ['crowd5', /everyone on the pavement|people walk past|line of figures|traders grab/i], ['pie', /three-slice pie|\bslice\b/i]];
+const SKIO2K = new Set(SKIO2.map(x => x[0]).filter(k => !['stamp', 'pie', 'newspaper', 'gavel5', 'invoice'].includes(k)));
+const SKNOCARD = new Set(['race5', 'post5', 'replypost', 'blankcard', 'onecard', 'slip5', 'sticky5', 'namecard5', 'email5', 'plate5', 'screenpost', 'letter5']);   // never under the shot's quote card
+function skAbsorbed(cd) { return SK.io && SK.views.some(x => x.shot === cd.shot && ((skProp(x) === 'post5' && /blog/i.test(cd.text)) || (skProp(x) === 'email5' && /email/i.test(cd.text)))); }   // the quote is written inside the post / email, word for word
+const skCardOf = (v, re) => (SK.cards.find(x => x.shot === v.shot && re.test(x.text)) || {}).text;
+function skCaps(v) { const m = /\b([A-Z][A-Z0-9'’.&-]+(?:[ ·:-]+[A-Z0-9'’.&-]+)*)\b/.exec(v.desc.replace(/\b(GPT-\d\w*|AI|X)\b/g, '')); return m ? m[1] : ''; }
+function skStick(c, x, y, h, o = {}) { const col = o.col || PB.ink; c.save(); c.strokeStyle = col; c.lineWidth = Math.max(3, h / 30); c.lineCap = 'round';
+  c.beginPath(); c.arc(x, y - h * 0.86, h * 0.12, 0, 7); c.moveTo(x, y - h * 0.74); c.lineTo(x, y - h * 0.32);
+  if (o.headGrab) { c.moveTo(x, y - h * 0.62); c.lineTo(x - h * 0.16, y - h * 0.9); c.moveTo(x, y - h * 0.62); c.lineTo(x + h * 0.16, y - h * 0.9); }
+  else { c.moveTo(x, y - h * 0.62); c.lineTo(x - h * 0.18, y - h * 0.44); c.moveTo(x, y - h * 0.62); c.lineTo(x + h * 0.18, y - h * 0.48); }
+  c.moveTo(x, y - h * 0.32); c.lineTo(x - h * 0.14, y); c.moveTo(x, y - h * 0.32); c.lineTo(x + h * 0.14, y); c.stroke(); c.restore();
+  if (o.phone) { mshape(c, q => q.rect(x + h * 0.15, y - h * 0.6, h * 0.09, h * 0.14), PB.slate, { seed: 3990, line: false }); if (o.bubble) { skCard(c, x - h * 0.05, y - h * 1.32, x + h * 0.42, y - h * 1.08, '#FFFFFF', 3991); mshape(c, q => q.rect(x + h * 0.02, y - h * 1.22, h * 0.3, h * 0.04), PT.mint, { seed: 3992, line: false }); } }
+  if (o.case) mshape(c, q => q.rect(x + h * 0.16, y - h * 0.48, h * 0.2, h * 0.14), '#8A5A3B', { seed: 3993 }); }
+function skLines(c, x, y, w, n, gap, col = '#C9C9CF', seed = 3900) { for (let i = 0; i < n; i++) mshape(c, q => q.rect(x, y + i * gap, w * (i === n - 1 ? 0.6 : 1), gap * 0.32), col, { seed: seed + i, line: false }); }
+// 7 Dec (owner: "Show only on beats"): where a counter stands in its show windows W ([[t0, t1], ...]): 0 = on, 1 = off-screen,
+// null = not drawn. Slides in over 0.5 s from t0 (not when t0 is its own click-on `noIn`), away over 0.45 s after t1. No W: always on.
+function skSlide(t, W, noIn = -1e9) { if (!W) return 0;
+  for (const [a, b] of W) { if (t < a || t > b + 0.45) continue; const i = a <= noIn + 0.1 ? 0 : 1 - E(since(t, a, 0.5)), o = t > b ? E(since(t, b, 0.45)) : 0; return Math.max(i, o); }
+  return null; }
+// 7 Dec: a doodled chat bubble (white rounded card, tail bottom-left, three grey text lines) that pops in at t0; label in teal on top
+function skChatBubble(c, t, t0, x, y, s, label) { popIn(c, t, t0, x, y, cc => { const w = 340 * s, h = 190 * s;
+  mshape(cc, q => { q.roundRect(-w / 2, -h / 2, w, h, 40 * s); q.moveTo(-w / 2 + 60 * s, h / 2 - 2); q.lineTo(-w / 2 + 20 * s, h / 2 + 60 * s); q.lineTo(-w / 2 + 120 * s, h / 2 - 2); }, '#FFFFFF', { seed: 2090, dx: 4, dy: 3 });
+  cc.save(); cc.fillStyle = '#FFFFFF'; cc.fillRect(-w / 2 + 64 * s, h / 2 - 14 * s, 52 * s, 12 * s); cc.restore();
+  for (let i = 0; i < 3; i++) mshape(cc, q => q.rect(-w / 2 + 40 * s, -h / 2 + (label ? 92 : 46) * s + i * 30 * s, (w - 80 * s) * (1 - i * 0.22), 13 * s), PT.mint, { seed: 2091 + i, line: false });
+  if (label) mtext(cc, label, 0, -h / 2 + 62 * s, 46 * s, PB.teal, { seed: 2095 }); }); if (label) SKW.push(label.toUpperCase()); }
+function skRing(c, x, y, rx, ry) { c.save(); c.strokeStyle = PB.coral; c.lineWidth = 7; c.beginPath(); c.ellipse(x, y, rx, ry, -0.05, 0.2, 6.9); c.stroke(); c.restore(); }
+function skIo2Prop(c, k, cx, cy, w, h, s, v, t) { if (!SKIO2K.has(k)) return false;
+  const d = v.desc, q = (/"([^"]+)"/.exec(d) || [])[1], caps = skCaps(v), shotD = SK.views.filter(x => x.shot === v.shot).map(x => x.desc).join(' ; ');
+  const dt = Math.max(0, t - v.t0); c.save(); c.translate(cx, cy); c.scale(s, s);
+  const T = (x, y, str, size, fill, o) => { mtext(c, str, x, y, size, fill === undefined ? null : fill, o); SKW.push(String(str).toUpperCase()); };
+  const post = (x, y, pw, ph, seed, head, faded) => { c.save(); if (faded) c.globalAlpha = 0.45; skCard(c, x, y, x + pw, y + ph, '#FFFFFF', seed); mshape(c, p => p.arc(x + 44, y + 44, 24, 0, 7), PT.mint, { seed: seed + 1 });
+    if (head) mtext(c, head, x + 84, y + 56, Math.min(40, 40 * 22 / Math.max(10, head.length)), null, { align: 'left' }); skLines(c, x + 30, y + 100, pw - 60, Math.max(1, Math.floor((ph - 120) / 34)), 34, '#D2D2D8', seed + 2); c.restore(); };
+  if (k === 'post5') {
+    if (/faded|2018/i.test(d) || /over the small one/i.test(d)) post(-430, 40, 360, 220, 3010, '2018: A QUIET GOODBYE', true);
+    if (!/^the message-board wall; low down/i.test(d) || /giant/i.test(d)) { const hd = /blog post card/i.test(d) ? 'OPENAI BLOG · 2018' : (v.tags.find(x => /2024|OPENAI/.test(x)) || 'OPENAI · 2024').replace(/'S ACCOUNT/, ''); post(-300, -270, 640, 470, 3020, hd);
+      const n = 1200 + Math.floor((v.t0 - (SK.views.find(x => x.shot === v.shot) || v).t0 + dt) * 900); mtext(c, '▲', 290, -200, 44, PB.coral); mtext(c, n.toLocaleString('en-US'), 290, -150, 30, null);
+      if (/pin/i.test(shotD)) { mshape(c, p => p.arc(20, -270, 22, 0, 7), PB.coral, { seed: 3025 }); }
+      if (/bullet/i.test(d) || v.t0 > (SK.views.find(x => /bullet/i.test(x.desc) && x.shot === v.shot) || { t0: 1e9 }).t0) { const items = ((/:\s*([A-Z ,]+)$/.exec((SK.views.find(x => /bullet/i.test(x.desc) && x.shot === v.shot) || v).desc) || [])[1] || 'EQUITY, BOARD, CEO').split(/,\s*/);
+        items.forEach((it, i) => { const y = -90 + i * 80; mtext(c, '☐', -230, y, 44, null); if (!/bullet/i.test(d) || dt > 0.35 + i * 0.5) mtext(c, '✓', -226, y - 4, 54, PB.coral); T(-170, y, it, 44, null, { align: 'left' }); }); }
+      else { const bq = skCardOf(v, /blog/i); if (bq) { mshape(c, p => p.rect(-270, -160, 580, 300), '#FFFFFF', { seed: 3027, line: false }); skText(c, bq, 20, -100, 40, { maxW: 540 }); SKW.push(bq.toUpperCase()); } } }
+    c.restore(); return true; }
+  if (k === 'robot5') { const x = -100 + Math.min(1, dt / 1.2) * 200; if (/door/i.test(d)) { mshape(c, p => p.rect(200, -260, 180, 500), PB.coral, { seed: 3600 }); } mshape(c, p => p.rect(x - 90, -120, 180, 200), '#B9BCC6', { seed: 3601 }); mshape(c, p => p.rect(x - 70, -260, 140, 120), '#B9BCC6', { seed: 3602 });
+    mtext(c, '• •', x, -190, 40, null); c.save(); c.strokeStyle = PB.ink; c.lineWidth = 8; c.beginPath(); c.moveTo(x - 40, 80); c.lineTo(x - 60, 220); c.moveTo(x + 40, 80); c.lineTo(x + 60, 220); c.moveTo(x - 90, -80); c.lineTo(x - 150, 20); c.moveTo(x + 90, -80); c.lineTo(x + 150, 20); c.moveTo(x, -260); c.lineTo(x, -300); c.stroke(); c.restore();
+    if (/walks into|bumps/i.test(d) && dt > 1) mtext(c, '✶ BONK', 230, -280, 50, PB.coral); c.restore(); return true; }
+  if (k === 'chatflock') { const n = Math.min(12, 3 + Math.floor(dt * 6)); for (let i = 0; i < n; i++) { const x = -400 + (i * 173) % 800, y = -240 + Math.floor(i * 173 / 800) * 150 + (i % 2) * 30; skCard(c, x, y, x + 150, y + 90, '#FFFFFF', 3610 + i); mshape(c, p => p.rect(x + 18, y + 24, 110, 12), PT.mint, { seed: 3630 + i, line: false }); mshape(c, p => p.rect(x + 18, y + 50, 70, 12), PB.lavender, { seed: 3650 + i, line: false }); }
+    const sg = (/signs?:? ([A-Z][A-Z ]+[A-Z])/.exec(d) || [])[1]; if (sg) { PROPS.placard(c, 0, 250, { w: 380, h: 110, seed: 3670 }); T(0, 220, sg, 44, null); } if (/rocket/i.test(shotD)) mtext(c, '🚀', 380, -220, 90, null); c.restore(); return true; }
+  if (k === 'tvchat') { PROPS.screen(c, -330, -240, 660, 380, { seed: 3680 }); skCard(c, -150, -150, 150, 30, '#FFFFFF', 3681); mshape(c, p => p.rect(-120, -110, 220, 18), PT.mint, { seed: 3682, line: false }); mshape(c, p => p.rect(-120, -70, 150, 18), PB.lavender, { seed: 3683, line: false }); T(0, 230, 'CHATGPT', 50, null); c.restore(); return true; }
+  if (k === 'stamp5') { const word = (/stamp lands:? ([A-Z]+)/.exec(d) || [])[1] || (/confirm/i.test(d) ? 'CONFIRMED' : 'STAMPED'), sl = Math.min(1, dt / 0.3); skCard(c, -340, -200, 340, 200, '#FFFFFF', 3690); skLines(c, -290, -150, 580, 3, 40, '#D2D2D8', 3691);
+    c.save(); c.translate(60, 60); c.rotate(-0.12); c.scale(1.6 - sl * 0.6, 1.6 - sl * 0.6); c.strokeStyle = PB.coral; c.lineWidth = 8; c.strokeRect(-220, -60, 440, 120); mtext(c, word, 0, 22, 70, PB.coral); c.restore(); SKW.push(word); c.restore(); return true; }
+  if (k === 'researcher5') { skStick(c, -150, 260, 420, {}); mshape(c, p => p.rect(-60, 60, 380, 40), '#C8925E', { seed: 3700 }); const glow = /glow/i.test(d) || /disk/i.test(d); if (glow) { c.save(); c.globalAlpha = 0.3; c.fillStyle = PT.mint; c.beginPath(); c.arc(150, 0, 90, 0, 7); c.fill(); c.restore(); mshape(c, p => p.arc(150, 0, 55, 0, 7), PT.mint, { seed: 3701 }); T(150, 12, 'GPT-2', 30, null); }
+    if (/ribbon|text/i.test(d)) { mshape(c, p => { p.moveTo(-420, -250); p.quadraticCurveTo(0, -330, 420, -230); p.lineTo(420, -190); p.quadraticCurveTo(0, -290, -420, -210); p.closePath(); }, '#FFF6D8', { seed: 3702 }); skLines(c, -360, -258, 700, 1, 20, '#8A8A92', 3703); } c.restore(); return true; }
+  if (k === 'replypost') { post(-300, -240, 600, 300, 3030, /ELON|MUSK/.test(v.tags.join(' ') + d) || /race|reply post/i.test(d) ? 'MUSK: ?' : 'POST'); mtext(c, '?', 0, 30, 150, PB.coral); c.restore(); return true; }
+  if (k === 'race5') { if (/reply post/i.test(d)) post(-420, -290, 840, 110, 3035, 'REPLY'); c.save(); c.strokeStyle = PB.ink; c.lineWidth = 6; c.setLineDash([22, 14]); c.beginPath(); c.ellipse(0, 90, 400, 170, 0, 0, 7); c.stroke(); c.setLineDash([]); c.beginPath(); c.ellipse(0, 90, 300, 100, 0, 0, 7); c.stroke(); c.restore();
+    const mv = Math.min(1, dt / 1.5) * 180; PROPS.car(c, -260 + mv, 230, { s: 0.7, col: PB.teal, seed: 3036 }); T(-260 + mv, 150, 'MUSK', 36, null); PROPS.car(c, 160, 245, { s: 1.15, col: PB.coral, seed: 3037 }); T(160, 120, 'G', 64, null); c.restore(); return true; }
+  if (k === 'email5') { if (/fanned/i.test(d)) for (let i = 0; i < 2; i++) { c.save(); c.rotate(-0.12 + i * 0.24); skCard(c, -280, -250, 280, 210, '#F7F7F7', 3040 + i); c.restore(); }
+    skCard(c, -300, -260, 300, 230, '#FFFFFF', 3045); mtext(c, 'From: Elon Musk', -260, -200, 34, null, { align: 'left' }); mtext(c, 'Feb 2018', 260, -200, 26, '#8A8A92', { align: 'right' }); skLines(c, -260, -150, 520, 3, 40, '#D2D2D8', 3046);
+    const eq = skCardOf(v, /email/i), cc = /cash cow/i.test(shotD + ' ' + (eq || ''));   /* 7 Dec: the words can be in the quote only */ if (eq) { skText(c, eq, 0, -40, 36, { maxW: 520 }); SKW.push(eq.toUpperCase()); if (cc && /circle/i.test(shotD)) skRing(c, 0, -20, 290, 70); } else if (cc) { T(0, 20, '…attach to Tesla as its cash cow', 34, null); if (/circle/i.test(shotD)) skRing(c, 0, 8, 290, 46); } skLines(c, -260, 80, 520, 3, 40, '#D2D2D8', 3049); c.restore(); return true; }
+  if (k === 'booth5') { const lid = /lid/i.test(shotD) && v.t0 >= (SK.views.find(x => x.shot === v.shot && /lid/i.test(x.desc)) || { t0: 1e9 }).t0 - 0.01, tall = /tall|stretch/i.test(d);
+    mshape(c, p => p.rect(-150, -60, 300, 320), '#C8925E', { seed: 3050 }); mshape(c, p => p.rect(-100, -10, 200, 120), '#E4F2F5', { seed: 3051 }); T(0, -90, 'CAPPED-PROFIT', 40, PB.coral);
+    if (lid) { const lh = tall ? 90 + Math.min(1, dt / 2) * 170 : 70; mshape(c, p => p.rect(-120, -130 - lh, 240, lh), '#8A8A92', { seed: 3052 }); T(0, -130 - lh / 2 + 14, '100x', 48, '#FFFFFF'); }
+    if (/investors|queue/i.test(shotD) && v.t0 >= (SK.views.find(x => x.shot === v.shot && /investors|queue/i.test(x.desc)) || { t0: 1e9 }).t0 - 0.01) for (let i = 0; i < 3; i++) skStick(c, 250 + i * 70, 260, 200, { case: true });
+    if (/NON-PROFIT/.test(d) && v.place !== 'bank') T(0, -250, 'NON-PROFIT', 54, null); c.restore(); return true; }   // 7 Dec: in the bank hall NON-PROFIT is the hall's sign
+  if (k === 'globe5') { mshape(c, p => p.arc(0, 0, 210, 0, 7), '#BFE0F0', { seed: 3060 }); c.save(); c.strokeStyle = PB.ink; c.lineWidth = 4; c.beginPath(); c.ellipse(0, 0, 90, 210, 0, 0, 7); c.moveTo(-210, 0); c.lineTo(210, 0); c.stroke(); c.restore();
+    mshape(c, p => { p.moveTo(0, 60); p.bezierCurveTo(-90, -10, -40, -90, 0, -40); p.bezierCurveTo(40, -90, 90, -10, 0, 60); }, PB.coral, { seed: 3061 }); c.restore(); return true; }
+  if (k === 'car5') { PROPS.car(c, 0, 200, { s: 2.3, col: PB.teal, seed: 3070 }); mshape(c, p => { for (const [x, y, r] of [[-50, -70, 50], [10, -95, 58], [70, -70, 48]]) { p.moveTo(x + r, y); p.arc(x, y, r, 0, 7); } }, '#F4B6C2', { seed: 3071 }); T(10, -70, 'AI', 44, null); c.restore(); return true; }
+  if (k === 'graph5') { PROPS.screen(c, -400, -250, 800, 460, { seed: 3080 }); c.save(); c.strokeStyle = PB.ink; c.lineWidth = 4; c.beginPath(); c.moveTo(-340, -200); c.lineTo(-340, 160); c.lineTo(340, 160); c.stroke(); c.restore();
+    const fall = /falls|cliff/i.test(d), p = Math.min(1, dt / 1.2); c.save(); c.strokeStyle = fall ? PB.coral : PB.mint; c.lineWidth = 10; c.lineJoin = 'round'; c.beginPath();
+    if (fall) { c.moveTo(-320, -150); c.lineTo(-100, -120); c.lineTo(80, -140); c.lineTo(80 + p * 300, -140 + p * 380); } else { c.moveTo(-320, 140); c.lineTo(-180, 90); c.lineTo(-40, 40); c.lineTo(100, -60); c.lineTo(300, -170); } c.stroke(); c.restore();
+    if (/question/i.test(d)) mtext(c, '?', 380, -60, 140, PB.coral); c.restore(); return true; }
+  if (k === 'filing5') { skCard(c, -280, -290, 280, 290, '#FFFFFF', 3090); skLines(c, -230, -230, 460, 4, 40, '#D2D2D8', 3091); const tx = q || (v.tags[0] || ''); if (tx) { T(0, 10, tx, 56, null); c.save(); c.strokeStyle = PB.coral; c.lineWidth = 8; c.beginPath(); c.moveTo(-190, 32); c.lineTo(190, 28); c.stroke(); c.restore(); } skLines(c, -230, 90, 460, 4, 40, '#D2D2D8', 3095); c.restore(); return true; }
+  if (k === 'exams5') { const stars = /stars?/i.test(d); for (let i = 0; i < 3; i++) { const x = -330 + i * 230, y = -200 + (i % 2) * 30; c.save(); c.translate(x, y); c.rotate(-0.06 + i * 0.05); skCard(c, 0, 0, 200, 270, '#FFFFFF', 3100 + i); mtext(c, 'EXAM', 100, 50, 34, null); skLines(c, 24, 80, 152, 4, 36, '#D2D2D8', 3104 + i * 5);
+      if (stars && dt > 0.3 + i * 0.4) mtext(c, '★', 150, 250, 80, PB.marigold); c.restore(); } c.restore(); return true; }
+  if (k === 'photo5') { PROPS.screen(c, -420, -260, 840, 470, { seed: 3110 }); skCard(c, -370, -210, -40, 150, '#FFF6D8', 3111); mshape(c, p => { p.moveTo(-350, 130); p.lineTo(-250, 0); p.lineTo(-180, 70); p.lineTo(-120, 10); p.lineTo(-60, 130); p.closePath(); }, PT.mint, { seed: 3112 }); mshape(c, p => p.arc(-110, -120, 34, 0, 7), PB.marigold, { seed: 3113 });
+    skLines(c, 20, -170, 340, Math.min(6, 1 + Math.floor(dt * 3)), 50, PT.mint, 3114); c.restore(); return true; }
+  if (k === 'poster5') { mshape(c, p => p.rect(-320, -290, 640, 430), PB.marigold, { seed: 3120 }); T(0, -30, 'HYPE', 190, PB.coral); c.save(); c.strokeStyle = PB.ink; c.lineWidth = 6; c.beginPath(); c.moveTo(-450, 250); c.lineTo(450, 250); c.stroke(); c.restore();
+    if (/corner|bill/i.test(d)) mshape(c, p => { p.moveTo(320, 140); p.lineTo(220, 140); p.lineTo(320, 40); p.closePath(); }, '#FFFDF6', { seed: 3121 }); c.restore(); return true; }
+  if (k === 'coin5') { const x = -300 + Math.min(1, dt / 1.6) * 420; mshape(c, p => p.arc(x, 120, 70, 0, 7), PB.marigold, { seed: 3130 }); mtext(c, '$', x, 145, 76, null); c.save(); c.strokeStyle = PB.ink; c.lineWidth = 5; c.beginPath(); for (let i = 0; i < 3; i++) { c.moveTo(x - 110 - i * 30, 90 + i * 30); c.lineTo(x - 170 - i * 30, 90 + i * 30); } c.stroke(); c.restore(); c.restore(); return true; }
+  if (k === 'hand5') { mshape(c, p => p.rect(-200, 80, 400, 110), '#8A8A92', { seed: 3140 }); mshape(c, p => { p.moveTo(-150, 82); p.quadraticCurveTo(0, -160, 150, 82); p.closePath(); }, PB.coral, { seed: 3141 });
+    const hx = 420 - Math.min(1, dt / 1.2) * 260; mshape(c, p => { p.moveTo(hx + 300, -40); p.lineTo(hx + 40, -60); p.quadraticCurveTo(hx - 20, -40, hx + 40, -10); p.lineTo(hx + 300, 10); p.closePath(); }, '#F2D3B3', { seed: 3142 }); c.restore(); return true; }
+  if (k === 'plate5') { const n = /three/i.test(d) ? 3 : /plates are swept|name plates are/i.test(d) ? 4 : 1, nm = (/name plate ([A-Z][A-Z .·'-]+[A-Z])/.exec(d) || [])[1] || (/(\w+)'s name plate/.exec(d) || [])[1]?.toUpperCase() || '', box = /cardboard box/i.test(d), lift = /lifted/i.test(d) ? -Math.min(1, dt / 1) * 140 : 0;
+    c.save(); c.strokeStyle = PB.ink; c.lineWidth = 6; c.beginPath(); c.moveTo(-450, 160); c.lineTo(450, 160); c.stroke(); c.restore();
+    if (box) { PROPS.box(c, 0, 250, { s: 2.6, seed: 3150 }); if (q) { skCard(c, -330, -250, 330, -110, '#FFFFFF', 3151); skText(c, q, 0, -195, 34, { maxW: 600, fill: PB.coral }); SKW.push(q.toUpperCase()); } }
+    for (let i = 0; i < n; i++) { const x = (n === 1 ? 0 : -300 + i * (600 / (n - 1))), y = box ? 60 - (i % 2) * 30 : 150 + (n === 1 ? lift : 0); mshape(c, p => { p.moveTo(x - 140, y); p.lineTo(x - 110, y - 80); p.lineTo(x + 110, y - 80); p.lineTo(x + 140, y); p.closePath(); }, '#C9A227', { seed: 3155 + i });
+      const lab = n === 1 ? nm : n === 3 && !box ? ['TAYLOR', 'SUMMERS', "D'ANGELO"][i] : ''; if (lab) T(x, y - 28, lab.split('·')[0].trim(), Math.min(36, 36 * 12 / lab.split('·')[0].trim().length), null); }
+    if (lift) { c.save(); c.strokeStyle = PB.coral; c.lineWidth = 6; c.beginPath(); c.moveTo(220, 80); c.lineTo(220, -80); c.lineTo(190, -50); c.moveTo(220, -80); c.lineTo(250, -50); c.stroke(); c.restore(); } c.restore(); return true; }
+  if (k === 'blankcard') { skCard(c, -320, -200, 320, 160, '#FFFFFF', 3160); T(-260, -60, 'REASON:', 64, null, { align: 'left' }); c.save(); c.strokeStyle = '#8A8A92'; c.lineWidth = 4; c.setLineDash([16, 12]); c.beginPath(); c.moveTo(-260, 60); c.lineTo(260, 60); c.stroke(); c.restore();
+    if (/clock/i.test(d)) { mshape(c, p => p.arc(380, -180, 70, 0, 7), '#FFFFFF', { seed: 3161 }); const a = -1.57 + dt * 2; c.save(); c.strokeStyle = PB.ink; c.lineWidth = 6; c.beginPath(); c.moveTo(380, -180); c.lineTo(380 + Math.cos(a) * 55, -180 + Math.sin(a) * 55); c.stroke(); c.restore(); } c.restore(); return true; }
+  if (k === 'badges5') { const n = /pile|every desk/i.test(d) ? 9 : 2; for (let i = 0; i < n; i++) { const x = n === 2 ? -230 + i * 460 : -260 + (i % 3) * 230 + (i > 5 ? 30 : 0), y = n === 2 ? -60 : -200 + Math.floor(i / 3) * 140; c.save(); c.translate(x, y); c.rotate(n === 2 ? 0 : (i % 3 - 1) * 0.12);
+      skCard(c, -110, -70, 110, 90, '#FFFFFF', 3170 + i); mshape(c, p => p.rect(-110, -70, 220, 40), '#7FB3E6', { seed: 3180 + i, line: false }); mtext(c, 'MICROSOFT', 0, -40, 24, '#FFFFFF'); mshape(c, p => p.arc(-55, 30, 26, 0, 7), PT.cream, { seed: 3190 + i }); skLines(c, -15, 15, 100, 2, 30, '#D2D2D8', 3195 + i); c.restore(); } SKW.push('MICROSOFT'); c.restore(); return true; }
+  if (k === 'letter5') { const seals = /seals/i.test(d); if (seals) { PROPS.seal(c, -350, 20, 95, { seed: 3200, text: 'CA' }); PROPS.seal(c, 350, 20, 95, { seed: 3201, text: 'DE' }); }
+    skCard(c, -210, -290, 210, 290, '#FFFFFF', 3202); mtext(c, 'OPEN LETTER', 0, -240, 36, null); skLines(c, -170, -200, 340, 3, 34, '#D2D2D8', 3203);
+    if (/circled|key line/i.test(d)) skRing(c, 0, -165, 200, 40); const sig = /signatures|count|climbing/i.test(d), ns = sig ? Math.min(24, 6 + Math.floor(dt * 10)) : 4;
+    c.save(); c.strokeStyle = '#3B4A7A'; c.lineWidth = 3; for (let i = 0; i < ns; i++) { const x = -160 + (i % 4) * 85, y = -60 + Math.floor(i / 4) * 52; c.beginPath(); c.moveTo(x, y); c.bezierCurveTo(x + 15, y - 20, x + 30, y + 15, x + 60, y - 6); c.stroke(); } c.restore();
+    const num = (/\b(\d{3})\b/.exec(d) || [])[1]; if (num) T(330, -200, num + '+', 72, PB.coral); c.restore(); return true; }
+  if (k === 'lights5') { const desk = /desk lights/i.test(d), on = /\bon\b/i.test(d) && !/off/i.test(d), n = desk ? 3 : 6; if (!on) { c.save(); c.globalAlpha = 0.18 + Math.min(1, dt / 0.6) * 0.25; c.fillStyle = '#2B2B3A'; c.fillRect(-470, -320, 940, 640); c.restore(); }
+    for (let i = 0; i < n; i++) { const x = desk ? -300 + i * 300 : -375 + i * 150, lit = on ? dt > i * 0.25 : dt < 0.3; if (desk) { mshape(c, p => p.rect(x - 90, 120, 180, 30), '#C8925E', { seed: 3210 + i }); c.save(); c.strokeStyle = PB.ink; c.lineWidth = 6; c.beginPath(); c.moveTo(x - 40, 120); c.lineTo(x, 0); c.lineTo(x + 50, -30); c.stroke(); c.restore(); mshape(c, p => { p.moveTo(x + 20, -60); p.lineTo(x + 110, -40); p.lineTo(x + 70, 20); p.closePath(); }, lit ? PB.marigold : '#8A8A92', { seed: 3220 + i }); }
+      else { c.save(); c.strokeStyle = PB.ink; c.lineWidth = 3; c.beginPath(); c.moveTo(x, -320); c.lineTo(x, -230); c.stroke(); c.restore(); mshape(c, p => { p.moveTo(x - 50, -170); p.lineTo(x - 30, -230); p.lineTo(x + 30, -230); p.lineTo(x + 50, -170); p.closePath(); }, lit ? PB.marigold : '#8A8A92', { seed: 3230 + i });
+        if (lit) { c.save(); c.globalAlpha = 0.25; c.fillStyle = PB.marigold; c.beginPath(); c.moveTo(x - 45, -170); c.lineTo(x - 110, 280); c.lineTo(x + 110, 280); c.lineTo(x + 45, -170); c.fill(); c.restore(); } } } c.restore(); return true; }
+  if (k === 'doors5') { for (let i = 0; i < 3; i++) { const x = -300 + i * 300, op = Math.min(1, Math.max(0, (dt - i * 0.4) / 0.6)); mshape(c, p => p.rect(x - 90, -220, 180, 440), '#FFF6D8', { seed: 3240 + i }); mshape(c, p => p.rect(x - 90, -220, 180 * (1 - op * 0.75), 440), PB.coral, { seed: 3245 + i }); } c.restore(); return true; }
+  if (k === 'screenpost') { PROPS.screen(c, -380, -260, 760, 420, { seed: 3250 }); post(-250, -210, 500, 300, 3251, /tribute|farewell/i.test(d) ? 'GOODBYE, ILYA' : 'POST'); mtext(c, '♥', 200, 60, 50, PB.coral); c.restore(); return true; }
+  if (k === 'slip5') { if (/return slips/i.test(d)) { for (let i = 0; i < 3; i++) skStick(c, -300 + i * 110, 280, 220, { case: true }); skCard(c, 0, -120, 400, 60, '#FFF6D8', 3260); T(200, -60, 'RETURNS', 48, PB.mint); c.restore(); return true; }
+    skCard(c, -340, -190, 340, 190, '#FFF6D8', 3261); mtext(c, 'WITHDRAWAL', -300, -130, 40, '#8A8A92', { align: 'left' }); const lines = /more of/i.test(d) ? 4 : 2; c.save(); c.strokeStyle = PB.coral; c.lineWidth = 5; for (let i = 0; i < lines; i++) { const y = -60 + i * 52, wv = Math.min(1, (dt - i * 0.3) / 0.6); if (wv <= 0) continue; c.beginPath(); for (let x = -300; x < -300 + 560 * wv; x += 20) c.lineTo(x, y + (x / 20 % 2 ? -8 : 8)); c.stroke(); } c.restore(); c.restore(); return true; }
+  if (k === 'sign5') { const word = (/\b([A-Z]{4,})\b/.exec(d) || [])[1] || 'SIGN', sw = Math.min(1, dt / 0.5); c.save(); c.translate(0, -60); c.rotate((1 - sw) * -0.5); skCard(c, -360, -110, 360, 90, '#FFFFFF', 3270); T(0, 20, word, 110, PB.coral); c.restore();
+    c.save(); c.strokeStyle = PB.ink; c.lineWidth = 8; c.beginPath(); c.moveTo(-300, 30); c.lineTo(-300, 300); c.moveTo(300, 30); c.lineTo(300, 300); c.stroke(); c.restore(); c.restore(); return true; }
+  if (k === 'sheds5') { for (let r = 0; r < 3; r++) for (let i = 0; i < 4 + r; i++) { const sc = 1 - r * 0.25, x = -380 + i * (760 / (3 + r)), y = 220 - r * 150; mshape(c, p => p.rect(x - 70 * sc, y - 60 * sc, 140 * sc, 60 * sc), '#D8DDE6', { seed: 3280 + r * 10 + i }); mshape(c, p => { p.moveTo(x - 76 * sc, y - 60 * sc); p.lineTo(x, y - 95 * sc); p.lineTo(x + 76 * sc, y - 60 * sc); p.closePath(); }, '#8A8A92', { seed: 3300 + r * 10 + i }); } c.restore(); return true; }
+  if (k === 'cranes5') { mshape(c, p => p.rect(-460, 160, 920, 140), '#C9DFA6', { seed: 3310 }); c.save(); c.strokeStyle = PB.marigold; c.lineWidth = 10; for (let i = 0; i < 3; i++) { const x = -280 + i * 280; c.beginPath(); c.moveTo(x, 170); c.lineTo(x, -220); c.lineTo(x + 200, -220); c.moveTo(x, -220); c.lineTo(x - 70, -220); c.moveTo(x + 160, -220); c.lineTo(x + 160, -60); c.stroke(); } c.restore(); c.restore(); return true; }
+  if (k === 'bird5') { const p = Math.min(1, dt / 1.0); c.save(); c.globalAlpha = 1 - p * 0.7; mshape(c, q => { q.ellipse(-180, 0, 120, 80, 0, 0, 7); }, '#7FB3E6', { seed: 3320 }); mshape(c, q => { q.moveTo(-120, -20); q.lineTo(-40, -50); q.lineTo(-110, 20); q.closePath(); }, PB.marigold, { seed: 3321 }); c.restore();
+    if (p > 0.3) T(220, 70, 'X', 220 * p, null); c.restore(); return true; }
+  if (k === 'onecard') { const cd = SK.cards.find(x => x.shot === v.shot && x.text.replace(/["“”.!]/g, '').trim().split(/\s+/).length <= 2), word = cd ? cd.text.replace(/["“”]/g, '').split(/[,]/)[0].trim() : (v.tags[0] || '!'); const sl = Math.min(1, dt / 0.25);
+    c.save(); c.scale(0.6 + sl * 0.4, 0.6 + sl * 0.4); c.rotate(-0.05); skCard(c, -330, -140, 330, 140, '#FFFFFF', 3330); T(0, 30, word, Math.min(120, 1400 / Math.max(4, word.length)), PB.coral); c.restore(); c.restore(); return true; }
+  if (k === 'blueprint5') { const f = Math.min(1, dt / 1.2); mshape(c, p => p.rect(-380 + f * 190, -240, 760 * (1 - f * 0.5), 480), '#3D6FB6', { seed: 3340 }); c.save(); c.strokeStyle = '#FFFFFF'; c.lineWidth = 2; c.globalAlpha = 0.6; for (let i = 0; i < 8; i++) { c.beginPath(); c.moveTo(-380 + f * 190 + i * 95 * (1 - f * 0.5), -240); c.lineTo(-380 + f * 190 + i * 95 * (1 - f * 0.5), 240); c.stroke(); } c.restore(); T(0, 20, 'FOR-PROFIT', 70 * (1 - f * 0.4), '#FFFFFF'); c.restore(); return true; }
+  if (k === 'key5') { c.save(); c.strokeStyle = PB.ink; c.lineWidth = 8; c.beginPath(); c.moveTo(-20, -280); c.lineTo(-20, -230); c.arc(0, -230, 20, 3.14, 0, true); c.stroke(); c.restore(); mshape(c, p => p.arc(0, -130, 80, 0, 7), PB.marigold, { seed: 3350 }); mshape(c, p => p.arc(0, -130, 30, 0, 7), PB.paper, { seed: 3351 });
+    mshape(c, p => { p.rect(-18, -55, 36, 300); p.rect(18, 160, 60, 26); p.rect(18, 210, 46, 26); }, PB.marigold, { seed: 3352 }); skCard(c, 90, -60, 390, 40, '#FFFFFF', 3353); T(240, 5, caps || 'NON-PROFIT', 44, null); c.restore(); return true; }
+  if (k === 'box5') { mshape(c, p => p.rect(-120, 120, 240, 160), '#8A8A92', { seed: 3360 }); mshape(c, p => p.rect(-170, -150, 340, 270), '#FFFFFF', { seed: 3361 }); T(0, 0, 'GPT-5', 80, PB.coral);
+    if (/sheet is pulled/i.test(d)) { const f = Math.min(1, dt / 0.8); mshape(c, p => { p.moveTo(-190 + f * 380, -170); p.lineTo(190 + f * 300, -170); p.lineTo(220 + f * 300, 130); p.lineTo(-160 + f * 380, 130); p.closePath(); }, '#E9E1CF', { seed: 3362 }); }
+    if (/banner/i.test(d) || v.t0 > (SK.views.find(x => x.shot === v.shot && /banner/i.test(x.desc)) || { t0: 1e9 }).t0) { mshape(c, p => p.rect(-400, -270, 800, 90), PB.marigold, { seed: 3363 }); T(0, -210, 'SMARTEST · FASTEST · MOST USEFUL', 40, null); }
+    if (/dunce/i.test(d)) { mshape(c, p => { p.moveTo(-90, -150); p.lineTo(0, -380); p.lineTo(90, -150); p.closePath(); }, '#FFFDF6', { seed: 3364 }); T(0, -200, 'D', 60, PB.coral); } c.restore(); return true; }
+  if (k === 'dinner5') { mshape(c, p => p.ellipse(0, 120, 380, 110, 0, 0, 7), '#FFFFFF', { seed: 3370 }); for (const x of [-200, 200]) { mshape(c, p => p.ellipse(x, 110, 70, 26, 0, 0, 7), '#F4F1EA', { seed: 3371 + x }); }
+    mshape(c, p => { p.moveTo(-80, 90); p.lineTo(-60, 20); p.lineTo(60, 20); p.lineTo(80, 90); p.closePath(); }, '#FFF6D8', { seed: 3373 }); T(0, 70, 'ALTMAN', 30, null); c.restore(); return true; }
+  if (k === 'racks5') { const big = /far bigger|blazes|training/i.test(d); for (let i = 0; i < 2; i++) PROPS.serverRack(c, -420 + i * 110, -60, 100, 280, t, { seed: 3380 + i }); T(-310, 270, 'INFERENCE', 40, PB.mint);
+    if (/question goes in/i.test(d)) { mtext(c, '?', -470, 60, 60, PB.coral); mtext(c, '!', -170, 60, 60, PB.mint); }
+    if (big) { for (let i = 0; i < 5; i++) PROPS.serverRack(c, -60 + i * 100, -230, 92, 450, t, { seed: 3385 + i }); for (let i = 0; i < 5; i++) mshape(c, p => { const x = -14 + i * 100; p.moveTo(x - 30, -230); p.quadraticCurveTo(x, -330, x + 30, -230); p.closePath(); }, PB.coral, { seed: 3392 + i }); T(190, 270, 'TRAINING', 48, PB.coral);
+      if (/crane/i.test(d)) { c.save(); c.strokeStyle = PB.marigold; c.lineWidth = 8; c.beginPath(); c.moveTo(420, 220); c.lineTo(420, -300); c.lineTo(200, -300); c.stroke(); c.restore(); } } c.restore(); return true; }
+  if (k === 'billboard5') { c.save(); c.strokeStyle = PB.ink; c.lineWidth = 9; c.beginPath(); c.moveTo(-250, 110); c.lineTo(-250, 300); c.moveTo(250, 110); c.lineTo(250, 300); c.stroke(); c.restore(); skCard(c, -420, -260, 420, 120, '#FFFFFF', 3400);
+    const plans = (/plan cards?,? ([A-Z]+) and ([A-Z]+)|the ([A-Z]+) and ([A-Z]+) plan/.exec(d) || []).filter(Boolean).slice(1); if (plans.length) { plans.forEach((p, i) => { const x = -200 + i * 400; skCard(c, x - 150, -220, x + 150, 80, '#FFF6D8', 3401 + i); T(x, -90, p, 70, null); if (/sticker/i.test(d)) { mshape(c, q => q.arc(x + 100, 30, 46, 0, 7), PB.coral, { seed: 3405 + i }); mtext(c, 'AD', x + 100, 44, 36, '#FFFFFF'); } }); }
+    else { skLines(c, -360, -210, 720, 3, 48, PT.mint, 3410); mshape(c, q => q.rect(-360, -40, 720, 100), PB.marigold, { seed: 3415 }); T(0, 25, 'AD', 70, null); }
+    if (/people walk past/i.test(d)) for (let i = 0; i < 3; i++) skStick(c, -300 + i * 300, 300, 180, { phone: true }); c.restore(); return true; }
+  if (k === 'lectern5') { const yr26 = /2026|ads/i.test(d), slide = q || (/slide reads:?\s*(.*)$/i.exec(d) || [])[1] || (yr26 ? '' : 'ADS + AI: UNIQUELY UNSETTLING'); PROPS.screen(c, -440, -300, 880, 360, { seed: 3420 });
+    if (slide && !/foot of the big screen/i.test(d)) skText(c, slide, 0, -170, 44, { maxW: 780, fill: /red line/i.test(d) ? PB.coral : null }); else if (!/foot/i.test(d)) mtext(c, 'ADS + AI: "UNIQUELY UNSETTLING"', 0, -150, 40, null);
+    if (yr26) mtext(c, '2026', 360, -250, 40, PB.coral); if (/fills with ads/i.test(d)) for (let i = 0; i < 4; i++) mshape(c, p => p.rect(-400 + i * 200, -60, 170, 90), PB.marigold, { seed: 3425 + i });
+    if (/foot of the big screen/i.test(d)) { mshape(c, p => p.rect(-440, 0, 880, 60), PB.marigold, { seed: 3430 }); skText(c, q || 'ADVERTISING DOES NOT INFLUENCE THE ANSWERS', 0, 40, 30, { maxW: 860 }); if (q) SKW.push(q.toUpperCase()); }
+    PROPS.podium(c, 300, 300, { s: 0.8, seed: 3431 }); if (/students/i.test(d)) for (let i = 0; i < 7; i++) mshape(c, p => p.arc(-380 + i * 90, 260 + (i % 2) * 20, 30, 0, 7), PT.cream, { seed: 3432 + i }); c.restore(); return true; }
+  if (k === 'easel5') { c.save(); c.strokeStyle = '#8A5A3B'; c.lineWidth = 10; c.beginPath(); c.moveTo(-160, 300); c.lineTo(0, -280); c.lineTo(160, 300); c.moveTo(0, -280); c.lineTo(0, 300); c.stroke(); c.restore(); skCard(c, -260, -240, 260, 120, '#FFFFFF', 3440);
+    for (let i = 0; i < 3; i++) mshape(c, p => p.rect(-180 + i * 130, 80 - (i + 1) * 70, 90, (i + 1) * 70), [PT.mint, PB.marigold, PB.coral][i], { seed: 3441 + i }); const num = q || (/"([^"]+)"/.exec(shotD) || [])[1] || ''; if (num) T(0, -180, num, 46, null);
+    if (/circled/i.test(d)) skRing(c, 0, -195, 220, 44); c.restore(); return true; }
+  if (k === 'jury5') { mshape(c, p => p.rect(-400, 40, 800, 220), '#C8925E', { seed: 3450 }); for (let r = 0; r < 2; r++) for (let i = 0; i < 6; i++) mshape(c, p => p.arc(-320 + i * 128, -40 - r * 0 + (r ? -90 : 0), 44, 0, 7), [PT.cream, PT.sun, '#E8C3A0'][(i + r) % 3], { seed: 3455 + r * 6 + i }); c.restore(); return true; }
+  if (k === 'glass5') { c.save(); c.globalAlpha = 0.35; c.fillStyle = '#BFE0F0'; c.fillRect(-260, -230, 520, 460); c.restore(); c.save(); c.strokeStyle = PB.ink; c.lineWidth = 5; c.strokeRect(-260, -230, 520, 460); c.restore();
+    const out = /squeezes|slips/i.test(d) ? Math.min(1, dt / 1.2) : 0, blob = (x, y) => { c.save(); c.globalAlpha = 0.35; c.fillStyle = PB.marigold; c.beginPath(); c.arc(x, y, 70, 0, 7); c.fill(); c.restore(); mshape(c, p => p.arc(x, y, 40, 0, 7), PB.marigold, { seed: 3460 }); mtext(c, '• •', x, y + 6, 26, null); };
+    if (/crack|squeezes|slips/i.test(shotD) && v.t0 >= (SK.views.find(x => x.shot === v.shot && /crack/i.test(x.desc)) || { t0: 1e9 }).t0 - 0.01) { c.save(); c.strokeStyle = PB.ink; c.lineWidth = 6; c.beginPath(); c.moveTo(260, -160); c.lineTo(230, -90); c.lineTo(265, -30); c.lineTo(235, 40); c.stroke(); c.restore(); }
+    blob(60 + out * 300, -40); if (/second/i.test(d)) blob(-60 + out * 360, 90); if (/SANDBOX/.test(d)) T(0, 290, 'SANDBOX', 50, null); c.restore(); return true; }
+  if (k === 'cable5') { const tgt = (/box marked ([A-Z]+)/.exec(d) || [])[1]; c.save(); c.strokeStyle = PB.ink; c.lineWidth = 7; for (let i = 0; i < 2; i++) { c.beginPath(); c.moveTo(-440, -40 + i * 90); c.bezierCurveTo(-150, -200 + i * 200, 100, 180 - i * 120, 300, 0 + i * 40); c.stroke(); } c.restore();
+    if (tgt) { skCard(c, 260, -90, 450, 110, '#FFFFFF', 3470); T(355, 30, tgt, 40, null); } else for (let i = 0; i < 2; i++) PROPS.serverRack(c, 280 + i * 90, -160, 80, 300, t, { seed: 3471 + i });
+    const p = (dt * 0.6) % 1; mshape(c, q => q.arc(-440 + p * 720, -40 + Math.sin(p * 3.14) * -60, 30, 0, 7), PB.marigold, { seed: 3475 }); c.restore(); return true; }
+  if (k === 'building5') { const sg = (caps || 'BUILDING').split('·')[0].trim(); mshape(c, p => p.rect(-260, -240, 520, 520), '#E8D9C4', { seed: 3480 }); for (let r = 0; r < 3; r++) for (let i = 0; i < 4; i++) mshape(c, p => p.rect(-200 + i * 110, -110 + r * 110, 70, 70), '#BFE0F0', { seed: 3481 + r * 4 + i });
+    skCard(c, -300, -310, 300, -220, '#FFD95A', 3495); T(0, -250, sg, Math.min(52, 52 * 13 / sg.length), null); mshape(c, p => p.rect(-50, 190, 100, 90), PB.coral, { seed: 3496 }); c.restore(); return true; }
+  if (k === 'namecard5') { const nm = (caps || '').split('·')[0].trim(); c.save(); c.strokeStyle = PB.ink; c.lineWidth = 6; c.beginPath(); c.moveTo(-450, 140); c.lineTo(450, 140); c.stroke(); c.restore(); mshape(c, p => { p.moveTo(-230, 140); p.lineTo(-200, 40); p.lineTo(200, 40); p.lineTo(230, 140); p.closePath(); }, '#FFFFFF', { seed: 3500 });
+    if (nm) T(0, 110, nm, Math.min(46, 46 * 14 / nm.length), null); if (/hard hat/i.test(d)) { mshape(c, p => { p.arc(330, 110, 80, 3.14, 0); p.lineTo(420, 110); p.lineTo(240, 110); }, PB.marigold, { seed: 3501 }); } c.restore(); return true; }
+  if (k === 'sticky5') { const notes = SK.views.filter(x => x.shot === v.shot && x.t0 <= v.t0 + 0.01 && /sticky note/i.test(x.desc)).map(x => (/"([^"]+)"/.exec(x.desc) || [])[1] || (/sticky note on the desk: ([A-Z ?]+)/.exec(x.desc) || [])[1]).filter(Boolean);
+    if (!notes.length && /sticky note on the desk/i.test(d)) notes.push('SOMETHING NEW'); notes.forEach((n, i) => { const x = -300 + (i % 3) * 300; c.save(); c.translate(x, -60 + Math.floor(i / 3) * 220); c.rotate((i % 2 ? 1 : -1) * 0.05); mshape(c, p => p.rect(-130, -110, 260, 220), '#FFE680', { seed: 3510 + i }); skText(c, n, 0, -20, 40, { maxW: 220 }); c.restore(); SKW.push(n.toUpperCase()); });
+    if (!notes.length) mshape(c, p => p.rect(-130, -110, 260, 220), '#FFE680', { seed: 3519 }); c.restore(); return true; }
+  if (k === 'piggy5') { mshape(c, p => p.ellipse(0, 60, 230, 160, 0, 0, 7), '#F4B6C2', { seed: 3520 }); mshape(c, p => p.ellipse(220, 50, 50, 40, 0, 0, 7), '#F4B6C2', { seed: 3521 }); mshape(c, p => p.rect(-40, -100, 80, 14), PB.ink, { seed: 3522, line: false });
+    for (const x of [-140, -60, 60, 140]) mshape(c, p => p.rect(x - 20, 190, 40, 60), '#F4B6C2', { seed: 3523 + x }); mtext(c, '?', 0, -170, 120, PB.coral); c.restore(); return true; }
+  if (k === 'crowd5') { const grab = /grab their heads/i.test(d), cs = /briefcases|suits/i.test(d), ph = /phone/i.test(d); for (let i = 0; i < 7; i++) skStick(c, -400 + i * 133, 280 - (i % 2) * 30, 300 - (i % 3) * 20, { headGrab: grab, case: cs, phone: ph, bubble: ph && i % 2 === 0, col: cs ? '#2B2B3A' : PB.ink }); c.restore(); return true; }
+  c.restore(); return false; }

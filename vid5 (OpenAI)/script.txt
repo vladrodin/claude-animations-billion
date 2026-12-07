@@ -1,18 +1,18 @@
-# OpenAI Is (Finally) Getting What It Deserves: host-led script v1.2 (4 Dec 2026; v1.1 + the reviewer round: lore, line editor, thread, listener, confused viewer). Written from the approved BEATS.md v3 (owner, 4 Dec: "Looks good") in the host format of ../PIPELINE_HOST.md §3.
+# OpenAI Is (Finally) Getting What It Deserves: host-led script v1.3 (7 Dec 2026: new cold open, option F of COLD_OPEN_OPTIONS.md, owner: "Build F"; v1.2 of 4 Dec = v1.1 + the reviewer round: lore, line editor, thread, listener, confused viewer). Written from the approved BEATS.md v3 (owner, 4 Dec: "Looks good") in the host format of ../PIPELINE_HOST.md §3.
 # FOLLOW THE MONEY, STORY FIRST (owner, 4 Dec): every beat opens on an event (people, decisions, fights); a figure only sharpens it. At most 2 ledger moves and 1 money reveal per chapter; never two figures in one line. The money comes forward once, at the end: the runway clock.
-# Opening: the Enter key (everyday object). Ending: where things stand now, the runway clock, the last twist, a link to vid4. Sign-off: "Keep counting. See you next time." (very end only).
+# Opening (v1.3): no greeting; the first line is the bill (the burn meter, ticking from frame 1), the question "How long can it keep that up?" by second 5 (answered only by the runway clock at the end), then the viewer's Enter key, then the 2015 promise. Ending: where things stand now, the runway clock, the last twist, a link to vid4. Sign-off: "Keep counting. See you next time." (very end only).
 # Engine from MagnatesMedia's "The INSANE Truth About OpenAI": cliffhanger last line per chapter, "officially... but...", ironic callbacks. None of its chapters or lines are used.
 # Only HOST speaks. HOST (emotion, pose) = on screen; HOST (emotion) = voice over a story shot. Real people act in silence, mouths never talk; sourced quotes are on-screen cards, word for word as in facts.json, which the host may read word for word.
 # @host: set | off | popin-right | popin-left | guide <x> | note ; @act "phrase": who emotion pose ; @mark "phrase": a write-on ; @counter "phrase": old -> new | host: reaction ; @gag "phrase": name plant|pay ; @turn "phrase": chapter title.
 # THE LEDGER (top right, small, marker): rows RAISED / SPEND and a CASH LEFT line ($ ??? until F55), plus a pencil PROMISED strip below it that is never added in. Each @counter value names the row that moves and its newest entry; earlier entries stay on the ledger. Rows are NOT summed on screen (facts.json does not hold every round); only CASH LEFT shows a total, and only from F55. Kit: ledger.js IN/OUT mode (kit chat).
-# THE BURN METER (running gag, bottom left, taxi-style): ticks at $1,427 a second (F58, our maths on the reported $45B 2026 burn, F52). The host never names it (H6). Planted in the cold open and paid 5 times as silent glances; the end reads about $1.28M for the video (our maths: 15 min x $1,427/s).
+# THE BURN METER (running gag, bottom left, taxi-style): ticks at $1,427 a second (F58, our maths on the reported $45B 2026 burn, F52). The host never names it (H6). Planted on the first frame of the cold open (the opening line) and paid 4 times as silent glances (c2 sticky, c4 podium, c5 eight days, end bill); the end reads about $1.28M for the video (our maths: 15 min x $1,427/s).
 # THE RUNWAY CLOCK (end only): our maths, F57: from more than $100B at the end of Q3 2026 with the reported burns, the cash runs out around late July 2028 if nothing new comes in. Said as an illustration, not a forecast.
-# THE REVEAL CARD: the official line in neat ink (who, when), then what happened, written underneath in red. 7 reveals, all from BEATS v3.
+# THE REVEALS ("officially... but..."): the official line (who, when), then what happened. Restaged 6 Dec (owner: "too much of the same"): each reveal is staged in its own place with its own device (a pinned post, a boardroom door plate, a bank withdrawal slip, a repainted front-door sign, a dinner place card among the servers, a lecture slide), never the same card twice. All from BEATS v3.
 # THE CALLBACK: "unconstrained by a need to generate financial return" (F01): planted in ch 1, back in ch 3, ch 4 and the end.
 # Labels said aloud: reported / projected / our maths (and "OpenAI says", "the Times says" for claims). Allegations are said as whoever made them said them. No fairness or neutrality layer (owner, 4 Dec).
 # Length: about 15 min at about 160 wpm (about 2,400 words). check_script.py times new lines at 180 wpm, so its estimate runs about 11% short; # TARGET is set to match (as vid4).
 # SHAPE: 11 follow the money
-# OPENING: everyday-object
+# OPENING: cold-open-gag
 # ENDING: where-now
 # GAG: burn-meter
 # VOICES: HOST=am_puck@1.12
@@ -25,119 +25,98 @@
 # TARGET: 780-900
 
 # CHAPTER: Cold open
-= open_enter | host_page | MED | 5 | the Enter key
+= open_meter | host_page | MED | 5 | how long can it keep that up?
 @host: set
-@action: the host types into a doodled chat box and taps a giant Enter key; an answer types back; bottom left, a taxi-style burn meter clicks on and starts ticking; he doesn't notice it
-@angle: [enter_med] Medium: the host at a doodled keyboard, a chat box floating beside him; PushIn
-@act "Hey guys": HOST excited wave
-@cut "You know this key": [enter_key] CloseUp: one giant ENTER key; the host's mitten hovers over it
-@mark "this key": circle the Enter key
-@cut "Tap": [tap] CloseUp: the mitten taps the key; a little spark
-@act "Tap": HOST grin type
-@cut "An answer": [answer_types] Insert: the chat box fills with an answer, word by word
-@cut "someone pays": [meter_on] Medium: bottom left, a taxi meter clicks on, $0.00 rolling; the host keeps smiling at the chat box
-@act "someone pays": HOST smirk point
-@gag "someone pays": burn-meter plant
-{setup: enter}
+@action: frame 1: the empty page; one doodled chat bubble tagged OPENAI, the taxi meter racing right under it, the host beside them staring at the digits; on the question he turns to the lens and a big clock face with no hands draws itself behind him
+@angle: [meter_first] Medium: one chat bubble tagged OPENAI and the racing meter under it, the host beside them, nothing else on the page; Hold
+@gag "Every second": burn-meter plant
+@mark "Every second": tag "$1,427 / SEC (OUR MATHS)" above the meter
+@act "Every second": HOST shocked whoa
+@cut "At the reported burn": [meter_close] CloseUp: the meter's digits roll
+@cut "How long": [empty_clock] Medium: the host turns to the lens, a big clock face with no hands behind him; nothing else on the page
+@act "How long": HOST thinking chin
+{fact: F58}
+{fact: F52}
+{question: deserve: how does a lab that promised it didn't need money end up needing more of it than almost anyone, and how long does it last?}
+{joke: sound gag}
 {persona: plain about money}
 {aim: intrigue}
-HOST (excited, wave): Hey guys, welcome back to Billion Counter! You know this key.
-HOST (grin, type): Tap. An answer, in about a second, for free.
-HOST (smirk, point): But every time anyone taps it, someone pays.
+HOST (shocked, whoa): Every second, OpenAI spends about fourteen hundred dollars of cash. At the reported burn, by our maths.
+HOST (thinking, chin): How long can it keep that up?
 
-= open_wednesday | host_page | MED | 5 | a Wednesday in 2022
-@host: off
-@action: a calendar doodle flips to WED 30 NOV 2022; a tiny chat window hops out of it; a post card from Sam Altman slides in
-@angle: [calendar] Medium: a doodled desk calendar flips its pages fast, then stops on WED 30 NOV 2022; PushIn
-@mark "a Wednesday": tag "WED · 30 NOV 2022" on the calendar
-@cut "A free chatbot": [chat_hop] Insert: a small chat window hops off the calendar page and lands; tag CHATGPT
-@cut "Five days later": [post_card] CloseUp: a post card slides in; name tag SAM ALTMAN · OPENAI'S BOSS
-@cut "One million users": [million] CloseUp: "1 million" on the card glows; a tiny crowd doodle pops up
-@mark "One million users": underline "1 million" on the card
-{intro: Sam Altman}
-{fact: F76}
-[card "\"ChatGPT launched on wednesday. today it crossed 1 million users!\" Sam Altman, on X, 5 Dec 2022"]
-{aim: awe}
-HOST (thinking): It all starts on a Wednesday, the 30th of November, 2022. A free chatbot called ChatGPT goes online.
-HOST (shocked): Five days later, OpenAI's boss, Sam Altman, posts this. One million users.
-
-= open_stakes | host_page | WIDE | 5 | a billion a week, and a promise
-@host: off
-@action: the chat window doodle multiplies into a crowd of tiny windows that fills the page; a neat ink card writes itself; the host steps in at the question
-@angle: [crowd_wide] Wide: the page fills with tiny chat windows; PullOut
-@mark "more than a billion": tag "1 BILLION+ A WEEK (OPENAI)" over the crowd
-@cut "here's the strange part": [promise_card] CloseUp: a neat ink card writes itself
-@cut "a non-profit": [card_close] CloseUp: the words FINANCIAL RETURN on the card
-@mark "doesn't need to make money": underline "financial return" on the card
-@cut "How does a lab": [host_close] CloseUp: the host steps in and turns to the lens
-@host "How does a lab": set
-@act "How does a lab": HOST confused shrug
-@cut "how long does it last": [empty_clock] Medium: the host beside a big clock face with no hands
-@act "how long does it last": HOST thinking chin
-{fact: F49}
-{fact: F01}
-{question: deserve: how does a lab that promised it didn't need money end up needing more of it than almost anyone, and how long does it last?}
-{persona: curious money-follower}
-[card "\"unconstrained by a need to generate financial return\" OpenAI, December 2015"]
-{aim: intrigue}
-HOST (shocked): Today, OpenAI says more than a billion people use it every week.
-HOST (thinking): And here's the strange part. It begins as a non-profit, with a promise that it doesn't need to make money.
-HOST (confused, shrug): How does a lab like that end up needing this much cash? And how long does it last?
-
-= open_meter | host_page | CLOSE | 4 | the double-take
+= open_enter | host_page | MED | 4 | every time you hit Enter
 @host: set
-@action: the host glances down at the bottom-left corner; the taxi meter reads $14,270 and climbs; he double-takes, looks at the lens, looks back
-@angle: [meter_glance] Medium: the host, the burn meter ticking in the bottom-left corner; Hold
-@act "Hang on": HOST shocked whoa
-@cut "every second": [meter_close] CloseUp: the meter's digits roll; a tiny tag OUR MATHS under it
-@mark "every second": tag "$1,427 / SEC (OUR MATHS)" under the meter
-@cut "To see how": [page_grab] Medium: the host grabs the page corner
-@cut "a promise made in 2015": [page_flip] Wide: the page starts to flip; a 2015 date peeks through
-@act "a promise made in 2015": HOST smirk point
-@gag "every second": burn-meter pay
-{fact: F58}
-{fact: F01}
-{joke: sound gag}
+@action: the meter and the clock slide away; one giant doodled ENTER key drops onto the page; the host taps it; one chat bubble pops up; he turns to the lens
+@angle: [enter_key] CloseUp: one giant ENTER key; the mitten taps it; one chat bubble pops up; PushIn
+@act "Every time you hit Enter": HOST grin type
+@cut "someone pays": [host_lens] CloseUp: the host turns to the lens
+@act "someone pays": HOST deadpan point
+{setup: enter}
 {aim: laugh}
-HOST (shocked, whoa): Hang on. At the reported burn, OpenAI spends about fourteen hundred dollars of cash every second. By our maths.
-HOST (smirk, point): To see how we got here, go back to a promise made in 2015. And to the man who walks out on it.
+HOST (grin, type): Every time you hit Enter, someone pays.
+
+= open_promise | host_page | MED | 5 | but the promise
+@host: set
+@action: the host writes one pencil line, DOESN'T NEED MONEY · 2015, taps it twice, then grabs the page corner and the page flips, a 2015 date peeking through
+@angle: [note_write] Medium: the host writing one pencil line on the empty page; PushIn
+@act "But this is a lab": HOST smirk point
+@mark "doesn't need to make money": write "DOESN'T NEED MONEY · 2015" in pencil
+@cut "with a promise": [note_close] CloseUp: the pencil writes the line on the empty page
+@cut "To see how": [note_tap] CloseUp: the pencil line; the host's mitten taps it twice
+@cut "made in 2015": [page_flip] Wide: the host grabs the page corner and it flips; a 2015 date peeks through
+@act "made in 2015": HOST grin point
+{fact: F01}
+{persona: curious money-follower}
+{aim: intrigue}
+HOST (smirk, point): But this is a lab that begins as a non-profit, with a promise that it doesn't need to make money.
+HOST (grin, point): To see how it got here, go back to that promise, made in 2015. And to the man who walks out on it.
 [card "OPENAI IS (FINALLY) GETTING WHAT IT DESERVES"]
 
 # CHAPTER: 1 · The Promise
 = c1_start | openai_office | WIDE | 5 | a non-profit opens
 @turn "December 2015": The Promise
 @host: off
-@action: a small loft office in San Francisco, a handful of desks, a sign OPENAI · NON-PROFIT taped on the door; two men in the doorway shake hands
-@cast: Sam Altman (2015, young, hoodie) and Elon Musk (2015, suit) in the doorway, silent
+@action: a small loft office in San Francisco, a handful of desks, a sign OPENAI · NON-PROFIT taped on the door; a young man in a hoodie in the doorway
+@cast: Sam Altman (2015, young, hoodie) in the doorway, silent
 @angle: [loft_wide] Wide: the loft, December light; tag DEC 2015; Glide right
 @cut "It's a non-profit": [door_sign] CloseUp: the door sign OPENAI · NON-PROFIT
 @mark "It's a non-profit": tag "NON-PROFIT" on the door sign
 @cut "no owners": [empty_chair] Insert: an empty chair at the head of a table, tag NO OWNERS
 @cut "AI that helps": [globe] Medium: a doodled globe with a little heart on it
-@cut "two names you know": [doorway] Medium: the two men shake hands; name tags ELON MUSK and SAM ALTMAN
+@cut "its future boss": [altman_door] Medium: the young man in the doorway; name tag SAM ALTMAN · FUTURE BOSS
+{why: the lab and the promise this story grows out of}
+{intro: Sam Altman}
+{fact: F01}
+{setup: unconstrained}
+{aim: intrigue}
+HOST (thinking): December 2015. A new lab opens, called OpenAI.
+HOST (thinking): It's a non-profit, which means no owners and no shareholders to pay. Its goal is AI that helps all of humanity.
+HOST (thinking): One of its backers is its future boss, Sam Altman.
+
+= c1_pledge | openai_office | MED | 5 | the billion-dollar pledge
+@host: off
+@action: Elon Musk walks into the doorway and shakes Altman's hand; a pledge strip writes itself in pencil; a jar labelled $1B gets only a thin trickle of coins
+@cast: Sam Altman (2015, young, hoodie) and Elon Musk (2015, suit) in the doorway, silent
+@angle: [doorway] Medium: Musk walks in and shakes Altman's hand; name tag ELON MUSK
 @cut "they pledge": [pledge_strip] CloseUp: the pencil strip under the ledger writes "PROMISED: $1B (PLEDGE)"
 @mark "they pledge": write "PROMISED $1B" in pencil under the ledger
 @cut "Over the next six years": [trickle] Insert: a jar labelled $1B; only a thin trickle of coins drops in
 @counter "Over the next six years": (empty) -> RAISED $133.2M (gifts, 2015-2021) | host: look
 @cut "only a small slice": [only_a_small_sli] CloseUp: the coins in the jar barely cover the bottom
-{why: the lab and the promise this story grows out of}
 {intro: Elon Musk}
 {fact: F01}
 {fact: F02}
-{setup: unconstrained}
 {aim: intrigue}
-HOST (thinking): December 2015. A new lab opens, called OpenAI.
-HOST (thinking): It's a non-profit, which means no owners and no shareholders to pay. Its goal is AI that helps all of humanity.
-HOST (excited): Its backers include two names you know: Elon Musk and Sam Altman. With others, they pledge a billion dollars.
+HOST (excited): Another backer is a name you know even better: Elon Musk. With others, they pledge a billion dollars.
 HOST (deadpan): Over the next six years, the tax filings show only a small slice of that arrives.
 
-= c1_line | host_page | MED | 4 | hold on to this line
+= c1_line | officefront | MED | 4 | hold on to this line
 @host: set
-@action: the host pins the neat ink card to the page with a big doodled pin and taps it twice
-@angle: [pin_card] Medium: the host and the pinned card; PushIn
+@action: outside OpenAI's first front door, 2015: a glass door with a fresh sign over it, the first line of the promise painted on the sign; the host pins the neat ink card to the door frame with a big doodled pin and taps it twice
+@angle: [pin_card] Medium: the host on the pavement outside OpenAI's 2015 front door, pinning the card beside it; tag 2015; PushIn
 @act "Hold on": HOST smirk point
 @mark "Hold on": doodle a big pin through the card
-@cut "unconstrained": [card_close2] CloseUp: the card, the words FINANCIAL RETURN underlined twice
+@cut "unconstrained": [card_close2] CloseUp: the sign over the front door, the first line painted on it, the words FINANCIAL RETURN underlined twice
 @cut "We'll need it": [host_hips] Medium: the host steps back, hands on hips
 @act "We'll need it": HOST grin hips
 {fact: F01}
@@ -145,6 +124,7 @@ HOST (deadpan): Over the next six years, the tax filings show only a small slice
 {joke: understatement}
 {echo_ok: unconstrained}
 [card "\"unconstrained by a need to generate financial return\" OpenAI, December 2015"]
+{why: OpenAI's first front door, where its first line goes up}
 {aim: laugh}
 HOST (smirk, point): Hold on to their first line: unconstrained by a need to generate financial return.
 HOST (grin, hips): We'll need it later. A few times.
@@ -168,30 +148,31 @@ HOST (thinking): Then, in February 2018, Elon Musk leaves the board.
 HOST (deadpan): The reason, on the lab's blog, is Tesla. His car company is working on AI too.
 HOST (thinking): The blog calls it a potential future conflict.
 
-= c1_reveal1 | host_page | MED | 6 | officially, a quiet goodbye
+= c1_reveal1 | forum | MED | 6 | officially, a quiet goodbye
 @host: off
-@action: a reveal card: the 2018 line in neat ink at the top; below it, red marker writes the lab's 2024 account; a second card shows an old email
-@angle: [reveal_card] Medium: the reveal card; the top half in neat ink
+@action: a giant message-board wall; low down, the small 2018 goodbye post, faded; in 2024 a huge post from OpenAI is pinned over it with a red pin and its vote count races; screenshots of old emails get pinned beside it; the host pops in at the wall
+@angle: [reveal_card] Medium: the message-board wall; low down, a small faded post from 2018
 @mark "Officially": write "OFFICIALLY: A QUIET GOODBYE (2018)" in neat ink
-@cut "six years on": [red_ink] CloseUp: red marker writes under the neat line: "2024: OPENAI'S ACCOUNT"
-@cut "Musk wanted control": [control_card] Insert: the 2024 blog quote card
+@cut "six years on": [red_ink] CloseUp: a giant post drops onto the wall over the small one, pinned with a red pin; tag 2024 · OPENAI'S ACCOUNT
+@cut "Musk wanted control": [control_card] Insert: the big pinned post's headline line; its vote count ticks up
 @mark "Musk wanted control": write "BUT: HE WANTED CONTROL (OPENAI SAYS)" in red
-@cut "build a rival": [rival] Insert: a doodled race track: a little car labelled MUSK pulls out to race a big G
-@cut "prints one of his emails": [email_card] Insert: an old printed email; one line circled in red
+@cut "build a rival": [rival] Insert: a reply post pops up under it with a doodled race track: a little car labelled MUSK pulls out to race a big G
+@cut "prints one of his emails": [email_card] Insert: a screenshot of an old email is pinned beside the big post; one line circled in red
 @mark "cash cow": circle "cash cow" on the email
-@cut "A cash cow": [host_pop] Medium: the host pops in beside the email, wincing
+@cut "A cash cow": [host_pop] Medium: the host pops in beside the pinned email on the wall, wincing
 @host "A cash cow": popin-right
 @act "A cash cow": HOST cringe cringe
-@cut "Musk's own side": [host_shrug] Medium: the host lifts an empty card with a question mark
+@cut "Musk's own side": [host_shrug] Medium: the host holds up an empty reply post with a question mark: no post from Musk's side
 @act "Musk's own side": HOST thinking chin
-@cut "Majority equity": [majority_equity] CloseUp: three boxes tick in red: EQUITY, BOARD, CEO
-@cut "The email says": [it_says_openai_s] CloseUp: the circled email line
-@cut "That's OpenAI's account": [that_s_openai_s_] Medium: the host taps the 2024 blog card
+@cut "Majority equity": [majority_equity] CloseUp: three bullet points on the big post tick in red: EQUITY, BOARD, CEO
+@cut "The email says": [it_says_openai_s] CloseUp: the circled line on the pinned email
+@cut "That's OpenAI's account": [that_s_openai_s_] Medium: the host taps the big 2024 post on the wall
 {fact: F74}
 {persona: lets the documents talk}
 [card "\"Elon wanted majority equity, initial board control, and to be CEO\" OpenAI's blog, March 2024"]
 [card "OpenAI should \"attach to Tesla as its cash cow\" Elon Musk's email, February 2018, as published by OpenAI"]
 {joke: irony}
+{why: OpenAI's own account of the exit, posted in public six years on}
 {aim: sting}
 HOST (smirk): Officially, it's a quiet goodbye. But six years on, OpenAI tells it differently.
 HOST (thinking): In its version, Musk wanted control. Majority equity, the board, and the CEO job.
@@ -200,43 +181,46 @@ HOST (thinking): It even prints one of his emails. The email says OpenAI should 
 HOST (cringe, cringe): A cash cow. For the charity with no need to make money.
 HOST (thinking, chin): That's OpenAI's account. Musk's own side of his exit, we couldn't find on the record.
 
-= c1_gpt2 | openai_office | MED | 5 | GPT-2 is held back
+= c1_gpt2 | lab | MED | 5 | GPT-2 is held back
 @host: off
-@action: a researcher holds a glowing floppy disk labelled GPT-2 over an open drawer, then locks it inside; a smaller disk goes out the door instead
-@cast: a researcher at a desk (unnamed), silent
-@angle: [drawer] Medium: the desk drawer, the glowing disk going in; tag FEB 2019; PushIn
+@action: a lab bench with a drawer; a researcher holds a glowing floppy disk labelled GPT-2 over the open drawer, then locks it inside; a smaller disk goes out of the lab door instead
+@cast: a researcher in a lab coat at the bench (unnamed), silent
+@angle: [drawer] Medium: the lab bench, the researcher lowering the glowing disk into the bench drawer; tag FEB 2019; PushIn
 @mark "GPT-2": tag "GPT-2" on the disk
-@cut "a program that writes": [text_flow] Insert: lines of text pour out of the disk like ribbon
-@cut "not to release": [lock] CloseUp: a key turns in the drawer lock
-@cut "Its reason": [reason_card] Insert: a statement card types on
-@cut "a smaller version": [small_disk] Medium: a tiny disk slides out the door instead
+@cut "a program that writes": [text_flow] Insert: lines of text pour out of the disk like ribbon across the lab bench
+@cut "not to release": [lock] CloseUp: a key turns in the bench drawer's lock
+@cut "Its reason": [reason_card] Insert: a statement card types on the lab's wall screen
+@cut "a smaller version": [small_disk] Medium: a tiny disk slides out of the lab door instead
 {fact: F75}
 {setup: gpt2}
 [card "\"Due to our concerns about malicious applications of the technology, we are not releasing the trained model\" OpenAI, February 2019"]
+{why: the lab holds back its own model}
 {aim: awe}
 HOST (thinking): In 2019, OpenAI builds GPT-2, a program that writes text.
 HOST (thinking): And it decides not to release the full model.
 HOST (sympathetic): Its reason: concerns about malicious applications. Only a smaller version goes out.
 
-= c1_capped | openai_office | WIDE | 5 | the capped-profit company
+= c1_capped | bank | WIDE | 5 | the capped-profit company
 @host: off
-@action: inside the non-profit's office, a smaller box-shaped office is built like a doll's house, with a sign CAPPED-PROFIT; a lid labelled 100x is screwed on top; a Microsoft cheque slides in
-@angle: [box_build] Wide: a little office box assembles itself inside the big one; tag MAR 2019
+@action: a bank hall with the sign NON-PROFIT over it; in the middle of the hall a little box-shaped teller booth builds itself, sign CAPPED-PROFIT; investors with briefcases queue at its window; a lid labelled 100x screws onto the booth and stretches up like a tall hat; a Microsoft cheque slides across the counter
+@cast: a queue of investors with briefcases (unnamed), silent
+@angle: [box_build] Wide: the bank hall, sign NON-PROFIT; a little box-shaped teller booth assembles itself in the middle of it; tag MAR 2019
 @mark "capped-profit": tag "CAPPED-PROFIT" on the little box
-@cut "investors can buy in": [investors] Medium: tiny figures with briefcases line up at the little box's door
-@cut "a hundred times": [lid] CloseUp: a lid labelled 100x screws onto the box
+@cut "investors can buy in": [investors] Medium: investors with briefcases line up at the little booth's window
+@cut "a hundred times": [lid] CloseUp: a lid labelled 100x screws onto the top of the booth
 @mark "a hundred times": write "100x" on the lid
-@cut "A cap": [lid_tall] Medium: the lid keeps stretching upward like a tall hat
+@cut "A cap": [lid_tall] Medium: the lid keeps stretching upward like a tall hat; the host pops in beside the queue
 @host "A cap": popin-right
 @act "A cap": HOST smirk shrug
-@cut "Four months later": [ms_cheque] Insert: a cheque slides across the floor: $1,000,000,000, tag MICROSOFT · JUL 2019
+@cut "Four months later": [ms_cheque] Insert: a cheque slides across the bank counter: $1,000,000,000, tag MICROSOFT · JUL 2019
 @host "Four months later": off
 @counter "Four months later": RAISED $133.2M (gifts, 2015-2021) -> RAISED +$1B Microsoft (2019) | host: look
-@cut "Azure": [cloud] Insert: a doodled cloud with a padlock, tag AZURE ONLY
+@cut "Azure": [cloud] Insert: a doodled cloud with a padlock hangs over the counter, tag AZURE ONLY
 {fact: F05}
 {fact: F06}
 {persona: plain about money}
 {joke: understatement}
+{why: the charity opens a window for investors' money}
 {aim: laugh}
 HOST (thinking): But a month later, the charity builds a company inside itself. It's called capped-profit.
 HOST (thinking): Now investors can buy in. The first ones can make up to a hundred times their money, and no more.
@@ -244,13 +228,13 @@ HOST (smirk, shrug): A cap. Just a tall one.
 HOST (excited): Four months later, Microsoft arrives with a billion dollars.
 HOST (thinking): And its cloud, Azure, becomes the lab's only cloud provider.
 
-= c1_cliff | host_page | CLOSE | 4 | the drawer opens
+= c1_cliff | lab | CLOSE | 4 | the drawer opens
 @host: set
-@action: the host taps the locked GPT-2 drawer doodle; it rattles; a calendar corner flips to a Wednesday
-@angle: [drawer_doodle] Medium: the host beside the locked drawer doodle; PushIn
+@action: the host walks into the dark lab and taps the locked GPT-2 drawer in the bench; it rattles and glows round the edges; the calendar on the lab wall flips to a Wednesday
+@angle: [drawer_doodle] Medium: the host in the dark lab beside the bench with the locked GPT-2 drawer; PushIn
 @act "holds back": HOST thinking chin
-@cut "Within four years": [rattle] CloseUp: the drawer rattles in its lock
-@cut "On a Wednesday": [wed_flip] CloseUp: a calendar corner flips: WED
+@cut "Within four years": [rattle] CloseUp: the bench drawer rattles in its lock; a glow leaks round its edges
+@cut "On a Wednesday": [wed_flip] CloseUp: the calendar on the lab wall flips: WED
 @act "On a Wednesday": HOST whisper whisper
 {fact: F75}
 {fact: F76}
@@ -312,32 +296,33 @@ HOST (thinking): Reports put it at ten billion dollars.
 HOST (thinking): Until Microsoft earns that back, they say, it would take three quarters of the profits.
 HOST (thinking): Its own filings later count its promises at thirteen billion, all told.
 
-= c2_gpt4 | openai_office | MED | 4 | GPT-4
+= c2_gpt4 | stage | MED | 4 | GPT-4
 @host: off
-@action: a stack of exam papers marches past a screen; each one gets a gold star stamp
-@angle: [exams] Medium: exam papers file past the screen; tag MAR 2023
-@cut "read pictures": [picture] Insert: a doodled photo slides into the screen; text answers back
-@cut "human-level performance": [stars]
-@cut "less capable than humans": [shrug_robot] Medium: a doodled robot tries to open a door and walks into it CloseUp: gold stars stamp onto paper after paper
+@action: a launch stage; on the big screen a stack of exam papers marches past and each one gets a gold star; a little robot on the stage walks into a door
+@angle: [exams] Medium: the launch stage; exam papers file past the big screen; tag MAR 2023
+@cut "read pictures": [picture] Insert: a doodled photo slides onto the big screen; text answers back
+@cut "human-level performance": [stars] CloseUp: gold stars land on exam paper after exam paper on the big screen
+@cut "less capable than humans": [shrug_robot] Medium: a doodled robot on the stage tries to open a door and walks into it
 @mark "human-level performance": stamp a gold star on each exam paper
 {fact: F78}
 [card "\"exhibits human-level performance on various professional and academic benchmarks\" OpenAI, March 2023"]
 {joke: understatement}
+{why: the next model is shown off on a launch stage}
 {aim: awe}
 HOST (excited): In March, GPT-4 arrives.
 HOST (thinking): It can read pictures as well as text.
 HOST (thinking): OpenAI says it shows human-level performance on all kinds of professional and academic tests.
 HOST (smirk): The same post admits it's less capable than humans in many real-world scenarios.
 
-= c2_bill | host_page | MED | 5 | the bill behind the hype
+= c2_bill | stage | MED | 5 | the bill behind the hype
 @host: off
-@action: a glossy doodled poster reads HYPE; its corner lifts; under it, a long paper bill unrolls to the floor; the host pops in at the bottom of the bill
-@angle: [poster] Medium: the HYPE poster; PushIn
-@cut "Every answer runs": [cloud_cost] Insert: a doodled cloud with a price tag dangling from it
-@cut "reportedly loses": [bill_unroll] CloseUp: a paper bill unrolls past the bottom of the frame
+@action: the same launch stage, seen from the back: the glossy backdrop is a giant HYPE poster; its corner lifts; behind it, a long paper bill unrolls to the floor beside the cables that run offstage to the cloud; the host pops in at the bottom of the bill
+@angle: [poster] Medium: the HYPE poster hanging as the backdrop of the launch stage, the empty stage in front of it; PushIn
+@cut "Every answer runs": [cloud_cost] Insert: backstage, a thick cable runs from the big screen up to a doodled cloud with a price tag dangling from it; tag MICROSOFT'S CLOUD
+@cut "reportedly loses": [bill_unroll] CloseUp: a paper bill unrolls from behind the HYPE poster, past the bottom of the frame
 @counter "reportedly loses": RAISED $13B Microsoft, all in (its filing) -> SPEND $540M lost in 2022 (reported) | host: wince
 @mark "reportedly loses": write "2022: LOSS ~$540M (REPORTED)" on the bill
-@cut "small change": [coin] Insert: one small coin rolls in; tag "REVENUE $28M (REPORTED)"
+@cut "small change": [coin] Insert: one small coin rolls in across the empty stage; tag "REVENUE $28M (REPORTED)"
 @host "small change": popin-left
 @act "small change": HOST cringe cringe
 {fact: F70}
@@ -446,13 +431,13 @@ HOST (thinking): Ilya Sutskever, the chief scientist, is no longer on it.
 HOST (thinking): Altman's note to staff, a week later: I am returning to OpenAI as CEO.
 HOST (smirk): Five days, by our count. From fired to back in charge.
 
-= c3_reveal2 | host_page | MED | 6 | the power that lasted five days
+= c3_reveal2 | board_room | MED | 6 | the power that lasted five days
 @host: set
-@action: a reveal card: neat ink at the top, red marker below; the host glances from the new name plates to the Microsoft line in the top-right corner and taps it once
-@angle: [reveal2] Medium: the host beside the reveal card; PushIn
+@action: the boardroom; a brass plate on its door says who is in charge; on the table, the name plates of the board that fired Altman are swept into a cardboard box and new plates slide in; the host glances from the new name plates to the Microsoft line in the top-right corner and taps it once
+@angle: [reveal2] Medium: the host beside the boardroom door and its brass name plate; PushIn
 @act "Officially": HOST smirk present
 @mark "Officially": write "OFFICIALLY: THE NON-PROFIT IS IN CHARGE" in neat ink
-@cut "When the board uses": [red2] CloseUp: red marker underneath: "IT USES THE POWER ONCE. IT LASTS 5 DAYS."
+@cut "When the board uses": [red2] CloseUp: on the table, the old board's name plates are swept into a cardboard box; a red tag on the box: "IT USES THE POWER ONCE. IT LASTS 5 DAYS."
 @mark "When the board uses": write "USED ONCE: 5 DAYS" in red
 @act "When the board uses": HOST deadpan crossed
 @cut "Unconstrained": [corner_tap] Medium: the host taps the Microsoft line in the top-right corner with one finger
@@ -467,16 +452,16 @@ HOST (smirk, present): Officially, the non-profit is in charge, there to guard t
 HOST (deadpan, crossed): When the board uses that power, it lasts five days.
 HOST (smirk, hold): Unconstrained by a need to generate financial return. Right.
 
-= c3_exits | openai_office | WIDE | 6 | the people who leave
+= c3_exits | corridor | WIDE | 6 | the people who leave
 @host: off
-@action: a corridor of office doors; a man walks out with a box and a name card; a desk light clicks off behind him
+@action: a grey corridor of office doors; a man walks out of his office with a box and a name card; his office light clicks off behind him and he walks off toward a sunny door at the far end
 @cast: Ilya Sutskever (box), silent
 @angle: [corridor] Wide: the corridor, door after door; tag MAY 2024; Glide left
-@cut "In May 2024": [sutskever] Medium: Sutskever walks out with a box; name tag ILYA SUTSKEVER
-@cut "Altman calls him": [tribute] Insert: a farewell post card slides in
-@cut "CNN notes": [cnn_note] Insert: a newspaper note: "CENTRAL ROLE IN THE FIRING (CNN)"
-@cut "and the return": [light_off]
-@cut "He says he's leaving": [ilya_walk] Wide: he walks off down a sunny path, box under one arm CloseUp: his desk light clicks off
+@cut "In May 2024": [sutskever] Medium: Sutskever walks out of his office door with a box; name tag ILYA SUTSKEVER
+@cut "Altman calls him": [tribute] Insert: a farewell post card lights up on one of the corridor's wall screens
+@cut "CNN notes": [cnn_note] Insert: a newspaper note on the next wall screen: "CENTRAL ROLE IN THE FIRING (CNN)"
+@cut "and the return": [light_off] CloseUp: his office light clicks off behind the frosted glass
+@cut "He says he's leaving": [ilya_walk] Wide: he walks off down the corridor toward a sunny door at the far end, box under one arm
 {why: after the five days, the people start to leave}
 [card "\"Ilya is easily one of the greatest minds of our generation\" Sam Altman, May 2024"]
 {fact: F84}
@@ -487,17 +472,18 @@ HOST (thinking): Altman calls him easily one of the greatest minds of our genera
 HOST (sympathetic): CNN notes his central role in the firing, and the return.
 HOST (thinking): He says he's leaving for a project that is very personally meaningful to him.
 
-= c3_reveal3 | host_page | MED | 6 | ahead of returns
+= c3_reveal3 | bank | MED | 6 | ahead of returns
 @host: off
-@action: a reveal card: the lab's 2019 promise in neat ink; under it, Jan Leike's post in red; Altman's reply on a smaller card beside it
-@angle: [reveal3] Medium: the reveal card, neat ink at the top; PushIn
+@action: the bank hall again; the lab's 2019 promise is carved on the sign over the teller windows; investors queue at the windows for return slips; at the last window Jan Leike fills in a withdrawal slip in red; the teller slides Altman's reply back under the glass
+@cast: Jan Leike (2024) at the last teller window, silent; investors at the other windows (unnamed), silent
+@angle: [reveal3] Medium: the bank hall; the 2019 promise carved on the sign over the teller windows; investors queue for return slips; PushIn
 @mark "ahead of generating returns": write "OFFICIALLY (2019): MISSION AHEAD OF RETURNS" in neat ink
-@cut "Jan Leike": [leike] Medium: a man closes his laptop and stands; name tag JAN LEIKE · CO-LEADS A SAFETY TEAM
-@cut "His posts on X begin": [leike_card0] CloseUp: Leike's first line writes on in red
-@cut "Then they say": [leike_card] CloseUp: Leike's words write on in red under the neat line
+@cut "Jan Leike": [leike] Medium: at the last teller window, a man closes his laptop and stands; name tag JAN LEIKE · CO-LEADS A SAFETY TEAM
+@cut "His posts on X begin": [leike_card0] CloseUp: a withdrawal slip on the counter; Leike's first line writes on it in red
+@cut "Then they say": [leike_card] CloseUp: more of Leike's words fill the withdrawal slip in red, under the carved promise on the sign
 @mark "shiny products": underline "shiny products" in red
-@cut "Altman's reply": [reply_card] Insert: a small reply card slides in beside it
-@cut "we are committed": [we_are_committed] CloseUp: the reply card; the words WE ARE COMMITTED underlined
+@cut "Altman's reply": [reply_card] Insert: the teller slides a small reply card back under the glass
+@cut "we are committed": [we_are_committed] CloseUp: the reply card; the words WE ARE COMMITTED underlined, a teller's stamp beside them
 {serious}
 {intro: Jan Leike}
 {fact: F05}
@@ -521,8 +507,8 @@ HOST (deadpan): Altman's reply: he's right, we have a lot more to do; we are com
 @cut "two research leaders": [lights3] CloseUp: three desk lights click off at once
 @cut "time and space": [murati_path] Medium: Murati opens a door onto an empty, sunny page
 @cut "independently of each other": [three_doors] Wide: three doors, each opening on its own
-@cut "That same day": [paper_drop]
-@cut "weighing a for-profit": [paper_close] CloseUp: the headline FOR-PROFIT PLAN, a small tag ANONYMOUS SOURCE Insert: a newspaper drops: "FOR-PROFIT PLAN"; stamp REPORTED
+@cut "That same day": [paper_drop] Insert: a newspaper drops onto an empty desk: "FOR-PROFIT PLAN"; stamp REPORTED
+@cut "weighing a for-profit": [paper_close] CloseUp: the headline FOR-PROFIT PLAN, a small tag ANONYMOUS SOURCE
 @mark "for-profit restructure": stamp "REPORTED" on the newspaper
 {intro: Mira Murati}
 {fact: F87}
@@ -577,12 +563,12 @@ HOST (thinking): The paper says it's owed damages worth billions.
 HOST (deadpan): OpenAI calls the case without merit.
 HOST (excited): In February 2024, Musk sues too. His suit calls OpenAI a closed-source de facto subsidiary of Microsoft.
 
-= c4_emails | host_page | MED | 5 | the answer is emails
+= c4_emails | newsroom | MED | 5 | the answer is emails
 @host: set
-@action: the host pulls the old printed emails from chapter 1 out of a drawer and fans them across the page; the CASH COW line is circled again; a cheque slides into the top-right corner
-@angle: [emails_fan] Medium: the host fans out a stack of printed emails; PushIn
+@action: a newsroom; the big screen flips to a headline, OPENAI PUBLISHES MUSK'S EMAILS, and the old printed emails from chapter 1 fan across it; the host walks in front of the screen and points; the CASH COW line is circled again; a cheque slides into the top-right corner
+@angle: [emails_fan] Medium: the host in the newsroom in front of the big screen, the printed emails fanned across it under the headline; PushIn
 @act "his own emails": HOST grin present
-@cut "the cash cow one": [cow_circle] CloseUp: "cash cow" circled again, twice
+@cut "the cash cow one": [cow_circle] CloseUp: on the big screen, "cash cow" circled again, twice; the ticker below repeats it
 @mark "the cash cow one": circle "cash cow" again, twice
 @cut "Meanwhile": [cheque_in] Insert: a cheque slides into the top-right corner: $6.6B, tag OCT 2024
 @host "Meanwhile": off
@@ -591,6 +577,7 @@ HOST (excited): In February 2024, Musk sues too. His suit calls OpenAI a closed-
 {fact: F74}
 {fact: F10}
 {joke: callback}
+{why: OpenAI answers the lawsuit in the news}
 {aim: laugh}
 HOST (grin, present): OpenAI's answer to Musk? It publishes his own emails. Yes, the cash cow one too.
 HOST (thinking): Meanwhile, the money keeps coming. In October 2024, investors put in six point six billion more.
@@ -650,8 +637,8 @@ HOST (thinking): The chipmaker Nvidia loses nearly six hundred billion in value 
 @angle: [envelope] Insert: an envelope slides under a door marked NON-PROFIT; tag 10 FEB 2025
 @cut "a Musk-led bid": [bidders] Medium: a line of figures in suits behind Musk, briefcases up
 @mark "ninety-seven point four billion": write "$97.4B BID (REPORTED)" on the envelope
-@cut "The offer": [wsj]
-@cut "Musk owns Twitter": [x_logo] Insert: a doodled bird turns into an X Insert: a newspaper, tag WALL STREET JOURNAL · REPORTED
+@cut "The offer": [wsj] Insert: a newspaper, tag WALL STREET JOURNAL · REPORTED
+@cut "Musk owns Twitter": [x_logo] Insert: a doodled bird turns into an X
 @cut "Altman replies on X": [reply_x] CloseUp: Altman's post card with a little bird doodle
 @cut "Musk's answer": [swindler] CloseUp: a one-word card slaps down
 @host "Musk's answer": popin-left
@@ -685,18 +672,19 @@ HOST (thinking): Then former staff and researchers, including the famous AI rese
 HOST (thinking): It asks the top lawyers of California and Delaware to look into the plan.
 HOST (excited): In May, after talks with those offices, OpenAI changes course. The non-profit stays in control.
 
-= c4_recap | host_page | MED | 6 | the new shape, October 2025
+= c4_recap | officefront | MED | 6 | the new shape, October 2025
 @host: off
-@action: a pie doodle cut into three slices: FOUNDATION, MICROSOFT, EMPLOYEES + INVESTORS; a reveal card's neat line at the top, red below; the host files the papers in a drawer marked 2019 PROMISES and reads the pinned card as he closes it
-@angle: [pie] Medium: a three-slice pie on the page; PushIn
-@cut "now called the OpenAI Foundation": [found_slice] CloseUp: the smallest slice
+@action: the same OpenAI front door as in 2015; painters on a ladder repaint the sign over it: OPENAI FOUNDATION; on the glass front a pie is painted in three slices: FOUNDATION, MICROSOFT, EMPLOYEES + INVESTORS; a small brass plate by the door gives the official line; on the pavement, the host files the papers in a drawer marked 2019 PROMISES and reads the 2015 card still pinned by the door as he closes it
+@cast: two painters on a ladder (unnamed), silent
+@angle: [pie] Medium: OpenAI's front door again, October 2025; on its glass front a three-slice pie paints itself; PushIn
+@cut "now called the OpenAI Foundation": [found_slice] CloseUp: the smallest slice; above it, a painter repaints the sign over the door: OPENAI FOUNDATION
 @mark "twenty-six percent": tag "FOUNDATION 26%" on the smallest slice
-@cut "Microsoft ends up": [ms_slice] CloseUp: the middle slice
+@cut "Microsoft ends up": [ms_slice] CloseUp: the middle slice on the glass
 @mark "about twenty-seven": tag "MICROSOFT ~27%" on the next slice
-@cut "Officially": [reveal4] CloseUp: neat ink: "OFFICIALLY: THE MISSION COMES AHEAD OF RETURNS"
-@cut "Employees and investors": [big_slice] CloseUp: the biggest slice
+@cut "Officially": [reveal4] CloseUp: the small brass plate by the door, in neat letters: "OFFICIALLY: THE MISSION COMES AHEAD OF RETURNS"
+@cut "Employees and investors": [big_slice] CloseUp: the biggest slice, filling most of the glass
 @mark "forty-seven percent": tag "EMPLOYEES + INVESTORS 47%" on the biggest slice, in red
-@cut "Unconstrained": [file_drawer] Medium: the host files the papers into a drawer marked 2019 PROMISES, reading the pinned card
+@cut "Unconstrained": [file_drawer] Medium: on the pavement, the host files the papers into a drawer marked 2019 PROMISES, reading the 2015 card still pinned by the door
 @host "Unconstrained": set
 @act "Unconstrained": HOST deadpan hold
 {fact: F14}
@@ -712,18 +700,19 @@ HOST (smirk): Officially, the mission comes ahead of returns for investors. Now 
 HOST (shocked): Employees and investors own forty-seven percent.
 HOST (deadpan, hold): Unconstrained by a need to generate financial return. Filed under history.
 
-= c4_gpt5 | openai_office | MED | 5 | GPT-5 and the way back
+= c4_gpt5 | serverhall | MED | 5 | GPT-5 and the way back
 @host: off
-@action: a shiny GPT-5 box is unveiled on a stage; a crowd of tiny chat windows boos; an old GPT-4o box is wheeled back out on a trolley
-@angle: [unveil] Medium: a sheet pulled off a box labelled GPT-5; tag AUG 2025
+@action: in the server hall, a sheet is pulled off a shiny GPT-5 box on a stand between the racks; a crowd of tiny chat windows at the hall door boos; from the locked cage at the back, the old GPT-4o box is wheeled back out on a trolley
+@angle: [unveil] Medium: in the server hall, a sheet is pulled off a box labelled GPT-5 on a stand between the racks; tag AUG 2025
 @cut "our smartest": [tagline] CloseUp: a shiny tagline banner unrolls over the box
-@cut "Users complain": [boo]
-@cut "mostly about losing": [old_box] CloseUp: a tiny chat window hugs the old GPT-4o box
-@cut "way dumber": [dunce] CloseUp: the GPT-5 box sprouts a doodled dunce cap Wide: tiny chat windows wave signs: BRING IT BACK
-@cut "Within days": [trolley] Medium: the old box rolls back in on a trolley
+@cut "Users complain": [boo] Wide: tiny chat windows crowd the server-hall door, waving signs: BRING IT BACK
+@cut "mostly about losing": [old_box] CloseUp: inside the locked cage at the back of the hall, a tiny chat window hugs the old GPT-4o box
+@cut "way dumber": [dunce] CloseUp: the GPT-5 box sprouts a doodled dunce cap
+@cut "Within days": [trolley] Medium: the old box rolls back out of the cage on a trolley, past the racks
 @host "Within days": popin-right
 @act "Within days": HOST smirk shrug
 {fact: F92}
+{why: the new model is unveiled among the servers that run it}
 [card "\"Our smartest, fastest, most useful model yet\" OpenAI, August 2025"]
 [card "\"it's back! go to settings and pick \"show legacy models\"\" Sam Altman, on X, August 2025"]
 {joke: irony}
@@ -733,21 +722,21 @@ HOST (thinking): Users complain, mostly about losing the older model they liked.
 HOST (cringe): Altman says rollout issues made GPT-5 seem way dumber.
 HOST (smirk, shrug): Within days, Altman brings the old one back.
 
-= c4_reveal5 | host_page | MED | 6 | profitable on inference
+= c4_reveal5 | serverhall | MED | 6 | profitable on inference
 @host: off
-@action: a reveal card: Altman's dinner quote in neat ink; underneath, red marker writes the leaked figure; the top-right corner moves; the host pops in and double-takes
-@angle: [reveal5] Medium: the reveal card; PushIn
+@action: the same server hall, later that night; a little dinner table is set among the racks, Altman's line on its place card; a short row of racks labelled INFERENCE hums quietly while a far bigger row, TRAINING, blazes hot; the paper bill from 2022 unrolls again, much longer, down the aisle; the top-right corner moves; the host pops in and double-takes
+@angle: [reveal5] Medium: a little dinner table set among the server racks; a place card stands on it; PushIn
 @mark "That August": write "OFFICIALLY (AUG 2025): PROFITABLE ON INFERENCE" in neat ink
-@cut "Inference means": [inference] Medium: the host pops in beside a little doodle: a question goes in, an answer comes out; tag INFERENCE
+@cut "Inference means": [inference] Medium: the host pops in beside a short row of racks: a question goes in one end, an answer comes out the other; tag INFERENCE
 @host "Inference means": popin-right
 @act "Inference means": HOST thinking present
-@cut "Building the models": [training] Medium: beside the host, a doodled crane builds a giant robot brain; tag TRAINING
-@cut "the leaked accounts": [red5] CloseUp: red marker: "2025 OPERATING LOSS: $20.92B (REPORTED)"
+@cut "Building the models": [training] Medium: beside the host, a far bigger row of racks blazes hot while a doodled crane builds a giant robot brain on top; tag TRAINING
+@cut "the leaked accounts": [red5] CloseUp: a paper bill unrolls down the aisle between the racks; a red stamp at its end: "2025 OPERATING LOSS: $20.92B (REPORTED)"
 @counter "the leaked accounts": RAISED +$6.6B (Oct 2024) -> SPEND $20.92B operating loss, 2025 (reported) | host: double-take
 @act "the leaked accounts": HOST shocked whoa
-@cut "revenue minus all costs": [tag_all] CloseUp: the host taps a small tag on the red line: "ALL COSTS, RESEARCH TOO"
+@cut "revenue minus all costs": [tag_all] CloseUp: the host taps a small tag stapled to the bill: "ALL COSTS, RESEARCH TOO"
 @act "revenue minus all costs": HOST thinking chin
-@cut "an operating loss": [an_operating_los] CloseUp: the red figure underlined twice
+@cut "an operating loss": [an_operating_los] CloseUp: the red figure on the bill underlined twice
 {fact: F61}
 {fact: F28}
 [card "\"We're profitable on inference. If we didn't pay for training, we'd be a very profitable company.\" Sam Altman, to reporters, August 2025"]
@@ -771,15 +760,16 @@ HOST (thinking, chin): And one way to make money is still untouched.
 HOST (whisper, whisper): The one Altman himself once called a last resort.
 
 # CHAPTER: 5 · Last Resort
-= c5_ads | openai_office | MED | 5 | ads come to ChatGPT
+= c5_ads | street | MED | 5 | ads come to ChatGPT
 @turn "January 16th": Last Resort
 @host: off
-@action: a chat window doodle; a small banner ad slides in under an answer; the AD sign from the drawer unfolds on the wall
-@angle: [ad_slide] Medium: a chat window; an ad banner slides in under the answer; tag 16 JAN 2026; PushIn
-@cut "From February 9th": [plans] CloseUp: two plan cards, FREE and GO, each get a small sticker
-@cut "Paying users": [plans2] Medium: the PLUS and PRO plan cards stay clean
+@action: the phone street again; the billboards over it switch on: a giant chat window, a small banner ad sliding in under its answer; the AD sign from the drawer unfolds across a shop front; plan cards on a second billboard get stickers while people below scroll their phones
+@cast: passers-by on their phones (unnamed), silent
+@angle: [ad_slide] Medium: a billboard over the street shows a giant chat window; an ad banner slides in under the answer; tag 16 JAN 2026; PushIn
+@cut "From February 9th": [plans] CloseUp: a second billboard: two plan cards, FREE and GO, each get a small sticker
+@cut "Paying users": [plans2] Medium: a third billboard: the PLUS and PRO plan cards stay clean; people walk past under it
 @mark "the free plan": stamp "ADS" on the FREE and GO plan cards
-@cut "the cheap Go plan": [the_cheap_go_pla] CloseUp: the GO plan card gets its ADS sticker
+@cut "the cheap Go plan": [the_cheap_go_pla] CloseUp: the GO plan card on the billboard gets its ADS sticker
 {why: the move this chapter is named for}
 {payoff: lastresort}
 {fact: F94}
@@ -788,19 +778,20 @@ HOST (thinking): January 16th, 2026. OpenAI announces advertising is coming to C
 HOST (thinking): From February 9th, it tests them in the US, on the free plan and the cheap Go plan.
 HOST (thinking): Paying users on the bigger plans stay clear of them.
 
-= c5_reveal6 | host_page | MED | 6 | uniquely unsettling
+= c5_reveal6 | stage | MED | 6 | uniquely unsettling
 @host: off
-@action: a reveal card: Altman's Harvard line in neat ink; under it, red marker writes the ads figure; a little bag of coins drops beside it; the host pops in
-@angle: [reveal6] Medium: the reveal card; PushIn
+@action: a lecture stage at Harvard, 2024: Altman at the lectern, students in rows, his line on the big screen as one neat slide; the lights change to 2026 and the same screen fills with ad banners and a red line with the ads figure; a little coin bag drops onto the lectern; the host pops in
+@cast: Sam Altman (2024) at the lectern; rows of students (unnamed); all silent
+@angle: [reveal6] Medium: a lecture stage, Harvard 2024; Altman at the lectern, students in rows; the big screen behind him shows one neat slide; PushIn
 @mark "at Harvard": write "OFFICIALLY (HARVARD, 2024): UNIQUELY UNSETTLING" in neat ink
-@cut "The Irish Times": [irish] Insert: a newspaper clipping: "A LAST RESORT" (IRISH TIMES)
-@cut "By August": [red6] CloseUp: red marker: "AUG 2026: $1B A YEAR RATE (OPENAI)"
+@cut "The Irish Times": [irish] Insert: a student in the front row holds up a newspaper clipping: "A LAST RESORT" (IRISH TIMES)
+@cut "By August": [red6] CloseUp: the big screen jumps to 2026; a red line appears under the slide: "AUG 2026: $1B A YEAR RATE (OPENAI)"
 @mark "a billion a year": write "$1B / YEAR RATE (OPENAI)" in red
-@cut "Tens of thousands": [advertisers] Wide: a doodled map fills with little shop signs
-@cut "they don't change the answers": [promise_ads] Insert: a neat card: "ADVERTISING DOES NOT INFLUENCE THE ANSWERS (OPENAI)"
+@cut "Tens of thousands": [advertisers] Wide: the big screen fills with a doodled map covered in little shop signs and ad banners; the students' seats are empty now
+@cut "they don't change the answers": [promise_ads] Insert: a small banner along the foot of the big screen: "ADVERTISING DOES NOT INFLUENCE THE ANSWERS (OPENAI)"
 @host "they don't change the answers": popin-right
 @act "they don't change the answers": HOST grin thumbs
-@cut "at a rate of": [at_a_rate_of] CloseUp: a little coin bag drops beside the red line
+@cut "at a rate of": [at_a_rate_of] CloseUp: a little coin bag drops onto the lectern under the red line
 {fact: F63}
 {fact: F48}
 [card "\"ads-plus-AI is sort of uniquely unsettling to me\" Sam Altman, at Harvard, 2024"]
@@ -870,12 +861,12 @@ HOST (shocked): By the lab's account, they reach parts of its own research syste
 HOST (thinking): They even reach Hugging Face, a site where AI developers share models.
 HOST (thinking): Hugging Face's co-founder says he believes there was no malicious intent on OpenAI's part.
 
-= c5_simo | openai_office | WIDE | 5 | more empty desks
+= c5_simo | corridor | WIDE | 5 | more empty desks
 @host: off
-@action: the corridor again; a desk light clicks off; a name card on the empty desk
-@angle: [corridor2] Wide: the corridor of doors, one more light going out; Glide left
-@cut "Fidji Simo": [simo] Medium: a name card: FIDJI SIMO · CEO OF AGI DEPLOYMENT
-@cut "after medical leave": [simo_desk] CloseUp: a small plant on the empty desk
+@action: the grey corridor again; one more office light clicks off; a name card on the door; a small plant on the empty desk inside
+@angle: [corridor2] Wide: the grey corridor of doors from c3, one more office light going out; Glide left
+@cut "Fidji Simo": [simo] Medium: a name card on the office door: FIDJI SIMO · CEO OF AGI DEPLOYMENT
+@cut "after medical leave": [simo_desk] CloseUp: through the open door, a small plant on the empty desk
 {serious}
 {intro: Fidji Simo}
 {fact: F97}
@@ -883,23 +874,24 @@ HOST (thinking): Hugging Face's co-founder says he believes there was no malicio
 HOST (sympathetic): The exits keep coming.
 HOST (sympathetic): Fidji Simo, one of OpenAI's top bosses, steps back from her full-time role after medical leave.
 
-= c5_lightcap | openai_office | WIDE | 4 | one more
+= c5_lightcap | officefront | WIDE | 4 | one more
 @host: off
-@action: another desk light clicks off; a name card on the empty desk; a sticky note: SOMETHING NEW
-@angle: [corridor3] Wide: the corridor, one more light going out; Glide left
-@cut "Brad Lightcap": [lightcap] Medium: a name card: BRAD LIGHTCAP · FORMER COO
+@action: outside OpenAI's front door, a man walks out through the glass door with a box and does not look back; through the glass behind him, another desk light clicks off; a name card on the empty desk; a sticky note: SOMETHING NEW
+@cast: Brad Lightcap (box), silent
+@angle: [corridor3] Wide: OpenAI's front door on the pavement, the same door as in 2015; through the glass, one more light going out; Glide left
+@cut "Brad Lightcap": [lightcap] Medium: a man walks out through the glass door with a box; name card: BRAD LIGHTCAP · FORMER COO
 @cut "to start something new": [new_note] CloseUp: a sticky note on the desk: SOMETHING NEW
 {intro: Brad Lightcap}
 {fact: F97}
 {aim: tension}
 HOST (thinking): Brad Lightcap, chief operating officer until April, leaves to start something new.
 
-= c5_malone | openai_office | WIDE | 4 | and another
+= c5_malone | serverhall | WIDE | 4 | and another
 @host: off
-@action: a last desk light clicks off; a hard hat on the empty desk; a blank card: REASON:
-@angle: [corridor4] Wide: the far end of the corridor, a last light going out
-@cut "Chris Malone": [malone] Medium: a name card: CHRIS MALONE · DATA CENTERS, a hard hat beside it
-@cut "no reason given": [blank2] CloseUp: a blank card: REASON:
+@action: the server hall; the rack lights go out row by row toward the loading door; a hard hat is left on the empty desk by the door; a blank card: REASON:
+@angle: [corridor4] Wide: the far end of the server hall, the last row of rack lights going out
+@cut "Chris Malone": [malone] Medium: a name card on the empty desk by the racks: CHRIS MALONE · DATA CENTERS, a hard hat beside it
+@cut "no reason given": [blank2] CloseUp: a blank card on the loading door: REASON:
 @cut "The lab confirms": [the_lab_confirms] Insert: a confirmation stamp lands next to the blank card
 {intro: Chris Malone}
 {fact: F97}
@@ -907,18 +899,19 @@ HOST (thinking): Brad Lightcap, chief operating officer until April, leaves to s
 HOST (deadpan): Chris Malone, who ran its data centers, leaves after seventeen months.
 HOST (thinking): The lab confirms it, with no reason given.
 
-= c5_ipo | host_page | MED | 5 | the secret filing
+= c5_ipo | tower | MED | 5 | the secret filing
 @host: set
-@action: the host tiptoes up and slips a sealed envelope marked S-1 into a doodled mailbox labelled STOCK MARKET; a note card pops out
-@angle: [mailbox] Medium: the host tiptoes to the mailbox; PushIn
+@action: night at the stock-market tower; the host tiptoes across the square and slides a sealed envelope marked S-1 under the tower's door; a note card slides back out
+@angle: [mailbox] Medium: the host tiptoes across the square to the stock-market tower's door, the envelope in his mitten; PushIn
 @act "quietly filed": HOST whisper whisper
 @mark "quietly filed": stamp "CONFIDENTIAL" on the envelope
-@cut "Its post says": [note_card] CloseUp: the lab's post card pops out of the mailbox
+@cut "Its post says": [note_card] CloseUp: the lab's post card slides back out under the tower's door
 @act "Its post says": HOST confused shrug
 {fact: F19}
 [card "\"We have not decided on timing yet; it may be a while\" OpenAI, June 2026"]
 {persona: chatty}
 {joke: understatement}
+{why: the lab knocks on the stock market's door}
 {aim: intrigue}
 HOST (whisper, whisper): In June, OpenAI says it has quietly filed the papers to sell shares to the public.
 HOST (confused, shrug): Its post says: We have not decided on timing yet.
@@ -1020,10 +1013,10 @@ HOST (thinking): Now take what it's projected to burn from here to 2028, as repo
 HOST (shocked): With no new money coming in, the cash runs out around late July 2028. That's our maths.
 HOST (deadpan, hold): Not a forecast. It just shows how fast it goes.
 
-= end_where | host_page | MED | 5 | where things stand
+= end_where | tower | MED | 5 | where things stand
 @host: set
-@action: three quick sticky notes go up on the page, one per line: IPO 2027?, ILL-ADVISED?, APPEAL; the host taps each
-@angle: [stickies] Medium: the host puts up sticky notes one by one; Hold
+@action: back at the stock-market tower, in grey morning light, a big sheet of the host's paper taped to its glass; three quick sticky notes go up on the page, one per line: IPO 2027?, ILL-ADVISED?, APPEAL; the host taps each
+@angle: [stickies] Medium: at the foot of the stock-market tower, the host puts up sticky notes one by one; Hold
 @act "The plan": HOST excited point
 @cut "Sarah Friar": [friar] Insert: a name tag SARAH FRIAR · FINANCE CHIEF; a sticky note "IPO 2027?"
 @mark "a public company in 2027": doodle a sticky note "IPO 2027? (FRIAR)"
@@ -1044,19 +1037,19 @@ HOST (excited, point): The plan is the stock market. The finance chief, Sarah Fr
 HOST (confused, shrug): But the next month, Altman says right now would be an ill-advised moment to go public.
 HOST (smirk, crossed): And Musk says he'll appeal.
 
-= end_twist | host_page | MED | 5 | one last twist
+= end_twist | tower | MED | 5 | one last twist
 @host: set
-@action: the host flips the page corner; under it, a familiar stock-market bell doodle from the last video rings; a newspaper clipping with an FT tag slides out
-@angle: [corner_flip] Medium: the host lifts the page corner; PushIn
+@action: still at the tower; the host points up at its wrap screen, where the familiar stock-market bell from the last video rings; a newspaper clipping with an FT tag blows across the square
+@angle: [corner_flip] Medium: the host at the foot of the stock-market tower, looking up at its wrap screen; PushIn
 @act "one last twist": HOST smirk point
-@cut "In November": [bell] CloseUp: a doodled stock-market bell rings with wobble lines
+@cut "In November": [bell] CloseUp: on the tower's wrap screen, a doodled stock-market bell rings with wobble lines
 @host "In November": off
-@cut "The Financial Times": [ft_clip] Insert: a newspaper clipping: "INVESTORS WORRIED (FT, REPORTED)"
-@cut "That rival is Anthropic": [host_wink] CloseUp: the host pops back in and points to the lens
+@cut "The Financial Times": [ft_clip] Insert: a newspaper clipping blows across the square and sticks to a lamp post: "INVESTORS WORRIED (FT, REPORTED)"
+@cut "That rival is Anthropic": [host_wink] CloseUp: the host pops back in front of the tower and points to the lens
 @host "That rival is Anthropic": popin-right
 @act "That rival is Anthropic": HOST grin point
-@cut "record stock market debut": [record_stock_mar] Insert: a bell-shaped trophy, tag RECORD
-@cut "and its power to raise cash": [and_its_power_to] CloseUp: a little piggy bank with a question mark
+@cut "record stock market debut": [record_stock_mar] Insert: a bell-shaped trophy on the tower's wrap screen, tag RECORD
+@cut "and its power to raise cash": [and_its_power_to] CloseUp: a little piggy bank with a question mark on the tower's steps
 {fact: F72}
 {joke: reveal}
 {aim: intrigue}

@@ -218,3 +218,19 @@ Events not sourced or only partly sourced:
 - The Oct 2025 recap (F14 covers it); no extra pages added.
 - Trial evidence beyond opening statements (testimony days) not sourced; verdict stays F41.
 - A headline on the Al Jazeera page ("Apple files lawsuit accusing ChatGPT maker OpenAI of stealing trade secrets") was seen but the article was not opened; not used.
+
+## Round 3: re-check before voice (6 Dec 2026, overnight script-gate run)
+Every source re-opened live on 6 Dec (WebFetch) plus one web search per fact for anything newer than 1 Dec. **All four hold; no spoken line changes.**
+
+| Fact | Verdict | Live page says (6 Dec) | Newer than 1 Dec | Script |
+|---|---|---|---|---|
+| F20 | holds (reported) | CNBC-UAE: "close to finalizing", up to $30B, "$1.25 trillion pre-money", "does not include new capital raised", "people familiar". NAIRA-11B: "approximately $11 billion", wired "as of Friday, November 6", "as much as $20 billion", first aim "at least $30 billion at ... approximately $1.4 trillion" (Bloomberg) | no report of the round closing; still open, backers given more time | c5_round_3/4/5 match |
+| F21 | holds (reported), wording note | COINDESK: "struggling to close a private funding round of up to $20 billion", "lowering its fundraising target from $30 billion to as much as $20 billion" (FT, Tuesday); IPO "first half of 2027", "plans to tap debt markets". PYMNTS-45B: "struggling to wrap up a $20 billion round" (FT) | one result says the FT first reported the cut around 30 Oct; the line states the struggle on 1 Dec as a state, so it stays accurate | c5_round_6 kept |
+| F52 | holds (reported) | PYMNTS-45B: "expects to burn $45 billion in cash this year", "about 80% higher", "another $40 billion in 2027", unnamed sources, no reply from OpenAI. YAHOO-45B: "$25 billion OpenAI itself estimated in February", "has not confirmed". TC-IPO: "$85 billion" 2028 (WSJ). FORT-PROJ: "roughly $74 billion in operating losses in 2028" | nothing new; secondary coverage adds Q1 2026 burn was $3.7B (spend weighted to H2) | c5_meter_1/2 match |
+| F55 | holds (reported) | PYMNTS-45B: "more than $100 billion in cash on its balance sheet" at end Q3 (The Information). REUTERS-H1: "about $17.5 billion in cash and securities" (H1 2025) | no newer cash figure | end_cash_2 matches |
+| F57 | holds as illustration | our maths: $100B − Q4 2026 ($45B/4 = $11.25B) − 2027 $40B = $48.75B; ÷ $85B/yr (2028) = 0.574 yr ≈ 209 days → ~27-28 Jul 2028 | risk: if Q4 2026 burn is above a quarter of $45B (H2-weighted), every extra ~$8.5B moves the date ~5 weeks earlier; "more than $100B" is a floor and the open round adds up to ~$9B | "around late July 2028 ... our maths ... Not a forecast" covers it |
+| F58 | holds | $45B ÷ 31,536,000 s = $1,426.94/s | — | "over a million dollars" true for any runtime > 701 s; recompute the ≈$ receipt from the final runtime |
+
+### Proposed new facts for the confused-viewer gaps (6 Dec; NOT yet in facts.json, owner to OK)
+- **F98 (proposed, company statement):** OAI-LP, 11 Mar 2019, opened live 6 Dec: "We’ll need to invest billions of dollars in upcoming years into large-scale cloud compute, attracting and retaining talented people, and building AI supercomputers." Answers why the charity needed investors (gap at 2:16) and closes the open "compute-cost fact" item.
+- **F99 (proposed, company statement):** OAI-STARGATE (new source: https://openai.com/index/announcing-the-stargate-project/, 21 Jan 2025, opened live 6 Dec): "The Stargate Project is a new company which intends to invest $500 billion over the next four years building new AI infrastructure for OpenAI in the United States." "The initial equity funders in Stargate are SoftBank, OpenAI, Oracle, and MGX." "SoftBank and OpenAI are the lead partners for Stargate, with SoftBank having financial responsibility and OpenAI having operational responsibility." Answers who pays for Stargate (gap at 7:12).

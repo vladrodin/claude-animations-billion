@@ -1,0 +1,169 @@
+{
+ "take": "/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid5 (OpenAI)/voice/act4_raw.mp3",
+ "script": "/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid5 (OpenAI)/script.txt act 4 (4 · The Fight)",
+ "words": "faster-whisper small.en (word_timestamps, VAD) -> /Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid5 (OpenAI)/voice/act4_words_small.en.json",
+ "script_words": 494,
+ "heard_words": 486,
+ "matched_words": 467,
+ "added": [],
+ "dropped": [
+  {
+   "script": "point",
+   "heard": "",
+   "script_spoken": "point",
+   "heard_spoken": "",
+   "t": 43.64,
+   "script_word_index": 84
+  },
+  {
+   "script": "dollars,",
+   "heard": "",
+   "script_spoken": "dollars",
+   "heard_spoken": "",
+   "t": 134.2,
+   "script_word_index": 263
+  },
+  {
+   "script": "dollars.",
+   "heard": "",
+   "script_spoken": "dollars",
+   "heard_spoken": "",
+   "t": 243.86,
+   "script_word_index": 466
+  }
+ ],
+ "wrong": [
+  {
+   "script": "too.",
+   "heard": "two.",
+   "script_spoken": "too",
+   "heard_spoken": "two",
+   "t": 21.08,
+   "script_word_index": 43,
+   "ratio": 0.67
+  },
+  {
+   "script": "one",
+   "heard": "won",
+   "script_spoken": "one",
+   "heard_spoken": "won",
+   "t": 35.36,
+   "script_word_index": 69,
+   "ratio": 0.67
+  },
+  {
+   "script": "ninety-seven point",
+   "heard": "97",
+   "script_spoken": "ninety seven point",
+   "heard_spoken": "ninetyseven",
+   "t": 120.44,
+   "script_word_index": 234,
+   "ratio": 0.81
+  },
+  {
+   "script": "point seven four",
+   "heard": "$9 .74",
+   "script_spoken": "point seven four",
+   "heard_spoken": "dollars seventyfour",
+   "t": 132.06,
+   "script_word_index": 259,
+   "ratio": 0.62
+  },
+  {
+   "script": "point",
+   "heard": "$20",
+   "script_spoken": "point",
+   "heard_spoken": "dollars",
+   "t": 241.3,
+   "script_word_index": 463,
+   "ratio": 0.17
+  }
+ ],
+ "spelling": [
+  {
+   "script": "announce",
+   "heard": "announced",
+   "script_spoken": "announce",
+   "heard_spoken": "announced",
+   "t": 57.98,
+   "script_word_index": 109,
+   "ratio": 0.94
+  },
+  {
+   "script": "Geoffrey",
+   "heard": "Jeffrey",
+   "script_spoken": "geoffrey",
+   "heard_spoken": "jeffrey",
+   "t": 145.6,
+   "script_word_index": 283,
+   "ratio": 0.8
+  }
+ ],
+ "same_letters": [
+  {
+   "script": "ChatGPT",
+   "heard": "chat GPT",
+   "script_spoken": "chatgpt",
+   "heard_spoken": "chat gpt",
+   "t": 88.92,
+   "script_word_index": 175
+  },
+  {
+   "script": "ChatGPT",
+   "heard": "chat GPT",
+   "script_spoken": "chatgpt",
+   "heard_spoken": "chat gpt",
+   "t": 97.92,
+   "script_word_index": 194
+  },
+  {
+   "script": "chipmaker",
+   "heard": "chip maker,",
+   "script_spoken": "chipmaker",
+   "heard_spoken": "chip maker",
+   "t": 101.98,
+   "script_word_index": 200
+  },
+  {
+   "script": "non-profit",
+   "heard": "nonprofit",
+   "script_spoken": "non profit",
+   "heard_spoken": "nonprofit",
+   "t": 160.52,
+   "script_word_index": 314
+  },
+  {
+   "script": "non-profit,",
+   "heard": "nonprofit,",
+   "script_spoken": "non profit",
+   "heard_spoken": "nonprofit",
+   "t": 167.04,
+   "script_word_index": 327
+  },
+  {
+   "script": "twenty-six",
+   "heard": "26%.",
+   "script_spoken": "twenty six",
+   "heard_spoken": "twentysix",
+   "t": 171.0,
+   "script_word_index": 335
+  },
+  {
+   "script": "twenty-seven.",
+   "heard": "27.",
+   "script_spoken": "twenty seven",
+   "heard_spoken": "twentyseven",
+   "t": 177.26,
+   "script_word_index": 348
+  },
+  {
+   "script": "forty-seven",
+   "heard": "47%.",
+   "script_spoken": "forty seven",
+   "heard_spoken": "fortyseven",
+   "t": 188.2,
+   "script_word_index": 369
+  }
+ ],
+ "errors": 8
+}

@@ -1,0 +1,68 @@
+{
+ "take": "/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid5 (OpenAI)/voice/act1_web_takeA.mp3",
+ "script": "2D/Billion Counter/vid5 (OpenAI)/voice/act1_request.txt",
+ "words": "faster-whisper medium.en (word_timestamps, VAD) -> /Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid5 (OpenAI)/voice/act1_web_takeA_words.json",
+ "script_words": 416,
+ "heard_words": 413,
+ "matched_words": 404,
+ "added": [
+  {
+   "script": "",
+   "heard": "cash flow. A",
+   "script_spoken": "",
+   "heard_spoken": "cash flow a",
+   "t": 118.72,
+   "script_word_index": 265
+  }
+ ],
+ "dropped": [
+  {
+   "script": "dollars",
+   "heard": "",
+   "script_spoken": "dollars",
+   "heard_spoken": "",
+   "t": 3.54,
+   "script_word_index": 7
+  }
+ ],
+ "wrong": [
+  {
+   "script": "fourteen",
+   "heard": "$1 ,400",
+   "script_spoken": "fourteen",
+   "heard_spoken": "one dollars four",
+   "t": 2.46,
+   "script_word_index": 5,
+   "ratio": 0.36
+  },
+  {
+   "script": "conflict. Officially, it's a quiet goodbye.",
+   "heard": "contract.",
+   "script_spoken": "conflict officially its a quiet goodbye",
+   "heard_spoken": "contract",
+   "t": 88.86,
+   "script_word_index": 205,
+   "ratio": 0.24
+  }
+ ],
+ "spelling": [],
+ "same_letters": [
+  {
+   "script": "non-profit,",
+   "heard": "nonprofit",
+   "script_spoken": "non profit",
+   "heard_spoken": "nonprofit",
+   "t": 16.7,
+   "script_word_index": 40
+  },
+  {
+   "script": "non-profit,",
+   "heard": "nonprofit,",
+   "script_spoken": "non profit",
+   "heard_spoken": "nonprofit",
+   "t": 36.1,
+   "script_word_index": 87
+  }
+ ],
+ "errors": 4
+}

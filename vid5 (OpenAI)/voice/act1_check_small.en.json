@@ -1,0 +1,41 @@
+{
+ "take": "/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid5 (OpenAI)/voice/act1_raw.mp3",
+ "script": "/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid5 (OpenAI)/script.txt act 1 (Cold open + 1 · The Promise)",
+ "words": "faster-whisper small.en (word_timestamps, VAD) -> /Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid5 (OpenAI)/voice/act1_words_small.en.json",
+ "script_words": 484,
+ "heard_words": 486,
+ "matched_words": 481,
+ "added": [],
+ "dropped": [],
+ "wrong": [],
+ "spelling": [
+  {
+   "script": "An",
+   "heard": "and",
+   "script_spoken": "an",
+   "heard_spoken": "and",
+   "t": 5.3,
+   "script_word_index": 12,
+   "ratio": 0.8
+  }
+ ],
+ "same_letters": [
+  {
+   "script": "fourteen",
+   "heard": "$1400",
+   "script_spoken": "fourteen",
+   "heard_spoken": "one thousand four",
+   "t": 59.16,
+   "script_word_index": 119
+  },
+  {
+   "script": "a",
+   "heard": "100",
+   "script_spoken": "a",
+   "heard_spoken": "one",
+   "t": 209.94,
+   "script_word_index": 422
+  }
+ ],
+ "errors": 0
+}

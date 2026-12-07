@@ -1,0 +1,121 @@
+{
+ "take": "/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid5 (OpenAI)/voice/act3_raw.mp3",
+ "script": "/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid5 (OpenAI)/script.txt act 3 (3 · Five Days)",
+ "words": "faster-whisper small.en (word_timestamps, VAD) -> /Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid5 (OpenAI)/voice/act3_words_small.en.json",
+ "script_words": 412,
+ "heard_words": 413,
+ "matched_words": 399,
+ "added": [],
+ "dropped": [],
+ "wrong": [],
+ "spelling": [
+  {
+   "script": "Sutskever,",
+   "heard": "Sutskover,",
+   "script_spoken": "sutskever",
+   "heard_spoken": "sutskover",
+   "t": 63.46,
+   "script_word_index": 130,
+   "ratio": 0.89
+  },
+  {
+   "script": "Sutskever",
+   "heard": "Sutskover",
+   "script_spoken": "sutskever",
+   "heard_spoken": "sutskover",
+   "t": 101.28,
+   "script_word_index": 205,
+   "ratio": 0.89
+  },
+  {
+   "script": "Sutskever",
+   "heard": "Sutskover",
+   "script_spoken": "sutskever",
+   "heard_spoken": "sutskover",
+   "t": 125.7,
+   "script_word_index": 264,
+   "ratio": 0.89
+  },
+  {
+   "script": "Leike",
+   "heard": "Lika",
+   "script_spoken": "leike",
+   "heard_spoken": "lika",
+   "t": 127.28,
+   "script_word_index": 267,
+   "ratio": 0.67
+  },
+  {
+   "script": "Leike",
+   "heard": "Lika",
+   "script_spoken": "leike",
+   "heard_spoken": "lika",
+   "t": 129.18,
+   "script_word_index": 269,
+   "ratio": 0.67
+  },
+  {
+   "script": "Sutskever.",
+   "heard": "Sutskover.",
+   "script_spoken": "sutskever",
+   "heard_spoken": "sutskover",
+   "t": 131.08,
+   "script_word_index": 276,
+   "ratio": 0.89
+  },
+  {
+   "script": "Murati,",
+   "heard": "Marathi,",
+   "script_spoken": "murati",
+   "heard_spoken": "marathi",
+   "t": 157.3,
+   "script_word_index": 332,
+   "ratio": 0.77
+  },
+  {
+   "script": "Murati",
+   "heard": "Marathi",
+   "script_spoken": "murati",
+   "heard_spoken": "marathi",
+   "t": 162.24,
+   "script_word_index": 341,
+   "ratio": 0.77
+  },
+  {
+   "script": "note",
+   "heard": "notes",
+   "script_spoken": "note",
+   "heard_spoken": "notes",
+   "t": 168.22,
+   "script_word_index": 357,
+   "ratio": 0.89
+  }
+ ],
+ "same_letters": [
+  {
+   "script": "non-profit",
+   "heard": "nonprofit",
+   "script_spoken": "non profit",
+   "heard_spoken": "nonprofit",
+   "t": 81.12,
+   "script_word_index": 166
+  },
+  {
+   "script": "backseat",
+   "heard": "back seat",
+   "script_spoken": "backseat",
+   "heard_spoken": "back seat",
+   "t": 144.28,
+   "script_word_index": 302
+  },
+  {
+   "script": "OpenAI.",
+   "heard": "open AI,",
+   "script_spoken": "openai",
+   "heard_spoken": "open ai",
+   "t": 183.62,
+   "script_word_index": 389
+  }
+ ],
+ "errors": 0
+}

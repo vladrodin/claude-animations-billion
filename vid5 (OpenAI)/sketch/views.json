@@ -1,0 +1,119 @@
+{
+ "_note": "per-episode overrides for kit_b/sketch.py (see its docstring). Keyed by the script's view code in [brackets]. pal: one look per named person (kit_b/rig.js CAST, places.js ex1-ex6, sketch.js sk*), distinct inside each act; women: Mira Murati, Sarah Friar, Fidji Simo, the trial judge (6 Dec, sketch round).",
+ "pal": {
+  "Sam Altman": "skGrey",
+  "Elon Musk": "skCharcoal",
+  "Greg Brockman": "founder",
+  "Ilya Sutskever": "skBald",
+  "Jan Leike": "ex1",
+  "Mira Murati": "reporter",
+  "Donald Trump": "skNavy",
+  "SoftBank": "ex4",
+  "Larry Ellison": "investor",
+  "Geoffrey Hinton": "skWhite",
+  "Sarah Friar": "ex3",
+  "Fidji Simo": "banker",
+  "Brad Lightcap": "founder",
+  "Chris Malone": "ex5",
+  "Clement Delangue": "ex1",
+  "Steve Molo": "skBrown",
+  "William Savitt": "investor",
+  "Judge": "ex6"
+ },
+ "views": {
+  "brockman": {
+   "who": [
+    "Greg Brockman"
+   ]
+  },
+  "brockman_box": {
+   "who": [
+    "Greg Brockman"
+   ]
+  },
+  "ilya_walk": {
+   "who": [
+    "Ilya Sutskever"
+   ]
+  },
+  "leike": {
+   "who": [
+    "Jan Leike"
+   ],
+   "place": "office"
+  },
+  "podium_wide": {
+   "who": [
+    "Donald Trump",
+    "SoftBank",
+    "Larry Ellison",
+    "Sam Altman"
+   ]
+  },
+  "names": {
+   "who": [
+    "Donald Trump",
+    "SoftBank",
+    "Larry Ellison",
+    "Sam Altman"
+   ]
+  },
+  "ellison": {
+   "who": [
+    "Larry Ellison"
+   ]
+  },
+  "bidders": {
+   "who": [
+    "Elon Musk"
+   ]
+  },
+  "molo": {
+   "who": [
+    "Steve Molo"
+   ]
+  },
+  "savitt": {
+   "who": [
+    "William Savitt"
+   ]
+  },
+  "judge": {
+   "who": [
+    "Judge"
+   ]
+  },
+  "delangue": {
+   "who": [
+    "Clement Delangue"
+   ]
+  },
+  "simo": {
+   "who": [
+    "Fidji Simo"
+   ]
+  },
+  "lightcap": {
+   "who": [
+    "Brad Lightcap"
+   ]
+  },
+  "malone": {
+   "who": [
+    "Chris Malone"
+   ]
+  },
+  "friar": {
+   "who": [
+    "Sarah Friar"
+   ],
+   "place": "office"
+  },
+  "badges": {
+   "who": []
+  },
+  "jar": {
+   "prop": "jar"
+  }
+ }
+}

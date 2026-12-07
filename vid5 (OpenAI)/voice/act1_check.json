@@ -1,0 +1,23 @@
+{
+ "take": "/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid5 (OpenAI)/voice/act1_raw.mp3",
+ "script": "2D/Billion Counter/vid5 (OpenAI)/voice/act1_raw.txt",
+ "words": "/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid5 (OpenAI)/voice/act1_words.json",
+ "script_words": 416,
+ "heard_words": 418,
+ "matched_words": 415,
+ "added": [],
+ "dropped": [],
+ "wrong": [],
+ "spelling": [],
+ "same_letters": [
+  {
+   "script": "fourteen",
+   "heard": "$1400",
+   "script_spoken": "fourteen",
+   "heard_spoken": "one thousand four",
+   "t": 2.68,
+   "script_word_index": 5
+  }
+ ],
+ "errors": 0
+}

@@ -1,0 +1,18 @@
+{
+ "provider": "fish",
+ "model_id": "s3-pro",
+ "take": "act",
+ "tags": true,
+ "voice_dir": "voice_s3_pro",
+ "narrators": [
+  "HOST"
+ ],
+ "cast": {
+  "HOST": {
+   "voice_id": "0db6e93af420470b9d9b9a886dbaa954",
+   "name": "Kai (Fish Audio official)",
+   "post_tempo": 1.2
+  }
+ },
+ "direction": "voice_direction_drama.json"
+}

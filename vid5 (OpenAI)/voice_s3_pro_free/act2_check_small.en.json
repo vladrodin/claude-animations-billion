@@ -1,0 +1,57 @@
+{
+ "take": "/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid5 (OpenAI)/voice_s3_pro_free/act2_raw.mp3",
+ "script": "/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid5 (OpenAI)/script.txt act 2 (2 · The Button)",
+ "words": "faster-whisper small.en (word_timestamps, VAD) -> /Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid5 (OpenAI)/voice_s3_pro_free/act2_words_small.en.json",
+ "script_words": 271,
+ "heard_words": 272,
+ "matched_words": 268,
+ "added": [
+  {
+   "script": "",
+   "heard": "$10",
+   "script_spoken": "",
+   "heard_spoken": "dollars",
+   "t": 44.04,
+   "script_word_index": 116
+  },
+  {
+   "script": "",
+   "heard": "$540",
+   "script_spoken": "",
+   "heard_spoken": "dollars",
+   "t": 81.46,
+   "script_word_index": 213
+  }
+ ],
+ "dropped": [
+  {
+   "script": "dollars.",
+   "heard": "",
+   "script_spoken": "dollars",
+   "heard_spoken": "",
+   "t": 44.94,
+   "script_word_index": 117
+  },
+  {
+   "script": "dollars.",
+   "heard": "",
+   "script_spoken": "dollars",
+   "heard_spoken": "",
+   "t": 83.04,
+   "script_word_index": 214
+  }
+ ],
+ "wrong": [],
+ "spelling": [],
+ "same_letters": [
+  {
+   "script": "multibillion",
+   "heard": "multi -billion",
+   "script_spoken": "multibillion",
+   "heard_spoken": "multi billion",
+   "t": 32.26,
+   "script_word_index": 83
+  }
+ ],
+ "errors": 4
+}

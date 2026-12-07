@@ -1,0 +1,187 @@
+{
+ "take": "/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid5 (OpenAI)/voice/act5_raw.mp3",
+ "script": "/Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid5 (OpenAI)/script.txt act 5 (5 · Last Resort + End · The Runway)",
+ "words": "faster-whisper small.en (word_timestamps, VAD) -> /Users/ameliasletgauer/Desktop/ClaudeFiles/Animation/2D/Billion Counter/vid5 (OpenAI)/voice/act5_words_small.en.json",
+ "script_words": 706,
+ "heard_words": 697,
+ "matched_words": 677,
+ "added": [
+  {
+   "script": "",
+   "heard": "$30",
+   "script_spoken": "",
+   "heard_spoken": "dollars",
+   "t": 161.56,
+   "script_word_index": 379
+  },
+  {
+   "script": "",
+   "heard": "$20.",
+   "script_spoken": "",
+   "heard_spoken": "dollars",
+   "t": 182.1,
+   "script_word_index": 427
+  },
+  {
+   "script": "",
+   "heard": "$100",
+   "script_spoken": "",
+   "heard_spoken": "dollars",
+   "t": 218.58,
+   "script_word_index": 504
+  },
+  {
+   "script": "",
+   "heard": "$100",
+   "script_spoken": "",
+   "heard_spoken": "dollars",
+   "t": 264.64,
+   "script_word_index": 611
+  }
+ ],
+ "dropped": [
+  {
+   "script": "Malone, who ran its data centers, leaves",
+   "heard": "",
+   "script_spoken": "malone who ran its data centers leaves",
+   "heard_spoken": "",
+   "t": 133.0,
+   "script_word_index": 301
+  }
+ ],
+ "wrong": [
+  {
+   "script": "16th,",
+   "heard": "16,",
+   "script_spoken": "16th",
+   "heard_spoken": "sixteen",
+   "t": 0.42,
+   "script_word_index": 1,
+   "ratio": 0.18
+  },
+  {
+   "script": "9th,",
+   "heard": "9,",
+   "script_spoken": "9th",
+   "heard_spoken": "nine",
+   "t": 7.76,
+   "script_word_index": 13,
+   "ratio": 0.0
+  },
+  {
+   "script": "and thirty-five",
+   "heard": "135",
+   "script_spoken": "and thirty five",
+   "heard_spoken": "thirtyfive",
+   "t": 66.1,
+   "script_word_index": 158,
+   "ratio": 0.87
+  },
+  {
+   "script": "18th.",
+   "heard": "18,",
+   "script_spoken": "18th",
+   "heard_spoken": "eighteen",
+   "t": 69.5,
+   "script_word_index": 163,
+   "ratio": 0.17
+  },
+  {
+   "script": "Fidji",
+   "heard": "Fidgey",
+   "script_spoken": "fidji",
+   "heard_spoken": "fidgey",
+   "t": 117.86,
+   "script_word_index": 271,
+   "ratio": 0.55
+  },
+  {
+   "script": "and twenty-two",
+   "heard": "$122",
+   "script_spoken": "and twenty two",
+   "heard_spoken": "twentytwo dollars",
+   "t": 152.4,
+   "script_word_index": 357,
+   "ratio": 0.64
+  },
+  {
+   "script": "1st,",
+   "heard": "1,",
+   "script_spoken": "1st",
+   "heard_spoken": "one",
+   "t": 175.94,
+   "script_word_index": 411,
+   "ratio": 0.0
+  }
+ ],
+ "spelling": [
+  {
+   "script": "Friar,",
+   "heard": "Fryer,",
+   "script_spoken": "friar",
+   "heard_spoken": "fryer",
+   "t": 245.12,
+   "script_word_index": 562,
+   "ratio": 0.6
+  }
+ ],
+ "same_letters": [
+  {
+   "script": "a",
+   "heard": "135",
+   "script_spoken": "a",
+   "heard_spoken": "one",
+   "t": 66.1,
+   "script_word_index": 156
+  },
+  {
+   "script": "Hugging Face,",
+   "heard": "HuggingFace,",
+   "script_spoken": "hugging face",
+   "heard_spoken": "huggingface",
+   "t": 104.4,
+   "script_word_index": 243
+  },
+  {
+   "script": "Hugging Face's",
+   "heard": "HuggingFace's",
+   "script_spoken": "hugging faces",
+   "heard_spoken": "huggingfaces",
+   "t": 108.84,
+   "script_word_index": 252
+  },
+  {
+   "script": "a",
+   "heard": "$122",
+   "script_spoken": "a",
+   "heard_spoken": "one",
+   "t": 152.4,
+   "script_word_index": 355
+  },
+  {
+   "script": "forty-five",
+   "heard": "45",
+   "script_spoken": "forty five",
+   "heard_spoken": "fortyfive",
+   "t": 188.84,
+   "script_word_index": 438
+  },
+  {
+   "script": "a",
+   "heard": "$100",
+   "script_spoken": "a",
+   "heard_spoken": "one",
+   "t": 218.58,
+   "script_word_index": 502
+  },
+  {
+   "script": "a",
+   "heard": "$100",
+   "script_spoken": "a",
+   "heard_spoken": "one",
+   "t": 264.64,
+   "script_word_index": 609
+  }
+ ],
+ "errors": 12
+}

@@ -16,10 +16,10 @@ Every beat names its claim ids in `facts.json`. Money claims are F01–F72 (Roun
 | Field | vid5 | vid4 (for contrast) |
 |---|---|---|
 | Shape | **11, Follow the money** (PIPELINE_HOST §11, `channel/episodes.json`). The money is the thread; the events are the chapters. | 6, The puzzle |
-| Opening | **everyday-object**: the Enter key | paradox |
+| Opening | **cold-open-gag**: the burn meter ticking from frame 1 (was everyday-object, the Enter key, until 7 Dec) | paradox |
 | Ending | **where-now**: where things stand, the runway clock, the last twist | verdict-question |
 | Gag | **burn-meter** | doug |
-Script header: `# SHAPE: 11 follow the money` · `# OPENING: everyday-object` · `# ENDING: where-now` · `# GAG: burn-meter`.
+Script header: `# SHAPE: 11 follow the money` · `# OPENING: cold-open-gag` · `# ENDING: where-now` · `# GAG: burn-meter`.
 Engine taken from MagnatesMedia's "The INSANE Truth About OpenAI": cliffhanger chapter endings, "publicly they said… but…", ironic callbacks. We use none of its chapters or lines.
 
 ## Devices (background)
@@ -29,20 +29,24 @@ Engine taken from MagnatesMedia's "The INSANE Truth About OpenAI": cliffhanger c
   - *Kit:* `ledger.js` needs an IN/OUT mode.
 - **The burn meter** (running gag, bottom left, taxi-style). It ticks at **$1,427 a second** (F58, our maths on the reported $45B 2026 burn, F52).
   - The host never names it: H6 fails on "meter" or "ledger" in a spoken line.
-  - It is planted in the cold open and paid off 3 times, each as a silent glance, cover-up or double-take during an event beat.
+  - It is planted on the cold open's first frame and paid off 4 times (c2 sticky note, c4 podium, c5 eight days, end bill), each as a silent glance, cover-up or double-take during an event beat.
   - Final pay: about **$1.28M** spent during this video (15 min, our maths).
 - **The runway clock** (end only). Our maths, F57: from more than $100B at the end of Q3 2026, with the reported burn, the cash runs out around **late July 2028**, about 20 months from now, if nothing new comes in. It is said as an illustration, not a forecast.
 - **The reveal card:** the official line in neat ink (date, who said it, read as a card; real people never get invented words), then what happened, written underneath in red.
 - **The callback:** "Unconstrained by a need to generate financial return" (F01). It is planted in ch 1 and returns in ch 3, ch 4 and the end.
 - **Chapter tags:** The Promise · The Button · Five Days · The Fight · Last Resort · The Runway.
-- **Time budget, 15 min** (owner, 4 Dec: fold The Exodus, keep 15 min): open 0:45 · ch 1 2:00 · ch 2 1:45 · ch 3 2:45 · ch 4 3:00 · ch 5 2:45 · end 1:15 = 14:15, plus about 0:45 of chapter cards and transitions. About 2,400 words at about 160 wpm.
+- **Time budget, 15 min** (owner, 4 Dec: fold The Exodus, keep 15 min): open 0:30 (was 0:45; F, 7 Dec) · ch 1 2:00 · ch 2 1:45 · ch 3 2:45 · ch 4 3:00 · ch 5 2:45 · end 1:15 = 14:15, plus about 0:45 of chapter cards and transitions. About 2,400 words at about 160 wpm.
 
-## Cold open (~45 s): the Enter key
-- The host types into a chat box and hits Enter. The answer appears. In the corner, the burn meter starts ticking; he doesn't notice it yet.
-- **Event hook:** 30 Nov 2022, a chatbot launches on a Wednesday. By the following Monday, Altman posts: "today it crossed 1 million users!" (F76).
-- **Stakes:** today it has more than 1 billion weekly users (F49). The company behind it was founded on a promise not to care about money (F01).
-- He glances down at the meter and double-takes (plant; **$1,427 a second**, F58). Nothing more about money here.
-- **Last line:** *"To see how we got here, go back to a promise made in 2015, and the man who walked out on it."*
+## Cold open (~30 s): the bill first (rebuilt 7 Dec, COLD_OPEN_OPTIONS.md option F, owner: "Build F")
+- No greeting (owner, 7 Dec: "Remove the hey guys"). The title and thumbnail stop the scroll; the cold open confirms the click.
+- **Frame 1:** a chat bubble tagged OPENAI with the burn meter racing under it (plant). First line: about **$1,427 a second**
+  (F58, our maths on the reported burn, F52): the bill the title promises, without saying the word.
+- **The question by second 5:** "How long can it keep that up?" Held to the end; only the runway clock answers it.
+- **The viewer:** "Every time you hit Enter, someone pays." (Enter key, {setup: enter}, paid in ch 2.)
+- **But** the promise: it begins as a non-profit that says it doesn't need to make money (F01, in the host's words; the quote
+  card's first showing stays in c1_line).
+- **Last line:** *"To see how it got here, go back to that promise, made in 2015. And to the man who walks out on it."*
+- Moved out: the Wednesday launch (told in ch 2) and the billion users (first said in c5_cliff).
 
 ## Ch 1 · The Promise (2015–2019) (~2:00)
 - **Dec 2015: the start.** OpenAI launches as a non-profit, "unconstrained by a need to generate financial return". Musk and Altman are among the named funders (F01). Plant the callback.
