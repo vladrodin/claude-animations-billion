@@ -15,6 +15,10 @@ grow them when a block's plan uses a new phrasing, never hand-tune a draft's out
 2 Dec (owner: "go ahead", levers 1-2): the PLAN only (an AS BUILT note is cut off), clue pages -> tplCams over one page drawer,
 tickers -> tplBoard, charts -> tplChart, more document inserts -> tplDoc, cards -> tplCard, wide + tag, the place's extras off in
 board closes / host pop-ups. Part 6 dry run (14 blocks, --out to a scratch dir): 48 -> 75 of 108 views get a template.
+7 Dec (vid5, owner: option B; SCENES_ACT1_BRIEF.md): a part whose part.json has "option_b": true also gets, OPT-IN (no other part's draft
+changes): depth sheets per view (every template bundle's sheets(t); a kit place through placeSheets), and its page / loaders load calm.js,
+depth.js, labels.js before templates.js; the part's own pN.js calls tplOptionB() (calmOn + labelStyle('bold', { motion: 'punch' }) + sheets)
+and draws views with tplViewDraw. The counters are pN.js's (only on their beats): an option_b draft never writes counter code.
 """
 import json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); from blockinfo import block_info
@@ -22,6 +26,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); from blockinfo
 a = sys.argv[1:]
 if len(a) < 2: sys.exit(__doc__)
 PART = pathlib.Path(a[0]).resolve(); BLOCK = a[1]
+OPTB = bool(json.loads((PART / "part.json").read_text()).get("option_b")) if (PART / "part.json").exists() else False   # vid5+ option B (opt-in)
 OUT = pathlib.Path(a[a.index("--out") + 1]) if "--out" in a else PART / BLOCK
 B = block_info(PART, BLOCK); X = B["X"]; cells = B["cells"]
 EP = PART.parents[1]
@@ -113,9 +118,11 @@ out_views, hand, used, events = [], [], {}, []
 lines = []
 L = lines.append
 
-def place_expr(extra=None, raw=None):
+def place_opts(extra=None, raw=None):
     o = dict(PLACE_ARGS); o.update(extra or {})
-    os_ = "{ " + ", ".join([f"{k}: {js(v)}" for k, v in o.items()] + [f"{k}: {v}" for k, v in (raw or {}).items()]) + " }"
+    return "{ " + ", ".join([f"{k}: {js(v)}" for k, v in o.items()] + [f"{k}: {v}" for k, v in (raw or {}).items()]) + " }"
+def place_expr(extra=None, raw=None):
+    os_ = place_opts(extra, raw)
     if PLACE_FN: return f"(c, t, L = {{}}) => {PLACE_FN.group(1)}(c, t, L, {os_})"
     if PLACE_KIT: return f"(c, t, L = {{}}) => drawPlace(c, {js(PLACE_KIT)}, t, {os_}, L)"
     return None
@@ -160,6 +167,12 @@ if has_board:
     st = re.search(r"(\$\d+) sticker", ROW + " " + " ".join(SC.get(v, {}).get("desc", "") for v in IDS))
     if st: place_o["sticker"] = st.group(1)
 pe = None if CLUEPAGE else place_expr(place_o, {"extras": f"!{CAP}_QUIET.some(v => t >= V0(v) && t < V1(v))"} if QUIET else None)
+# option B: a kit place as depth sheets (back / mid / front, templates.js placeSheets); a custom xxxView place stays one sheet (HAND: split it)
+pse = (f"(t, L = {{}}) => placeSheets({js(PLACE_KIT)}, t, {place_opts(place_o, {'extras': f'!{CAP}_QUIET.some(v => t >= V0(v) && t < V1(v))'} if QUIET else None)}, L)"
+       if OPTB and pe and PLACE_KIT and not PLACE_FN else None)
+NULL = "null"
+SHT = lambda body: f", sheets: t => [{body}]" if OPTB else ""      # a composed view's sheets (option B only)
+PAPER_SHEET = lambda sd: f"{{ p: 0.9, draw: q => paperB(q, {sd}) }}"
 CAMS = {}; page_parts = []; cam_z = [2.4]
 BOXN = lambda i: (1380, 332 + 124 * (i - 1))           # the clue page's five boxes (p4_clue.js cl4BOX = [1000, 280 + i * 124, 760, 104])
 def caps_list(s):
@@ -222,7 +235,7 @@ for vid in IDS:
         B_(f"const {nm} = tplHostB({{ id: {js(vid)}, side: {js(side)}, react: {react}, keep: {keep} }});")
         events.append(nm)
         VIEWDEF[vid] = (f"{PRE}Wide", "{ a: [1.0, 960, 540], b: [1.04, 990, 530] }", ", { host: true }")
-        if "circle" in text: ci_ = re.search(r'[^.;]*circle[^.;]*', text).group(0).strip(); hand.append(f"{vid}: {ci_} (LEDGER_FX.push + circleOn; Part 6 K: slCirc)")
+        if "circle" in text and not OPTB: ci_ = re.search(r'[^.;]*circle[^.;]*', text).group(0).strip(); hand.append(f"{vid}: {ci_} (LEDGER_FX.push + circleOn; Part 6 K: slCirc)")
     elif k == "docs":
         n = count_of(text, r"(?:slips|cheques|checks|documents|filings|certificates|memos|letters|forms|papers)") or 5
         noun = re.search(r"(\w+)\s+(slips|cheques|checks|documents|filings|certificates|memos|letters|forms|papers)", text, re.I)
@@ -289,7 +302,7 @@ for vid in IDS:
             cw = re.findall(r"\w+", cm.group(1))[-1]; rc = W(cw.lower(), vid)
             holder = names[1] if n > 1 else names[0]
             if rc: card = f"{{ k: {js(holder)}, text: {js(cm.group(1))}, raise: {rc[0]}[1] - 0.55, hit: {rc[0]}[1] }}"
-        under = f"(c, t, near) => {PRE}Wide.draw(c, t, near)" if pe else "null"
+        under = f"(c, t, near) => {PRE}Wide.draw(c, t, near)" + (f", underSheets: (t, near) => {PRE}Wide.sheets(t, near)" if OPTB else "") if pe else "null"
         cx = round(sum(s[0] for s in spots) / n)
         B_(f"// {vid}: LINE-UP (tplLineup): {', '.join(names)} at marks; {('one lifts a card ' + cm.group(1)) if cm else 'no card'}")
         B_(f"const {nm} = tplLineup({{ who: [{who}], card: {card}, tag: {tag or 'null'}, react: {{}}, under: {under}, seed: {seed} }});")
@@ -299,7 +312,7 @@ for vid in IDS:
         if tag and pe:
             B_(f"// {vid}: WIDE (tplWide) + its tag {tagtxt}; the business is HAND (below)")
             B_(f"const {nm}Tag = {tag};")
-            B_(f"const {nm} = {{ draw: (c, t) => {{ {PRE}Wide.draw(c, t); tplTag(c, t, {nm}Tag); }}, ppl: {PRE}Wide.ppl, ev: (add, ev, S) => tplTagEv({nm}Tag, add, ev, S) }};")
+            B_(f"const {nm} = {{ draw: (c, t) => {{ {PRE}Wide.draw(c, t); tplTag(c, t, {nm}Tag); }}{SHT(f'...{PRE}Wide.sheets(t), tplTagSheet(t, {nm}Tag)')}, ppl: {PRE}Wide.ppl, ev: (add, ev, S) => tplTagEv({nm}Tag, add, ev, S) }};")
             VIEWDEF[vid] = (nm, "MOVE.hand([1.0, 960, 540], { hand: 1.2 })", ""); events.append(nm)
         else:
             B_(f"// {vid}: WIDE (tplWide): the place; its business is HAND (below)")
@@ -326,7 +339,7 @@ for vid in IDS:
             CAMS[vid] = f"MOVE.shake([2.0, 960, 480], {{ hits: [[{CAP}_{vid.upper()}_HIT, 8]] }})" if lm else "MOVE.push([1.6, 960, 480])"
             VIEWDEF[vid] = ("CAMS", "", "")
         else:
-            B_(f"const {nm}V = {{ draw: (c, t) => {{ paperB(c, {seed}); {nm}.draw(c, t); tplTag(c, t, {tag or 'null'}); }}, ev: (add, ev, S) => {{ {nm}.ev(add, ev, S); tplTagEv({tag or 'null'}, add, ev, S); }} }};")
+            B_(f"const {nm}V = {{ draw: (c, t) => {{ paperB(c, {seed}); {nm}.draw(c, t); tplTag(c, t, {tag or 'null'}); }}{SHT(PAPER_SHEET(seed) + f', {{ ...SHEETS.near, draw: q => {nm}.draw(q, t) }}, tplTagSheet(t, {tag or NULL})')}, ev: (add, ev, S) => {{ {nm}.ev(add, ev, S); tplTagEv({tag or 'null'}, add, ev, S); }} }};")
             VIEWDEF[vid] = (f"{nm}V", f"MOVE.shake([1.0, 960, 540], {{ hits: [[{CAP}_{vid.upper()}_HIT, 6]] }})" if lm else "MOVE.push([1.0, 960, 540])", ""); events.append(f"{nm}V")
     elif k == "chart":                  # tplChart: an easel with bars that spring up on the word (Part 6 E bkEasel)
         pw = phrase_word(text, vid); rr = W(pw, vid) if pw else None
@@ -337,7 +350,8 @@ for vid in IDS:
         B_(f"// {vid}: CHART (tplChart): bars on an easel; the last bar springs up on \"{pw or ''}\"")
         B_(f"const {nm} = tplChart({{ {('title: { text: ' + js(ttl) + ' }, ') if ttl else ''}bars: [{{ label: 'BEFORE', h: 40, col: '#9FD8BD' }}, {{ label: 'NOW', h: 300, t: {tw} }}]{cue}, x0: 610, x1: 1310, y0: 200, y1: 760, seed: {seed} }});")
         under = f"{PRE}Wide.draw(c, t); " if (pe and re.search(r"\b(wide|floor)\b", text)) else f"paperB(c, {seed + 1}); "
-        B_(f"const {nm}V = {{ draw: (c, t) => {{ {under}{nm}.draw(c, t); }}, ev: {nm}.ev }};")
+        usht = f"...{PRE}Wide.sheets(t)" if under.startswith(PRE + "Wide") else PAPER_SHEET(seed + 1)
+        B_(f"const {nm}V = {{ draw: (c, t) => {{ {under}{nm}.draw(c, t); }}{SHT(usht + f', {nm}.sheet(t)')}, ev: {nm}.ev }};")
         hand.append(f"{vid}: the chart's bars / labels / where it stands ({nm} settings): {seg[:220]}")
         VIEWDEF[vid] = (f"{nm}V", "MOVE.push([1.0, 960, 540])", ""); events.append(f"{nm}V")
     elif k == "doc":                    # tplDoc: one document lands on a desk, its lines write on, a stamp slams
@@ -367,7 +381,8 @@ for vid in IDS:
         under = f"{PRE}Wide.draw(c, t); " if pe else f"paperB(c, {seed + 1}); "
         B_(f"// {vid}: CARD (tplCard): a card slides in over the view{': ' + ' / '.join(qs[:3]) if qs else ''}")
         B_(f"const {nm} = tplCard({{ t0: {t0}{(', band: { text: ' + js(band) + ' }') if band else ''}, lines: [{dl}], seed: {seed} }});")
-        B_(f"const {nm}V = {{ draw: (c, t) => {{ {under}{nm}.draw(c, t); tplTag(c, t, {tag or 'null'}); }}, ev: (add, ev, S) => {{ {nm}.ev(add, ev, S); tplTagEv({tag or 'null'}, add, ev, S); }} }};")
+        usht = f"...{PRE}Wide.sheets(t)" if pe else PAPER_SHEET(seed + 1)
+        B_(f"const {nm}V = {{ draw: (c, t) => {{ {under}{nm}.draw(c, t); tplTag(c, t, {tag or 'null'}); }}{SHT(usht + f', {nm}.sheet(t), tplTagSheet(t, {tag or NULL})')}, ev: (add, ev, S) => {{ {nm}.ev(add, ev, S); tplTagEv({tag or 'null'}, add, ev, S); }} }};")
         hand.append(f"{vid}: the card's words (the source's exact words) and its backdrop: {seg[:220]}")
         VIEWDEF[vid] = (f"{nm}V", "MOVE.push([1.0, 960, 540])", ""); events.append(f"{nm}V")
     elif k == "cams":                   # the host's clue page: one drawer, a camera per view (tplCams); sizes alternate so no two cuts match
@@ -396,7 +411,12 @@ PNUM = re.match(r"p(\d+)", PART.name).group(1)
 hdr = [f"// Part {PNUM} block {B['letter']}: {cells[0]} ({', '.join(IDS)}). DRAFT written by kit_b/draft.py (zero tokens) from the",
        f"// CONTINUITY row + script + timeline.js; every top-level name starts with {PRE} (constants {CAP}_). Template views come from kit_b/templates.js:",
        "// tune their settings here, never edit templates.js for one block. Lines marked `// HAND:` are this block's unique beats for the helper to draw.",
-       "// Views: " + ", ".join(f"{v} = {used[v]}" for v in IDS), ""]
+       "// Views: " + ", ".join(f"{v} = {used[v]}" for v in IDS)]
+if OPTB: hdr += ["// OPTION B (part.json option_b; pN.js calls tplOptionB()): every view draws as depth SHEETS (back / mid / near / front / lens, depth.js",
+                 "// SHEETS): template views carry theirs; a HAND view declares VIEWS[id].sheets = t => [...] next to its flat draw (same things, split by",
+                 "// distance). Labels / cues are bold + punch, pacing calm (arrivals 0.8 s+ apart). The two counters are pN.js's, only on their beats:",
+                 "// never draw a ledger or burn meter here. Name tags: tplNameTag (above the head, never on it)."]
+hdr += [""]
 L("\n".join(hdr))
 L("// ---------- the voice: every time below comes from these words ----------")
 for k, v in sorted(CONST.items(), key=lambda kv: kv[1][1]): L(f"const {k} = {v[0]};")
@@ -418,7 +438,9 @@ if pe:
     L(f"// HAND: the place's own business (leftovers, weather, extras) goes in these two layers")
     L(f"const {PRE}Far = (cc, t) => {{ {'; '.join(far_parts)} }};")
     L(f"const {PRE}Near = (cc, t) => {{ }};")
-    L(f"const {PRE}Wide = tplWide({{ place: {PRE}Place, far: {PRE}Far, near: {PRE}Near }});")
+    if pse: L(f"const {PRE}Sheets = {pse};   // option B: the place as depth sheets (templates.js placeSheets)")
+    elif OPTB: L(f"// HAND (option B): this place is a custom view: split it into sheets (tplWide's sheets option) or it stays one flat sheet")
+    L(f"const {PRE}Wide = tplWide({{ place: {PRE}Place, far: {PRE}Far, near: {PRE}Near{', sheets: ' + PRE + 'Sheets' if pse else ''} }});")
 L("\n// ---------- the templates ----------")
 lines += body
 if CAMS:
@@ -431,7 +453,7 @@ for vid in IDS:
     nm, mv, ex = VIEWDEF[vid]
     if nm == "CAMS": continue
     if nm: L(f"tplUse({js(vid)}, {nm}, {mv}{ex});")
-    else: L(f"VIEWS[{js(vid)}] = {{ mv: {mv}, draw: c => paperB(c, 6) }};   // HAND: the whole view")
+    else: L(f"VIEWS[{js(vid)}] = {{ mv: {mv}, draw: c => paperB(c, 6) }};   // HAND: the whole view" + (" (+ its sheets: t => [...])" if OPTB else ""))
 # the sounds of bundles tplUse does not register (the board drawn inside the wide, the host)
 extra_ev = [e for e in dict.fromkeys(events) if e not in {v[0] for v in VIEWDEF.values()}]
 if extra_ev: L(f"EVENT_BLOCKS.push((add, ev, S) => {{ {'; '.join(e + '.ev(add, ev, S)' for e in extra_ev)}; }});")
@@ -460,11 +482,23 @@ if OUT.resolve().parent != PART: h = "kit_b/templates.js"       # --out elsewher
 if "kit_b/templates.js" not in h:
     h2 = re.sub(r'(<script src="([^"]*kit_b/)acting\.js"></script>)', r'\1<script src="\2templates.js"></script>', h)
     if h2 != h: page.write_text(h2); print(f"{page.name}: now loads kit_b/templates.js")
+OPTB_FILES = ["calm.js", "depth.js", "labels.js"]           # option B: loaded after acting.js, before templates.js (labels.js swaps the kit's after marks + acting)
+if OPTB and OUT.resolve().parent == PART:
+    h = page.read_text()
+    for f in OPTB_FILES:
+        if f"kit_b/{f}" not in h:
+            h2 = re.sub(r'(<script src="([^"]*kit_b/)templates\.js"></script>)', rf'<script src="\2{f}"></script>\1', h)
+            if h2 != h: h = h2; page.write_text(h); print(f"{page.name}: now loads kit_b/{f}")
+    pj = PART / f"p{N}.js"
+    if pj.exists() and "tplOptionB()" not in pj.read_text(): print(f"WARNING: {pj.name} does not call tplOptionB(): option B is off on this page")
 for f in (("chk.js", "_q.js") if OUT.resolve().parent == PART else ()):
     p = PART / f
     if p.exists():
         s = p.read_text()
-        if "'templates.js'" not in s and "'acting.js'" in s: p.write_text(s.replace("'acting.js'", "'acting.js', 'templates.js'", 1)); print(f"{f}: now loads templates.js")
+        if "'templates.js'" not in s and "'acting.js'" in s: s = s.replace("'acting.js'", "'acting.js', 'templates.js'", 1); p.write_text(s); print(f"{f}: now loads templates.js")
+        if OPTB:
+            for g in OPTB_FILES:
+                if f"'{g}'" not in s: s = s.replace("'templates.js'", f"'{g}', 'templates.js'", 1); p.write_text(s); print(f"{f}: now loads {g}")
 print(f"wrote {OUT} ({len(src)} chars, {len(src.splitlines())} lines)")
 for v in IDS: print(f"  {v:16s} {used[v]}")
 print(f"  HAND items: {len(hand)}")
