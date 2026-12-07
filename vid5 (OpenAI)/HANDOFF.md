@@ -1,6 +1,7 @@
 # HANDOFF: OpenAI (vid5). 7 Dec: depth/3D kit move DONE (step 1, uncommitted); labels/cues PICKED: B bold + punch (kit_b/labels.js, opt-in, not wired yet), then depth on the act sketches, then the 12 3D moments
 
-## Cold open rebuilt: option F (7 Dec, cold-open chat; owner: "Build F"; NOTHING committed)
+## Cold open rebuilt: option F (7 Dec, cold-open chat; owner: "Build F"; committed + pushed: billion `348e727` with the 6 Dec overnight vid5 work, shared `905e514` voice tools, shared main fast-forwarded to it)
+- **Script approved as v1.3 (owner, 7 Dec: "Script looks good").** The 6 Dec proposed fixes (confused-viewer gaps, F98/F99) and the "but / therefore" pass are NOT applied; voice-timed length 15:21 (920.7 s, sketch/take act1-5).
 - **script.txt v1.3:** the Cold open chapter is option F of `COLD_OPEN_OPTIONS.md` (3 shots, 74 words, ~30 s): open_meter
   (frame 1 = chat bubble tagged OPENAI + the burn meter racing = the plant; "Every second, OpenAI spends about fourteen hundred
   dollars of cash..." + "How long can it keep that up?"), open_enter ("Every time you hit Enter, someone pays."), open_promise
@@ -120,7 +121,14 @@ The depth + 3D camera look test is done and committed: `kit_b/tests/depth/` (rea
 - **Two kinds of depth (owner, 7 Dec):**
   - **In-2D depth on EVERY 2D shot** (owner: "Yes, every 2D shot"): `kit_b/depth.js`. The flat drawings sit on stacked sheets at different distances (parallax as the camera moves), with soft focus on things close to the lens (like the blurred mug in the test's boardroom shot, `foreMug`), warm cut-out shadows, and hinge pop-ups. The test's act 3 on `fun.html` / `deep.html` shows it. In the test it is the non-FLAT `plan()` planes in `lt_depth.js` (`p`, `lift`, `blur`, `depthOnly`, `dof`, `focus`).
   - **12 real-3D moments** (`kit_b/popup3d.mjs`; owner on the list: "Add as many as you can where it makes sense"), each about 3-8 s, on its words:
-    1. **Cold open:** he presses a giant 3D Enter key, the page drops away, the burn meter starts ticking.
+    1. **Cold open, the Enter key (re-planned 7 Dec for cold open F, owner: "Make the Enter key the 3D beat"):** the WHOLE
+       open_enter shot is the 3D moment, 10.2-13.43 s on the act 1 take (3.2 s; the old "page drops away, the meter starts
+       ticking" no longer fits: the meter is on screen from frame 1 now and slides away at 10.2 s). Beats on the voice
+       (sketch/take/act1/timing.json): 10.2 the giant ENTER key pops up out of the page (~0.5 s settle) · 10.35-11.55 "Every
+       time you hit Enter" a low push-in on the key (one 1.2 s+ move) · 11.23 "Enter," his mitten presses it, the key sinks
+       with a click + impact ticks · ~11.6 one chat bubble pops up out of it · 12.05-13.43 "someone pays" the camera pulls back
+       and up to the host (presenter3D sprite) as he turns to the lens; then a plain cut to open_promise (2D). The script's
+       two views (enter_key, host_lens) become this one moment; no spoken words change.
     2. **Every chapter turn (6):** a slow move along the timeline road to that chapter's landmark card (road + landmarks in `lt_fun.js`).
     3. **Ch 3 · Five Days:** the five days as a desk calendar whose pages flip past (Fri 17 → Wed 22 Nov).
     4. **Ch 3 · the staff letter:** "more than 700 of about 770" as about 700 tiny paper figures popping up around him while the camera pulls back.
